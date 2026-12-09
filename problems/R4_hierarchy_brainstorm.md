@@ -160,3 +160,17 @@ log10 18.8 (proton) to 22.1 (electron): it lands inside, between the two, withou
 3. Diffraction limit: not used; no clean optics law found yet that gives the cube root.
 **Verdict:** PARTIAL. Order of magnitude right with no free number, but post hoc in form and in tension with the soup's
 evolving dark energy.
+
+## Candidate 4b: the fixed-angle cone (user idea, 9 Dec)
+
+Idea (user): magnification follows a cone of fixed angle 2/3 from the grain; knot size grows with "distance" from the grain, where distance is abstract (2D to 3D).
+
+Paper results:
+- Literal cone: L = 2 d tan(1/3) = 0.69 d. The angle is an order-1 factor and cannot make 1e20 by itself. The hierarchy has to come from the distance.
+- The known form of this idea is holographic depth (AdS radial coordinate, MERA tensor networks): the depth is logarithmic, ln(L/a). Needed depth: 43.3 (proton) to 50.9 (electron) e-folds; candidate 4 gives 46.6.
+- Candidate 4 rewritten in depth terms: ln L = (2/3) ln a + (1/3) ln R. Here 2/3 shows up as a weight: area-to-volume exponent, 2D layer over 3D bulk. The knot sits one third of the way down from the grain to the horizon (needed range: 0.31 to 0.36).
+- Caveat: this is the same coincidence (Weinberg/Zel'dovich) in different notation. It is not new evidence. The 2D/3D reading is a lead for deriving the law, not a derivation.
+- Kill test, equal depth steps: if allowed depths are evenly spaced (factor b per layer), mass ratios must be powers of b. ln(mp/me)/ln(mmu/me) = 1.4096, which is not a small-integer ratio; with b = 2 the exponents are 10.84 and 7.69. FAIL for simple evenly spaced layers.
+- Dark-energy tension: if depth is set internally (fixed cone, not by the horizon distance), particle masses no longer drift with evolving dark energy. But then the one-third of horizon depth result is left unexplained. You can't have both.
+
+Verdict: partial. This reframes the problem as depth and points to a route for deriving it (2D/3D exponent). It gives no new number.
