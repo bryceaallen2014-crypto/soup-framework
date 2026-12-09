@@ -304,5 +304,5 @@ claims:
     title: "The soup's own light holds a 3D knot open (S3D check, variant 1 of 3)"
     result: failed
     preregistration: code/knot/s3d_predeclared.md
-    sha256: MISSING
+    sha256: 310d38ca499ab0119b68cbe38bbcfd3b82ea4ae9debccee42742c9194b99c40f
     summary: "Rule: light/stiffness ratio set so the knot's rms radius equals the chain width 4.52 grains (c4/c2 = 10.42). On the grain lattice the knot unwinds (Hopf charge -> 0) with or without the gap; validation also unwound. Post-hoc (unscored): at rms 9 grains with the gap it still unwound. Knots a few grains wide are too coarse for the grid to protect their topology; the starting texture was also under-resolved (charge -0.74)."

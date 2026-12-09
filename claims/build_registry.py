@@ -64,7 +64,7 @@ out=["# Claims registry, v131-v172. Older results (v1-v130): see code/README_HAN
 "claims:"]
 miss=[]
 for cid,title,res,f,summ in C:
-    h=H.get(f)
+    h=H.get(f) or H.get(f.split("/")[-1])
     if h is None: miss.append(cid); h="MISSING"
     out+=[f"  - id: {cid}",f"    title: \"{title}\"",f"    result: {res}",f"    preregistration: code/{f}",f"    sha256: {h}",f"    summary: \"{summ}\""]
     if cid in KNOWN: out.append(f"    reproduces_known_physics: \"{KNOWN[cid]}\"")
