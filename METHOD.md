@@ -8,6 +8,21 @@ going down the wrong rabbit holes, and to keep every result honest.
 1. **Sketch wide.** Before any deep work, the whole landscape is kept up to date in two maps:
    `problems/open_problems.yaml` (what is unsolved and what depends on what) and `connections/registry.yaml`
    (where established theories point the same way). New ideas go onto a map first, not straight into a simulation.
+1b. **Brainstorm on paper (required before any simulation).** Work through, in order, and write the answers into the
+   problem's entry or a short `problems/<id>_brainstorm.md`:
+   - **Constraints first.** List what any answer must satisfy (observed values, conservation laws, known theorems,
+     results already in the claims registry). Candidates are judged against this list, not against hope.
+   - **Diagnose past failures.** For each earlier failed test on this problem, label the cause: *wrong mechanism*,
+     *wrong parameter value*, *measurement or protocol flaw*, or *missing ingredient*. Repeated "missing ingredient"
+     labels mean the next step is to find the ingredient on paper, not to run another variant.
+   - **Check the literature.** Look in `connections/registry.yaml` and published work: has someone already solved or
+     ruled out this mechanism?
+   - **List all candidates at once.** Write every candidate mechanism side by side before testing any of them, each with
+     its kill-test estimate (step 2). This replaces testing ideas one at a time as they occur.
+   - **Derive before computing.** Find the scaling law or estimate on paper. A simulation should check a derived
+     prediction, not search for one.
+   - **Pre-mortem.** For the chosen candidate, write what a failure would teach us. If the answer is "nothing new",
+     do not run it.
 2. **Kill test.** Every idea gets the cheapest check that could rule it out, usually a back-of-the-envelope estimate of a
    size, energy, rate or count. Record the estimate and the factor by which it misses. An idea that misses by more than a
    factor of 1000 on paper does not earn a simulation until something changes the estimate.
@@ -19,6 +34,18 @@ going down the wrong rabbit holes, and to keep every result honest.
    new registration that states the count so far.
 5. **Record and feed back.** Report the result exactly as registered (pass, fail or partial). Add it to
    `claims/registry.yaml`, then update the maps: change grades, statuses and dependencies, and re-rank.
+
+## When simulation is the right tool
+
+Simulate only when at least one of these holds; otherwise solve it on paper:
+- the behaviour is **collective or emergent** (many interacting parts; no closed-form answer exists);
+- the system is **strongly nonlinear or chaotic**, so estimates cannot be trusted;
+- a **derived prediction** needs checking against the full model;
+- the question is **whether something forms at all** (knots, vortices, phases) rather than how big it is.
+
+When several variants are genuinely needed, register them **together as one sweep** with the decision rule fixed in
+advance (for example "the matter amount must land within 3x of the target for at least the central geometry"), rather
+than as separate tests one after another. One sweep = one registration, and the look-elsewhere count is built in.
 
 ## Stop rules
 

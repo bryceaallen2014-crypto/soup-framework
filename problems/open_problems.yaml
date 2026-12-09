@@ -38,7 +38,8 @@ problems:
     kill_test: "Results range from 157x too little to 743x too much depending on wall geometry; best (skin) 2.2x too little."
     variants_used: 8
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "Variant budget spent. Do not run more geometries until B1 (skin picture) passes an independent check."
+    failure_diagnosis: "8 variants: v152/v153 wrong mechanism (bounce too hot; dilution); v162/v163/v165 and v164 missing ingredient (no self-consistent stopping stretch); v155 protocol flaw; v169/v171 candidate stops that did not fix a unique value. Dominant cause: missing ingredient."
+    next: "Variant budget spent. Do not run more geometries until B1 (skin picture) passes an independent check; find the stopping-stretch rule on paper (step 1b) before any further simulation."
   - id: B1
     title: "Boundary-surface principle: all 2D-to-3D translation happens on a balloon-skin boundary"
     status: open
