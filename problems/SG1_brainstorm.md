@@ -74,3 +74,9 @@ A source-sink circulation: knots are where the 2D sea emerges into the bubble; b
 - **Kill tests, in order:** (1) does the soup have any built-in scale other than grain spacing? If not, thinning
   rescales knots, light and clocks together (exact set point, Dicke-style local units). (2) Force from density
   *differences* around the Sun: equal to Newton's pull (pass) or an extra force excluded by Cassini (fail).
+- **Strong fields shift the set point (user, 22:09):** particles do behave differently in strong electromagnetic fields
+  (dressed/effective mass of an electron in an intense laser, m*^2 = m^2 (1 + a0^2/2) for linear polarization, a0 = field
+  strength parameter; vacuum birefringence near magnetars; pair creation near the Schwinger field ~1.3e18 V/m).
+  Consistency requirement for candidate E: the knot's set point must shift in a strong EM field by the measured/QED amount,
+  yet not at all under soup thinning (gravity). Natural reading: EM pushes on the knot's own twist (charge), a direct force
+  on one side of the balance; thinning rescales both sides equally. Test later: the soup's dressed-mass shift vs QED.
