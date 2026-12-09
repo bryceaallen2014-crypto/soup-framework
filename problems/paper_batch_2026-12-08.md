@@ -95,3 +95,20 @@ the river's thinning costs nothing observable, so fix 4 needs no visible drain.
   'boundary' means horizons, then exchange 'everywhere' is exchange on the tiny local horizons at every point, and the
   boundary principle survives in generalized form. Needs the user's decision and a kill test (what local horizon
   exchange rate does the soup's bit density give, and does it match the required 1.5 sqrt(2GM/r^3)?).
+
+## Decision (user, 22:54): adopt principle 2 (translation happens on horizons, including local ones). See PRINCIPLES.md.
+
+## Kill test for fix 4: what exchange rate do local horizons give? -> PASS (no conflict), reframed
+- Jacobson's local-horizon condition is energy flux = temperature x entropy change. In empty space no energy crosses,
+  so local horizons exchange nothing at first order.
+- That is consistent with the river: because grain density is invisible (principle 5), the grains can simply thin as
+  they flow inward (density ~ r^-3/2) with no exchange and no observable effect. The earlier "drain everywhere"
+  objection (candidate A) disappears.
+- Exchange then happens only where energy actually crosses horizons: black-hole horizons (the flow reaches light speed;
+  area and entropy grow), the bubble boundary, and matter crossing local horizons.
+- Useful by-product: in empty space the river's thinning rate is exactly 1.5 x sqrt(local radial tidal stretch), a local
+  rule with no new constants (ties to the user's tidal/spaghettification picture). In uniform matter it is 3H instead,
+  so it is not one universal formula.
+- What remains is the dynamics: what makes the flow speed^2 equal 2 x a potential that adds linearly over masses.
+  That is the same question as fix 3 (how stiffness, gap and inertia respond to mass). Fixes 3 and 4 merge into one task:
+  derive the soup's gravity dynamics.

@@ -26,6 +26,7 @@ The long-term aim is to explain *why* the Standard Model works, from a larger pi
 | `claims/registry.yaml` | One entry per tested claim (v131-v172 so far): statement, result, pre-registration file, hash, summary |
 | `claims/build_registry.py` | Rebuilds the registry from the hash list |
 | `problems/open_problems.yaml` | The wide sketch: every open problem, status, dependencies, kill test, rank and variant count |
+| `PRINCIPLES.md` | Framework decisions made by the user, dated |
 | `METHOD.md`, `templates/` | The standard workflow and the pre-registration template |
 | `connections/registry.yaml` | Where established theories point the same way, graded 1-4 (analogy to tested prediction), with sources and where the soup touches each |
 | `code/` | All simulation code, pre-registrations, results and the running log `README_HANDOFF.md` |
