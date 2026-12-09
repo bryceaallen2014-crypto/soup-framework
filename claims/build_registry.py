@@ -61,6 +61,7 @@ C=[
 ("v184","One shell twist for both light rotation and matter excess (paper)","failed","twist_size_predeclared.md","Handed-medium mapping off by ~23 orders and frequency-dependent (disfavoured ~2.8 sigma by Planck); geometric mapping off by 8e6. Post hoc beta^4 ~ eta coincidence flagged, not evidence."),
 ("v185","Derive the power linking twist to matter excess (paper, variant 2)","failed","twist_power_predeclared.md","Mirror symmetry (antiparticle = mirror knot) requires an odd power; beta^4 is even so excluded. Odd powers miss: beta^3 185x high, beta^5 230x low."),
 ("v186","Knotted threads from colliding shell waves (simulation, 8-wavelength box)","failed","knotcount_predeclared.md","0 knots among 437 closed loops (A fail); median loop radius 0.36 wavelengths (B pass); no handedness signal in writhe at eps = +-1 (C fail). Box too small: knotting lives in long loops that wrap."),
+("v187","Bigger box: knots and Hopf-type linking from colliding shell waves (variant 2)","failed","knotcount2_predeclared.md","1 trefoil among ~4,700 closed loops (eps=+1 only; A fail); linking shows no sign flip with twist (C fail). Linear colliding waves make knots rarely, unbiased, not self-holding. Shell-wave candidate parked."),
 ]
 KNOWN={"v143":"quantum walks are known to reproduce the Dirac equation","v146":"Gisin 1990 / Polchinski 1991 theorem"}
 out=["# Claims registry, v131-v172. Older results (v1-v130): see code/README_HANDOFF.md (migration pending).",

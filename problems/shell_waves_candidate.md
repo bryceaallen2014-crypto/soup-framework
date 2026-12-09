@@ -37,3 +37,18 @@ Remaining failable predictions: knots need a steady shell pattern (stability tes
 - (B) Size: median radius 0.35-0.38 wavelengths, largest 2.6. PASS.
 - (C) Handedness: mean writhe +0.010 +- 0.017 (eps 0), -0.006 +- 0.018 (eps +1), -0.004 +- 0.022 (eps -1). No signal. FAIL.
 - Diagnosis: the scale check was wrong about where knots live. Small closed loops are almost all unknotted; knotting in random waves sits in long loops (Taylor & Dennis 2016), which the 8-wavelength box cuts off by wrapping. The handedness test used one field component (E_z) and small loops; chirality may need a helicity-sensitive measure.
+
+## v187 bigger box + linking (pre-registered, code/knotcount2_predeclared.md; variant 2 of 3): FAIL
+- 6 runs, 256^3, 16-wavelength box, ~3,200 waves; ~380-420 closed loops per component per run (~4,700 closed loops total).
+- Disclosed changes after pre-registration: loops shorter than 24 steps skipped (no cubic-lattice knot is shorter);
+  pyknotid's simplifier crashed on some curves in the eps=+1 runs, so the detector retries from rotated viewpoints (no loop was finally skipped).
+- A': 1 knot found (a trefoil, radius 3.1 wavelengths, ~200 wavelengths long), in an eps = +1 run. None in eps = 0 runs. FAIL as pre-registered; knots exist but ~1 per 5,000 closed loops.
+- C': mean linking per linked pair: eps 0: +0.18 +- 0.12; eps +1: +0.01 +- 0.13; eps -1: +0.36 +- 0.28. No sign flip with the twist. FAIL.
+- Diagnosis: nodal lines of single Cartesian components depend on the chosen axes; the twist of a light field lives in its full polarisation pattern (C-lines), which these lines don't track. But the main lesson is stronger: linear colliding waves make knots only rarely and they are not self-holding.
+
+## Conclusion (Claude, 2026-12-09, under the user's delegation)
+Shell waves alone do not make particles. Knots appear (1 in ~5,000 loops) but are rare, unbiased and unstable in a linear field.
+The stable knot remains the nonlinear soliton of CORE_MODEL (stiffness + light term). Shell waves may SEED knots (supply twist and energy),
+but cannot replace the soliton. Candidate status: PARKED (not supported). Variant 3 (C-line linking) kept in reserve.
+Kept from this line: throats are not needed; the hologram counting rule (v183) stands on its own; twist -> CMB rotation remains an open,
+testable idea that needs a derived angle; the matter excess goes to ordinary physics.

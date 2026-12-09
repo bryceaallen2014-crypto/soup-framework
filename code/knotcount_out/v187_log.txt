@@ -1,0 +1,52 @@
+0.0 1 closed 413 370 knots 0 skipped 0 linked pairs 50 sum Lk 14.04 max rg 5.1
+0.0 2 closed 392 375 knots 0 skipped 0 linked pairs 30 sum Lk 0.04 max rg 3.8
+Traceback (most recent call last):
+  File "/home/claude/soup-framework/code/knotcount2.py", line 67, in <module>
+    out = run(eps, seed)
+  File "/home/claude/soup-framework/code/knotcount2.py", line 50, in run
+    d = K.knot_det(P)
+  File "/home/claude/soup-framework/code/knotcount.py", line 104, in knot_det
+    return int(round(abs(k.determinant())))
+                         ~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/spacecurves/knot.py", line 121, in determinant
+    return self.alexander_at_root(2)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/spacecurves/knot.py", line 110, in alexander_at_root
+    value = self.alexander_polynomial(variable, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/spacecurves/knot.py", line 83, in alexander_polynomial
+    gc.simplify()
+    ~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/representations/gausscode.py", line 375, in simplify
+    self._do_reidemeister_moves(one, two)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/representations/gausscode.py", line 291, in _do_reidemeister_moves
+    if locations[0][0] != locations[1][0]:  # not on same line
+                          ~~~~~~~~~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/claude/soup-framework/code/knotcount2.py", line 67, in <module>
+    out = run(eps, seed)
+  File "/home/claude/soup-framework/code/knotcount2.py", line 50, in run
+    d = K.knot_det(P)
+  File "/home/claude/soup-framework/code/knotcount.py", line 104, in knot_det
+    return int(round(abs(k.determinant())))
+                         ~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/spacecurves/knot.py", line 121, in determinant
+    return self.alexander_at_root(2)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/spacecurves/knot.py", line 110, in alexander_at_root
+    value = self.alexander_polynomial(variable, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/spacecurves/knot.py", line 83, in alexander_polynomial
+    gc.simplify()
+    ~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/representations/gausscode.py", line 375, in simplify
+    self._do_reidemeister_moves(one, two)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pyknotid/representations/gausscode.py", line 315, in _do_reidemeister_moves
+    keeps[indices[1][0]][indices[1][1]] = False
+          ~~~~~~~^^^
+IndexError: list index out of range
+-1.0 1 closed 359 386 knots 0 skipped 0 linked pairs 22 sum Lk 4.53 max rg 4.9
+-1.0 2 closed 379 389 knots 0 skipped 0 linked pairs 21 sum Lk 10.99 max rg 2.9
+1.0 1 closed 388 378 knots 1 skipped 0 linked pairs 29 sum Lk -4.78 max rg 3.3
+1.0 2 closed 422 401 knots 0 skipped 0 linked pairs 35 sum Lk 5.28 max rg 5.5

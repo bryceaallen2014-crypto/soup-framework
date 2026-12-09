@@ -348,3 +348,9 @@ claims:
     preregistration: code/knotcount_predeclared.md
     sha256: d2764d48bafbf7ff1ad9bb82159ad1f9ef29d3b8c11826bd29fd146e22209bce
     summary: "0 knots among 437 closed loops (A fail); median loop radius 0.36 wavelengths (B pass); no handedness signal in writhe at eps = +-1 (C fail). Box too small: knotting lives in long loops that wrap."
+  - id: v187
+    title: "Bigger box: knots and Hopf-type linking from colliding shell waves (variant 2)"
+    result: failed
+    preregistration: code/knotcount2_predeclared.md
+    sha256: 34599d9677fac1beffbeca7413c26c05ece31ff87467917ca1ff2b51cc27c84c
+    summary: "1 trefoil among ~4,700 closed loops (eps=+1 only; A fail); linking shows no sign flip with twist (C fail). Linear colliding waves make knots rarely, unbiased, not self-holding. Shell-wave candidate parked."
