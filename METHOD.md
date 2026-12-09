@@ -81,3 +81,11 @@ completed as a whole rather than left as loose threads. Before the next steps co
 section: the specific items that must be done to close the current line of work (with a clear done-condition), so a
 thread is completed or deliberately parked before something new is started. Explanations are given in simple terms first,
 technical detail second.
+
+Every update then ends with **"What would you like to do next?"** and numbered options that fit the state:
+- **after a failure:** try a listed fix, pause to brainstorm more fixes, park the problem, or drop it;
+- **after a resolution inside an open thread:** continue to the next item of the thread, or park the thread;
+- **after a thread is complete:** choose the next thread from the map (highest-ranked first), or do housekeeping.
+
+Order of every update: status line, results, pause and analyse (if anything failed), to finish this thread, next steps,
+then the question with options.
