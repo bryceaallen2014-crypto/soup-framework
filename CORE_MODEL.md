@@ -1,4 +1,4 @@
-# Core 3D model of the soup (draft 1, 2026-12-09)
+# Core 3D model of the soup (version 1, 2026-12-09; gap decision by the user)
 
 Purpose: one written model that every 3D test uses, decided on paper before any further simulation. Each ingredient
 has a reason and a known-physics check. Status labels: ADOPTED (used in tests), PROPOSED (needs the user's sign-off),
@@ -25,7 +25,13 @@ E = integral [ (f^2/2) |d n|^2 + (1/(4 e^2)) F_ij F_ij + V(n) ]
 - **Stiffness f^2**: pulls knots inward. ADOPTED.
 - **Light 1/(4 e^2) F^2** (the Faddeev-Skyrme term): pushes knots outward; balances stiffness (Derrick), so knots have a
   definite size L ~ 1/(e f) and energy ~ f/e, with the Vakulenko-Kapitanskii lower bound E >= c |Q|^(3/4) f/e. ADOPTED.
-- **Gap V(n)**: PROPOSED to be absent or very weak in 3D. The 1D chain needs a gap to have kinks; 3D knots do not, and
+- **Gap V(n)**: ADOPTED weak but nonzero (user, 2026-12-09). Without any gap, the field's two small ripples would be
+  massless and act as two extra long-range forces (they are not light: a small ripple carries no twisting F at first
+  order), which fifth-force searches exclude. With a gap, the ripples have a mass m_s and their force is short-range.
+  Window: m_s above a few meV (fifth-force limits; exact bound depends on their coupling to knots) and far below the knot
+  scale (MeV-GeV), so the gap never sets knot size. Predicts a short-range force between knots with range 1/m_s.
+  The 1D chain's gap (K/U = 20.46, hypercharge link) is a 1D modelling device, not the 3D gap.
+- (earlier wording) Gap PROPOSED to be absent or very weak in 3D. The 1D chain needs a gap to have kinks; 3D knots do not, and
   v180 showed a grain-scale gap crushes knots to ~6 grains. If a gap exists, it must be weak: V << f^2 e^2 (so it does
   not set the size). The 1D chain's K/U (and its hypercharge link) is then a 1D device, not a 3D property.
 - **Time**: kinetic term (f^2/2c^2)|dn/dt|^2 + light's electric part; light speed c. Moving knots contract correctly
@@ -43,7 +49,7 @@ masses. OPEN; next main thread (R4).
 ## 6. Open items
 1. The hierarchy (f a, e). 2. What fixes e (the fine-structure constant; target: twist charge screened to 0.303).
 3. How Hopf charges map to Standard Model charges and three generations. 4. Chirality (weak force).
-5. Whether a weak 3D gap exists at all.
+5. The size of the weak 3D gap (m_s) and the strength of its short-range force between knots (fifth-force check).
 
 ## 7. Working rules while this draft is open
 - No new framework principle unless it comes with a written prediction it could fail (moratorium, user 2026-12-09).

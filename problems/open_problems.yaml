@@ -84,7 +84,7 @@ problems:
     kill_test: "Not yet."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "Long term."
+    next: "Brainstorm done (problems/R4_hierarchy_brainstorm.md): candidates = logarithmic running (dimensional transmutation, x ~ 43-51), self-organized criticality, large-number holographic link (numerology risk). Next: kill test for running in the core model."
   - id: R5
     title: "Gravity at large scales and an invisible grain at small scales"
     status: not_started
