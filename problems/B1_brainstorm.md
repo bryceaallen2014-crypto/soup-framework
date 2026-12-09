@@ -48,3 +48,20 @@ Splash 8.23% of rest energy. Under the chain's own 4.1 knots/photon: matter 12.5
   4. *Accept:* the skin picture fails for the matter amount; problem 4 stays open (budget for B1: 2 variants left).
 - **Question for the user:** which fix to examine (1 and 2 are paper checks), or accept the failure?
 - **Decision:** pending.
+
+## User (2026-12-09 00:02): no splash; a molten, expanding gumball whose strings break off into balls
+- This is Rayleigh-Plateau pinch-off: a stretched liquid thread breaks into drops whose spacing is set by the thread's
+  thickness (fastest-growing wavelength = 9.015 radii = 4.507 diameters, inviscid).
+- Effect on v175: v175 assumed a knot formed compressed in the skin and then released suddenly (Derrick mismatch -> 8.2%
+  splash). In the pinch-off picture knots are born from the thread at the size the instability selects, so the
+  compressed-then-released mismatch need not arise. BUT pinch-off itself releases energy: drops have 20.7% less surface
+  than the thread segment they came from (drop radius 1.89 thread radii). Where that goes (drop motion/oscillation ->
+  heat in the bulk, or retraction of the remaining strand into the boundary) decides the dilution. Needs simulation.
+- **Unscored coincidence (found post hoc, look-elsewhere applies):** pinch-off spacing / thread diameter = 4.507 for a
+  one-grain-thick strand vs the soup knot width sqrt(K/U) = 4.523 grains (0.36%). K/U = 20.46 was set from the hypercharge
+  coupling (alpha_Y^-1 = 56.85 = 4 pi sqrt(K/U)), and the log notes "needs a microscopic rule for K/U" (two entropy-based
+  rules failed in v88). The pinch-off rule would give alpha_Y^-1 = 4 pi x 4.507 = 56.64. Caveats: definitional mapping
+  (knot length vs drop spacing), inviscid fluid-thread physics assumed for a strand of twist, target depends on the
+  sea-scale running assumption. Must be tested blind before it counts (e.g. predict the other two couplings, 48.3 and
+  51.1, from multi-strand versions written down in advance).
+- v175 fix list gains fix 5: pinch-off picture (knots born at natural size; strand retracts into the boundary).
