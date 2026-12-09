@@ -91,6 +91,6 @@ matter becomes ~6.3x too little (4.1 knots/photon). Budget spent; no more B1 var
 - Equilibrium vibration exchanges energy both ways with the plasma: no net extra entropy. Random shaking does choose WHERE
   strands break, which is the Kibble-Zurek knot count (4.1 per photon) already in the model.
 - Vigorous, non-thermal shaking would need parametric resonance with the expansion (as in cosmological preheating):
-  requires a strand mode near the expansion rate H, but the knot's own frequency (73 T) is ~500x H. No resonance.
+  requires a strand mode near the expansion rate H, but the knot's own frequency (73 T, period ~2.7 t_P) is ~130x H. No resonance.
 - Result: vibrations do not change v177 materially. Possible future refinement: small corrections from the thermal
   spread of pinch-off times (some strands separate faster than average).
