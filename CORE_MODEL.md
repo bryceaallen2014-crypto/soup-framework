@@ -7,7 +7,7 @@ OPEN (unknown).
 ## 1. Two scales, kept apart
 - **Grain scale a** (bits of the 2D layer, a = 2 Planck lengths). Grains set symmetry, counting and the cutoff. Their
   density is invisible (principle 5); their flow is not. ADOPTED.
-- **Knot scale L** (particles). Real knots are L/a ~ 1e19 (proton) to 1e22 (electron) grains wide. All 3D simulations
+- **Knot scale L** (particles). Real knots: the proton is L/a ~ 10^19.4 grains wide; leptons are smaller than 10^15.9 grains (LEP; v188). All 3D simulations
   of knots work in this continuum regime: the simulation grid is a numerical device, NOT the grains, and must resolve
   the knot's core with >= 10 points. PROPOSED (this rule would have prevented v178-v180).
 
