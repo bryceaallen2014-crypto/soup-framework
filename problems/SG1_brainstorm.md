@@ -52,3 +52,25 @@ A source-sink circulation: knots are where the 2D sea emerges into the bubble; b
   holographic projection, where every 3D point is encoded in the 2D sea), which conflicts with the boundary-surface
   principle (exchange only at the boundary). Needs the user's decision before any test.
 - Possible cosmological consequence worth a kill test later: net knot outflow minus black-hole inflow as a driver of expansion.
+
+## Candidate E (user, 2026-12-08 21:56-22:06): sponge space with self-shielding knots
+- **Sponge:** soup is dense around bodies and thin between them. With knots as the only sources ("knots flow out"),
+  conserved outflow with density ~ r^-3/2 gives flow speed ~ r^-1/2, i.e. Newton's 1/r^2 pull, with no drain or
+  creation in empty space (keeps the boundary-surface principle: knots act as tiny pieces of boundary).
+- **Requirement:** light and clocks must not feel density itself (radar timing, clock and light-speed tests agree with
+  GR to ~1e-5). Annual density change at Earth ~5% (orbit eccentricity) vs clock constancy ~1e-16 -> knot sensitivity to
+  density below ~1e-15: shielding must be exact, not partial.
+- **Self-shielding (user): knots adjust their surroundings like repelling magnets** that settle to the same gap after
+  any push. Distinguish *stability* (returns to the set point; jitter averages out, allowed) from *set-point drift*
+  (the settled gap moves when the surrounding push changes; constrained to ~1e-15).
+- **Residual tension (user):** settled magnets still hold tension because something (weight, table) confines them, so
+  the set point is a balance between the knot's own push and the medium's confinement. It drifts unless both respond
+  to thinning in exactly the same way. The stored tension is real energy: candidate reading is that the residual
+  tension around settled knots IS the thickening around masses, i.e. gravity as the medium's leftover strain
+  (cf. Sakharov's "metric elasticity"; the soup's Sakharov route for G failed earlier, so the strength must come
+  from elsewhere).
+- **Existing hint:** v171 knot clock changed only ~0.8% under stretch (stiff, magnet-like), far from 1e-15, and stretch
+  is not the same as thinning.
+- **Kill tests, in order:** (1) does the soup have any built-in scale other than grain spacing? If not, thinning
+  rescales knots, light and clocks together (exact set point, Dicke-style local units). (2) Force from density
+  *differences* around the Sun: equal to Newton's pull (pass) or an extra force excluded by Cassini (fail).
