@@ -360,3 +360,9 @@ claims:
     preregistration: code/r4_audit_predeclared.md
     sha256: 8f70b235f287a024ded847df557bb21678d0d4ba96e08c8041139b6fab000cc0
     summary: "T1 FAIL: LEP electron radius < 2.8e-19 m (L/a < 10^15.9) excludes Compton-size electron knots (10^22.1); R4 target corrected to the proton (10^19.4). T2 PASS marginal: c = 0.15 fits proton radius; max density 1.7e45/m^3 vs neutron-star cores 1.3e45. T3: c at edge of order one."
+  - id: v189
+    title: "Spin-1/2 with three-state grains (paper + literature)"
+    result: passed
+    preregistration: code/spinhalf_predeclared.md
+    sha256: 86741e6d543b0fd140d130b58a3dcfd6970d279846d8b59eededc0a1f3604c4c
+    summary: "Hopf solitons can be quantised as fermions for odd Q (Krusch-Speight 2006); honeycomb sublattices give Dirac structure regardless of grain spin. Allowed, not forced: fermion choice and S^2 (not nematic) phase are conditions."
