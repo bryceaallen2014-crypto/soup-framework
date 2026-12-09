@@ -342,3 +342,9 @@ claims:
     preregistration: code/twist_power_predeclared.md
     sha256: 17d7f1978dd99cf37963eb6f2f7d32d707e98d33627efd7e3c5c46a0b834a4ee
     summary: "Mirror symmetry (antiparticle = mirror knot) requires an odd power; beta^4 is even so excluded. Odd powers miss: beta^3 185x high, beta^5 230x low."
+  - id: v186
+    title: "Knotted threads from colliding shell waves (simulation, 8-wavelength box)"
+    result: failed
+    preregistration: code/knotcount_predeclared.md
+    sha256: d2764d48bafbf7ff1ad9bb82159ad1f9ef29d3b8c11826bd29fd146e22209bce
+    summary: "0 knots among 437 closed loops (A fail); median loop radius 0.36 wavelengths (B pass); no handedness signal in writhe at eps = +-1 (C fail). Box too small: knotting lives in long loops that wrap."

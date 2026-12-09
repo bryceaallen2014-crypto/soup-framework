@@ -30,3 +30,10 @@ Remaining failable predictions: knots need a steady shell pattern (stability tes
 - S3 odd powers: beta^3 = 1.1e-7 (185x too big), beta^5 = 2.6e-12 (230x too small). No odd power within a factor 10. FAIL.
 - S2 not needed after S1/S3; no formation count tried.
 - Result: the CMB rotation angle and the matter excess cannot be one twist raised to a power. One variant left for this link.
+
+## v186 knot-count simulation (pre-registered, code/knotcount_predeclared.md): FAIL (A and C), B pass
+- 9 runs (eps = 0, +1, -1; 3 seeds), 762 waves each, box 8 wavelengths, 128^3. About 50k thread crossings per run. Most thread length is in a few huge lines that wrap the box (excluded); 41-55 closed loops per run.
+- (A) Knots: 0 of 437 closed loops non-trivial (detector checked: trefoil det = 3). FAIL.
+- (B) Size: median radius 0.35-0.38 wavelengths, largest 2.6. PASS.
+- (C) Handedness: mean writhe +0.010 +- 0.017 (eps 0), -0.006 +- 0.018 (eps +1), -0.004 +- 0.022 (eps -1). No signal. FAIL.
+- Diagnosis: the scale check was wrong about where knots live. Small closed loops are almost all unknotted; knotting in random waves sits in long loops (Taylor & Dennis 2016), which the 8-wavelength box cuts off by wrapping. The handedness test used one field component (E_z) and small loops; chirality may need a helicity-sensitive measure.
