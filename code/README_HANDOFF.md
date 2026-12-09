@@ -1303,3 +1303,12 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
   4.1 knots/photon (the count the v158-v172 chain itself used) -> 5.7x, v172 becomes 12.5x too little (outside S1 factor 10);
   2.47 (v115) -> 4.1x, 9.0x too little (just inside).
 - The skin picture's matter result does not survive its own splash under its own knot count. Pause in problems/B1_brainstorm.md.
+
+## v176 (2026-12-09) Pinch-off from the skin (B1 variant 2 of 3): PARTIAL
+- Registered bd832cbd (pinchoff_predeclared.md); pinchoff.py -> pinchoff.json; post-hoc pinchoff_posthoc.py (unscored).
+- Left half stays skin (boundary), right half ramps skin -> bulk over T_p. Registered T_p = 0.32 (Rayleigh-Plateau time
+  for a one-grain thread): bulk 7.41% of rest energy, boundary 0.55%. PARTIAL (6-10% band). Knot stays tied (P2 pass).
+- The boundary takes almost nothing: radiation below the skin's higher gap reflects into the bulk.
+- Post-hoc: f_bulk = 7.52% (sudden), 7.24% (0.5), 6.46% (1), 5.32% (1.5), 4.02% (2), 1.71% (3), 0.29% (5). Slow (adiabatic)
+  pinch-off returns the excess to the medium as work; threshold ~1.3 knot light-crossing times.
+- Reading: the splash question reduces to the pinch-off speed. The RP estimate (0.32) assumes an inviscid fluid thread.

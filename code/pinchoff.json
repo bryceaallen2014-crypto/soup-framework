@@ -1,0 +1,34 @@
+{
+ "E_bulk_knot": 71.91850477180486,
+ "runs": [
+  {
+   "T_p": 0.32,
+   "bulk_absorbed": 5.328099504593317,
+   "boundary_absorbed": 0.3963698336802996,
+   "f_bulk": 0.07408523747120728,
+   "f_boundary": 0.005511374783693968,
+   "max_twist": 0.7120639997442897,
+   "knot_centre": 256,
+   "verdict": "PARTIAL",
+   "P2": true
+  },
+  {
+   "T_p": 0.0,
+   "bulk_absorbed": 5.410985151694875,
+   "boundary_absorbed": 0.4107190308159587,
+   "f_bulk": 0.07523773149711273,
+   "f_boundary": 0.005710895020956806,
+   "max_twist": 0.7118897429104951,
+   "knot_centre": 254
+  },
+  {
+   "T_p": 5.0,
+   "bulk_absorbed": 0.21052663708274563,
+   "boundary_absorbed": 0.00995312230457959,
+   "f_bulk": 0.002927294411233103,
+   "f_boundary": 0.00013839445544871286,
+   "max_twist": 0.7120639997442897,
+   "knot_centre": 273
+  }
+ ]
+}

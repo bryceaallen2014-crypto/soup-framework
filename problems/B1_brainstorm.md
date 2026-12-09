@@ -65,3 +65,17 @@ Splash 8.23% of rest energy. Under the chain's own 4.1 knots/photon: matter 12.5
   sea-scale running assumption. Must be tested blind before it counts (e.g. predict the other two couplings, 48.3 and
   51.1, from multi-strand versions written down in advance).
 - v175 fix list gains fix 5: pinch-off picture (knots born at natural size; strand retracts into the boundary).
+
+## v176 result (2026-12-09 00:20): PARTIAL
+Registered fast pinch-off (0.32): bulk 7.41%, boundary 0.55% (skin reflects radiation into the bulk). Post-hoc: slow
+pinch-off (> ~1.3 knot crossing times) keeps the bulk share under 6%; adiabatic limit -> ~0.
+### Pause and analyse (v176)
+- **Diagnosis:** the outcome hinges on one unknown, the pinch-off speed. The boundary does not absorb the splash
+  (gap mismatch reflects it), so fix 1 in its simple form fails; slow separation (energy returned as work) works.
+- **Possible fixes / next:**
+  1. Derive the pinch-off time from the soup instead of the inviscid-fluid estimate: e.g. strand thinning set by the
+     bubble's expansion rate (the gumball expanding) vs the knot's crossing time. If expansion-driven, the relevant time is
+     the Hubble time at knot setting (v115: ~56 Planck times vs knot crossing ~1 grain/c ~2 Planck times): very slow ->
+     adiabatic -> no splash. Kill test on paper; then variant 3 of 3 registered with the derived time.
+  2. Accept PARTIAL: skin matter result survives only for slow pinch-off.
+- **Decision:** pending the user.
