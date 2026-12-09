@@ -1,0 +1,15 @@
+{
+ "T_p": 2.509913208340837,
+ "bulk_absorbed": 1.9738263528464592,
+ "boundary_absorbed": 0.03795330337716004,
+ "f_bulk": 0.027445319658818655,
+ "f_boundary": 0.0005277265357168461,
+ "max_twist": 0.7120639997442897,
+ "knot_centre": 264,
+ "verdict": "PASS",
+ "tied": true,
+ "dilution_kpp4.1": 2.860778751712607,
+ "matter_low_factor_kpp4.1": 6.293713253767736,
+ "dilution_kpp2.47": 2.1900948975805714,
+ "matter_low_factor_kpp2.47": 4.818208774677258
+}

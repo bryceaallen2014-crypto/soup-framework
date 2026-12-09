@@ -1312,3 +1312,10 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
 - Post-hoc: f_bulk = 7.52% (sudden), 7.24% (0.5), 6.46% (1), 5.32% (1.5), 4.02% (2), 1.71% (3), 0.29% (5). Slow (adiabatic)
   pinch-off returns the excess to the medium as work; threshold ~1.3 knot light-crossing times.
 - Reading: the splash question reduces to the pinch-off speed. The RP estimate (0.32) assumes an inviscid fluid thread.
+
+## v177 (2026-12-09) Pinch-off at the bubble's expansion rate (B1 variant 3 of 3): PASS (weak, not blind)
+- User principle 6. Registered 1673b699 (pinchoff3_predeclared.md); pinchoff3.py -> pinchoff3.json.
+- T_p = ln(1.5)/H = 22.7 t_P = 2.51 knot crossing times. Bulk 2.74%, boundary 0.05%; knot tied. PASS (<= 6%).
+- Matter after splash dilution: 2.86x (4.1 knots/photon) -> v172 becomes 6.3x too little; 4.8x at 2.47.
+- B1 CLOSED (budget spent): skin picture survives its own release splash if pinch-off follows the expansion; problem 4
+  stands at ~6x too little (weak: many variants, last steps not blind).

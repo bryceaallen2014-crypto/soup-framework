@@ -79,3 +79,7 @@ pinch-off (> ~1.3 knot crossing times) keeps the bulk share under 6%; adiabatic 
      adiabatic -> no splash. Kill test on paper; then variant 3 of 3 registered with the derived time.
   2. Accept PARTIAL: skin matter result survives only for slow pinch-off.
 - **Decision:** pending the user.
+
+## v177 (2026-12-09 00:27): PASS (weak). B1 CLOSED.
+User rule: pinch-off at the expansion rate -> T_p = 2.51 crossing times -> bulk 2.74%. Skin picture survives its splash;
+matter becomes ~6.3x too little (4.1 knots/photon). Budget spent; no more B1 variants.

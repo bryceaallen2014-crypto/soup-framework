@@ -9,3 +9,5 @@
 4. **Light is emitted by the wave layer, not by the knot's path.** (2026-12-08, from the K2 paper test)
 5. **Grain density is invisible; grain flow is not.** (2026-12-08, from paper batch 1: the grain spacing cancels from
    light speed, knot size, clock and energy; physics is written in the grains' own frame.)
+6. **Strands pinch off at the speed of the bubble's expansion.** (2026-12-09) Knot-forming strings are drawn out and
+   separate at the rate the universe-bubble expands, not by snapping on their own.
