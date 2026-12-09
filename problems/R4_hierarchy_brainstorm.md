@@ -90,7 +90,7 @@ from the grains), and whether the sign makes couplings grow toward large scales.
 - With bits 2 l_P apart, each bit carries exactly 1 nat of Bekenstein-Hawking entropy (1/4 per Planck area x 4 Planck
   areas), and a grain-scale local horizon has T = E_grain / 2 pi.
 - Natural horizon assignments of the exchange J, with stiffness rho_s = 0.175 J (spin-1/2 quantum magnet):
-  J = T x 1 nat -> rho_s/T = 0.18; J = 2T (Smarr) -> 0.35; J = E_grain -> 1.10. Patch sizes: a few to ~1e3 grains at
+  J = T x 1 nat -> rho_s/T = 0.18; J = 2T (Smarr) -> 0.35; J = E_grain -> 1.10. Patch sizes: about one to a few grains at
   most (lattice prefactor included), versus 6.5e18-1.2e22 needed (rho_s/T ~ 8.3-9.5).
 - So horizon thermodynamics, taken plainly, gives knots a few grains wide: exactly the toy regime that failed in 3D.
 ### Pause and analyse
