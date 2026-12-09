@@ -1375,3 +1375,5 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v190 (cbb4deca) gap-window fifth-force check: natural ripples excluded except ~1 fm = pions; S^2 has 2 modes vs 3 pions. FAIL.
   PROPOSED: S^3 Skyrme baryons (C16); hierarchy = QCD running (C17), alpha_s ~ 1/49 at grain scale. Needs user sign-off.
 - Review: problems/REVIEW_2026-12-09.md.
+- 17:20 user: "go with your intuition" -> Skyrme upgrade ADOPTED (CORE_MODEL v2), R4 CLOSED as consistent (QCD running, alpha_s ~ 1/49 input).
+- v191 (fa247680) electron core = electroweak-scale soliton: size marginal vs LEP, excitation 775 GeV vs ~5.6 TeV FAIL; needs e ~1.9x (problems/R1R2_electron.md).

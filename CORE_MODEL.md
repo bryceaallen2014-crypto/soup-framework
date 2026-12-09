@@ -1,8 +1,19 @@
-# Core 3D model of the soup (version 1, 2026-12-09; gap decision by the user)
+# Core 3D model of the soup (version 2, 2026-12-09 evening: Skyrme upgrade adopted under delegation; version 1 kept below for the record)
 
 Purpose: one written model that every 3D test uses, decided on paper before any further simulation. Each ingredient
 has a reason and a known-physics check. Status labels: ADOPTED (used in tests), PROPOSED (needs the user's sign-off),
 OPEN (unknown).
+
+## 0. Version 2 summary (supersedes conflicting lines below)
+- Field: U, a unit 4-vector (SU(2)) at the knot scale. Baryon number B = degree of U. The unit 3-vector n = U sigma_3 U^dagger is its Hopf projection;
+  light (Ranada F) is still built from n.
+- Energy: Skyrme form, stiffness f_pi^2 term + Skyrme (light-like) term 1/(e^2); knot size ~ 1/(e f_pi). Ripples = the three pions.
+- Gap: the pion mass (140 MeV) replaces the weak-gap window (v190: natural ripples are allowed only at ~1 fm).
+- Spin: fermions via Finkelstein-Rubinstein (allowed for SU(2) targets; Auckly-Speight 2006).
+- Hierarchy (R4, closed as consistent): proton/Planck = QCD running (C17); one input, alpha_s ~ 1/49 at the grain scale.
+- Leptons: not Compton-size knots (LEP); small knots with a light mode (R1/R2, open).
+- Failable predictions carried: three pion-like ripples per baryon field (pass, known); max density ~2e45 knots/m^3 (v188);
+  final de Sitter horizon must exist (v183); odd-B knots are fermions.
 
 ## 1. Two scales, kept apart
 - **Grain scale a** (bits of the 2D layer, a = 2 Planck lengths). Grains set symmetry, counting and the cutoff. Their
@@ -37,9 +48,9 @@ E = integral [ (f^2/2) |d n|^2 + (1/(4 e^2)) F_ij F_ij + V(n) ]
 - **Time**: kinetic term (f^2/2c^2)|dn/dt|^2 + light's electric part; light speed c. Moving knots contract correctly
   (v174, 1D). ADOPTED.
 
-## 3b. PROPOSED change after v190 (needs the user's sign-off)
+## 3b. ADOPTED change after v190 (decision delegated to Claude by the user, 2026-12-09 17:20; flagged)
 The weak-gap window fails the fifth-force check at natural coupling; the knot's ripples must be the pions. An S^2 field has 2 ripple modes,
-nature has 3. Proposal: baryons are Skyrmions of a unit 4-vector (S^3) field (Skyrme model, C16); Hopf structure enters through the Hopf map.
+nature has 3. Adopted: baryons are Skyrmions of a unit 4-vector (S^3) field (Skyrme model, C16); Hopf structure enters through the Hopf map.
 Then the hierarchy is QCD's running coupling (C17), with alpha_s ~ 1/49 at the grain scale as the one open number.
 
 ## 4. What the hierarchy question becomes

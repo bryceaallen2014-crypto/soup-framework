@@ -372,3 +372,9 @@ claims:
     preregistration: code/gapwindow_predeclared.md
     sha256: cbb4deca5629e113e1290dedac7c7da8edc7f23cd2666a590413e885020c51c8
     summary: "Natural-strength knot ripples (~2e39 x gravity) excluded at every range except ~1 fm, where they are pion exchange; S^2 has 2 ripple modes vs 3 pions. Points to S^3 Skyrme baryons (C16) and QCD running for the hierarchy (C17), alpha_s ~ 1/49 at grain scale."
+  - id: v191
+    title: "Electron core as an electroweak-scale Skyrme-like soliton (paper)"
+    result: failed
+    preregistration: code/ewcore_predeclared.md
+    sha256: fa2476805e4f9cdee90c16125d62fab0359ed6f9793a7a3bdc07aa481fd4cb53
+    summary: "Scale v/f_pi = 2645: size 2.2-3.2e-19 m vs LEP 2.8e-19 (marginal); first excitation 775 GeV vs ~5.6 TeV excited-lepton limits (fail). Needs Skyrme coupling ~1.9x QCD-like (fitted)."
