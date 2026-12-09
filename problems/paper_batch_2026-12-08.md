@@ -69,3 +69,29 @@ T^2/M_P). The splash is radiation of the knots' own twist field, which couples l
 thermalises early. Side effect for P4: if the splash (2.1x the radiation energy) thermalises after the matter bias is
 set, the entropy it adds dilutes the matter ratio by ~2.3x, which would worsen v172's 2.2x shortfall to ~5x. Check the
 ordering of bias-setting and splash in the P4 chain.
+
+## Follow-up (user, 22:50) on the E(b) pause
+**Fix 1 revised: outflow matches its local equilibrium (no sensing).** Each knot's outflow follows a local rule,
+q = q0 (local density)^p or q0 (local flow speed)^s. With the unique flow law (GM ~ Q^1/2, rho ~ Q^3/4 r^-3/2), a body of
+N knots and radius R gives, for the rule that restores M ~ N in the scaling (p = 2/3 or s = 2), M ~ N / R: compressing a
+body would raise its mass in proportion. A collapsing gas cloud shrinking 100x would gain ~100x in mass, where real
+bodies change only by their binding energy (~1e-6 for the Sun). Other exponents give M ~ N^x R^y with y != 0 as well,
+since local conditions inside a body depend on its size. FAIL.
+- Pause and analyse: diagnosis = wrong mechanism (any local rule ties mass to size). Possible fixes: none found that is
+  not tuning. Decision: drop fix 1.
+
+**Fixes 3 and 4 are closer than they looked.** The river (flow) and static (thickening) descriptions of a black hole
+are the same spacetime in different coordinates, so they predict the same observations; in the soup they are
+different states of the grains, distinguished only by which dynamics is natural. With grain density invisible (E(a)),
+the river's thinning costs nothing observable, so fix 4 needs no visible drain.
+- **Black holes in fix 4 (user's question):** the place where the inflow reaches light speed and the region is fully
+  returned to the 2D layer. Consistent with black-hole entropy scaling with horizon AREA (Bekenstein-Hawking): the
+  information is stored on a 2D surface.
+- **Cosmology bonus:** for a uniform universe the same flow law v^2 = 2GM/r is exactly Friedmann's equation
+  H^2 = 8 pi G rho / 3, i.e. expansion is outward flow at escape speed (knots/universe flow out, black holes flow in).
+  This is standard (flat Friedmann in Painleve-type coordinates), so a re-description, not evidence.
+- **Reconciling with the boundary-surface principle (hypothesis):** Jacobson (1995) derives Einstein's equations from
+  thermodynamics on local horizons that exist around every point; the soup already uses this for strong gravity. If
+  'boundary' means horizons, then exchange 'everywhere' is exchange on the tiny local horizons at every point, and the
+  boundary principle survives in generalized form. Needs the user's decision and a kill test (what local horizon
+  exchange rate does the soup's bit density give, and does it match the required 1.5 sqrt(2GM/r^3)?).
