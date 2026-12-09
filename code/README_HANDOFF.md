@@ -1387,3 +1387,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
   to an order-of-magnitude coincidence; density prediction withdrawn; C15 soup_grade 0.
 - v197 (9011dab7) birefringence: beta = alpha/2 = 0.209 deg from one twist winding (c_gamma = 1): PASS, 1.2 sigma; prior art (axion domain walls).
 - v198 (onewinding) closed 2 pi twist wall around us gives one crossing everywhere; ultralight twist mass needed; reionization rotation 0 or 0.209 deg. PARTIAL.
+- v199 (f5fa6e0d) Koide from three-state grains + sqrt-SWAP: Q 0.666664 +- 0.000005 (0.4 sigma), weak pass; quarks fail; LAYER_MODEL gate label fixed.

@@ -19,8 +19,8 @@ Status labels as in CORE_MODEL.md. Choices marked DECIDE need the user before an
    connectivity), or honeycomb (3 neighbours).
 3. **Neighbour interaction.** PROPOSED: each tick, every pair of neighbouring qubits is acted on by the same isotropic
    two-qubit gate, exp(-i theta (sigma . sigma)/4) (it treats all directions alike, so the arrow symmetry is kept).
-   Its effective exchange is J = theta x E_grain for small theta; the largest isotropic effect is the SWAP (theta = pi/2).
-   DECIDED (Claude, delegated by the user): theta = pi/4, the half-swap (sqrt SWAP), the isotropic gate that entangles
+   Its effective exchange is J = theta x E_grain for small theta; the full SWAP is theta = pi. [CORRECTED 2026-12-09 evening: the earlier text said pi/2.]
+   DECIDED (Claude, delegated by the user): the half-swap (sqrt SWAP), which is theta = pi/2 [corrected from pi/4; J = (pi/2) E_grain; v181/v182 verdicts unchanged, see problems/generations.md], the isotropic gate that entangles
    neighbours most per tick; the full swap only permutes states and makes no magnet. J = (pi/4) E_grain at first order.
 4. **Tick.** PROPOSED: one tick = light crossing one grain (a / c).
 5. **Temperature.** PROPOSED: the grain-scale local-horizon temperature above.

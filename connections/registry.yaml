@@ -220,3 +220,15 @@ connections:
       - "Gross, Wilczek, Ultraviolet behavior of non-Abelian gauge theories, Phys. Rev. Lett. 30 (1973) 1343"
       - "Politzer, Reliable perturbative results for strong interactions?, Phys. Rev. Lett. 30 (1973) 1346"
     caveats: "Explains the size of the hierarchy given one coupling value; does not explain that value."
+  - id: C18
+    title: "Koide relation: charged-lepton masses and a three-fold (circulant) structure"
+    theories: [Koide formula, circulant flavour matrices (Brannen), soup three-state grains]
+    link: "(m_e + m_mu + m_tau)/(sqrt m_e + sqrt m_mu + sqrt m_tau)^2 = 2/3 to 1e-5; equivalent to a C3-symmetric circulant whose off-diagonal/diagonal ratio is 1/sqrt2."
+    grade: 2
+    soup_grade: 1
+    soup_link: "v199 (problems/generations.md): three-state grains with the layer's sqrt-SWAP gate give exactly that ratio; weak (link noticed first; quarks fail)."
+    soup_tests: [v199]
+    sources:
+      - "Koide, Fermion-boson two-body model of quarks and leptons and Cabibbo mixing, Lett. Nuovo Cimento 34 (1982) 201"
+      - "Brannen, The lepton masses (2006), circulant form with phase 2/9"
+    caveats: "Empirical relation without accepted explanation; fails for quarks; may be a coincidence."

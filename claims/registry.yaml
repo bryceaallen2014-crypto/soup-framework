@@ -420,3 +420,9 @@ claims:
     preregistration: code/onewinding_predeclared.md
     sha256: 549f63c292c7833bc13dcca5260565bcc24f9afa57b0e1717dce041caa60e15b
     summary: "Rolling one period fails (not generic). A closed 2 pi wall around us inside the last-scattering sphere gives one crossing on every line of sight with no fine-tuning; needs an ultralight twist mass 1e-33 to 3e-29 eV (new, flagged). Predicts reionization-era rotation quantized: 0 or 0.209 deg."
+  - id: v199
+    title: "Three generations from three-state grains with the sqrt-SWAP gate: Koide relation (paper)"
+    result: passed
+    preregistration: code/koide_predeclared.md
+    sha256: f5fa6e0d1fe10704818f8e284dce618ee5121404f8b7335ff6c97d3c0a31558a
+    summary: "Circulant from equal stay/swap amplitudes forces Q = 2/3; leptons give 0.666664 +- 0.000005 (0.4 sigma). WEAK: link noticed before pre-registration, Koide well known; phase 2/9 not predicted; quarks fail Koide, so leptons only. Side: LAYER_MODEL gate label corrected (sqrt SWAP = theta pi/2), v181/v182 verdicts unchanged."
