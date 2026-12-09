@@ -127,3 +127,16 @@ xi ~ 1e15.9 grains (band 1e14.2-1e17.6) vs 1e18.8-1e22.1: closer, still short. O
   (2) close R4 as PARTIAL: the soup's 2D layer naturally gives a 1e6 (horizon temperature) to ~1e16 (knot-setting
   temperature) hierarchy; the remaining factor (~1e3-1e13) is open.
 - Recommendation: (2).
+
+## User idea (2026-12-09 16:00): the grain is a projector lens; the knot is the projected image
+- Candidate 4: the hierarchy is a MAGNIFICATION. A grain-scale pattern on the 2D layer is projected into the bubble and
+  enlarged; knot size / grain size = magnification, set by the projection's geometry, not by a stiffness.
+- Links: holography (the bulk as a projection of boundary data); candidate 3's large-number form
+  L/a ~ (R/a)^(1/3) ~ 1e20 would be one possible magnification law (geometric mean of grain and bubble scales).
+- Kill tests to write before any numbers:
+  1. Frozen magnification: if it used today's bubble size, particle masses would drift with cosmic time (excluded to
+     ~1e-7 over 10 Gyr); it must be fixed when knots formed (projection made once, then the knot sustains itself).
+  2. A derived law: magnification from the projection geometry (distances, aperture), written down first, not fitted.
+  3. Optics limits: a projected spot cannot be sharper than the wavelength x distance / aperture (diffraction), which
+     gives a natural minimum image size, possibly the knot size itself.
+- Combination with candidate 1: the layer's exponential growth (1e6-1e16) times a modest magnification could also close the gap.
