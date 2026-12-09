@@ -134,8 +134,8 @@ connections:
     link: "Weak gravity behaves like a refractive index (Eddington, Gordon's optical metric, Dicke's and Puthoff's polarizable vacuum). Exact black holes can be written as flat space flowing inward (Gullstrand-Painleve; rotating version by Hamilton and Lisle), and flowing fluids form sonic horizons (Unruh)."
     grade: 2
     soup_grade: 2
-    soup_link: "Soup refraction passes light bending and Mercury; its one-function exponential version fails the GW250114 ringdown. Paper check: radial inflow needs drain everywhere (fails the boundary principle); static two-response thickening and swirl survive (problems/SG1_brainstorm.md)."
-    soup_tests: []
+    soup_link: "Two linear fields (compression A sets rulers, tension B sets clocks as B/A) reproduce single-body GR (v173, reverse-engineered); knots, bound knots and moving knots source them as relativity requires (v174). Radial outflow fails mass additivity; swirl needs flow quanta heavier than ~240 eV (problems/paper_batch_2026-12-08.md)."
+    soup_tests: [v173, v174]
     sources:
       - "Gordon, Zur Lichtfortpflanzung nach der Relativitaetstheorie, Ann. Phys. 377 (1923) 421"
       - "Unruh, Experimental black-hole evaporation?, Phys. Rev. Lett. 46 (1981) 1351"

@@ -270,3 +270,9 @@ claims:
     preregistration: code/gravity2f_predeclared.md
     sha256: 703cf0f8dea2f08d79ba6ca2a3a6bffc44cb5504b50eeaa6098dd6f9b0b323bc
     summary: "Two-field rule reproduces Newton, beta=gamma=1, 0.986 factor (reverse-engineered GR). Virial test failed as registered (1.3%, 3.2% vs <1%); post-hoc: mismatch = 0.27 (grain/width)^2, ~1e-45 for real particles (tolerance too tight for a 4.5-grain toy knot)."
+  - id: v174
+    title: "Moving and bound knots source gravity correctly (equal falling)"
+    result: passed
+    preregistration: code/equalsource_predeclared.md
+    sha256: d891bcabe4d86060fce6439d7acfc9fb6a0c0906a65c0e0ef11658f9163464ff
+    summary: "Bound breather (13.4% binding): stress/energy -0.14% (needs <1%); moving knot v=0.5c: stress/energy 0.2531 (0.25 predicted), width 0.862 vs 1/gamma 0.866. Rest-knot offset 0.31% matches the v173 graininess law."

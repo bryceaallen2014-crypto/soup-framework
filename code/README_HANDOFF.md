@@ -1288,3 +1288,10 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
   a graininess effect ~0.27 (a/w)^2, independent of chain length. Real electron ~2e-45, proton ~6e-39 (MICROSCOPE 1e-15).
 - Diagnosis: protocol flaw (1% tolerance too tight for a 4.5-grain toy knot); physics consistent. Pause section in
   problems/paper_batch_2026-12-08.md.
+
+## v174 (2026-12-08) Moving and bound knots source gravity correctly: PASS (resolves v173 via fix 2; K1 width)
+- Registered d891bcab (equalsource_predeclared.md); equalsource.py -> equalsource.json. K = 81.84 (w = 9.05 grains).
+- B1 PASS: breather Omega = 0.5 (binding 13.4%): time-averaged stress/energy = -0.14% (< 1%; alternative 13.4%).
+- M1 PASS: knot at v = 0.5c: stress/energy 0.2531 (0.25 +/- 0.01). M2 PASS: width ratio 0.862 vs 1/gamma 0.866 (-0.4%).
+- Cross-check: resting knot stress/energy 0.31% = graininess law 0.27/w^2 (v173 post-hoc), now confirmed independently.
+- Gravity thread closed: two-field rule (reverse-engineered GR) + soup knots source it correctly in 1D. Parked items in open_problems SG1.

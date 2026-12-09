@@ -152,4 +152,10 @@ See code/README_HANDOFF.md v173. G1 pass (by construction); V1 1.30%, V2 3.20% v
      and binding energy also source both fields equally (the real equivalence-principle question)?
   3. Derive the two-field rule from the soup instead of reverse-engineering it (why A ~ compression, B ~ tension).
 - **Question for the user:** spend variant 2 on the blind re-test (fix 1), or accept the explanation and go to fix 2 or 3?
-- **Decision:** pending the user's choice.
+- **Decision (user, 23:13):** fix 2. Result: v174 PASS (see below).
+
+## v174 (fix 2): moving and bound knots -> PASS. Gravity thread CLOSED (2026-12-08 23:22)
+Breather with 13.4% binding: time-averaged stress/energy -0.14% (bound energy gravitates like rest energy).
+Moving knot at half light speed: stress/energy 0.2531 vs 0.25, width 0.862 vs 0.866 (contraction; K1).
+Rest-knot offset 0.31% = the v173 graininess law 0.27/w^2 at w = 9 (independent cross-check).
+Parked items: derive the two-field rule from the soup; flow-quanta mass; 3D version; multi-body dynamics.
