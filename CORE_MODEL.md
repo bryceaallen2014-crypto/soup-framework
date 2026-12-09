@@ -12,8 +12,8 @@ OPEN (unknown).
 - Spin: fermions via Finkelstein-Rubinstein (allowed for SU(2) targets; Auckly-Speight 2006).
 - Hierarchy (R4, closed as consistent): proton/Planck = QCD running (C17); one input, alpha_s ~ 1/49 at the grain scale.
 - Leptons: ordinary elementary fields (v191, v192). The 2D layer supplies counting (bits, hologram rule) and horizon physics, not particles (v193, D1); layer-origin claims v143/v145/v146 are consistent, not derived.
-- Failable predictions carried: three pion-like ripples per baryon field (pass, known); max density ~2e45 knots/m^3 (v188);
-  final de Sitter horizon must exist (v183); odd-B knots are fermions.
+- Failable predictions carried: three pion-like ripples per baryon field (pass, known); odd-B knots are fermions; no first-order
+  Lorentz violation from the grains (v193). Withdrawn: max-density limit and final-horizon requirement (counting rule demoted, v195-v196).
 
 ## 1. Two scales, kept apart
 - **Grain scale a** (bits of the 2D layer, a = 2 Planck lengths). Grains set symmetry, counting and the cutoff. Their
@@ -56,7 +56,7 @@ Then the hierarchy is QCD's running coupling (C17), with alpha_s ~ 1/49 at the g
 ## 4. What the hierarchy question becomes
 **Correction (v188, 2026-12-09):** the electron cannot be a Compton-size knot (LEP: radius < 2.8e-19 m, i.e. < 10^15.9 grains).
 The hierarchy target is the proton (0.84 fm, 10^19.4 grains). Lepton masses are not hbar c / L; they need a light mode on a small
-knot (see the zero-mode result) and move to R2/R3. Best current route: hologram counting L = c (a^2 R)^(1/3), c = 0.15 (v183, v188).
+knot (see the zero-mode result) and move to R2/R3. Hologram counting (v183) matches the scale only to an order of magnitude; with natural factors it fails (v196). Hierarchy = QCD running (C17).
 
 L/a ~ 1/(e f a). Knots 1e19-1e22 grains wide require e f a ~ 1e-19 to 1e-22: the stiffness f (or the light coupling e)
 must be tiny compared with the grain scale. This is the same question as gravity's weakness (G m^2 / hbar c) and particle

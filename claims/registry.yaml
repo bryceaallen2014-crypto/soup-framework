@@ -402,3 +402,9 @@ claims:
     preregistration: code/acceleration_predeclared.md
     sha256: 838703bc58271fff018e0d0b2877d3aed799d1015632154392aa4bb4556903fa
     summary: "DESI DR2+CMB+DESY5 CPL extrapolated: acceleration ends at a ~ 1.39, horizon unbounded; constant w=-0.75 also has no fixed final horizon. Counting rule needs w -> -1 exactly; DESI trend points away (tension, not a kill: extrapolation)."
+  - id: v196
+    title: "Derive the counting prefactor c from the soup bit count (paper)"
+    result: failed
+    preregistration: code/cderive_predeclared.md
+    sha256: ea530d1dba51968f891729a73d092229b1d9b1f6d8c74eea1c83c32121e9125a
+    summary: "Natural factors give c = 0.69 (cells 2.4-3.9 fm, 3-5x the proton) and max density 0.11 n0, below ordinary nuclei. c = 0.15 needs ~0.01 nat per cell. Counting rule = order-of-magnitude coincidence, not a packing limit; density prediction withdrawn; R4 rests on QCD running."

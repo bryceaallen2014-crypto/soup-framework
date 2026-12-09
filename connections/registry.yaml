@@ -186,8 +186,8 @@ connections:
     theories: [Holographic principle, Ng-van Dam spacetime foam, Karolyhazy uncertainty, soup knot size]
     link: "If a region of size R holds only (R/l_P)^2 bits, its smallest distinguishable cells have size (R l_P^2)^(1/3); alpha = 2/3 foam."
     grade: 3
-    soup_grade: 1
-    soup_link: "v183 (problems/R4_derive23.md): the same counting with grains a = 2 l_P and the eternal horizon gives knot size L/a = 1.7e20, inside the particle range; derived form, not new evidence for the number."
+    soup_grade: 0
+    soup_link: "v183 (problems/R4_derive23.md): the same counting gives knot size ~1e20 grains (fm scale). v196: with its natural factors the rule gives cells 2.4-3.9 fm and a density limit below nuclear matter, so it is an order-of-magnitude coincidence, not a mechanism. v195: also needs w -> -1 exactly."
     soup_tests: [v183]
     sources:
       - "Ng, van Dam, Limit to space-time measurement, Mod. Phys. Lett. A 9 (1994) 335"
