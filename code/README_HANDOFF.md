@@ -1319,3 +1319,12 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
 - Matter after splash dilution: 2.86x (4.1 knots/photon) -> v172 becomes 6.3x too little; 4.8x at 2.47.
 - B1 CLOSED (budget spent): skin picture survives its own release splash if pinch-off follows the expansion; problem 4
   stands at ~6x too little (weak: many variants, last steps not blind).
+
+## v178 (2026-12-09) PR1 strand breakup (variant 1 of 3): FAIL
+- Registered 16335c3b (pinchrule_predeclared.md) + amendments 2aea67ec (model) and 0395d99b (tube details), all before code.
+- Validation (allowed): first integrator lost 35% of energy without damping -> replaced by constrained velocity Verlet
+  (drift 0.8% over 2000 steps); untwisted tube collapses (38145 -> ~1000) as expected.
+- Registered runs (pinchrule.py run -> pinchrule.json): d = 3, 4, 5: excess energy 36852 / 40063 / 46808 -> 0.8 / 1.0 / 0.9.
+  Every tube collapsed and unwound; no beading. Q1 FAIL.
+- Diagnosis: missing ingredient. With only gradient and easy-axis terms, twisted textures shrink to nothing (Derrick);
+  the axial twist does not hold the tube. A liquid-like throat (principle 7) needs a conserved content the field lacks.

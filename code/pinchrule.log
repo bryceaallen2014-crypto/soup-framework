@@ -1,0 +1,33 @@
+3 E0 36851.9 end 0.8 mode 28 spacing/d 1.5238095238095237 NO BEADING
+4 E0 40063.0 end 1.0 mode 17 spacing/d 1.8823529411764706 NO BEADING
+5 E0 46808.4 end 0.9 mode 38 spacing/d 0.6736842105263158 NO BEADING
+{
+ "runs": {
+  "3": {
+   "E_start": 36851.86098290395,
+   "E_end": 0.7699071800689566,
+   "beads": false,
+   "mode": 28,
+   "spacing": 4.571428571428571,
+   "ratio": 1.5238095238095237
+  },
+  "4": {
+   "E_start": 40062.98610652735,
+   "E_end": 1.011927637304404,
+   "beads": false,
+   "mode": 17,
+   "spacing": 7.529411764705882,
+   "ratio": 1.8823529411764706
+  },
+  "5": {
+   "E_start": 46808.38970481952,
+   "E_end": 0.8927076320662777,
+   "beads": false,
+   "mode": 38,
+   "spacing": 3.3684210526315788,
+   "ratio": 0.6736842105263158
+  }
+ },
+ "extrapolated": null,
+ "Q1": false
+}

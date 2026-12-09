@@ -294,3 +294,9 @@ claims:
     preregistration: code/pinchoff3_predeclared.md
     sha256: 1673b6994d459702cf006105c3c4f56410ffdb9518f01983e0f6b75e34882487
     summary: "User rule: pinch-off time = ln(1.5)/H = 2.51 knot crossing times. Bulk share 2.74% (< 6%). Not blind (v176 scan) and 3rd variant: weak. Matter after dilution: 6.3x too little (4.1 knots/photon), 4.8x (2.47)."
+  - id: v178
+    title: "Does a twisted soup strand bead up at the Rayleigh-Plateau spacing? (PR1, variant 1 of 3)"
+    result: failed
+    preregistration: code/pinchrule_predeclared.md
+    sha256: 16335c3b734b25f0dffeb03af15ce1ad0eeddb8bbf4eda8a664c1fc5eb243883
+    summary: "Twisted unit-vector tubes (thickness 3, 4, 5 grains, chain couplings, no new term) do not bead: all collapse and unwind (excess energy 36,852-46,808 -> ~1). Nothing in the field stops collapse (Derrick); amendments pinchrule_amendment.md and pinchrule_amendment2.md hashed before code/run."
