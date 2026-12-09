@@ -70,3 +70,33 @@
 - Not a prediction: a = 2 l_P was itself fixed from G (bit density). A real prediction needs eps from the soup's own
   microscopic stiffness (K/U = 20.46 in grain units) converted to physical units.
 - Next for the crystal route: kill test (a) (dislocation density of the packing), then derive eps from the chain stiffness.
+
+## Crystal route item 2: is the soup's packing dislocation-rich enough? (paper, 23:40) -> FAIL classically, PASS (conditional) with zero-point motion
+- Data: the 2D sea's bits jam (phi_J = 0.867) into randomly oriented hexagonal patches, 86% locally crystalline: ~14% of
+  grains sit in defect environments, mostly in patch boundaries (dislocation walls). (Positions file not in the package;
+  numbers from the log.)
+- Classically this FAILS the Kleinert-Zaanen requirement: in a jammed packing the dislocations are frozen into walls and the
+  packing is a rigid solid; "proliferated" means mobile, condensed dislocations that remove long-range shear rigidity.
+- With quantum zero-point motion (Lindemann rule: a crystal melts when rms jiggle exceeds ~0.1-0.15 of the spacing):
+  grains of mass m at spacing 2 l_P jiggle by sqrt(m_P / 4m) of the spacing: 0.50 for m = m_P, 0.15 for m = 11 m_P.
+  Grains lighter than ~10 Planck masses are quantum-melted, so dislocations proliferate. In 2D the phase with free
+  dislocations but bound disclinations is the hexatic phase (KTHNY), which matches what crystal gravity needs
+  (curvature sources stay bound). CONDITIONAL PASS: grain mass below ~10 m_P; Lindemann is a rule of thumb; this is the
+  2D sea, while gravity acts in the 3D bulk (needs the same check in 3D).
+### Pause and analyse (classical failure)
+- Diagnosis: wrong phase assumed (classical jamming freezes defects); the missing ingredient is zero-point motion.
+- Fixes: (1) quantum-melted packing (above; conditional pass); (2) thermal melting at the flash (temperature high early,
+  freezing later would leave gravity changing with time: constrained by G-dot limits); (3) floppy elasticity instead of
+  proliferation (Kleinert 1987). Decision: carry (1) forward; the 3D check and the grain mass are needed.
+
+## Crystal route item 3: derive the stiffness factor 0.08 from the soup (paper, 23:40) -> INDETERMINATE (missing ingredient)
+- The knot chain's K (= 20.46 U) is the stiffness of the TWIST field, not the grains' positional (shear) stiffness, which
+  is what crystal gravity uses. The soup model has no positional stiffness in physical units yet.
+- Rough, unscored indication only: if shear stiffness ~ K and U is set by knot formation near T ~ 1e17 GeV
+  (v114 rough estimate; knot mass 73.45 T, 72 U per knot), then U ~ 0.008 E_P and eps ~ 0.17 vs 0.08 needed (factor ~2).
+  Three loose assumptions; NOT claimed.
+### Pause and analyse (indeterminate)
+- Diagnosis: missing ingredient (grain positional stiffness and grain mass in physical units).
+- Fixes: (1) add a grain contact stiffness tied to the jiggle energy U and fix U independently (from the knot formation
+  scale, registered); (2) get the stiffness from the 2D bit picture (one bit per 2 l_P) via the area law; (3) park.
+- Decision: pending the user.
