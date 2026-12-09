@@ -1,5 +1,7 @@
 # The soup framework
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990868.svg)](https://doi.org/10.5281/zenodo.24990868)
+
 A speculative, openly tested model of physics by **Bryce Allen** (developed with Claude, Anthropic): the vacuum as a light-like
 medium, particles as knots in it, and a 2D information sea projected into a 3D bubble (possibly a universe inside a black hole).
 The long-term aim is to explain *why* the Standard Model works, from a larger picture.
@@ -39,7 +41,10 @@ cosmic birefringence beta = +alpha/2 = +0.209 deg, is in the Zenodo record.
 
 ## Citation and archive
 
-Zenodo record (all versions): https://doi.org/10.5281/zenodo.24957763 . See `CITATION.cff`.
+- **This repository (code, pre-registrations, claims registry):** https://doi.org/10.5281/zenodo.24990868
+- **Papers (framework paper and birefringence prediction, all versions):** https://doi.org/10.5281/zenodo.24957763
+
+See `CITATION.cff`.
 
 ## Contributing
 
