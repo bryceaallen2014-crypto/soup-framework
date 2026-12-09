@@ -1328,3 +1328,8 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
   Every tube collapsed and unwound; no beading. Q1 FAIL.
 - Diagnosis: missing ingredient. With only gradient and easy-axis terms, twisted textures shrink to nothing (Derrick);
   the axial twist does not hold the tube. A liquid-like throat (principle 7) needs a conserved content the field lacks.
+
+## >>> PRIORITY FOR NEXT SESSION (set 2026-12-09 by user) <<<
+S3D: find a soup-native stabilizer for 3D knots (one-bit floor, zero-point pressure, or a Faddeev-Skyrme term fixed by an
+existing soup number); paper brainstorm first (METHOD.md). It unblocks A1 (shedding from a mother knot), any revival of
+the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity closed. See problems/open_problems.yaml.

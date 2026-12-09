@@ -84,3 +84,5 @@ large one. (Paper notes, unscored.)
   vortex-street spacing ~1/Strouhal ~ 4.7-5). Any such match counts only if registered blind.
 - Common blocker (also for PR1 and R1): every 3D picture needs knots that do not collapse (Derrick). The soup has no
   stabilizing ingredient yet. This is now the first thing to settle for any 3D work.
+
+## Decision (user, 01:12): PR1 closed; coincidence set aside; shedding picture added as A1; 3D stabilizer S3D is top priority.
