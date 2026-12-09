@@ -118,3 +118,12 @@ Exponent 15.2 (xi ~ 1e6 grains) vs 43-52 needed: stiffness/temperature 2.4 vs 8.
   4. Accept: the 2D layer explains a large natural hierarchy (~1e6) but not the observed 1e19-1e22; something else
      contributes (e.g. the proton's own QCD-type running on top).
 - Decision: pending the user.
+
+## v182 (variant 2: knot-setting temperature): FAIL
+xi ~ 1e15.9 grains (band 1e14.2-1e17.6) vs 1e18.8-1e22.1: closer, still short. One variant left.
+### Pause and analyse
+- Diagnosis: same as v181; colder layer helps (exponent 38) but not enough, and the temperature choice was post hoc.
+- Possible fixes: (1) a last variant only with a reason fixed in advance (none identified that is not tuning);
+  (2) close R4 as PARTIAL: the soup's 2D layer naturally gives a 1e6 (horizon temperature) to ~1e16 (knot-setting
+  temperature) hierarchy; the remaining factor (~1e3-1e13) is open.
+- Recommendation: (2).

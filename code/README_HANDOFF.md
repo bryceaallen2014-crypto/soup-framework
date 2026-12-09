@@ -1358,3 +1358,7 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
   exchange J = (pi/4) E_grain (Claude, delegated). Registered 0d6cdbc6 (hierarchy_predeclared.md); hierarchy.py -> hierarchy.json.
 - rho_s = 0.49 J (spin-wave-scaled from QMC), c = 2.6 J a, T = E_grain/2 pi: exponent 15.2, xi ~ 1e6 grains (band 1e5.3-1e6.8)
   vs 1e18.8-1e22.1 needed. FAIL. A natural, large hierarchy (a million), but ~13-16 orders short.
+
+## v182 (2026-12-09) Layer hierarchy at the knot-setting temperature (R4 variant 2 of 3): FAIL
+- Registered fa0330c2 (hierarchy2_predeclared.md; temperature chosen after v181, flagged; probable fail disclosed).
+- T/E_grain = 0.064: exponent 37.8, xi ~ 1e15.9 grains (band 1e14.2-1e17.6) vs 1e18.8-1e22.1. FAIL (~20x short at the band edge).
