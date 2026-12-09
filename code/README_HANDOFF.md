@@ -1352,3 +1352,9 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
   (disclosed: the 8000-step limit was not reached, but the knot cannot re-tie).
 - Reading: in 3D the soup's gap crushes knots toward its own length sqrt(c2/U) ~ 3 grains; light balances the gap only at
   size ~(c4 c2 / U)^(1/4) ~ 6 grains. Knots many grains wide need light >> gap, i.e. the same hierarchy as particle sizes.
+
+## v181 (2026-12-09) Does the 2D layer produce the hierarchy? (R4 derivation, variant 1 of 3): FAIL
+- Layer v1 (LAYER_MODEL.md): spin 1 per grain (user; flagged, chosen after a glimpse), honeycomb (user), half-swap
+  exchange J = (pi/4) E_grain (Claude, delegated). Registered 0d6cdbc6 (hierarchy_predeclared.md); hierarchy.py -> hierarchy.json.
+- rho_s = 0.49 J (spin-wave-scaled from QMC), c = 2.6 J a, T = E_grain/2 pi: exponent 15.2, xi ~ 1e6 grains (band 1e5.3-1e6.8)
+  vs 1e18.8-1e22.1 needed. FAIL. A natural, large hierarchy (a million), but ~13-16 orders short.

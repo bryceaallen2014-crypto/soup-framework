@@ -312,3 +312,9 @@ claims:
     preregistration: code/knot/s3d2_predeclared.md
     sha256: 5756b88f56940989c326c026ccd354f0de392fc20a1cd0c13d60a758cd5ff6ed
     summary: "Pure-model size 16 grains on 65^3 with the gap: start charge 0.976, but the gap squeezes the knot (rms 19 -> 10.5 -> 7) and it unwinds by step 500 (charge 0.001). Stopped at step 1750 after unwinding (disclosed; outcome fixed). With the gap, the balance light vs gap gives a size ~(c4 c2/U)^(1/4) ~ 6 grains: the gap, not the light, sets the knot size."
+  - id: v181
+    title: "Does the 2D layer (spin 1, honeycomb, half-swap exchange, grain-scale horizon temperature) produce the size hierarchy? (R4)"
+    result: failed
+    preregistration: code/hierarchy_predeclared.md
+    sha256: 0d6cdbc661b21ac3b7a8b94063e8cdedf6f9475a33ba5a74acc5d1ad7d78d514
+    summary: "Correlation length ~1e6 grains (band 1e5.3-1e6.8) vs 1e18.8-1e22.1 needed: exponent 2 pi rho_s/T = 15.2 vs ~43-52. The layer is about 3.5x too floppy relative to its temperature. Spin 1 chosen after a glimpse (flagged)."

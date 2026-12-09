@@ -103,3 +103,18 @@ from the grains), and whether the sign makes couplings grow toward large scales.
   tuning-like unless S is fixed by something else; (3) accept the qualitative result: R4 candidate 1 explains WHY a
   huge ratio is natural, not its value.
 - **Decision:** pending the user. Recommendation: (3), recorded as "mechanism identified, value not predicted".
+
+## v181 (registered derivation, layer v1): FAIL
+Exponent 15.2 (xi ~ 1e6 grains) vs 43-52 needed: stiffness/temperature 2.4 vs 8.3-9.5 (about 3.5x short).
+### Pause and analyse
+- Diagnosis: the layer, as specified, is too floppy for its temperature. The mechanism works (a million-fold ratio
+  arises naturally) but falls ~13-16 orders short.
+- Possible fixes (variant 2 of 3):
+  1. A different temperature: the layer's temperature when knots froze (v115: T_set = 3.9e17 GeV = 0.064 E_grain, colder
+     than the grain-scale Unruh value 0.16 E_grain). Disclosed rough glimpse while writing this: exponent ~38, xi ~1e16,
+     still ~3 orders short. Choosing the temperature after seeing results is a look-elsewhere risk.
+  2. Stronger exchange: not available; the half-swap is already the most entangling isotropic gate per tick.
+  3. More states per grain: tuning unless fixed independently.
+  4. Accept: the 2D layer explains a large natural hierarchy (~1e6) but not the observed 1e19-1e22; something else
+     contributes (e.g. the proton's own QCD-type running on top).
+- Decision: pending the user.
