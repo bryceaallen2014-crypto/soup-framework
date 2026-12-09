@@ -155,3 +155,17 @@ connections:
       - "Ranada, Topological Planck-Einstein law, arXiv:hep-th/0111214"
       - "Ranada, The fine structure constant at the unification scale equal to 1/4pi?, arXiv:hep-th/9904158"
     caveats: "Helicity-photon number relation is established; the charge and alpha0 claims are from one research program and alpha0 = 1/4pi is 10.9x the measured value."
+  - id: C13
+    title: "Gravity as the elasticity of a Planck-scale crystal; matter as its defects"
+    theories: [Kleinert world crystal, nematic world crystal (Kleinert-Zaanen), crystal gravity, soup grain packing]
+    link: "Defects in a crystal give the same non-Euclidean geometry as curved space; with second-gradient elasticity, or ordinary elasticity with proliferated dislocations, the forces between defects reproduce Einstein gravity at long distances."
+    grade: 2
+    soup_grade: 1
+    soup_link: "The soup's jammed grains form randomly oriented hexagonal patches (dislocation-rich polycrystal); shear is visible while uniform density is not. Candidate route to derive the two-field rule (problems/SG1_derive.md); untested."
+    soup_tests: []
+    sources:
+      - "Kleinert, Gravity as theory of defects in a crystal with only second-gradient elasticity, Ann. Phys. (Leipzig) 44 (1987) 117"
+      - "Kleinert, Zaanen, Nematic world crystal model of gravity explaining absence of torsion in spacetime, Phys. Lett. A 324 (2004) 361, arXiv:gr-qc/0307033"
+      - "Zaanen, Balm, Beekman, Crystal gravity, arXiv:2109.11325"
+      - "Weinberg, Witten, Limits on massless particles, Phys. Lett. B 96 (1980) 59"
+    caveats: "A minority research program; crystal gravity breaks Lorentz symmetry at the lattice scale, so it inherits the R5 risk."
