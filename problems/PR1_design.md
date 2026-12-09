@@ -26,3 +26,18 @@ Grid ~48 x 48 x 192 (0.44 M sites, 3 components), gradient-flow plus damped dyna
 ## Proposed decisions (to be confirmed by the user, then hashed as an amendment before running)
 Field = unit 3-vector with chain couplings; conserved quantity = twist along the strand; collapse stop = option (c)
 (thicknesses 3, 4, 5 grains, no new parameter), Q1 scored on the extrapolated ratio. Variant budget 3.
+
+## User proposal (2026-12-09 00:33): strands are 2D-to-3D throats, i.e. local horizons (paper analysis)
+- **Collapse stop (choice 3) solved without a new parameter:** a horizon carries one bit per (2 l_P)^2 of area (area law),
+  so a throat cannot be thinner than one bit: the one-grain thickness is a physical floor, not a lattice artefact.
+- **Warning from black-hole physics:** a horizon's area cannot decrease (Hawking's area theorem), and beads have 20.7% less
+  surface than the thread they came from. So pinch-off is forbidden unless ~21% of the strand's bits leave. Under
+  PRINCIPLES.md 2 (translation happens on horizons) those bits return to the 2D layer: consistent, and no bulk splash.
+- **Conserved quantity (choice 2):** the strand's 3D content (what came through the throat) plays the role of a liquid's
+  volume; the surface (bits) is what pinch-off reduces, with the excess returned to 2D.
+- **Consequence for PR1:** if strands are horizon tubes with conserved 3D content and surface tension, the 4.507 spacing
+  follows from textbook fluid physics automatically; a field simulation would only confirm it. The real open question
+  moves to theory: does a horizon throat in the soup conserve its 3D content and have surface tension? If yes, the
+  hypercharge coupling follows as alpha_Y^-1 = 4 pi x (pi / 0.697) = 56.64 (vs 56.85 target; target itself uncertain).
+- Proposed: adopt "strands are local horizons" as principle 7 (user decision) and re-scope PR1 to a paper derivation of
+  (i) conserved 3D content and (ii) surface tension for a horizon throat, registered before deriving.
