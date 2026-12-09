@@ -18,3 +18,16 @@ Open next: derive delta = 2/9 (or show it is an input); explain why quarks diffe
 - For U = exp(-i theta sigma.sigma/4), SWAP is theta = pi (not pi/2); sqrt SWAP is theta = pi/2, so J = (pi/2) E_grain, twice the
   recorded value. v181: exponent 15.2 -> 30.4, xi ~ 1e13 grains, still short of 10^19.4: FAIL unchanged. v182: exponent 37.8 -> 75.6,
   xi ~ 1e33, overshoots: FAIL unchanged (and R4 is closed via QCD running anyway).
+
+## v200 (pre-registered, code/numass_predeclared.md): neutrino masses from Q = 2/3 - plain rule FAIL; sign variant PASS (weak)
+- Plain rule (all square roots positive, as for the charged leptons): NO solution for either ordering. With the measured splittings
+  the largest reachable Q is 0.585 (normal) / 0.500 (inverted), short of 2/3. FAIL.
+- Variant 2 (flagged; one negative square root, the lightest - this is Brannen's known neutrino version, so prior art):
+  normal ordering m1 = 0.37 meV, m2 = 8.7 meV, m3 = 50.1 meV, sum 0.0591 eV; inverted ordering sum 0.104 eV.
+  Against DESI DR2 + CMB (sum < 0.0642 eV, 95%): normal passes, inverted excluded. So the variant predicts normal ordering and an
+  almost-massless lightest neutrino (0.4 meV), a sum right at the oscillation floor (0.059 eV).
+- Caveats: the sign flip is an extra choice made to rescue the rule; the prediction sits on the floor, where any tiny lightest mass
+  lands, so it is barely distinguishable from "lightest mass ~ 0". Newer DESI combinations (some below 0.059 eV) put even the floor
+  under strain: if cosmology settles below 0.059 eV, every normal-ordering model including this one is in trouble.
+- Reading: the Koide structure does not carry over to neutrinos as-is. Either neutrinos get their mass differently (plausible:
+  they may be their own antiparticles), or the sign rule needs a reason.

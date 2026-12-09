@@ -426,3 +426,9 @@ claims:
     preregistration: code/koide_predeclared.md
     sha256: f5fa6e0d1fe10704818f8e284dce618ee5121404f8b7335ff6c97d3c0a31558a
     summary: "Circulant from equal stay/swap amplitudes forces Q = 2/3; leptons give 0.666664 +- 0.000005 (0.4 sigma). WEAK: link noticed before pre-registration, Koide well known; phase 2/9 not predicted; quarks fail Koide, so leptons only. Side: LAYER_MODEL gate label corrected (sqrt SWAP = theta pi/2), v181/v182 verdicts unchanged."
+  - id: v200
+    title: "Neutrino masses from the same Koide structure (paper)"
+    result: failed
+    preregistration: code/numass_predeclared.md
+    sha256: 39ed71dbc3ddfb7ce003f1e8ab0039543862ba9fe712ffd6cc8182feb77d4dbb
+    summary: "Plain rule: no solution (max Q 0.585). Flagged sign-flip variant (Brannen, prior art): normal ordering, m1 = 0.37 meV, sum 0.0591 eV (passes DESI < 0.0642; inverted 0.104 excluded), but sits on the oscillation floor and needs an unexplained sign."
