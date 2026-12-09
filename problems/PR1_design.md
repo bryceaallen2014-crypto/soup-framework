@@ -41,3 +41,29 @@ Field = unit 3-vector with chain couplings; conserved quantity = twist along the
   hypercharge coupling follows as alpha_Y^-1 = 4 pi x (pi / 0.697) = 56.64 (vs 56.85 target; target itself uncertain).
 - Proposed: adopt "strands are local horizons" as principle 7 (user decision) and re-scope PR1 to a paper derivation of
   (i) conserved 3D content and (ii) surface tension for a horizon throat, registered before deriving.
+
+## Checks of the horizon-throat route (2026-12-09 00:50; literature/paper, unscored: not blind, I read the sources first)
+Question: if strands are horizons, do they (i) conserve 3D content, (ii) have surface tension, and (iii) bead at the
+fluid spacing 4.507 x thickness that the coincidence needs?
+- (i) PASS. In the established membrane analogy (Cardoso & Dias 2006, hep-th/0602017) a black string's conserved mass
+  plays the role of the fluid's volume.
+- (ii) PASS. The same paper treats the horizon via the first law dM = T dA with T an effective surface tension
+  (for a black hole T = 1/32 pi M); Gregory-Laflamme beading of black strings is the horizon version of Rayleigh-Plateau.
+- (iii) FAIL for the precise number. Their comparison of threshold wavenumbers k_c R0 (fluid vs true horizon) starts at
+  D = 4 (sphere cross-section): fluid 1.41 vs horizon 0.876, a 61% difference; agreement becomes good only in many
+  dimensions (D = 49: 6.78 vs 6.72). The soup strand has a circular cross-section in 3D space (D = 3), which is not
+  covered and corresponds to a black string in 4D spacetime, where the standard black-string family does not exist.
+  The paper also ignores the horizon's viscosity (eta/s = 1/4 pi; Camps, Emparan, Haddad 2010), which shifts the
+  fastest-growing wavelength further.
+- Result: a true horizon strand would not reproduce the inviscid-fluid 4.507 to anything like 0.36%. The horizon picture
+  and the pinch-off coincidence are in tension.
+### Pause and analyse
+- Diagnosis: wrong mechanism for the precise number (horizon beading is not fluid beading at low dimension).
+- Possible fixes:
+  1. Strands are fluid-like throats (conserved content + tension) but NOT gravitational horizons: the coincidence survives,
+     and its test returns to a soup simulation (PR1 as designed, thicker strands extrapolated).
+  2. Strands are horizons (principle 7): compute horizon-strand beading for a circular cross-section from the soup's
+     own throat physics; expect a different number, so the coincidence is dropped.
+  3. Drop the coincidence now; keep principle 7 as a qualitative picture (one-bit floor, bits returned to 2D on pinch-off).
+- Question for the user: adopt principle 7 (horizon strands, coincidence likely lost) or treat strands as fluid-like throats?
+- Decision: pending.
