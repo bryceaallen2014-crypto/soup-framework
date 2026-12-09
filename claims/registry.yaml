@@ -306,3 +306,9 @@ claims:
     preregistration: code/knot/s3d_predeclared.md
     sha256: 310d38ca499ab0119b68cbe38bbcfd3b82ea4ae9debccee42742c9194b99c40f
     summary: "Rule: light/stiffness ratio set so the knot's rms radius equals the chain width 4.52 grains (c4/c2 = 10.42). On the grain lattice the knot unwinds (Hopf charge -> 0) with or without the gap; validation also unwound. Post-hoc (unscored): at rms 9 grains with the gap it still unwound. Knots a few grains wide are too coarse for the grid to protect their topology; the starting texture was also under-resolved (charge -0.74)."
+  - id: v180
+    title: "The soup's light holds a well-resolved 3D knot open (S3D variant 2 of 3)"
+    result: failed
+    preregistration: code/knot/s3d2_predeclared.md
+    sha256: 5756b88f56940989c326c026ccd354f0de392fc20a1cd0c13d60a758cd5ff6ed
+    summary: "Pure-model size 16 grains on 65^3 with the gap: start charge 0.976, but the gap squeezes the knot (rms 19 -> 10.5 -> 7) and it unwinds by step 500 (charge 0.001). Stopped at step 1750 after unwinding (disclosed; outcome fixed). With the gap, the balance light vs gap gives a size ~(c4 c2/U)^(1/4) ~ 6 grains: the gap, not the light, sets the knot size."

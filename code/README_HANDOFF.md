@@ -1344,3 +1344,11 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - Reading: the continuum mechanism (light balances stiffness) is established (knot.py, 4 Dec, fine grid), but knots only a
   few grains wide cannot keep their topology on the grain lattice. Real particles are ~1e19-1e22 grains wide, so the
   4.52-grain toy width is the problem, not the stabilizer.
+
+## v180 (2026-12-09) S3D variant 2, resolved-size knot: FAIL
+- Registered 5756b88f (knot/s3d2_predeclared.md); knot/s3d2.py -> s3d2_R.json. c4/c2 = 130.6 (pure-model rms 16), 65^3, gap U = 1.
+- Start: charge 0.976, rms 19, but gap energy 61,862 is the largest term. The gap squeezes the knot (rms 10.5 at step 250,
+  7.1 at 500) and it unwinds at ~7 grains (charge 0.001 at step 500); energy -> 2.4 by step 1750. Run stopped there
+  (disclosed: the 8000-step limit was not reached, but the knot cannot re-tie).
+- Reading: in 3D the soup's gap crushes knots toward its own length sqrt(c2/U) ~ 3 grains; light balances the gap only at
+  size ~(c4 c2 / U)^(1/4) ~ 6 grains. Knots many grains wide need light >> gap, i.e. the same hierarchy as particle sizes.
