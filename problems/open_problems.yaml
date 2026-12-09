@@ -170,10 +170,10 @@ problems:
     next: "Paper pass: twist-field splash thermalises (needs g > 3e-6). Check whether its entropy (dilution ~2.3x) falls after the matter bias is set (affects P4)."
   - id: D1
     title: "From the 2D layer to 3+1D particles: how layer modes become bulk fields (spinor dimension, Lorentz symmetry)"
-    status: open
+    status: partial
     evidence: [v143, v189, v192]
     depends_on: []
     kill_test: "Any stated map must turn the honeycomb's 2+1D two-component Dirac modes into 3+1D four-component spinors with exact Lorentz symmetry, or the layer cannot be the origin of fermions."
-    variants_used: 0
+    variants_used: 1
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "Found by v192 (electron candidate C). Affects every 'from the layer' claim (v143, v145, v146). Literature to check: holographic fermions (AdS/CFT bulk-boundary spinor map), dS holography status, domain-wall fermions (a 4D chiral fermion bound to a 3D wall, run in reverse)."
+    next: "v193 PARTIAL (problems/D1_layer_to_bulk.md): AdS4/CFT3 does the spinor count but no de Sitter dictionary; domain-wall reverse fails; any map must suppress first-order lattice Lorentz violation by 1e4-1e6. Adopted F3: layer = counting, particles = ordinary bulk physics. Reopen if a dS static-patch fermion dictionary appears. Found by v192 (electron candidate C). Affects every 'from the layer' claim (v143, v145, v146). Literature to check: holographic fermions (AdS/CFT bulk-boundary spinor map), dS holography status, domain-wall fermions (a 4D chiral fermion bound to a 3D wall, run in reverse)."

@@ -11,7 +11,7 @@ OPEN (unknown).
 - Gap: the pion mass (140 MeV) replaces the weak-gap window (v190: natural ripples are allowed only at ~1 fm).
 - Spin: fermions via Finkelstein-Rubinstein (allowed for SU(2) targets; Auckly-Speight 2006).
 - Hierarchy (R4, closed as consistent): proton/Planck = QCD running (C17); one input, alpha_s ~ 1/49 at the grain scale.
-- Leptons: not Compton-size knots (LEP); small knots with a light mode (R1/R2, open).
+- Leptons: ordinary elementary fields (v191, v192). The 2D layer supplies counting (bits, hologram rule) and horizon physics, not particles (v193, D1); layer-origin claims v143/v145/v146 are consistent, not derived.
 - Failable predictions carried: three pion-like ripples per baryon field (pass, known); max density ~2e45 knots/m^3 (v188);
   final de Sitter horizon must exist (v183); odd-B knots are fermions.
 

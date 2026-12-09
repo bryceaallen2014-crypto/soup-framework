@@ -1379,3 +1379,5 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v191 (fa247680) electron core = electroweak-scale soliton: size marginal vs LEP, excitation 775 GeV vs ~5.6 TeV FAIL; needs e ~1.9x (problems/R1R2_electron.md).
 - v192 (a15ace03) electron candidate C: passes experiments as the SM electron but fails the 2D->3+1D dimension check; leptons = ordinary
   fields (principle 1); new open problem D1 (layer -> bulk particle map), which affects every 'from the layer' claim.
+- v193 (D1): AdS4/CFT3 does the spinor count, no dS dictionary; domain-wall reverse fails; lattice LV must be suppressed 1e4-1e6.
+  Adopted: layer = counting, particles = ordinary bulk physics; v143/v145/v146 re-read as consistent, not derived.
