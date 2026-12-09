@@ -65,5 +65,7 @@ than as separate tests one after another. One sweep = one registration, and the 
 
 ## Reporting format
 
-Working updates start with a one-line status: what changed, what is next. Explanations are given in simple terms first,
+Working updates start with a one-line status: what changed, what is next. Every resolution (a test result, a paper
+kill test, a decision) ends with a **numbered list of next steps** drawn from `problems/open_problems.yaml`, so work is
+completed as a whole rather than left as loose threads. Explanations are given in simple terms first,
 technical detail second.
