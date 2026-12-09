@@ -83,3 +83,14 @@ pinch-off (> ~1.3 knot crossing times) keeps the bulk share under 6%; adiabatic 
 ## v177 (2026-12-09 00:27): PASS (weak). B1 CLOSED.
 User rule: pinch-off at the expansion rate -> T_p = 2.51 crossing times -> bulk 2.74%. Skin picture survives its splash;
 matter becomes ~6.3x too little (4.1 knots/photon). Budget spent; no more B1 variants.
+
+## After closure, user question (00:24): do strands vibrate vigorously with the medium as they separate? (paper, unscored)
+- Thermal shaking at knot setting: typical period ~2 pi/T ~ 50 Planck times (T/H ~ 7), slower than the pinch-off
+  (22.7 t_P); each mode carries ~T = 1.4% of a knot's energy. So the shaking is gentle and mostly rides along; it does not
+  snap strands early (which would raise the splash, v176 curve).
+- Equilibrium vibration exchanges energy both ways with the plasma: no net extra entropy. Random shaking does choose WHERE
+  strands break, which is the Kibble-Zurek knot count (4.1 per photon) already in the model.
+- Vigorous, non-thermal shaking would need parametric resonance with the expansion (as in cosmological preheating):
+  requires a strand mode near the expansion rate H, but the knot's own frequency (73 T) is ~500x H. No resonance.
+- Result: vibrations do not change v177 materially. Possible future refinement: small corrections from the thermal
+  spread of pinch-off times (some strands separate faster than average).
