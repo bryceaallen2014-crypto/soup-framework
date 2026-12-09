@@ -1,0 +1,54 @@
+# Paper kill tests, batch 1 (2026-12-08 evening)
+
+Unregistered paper estimates (METHOD.md step 2). Soup knot model used: discrete sine-Gordon chain,
+E = sum[(K/a)(1 - cos dtheta) + U a (1 - cos theta)], K/U = 20.46 (onemodel_predeclared.md), kinetic term per length.
+Continuum quantities: light speed c = sqrt(K/I), knot clock (mass gap) omega0 = sqrt(U/I), knot width w = sqrt(K/U),
+knot energy 8 sqrt(KU). Grain spacing a drops out of all of them.
+
+## SG1-E(a) One built-in scale? -> PASS
+In the continuum limit the grain spacing a cancels from c, omega0, w and the knot energy (the K/a and U a scalings).
+Thinning or stretching the grains changes nothing except lattice corrections of order (a/w)^2. Toy knot (w = 4.5 grains):
+clock sensitivity 0.016 per unit stretch (v171), i.e. coefficient C = 0.33. Real electron (w = Compton length, a = 2 l_P):
+d ln(clock)/d ln(a) = 2.3e-45; a 1.7% annual grain-spacing change gives 4e-47 vs the clock limit ~1e-16. Density of
+grains is invisible to knots, light and clocks. (Caveat: assumes K, U, I per unit length do not depend on grain density.)
+Consequence: the physics is written in the grains' own frame, so grain FLOW is visible while grain DENSITY is not.
+
+## SG1-E(b) Does sponge outflow from knots give Newton's pull? -> FAIL (mass does not add up)
+Density is invisible (E(a)), so no extra Cassini-type force. But Newton's pull must then come from the flow. For a
+steady outflow with flow speed^2 = 2GM/r, continuity plus energy balance force a unique law: enthalpy h(rho) = -k rho^(2/3)
+(a tension-dominated medium), rho ~ r^(-3/2), and GM ~ Q^(1/2), where Q is the total outflow. A body of N identical knots
+emits Q = N q, so its mass grows as sqrt(N), not N: an object twice as big would weigh 1.41x as much. FAIL. Escape hatch
+(flagged as tuning): each knot's outflow would have to grow with the local density in exactly the way that restores
+M ~ N. Radial flow as the source of Newtonian gravity is parked.
+
+## SG1-B Two independent responses? -> PASS (freedom exists; not yet derived)
+Local measurements: clock rate^2 ~ U/I, ruler length ~ w = sqrt(K/U). Then local light speed in ruler/clock units is
+w omega0 / c = 1 automatically (local Lorentz invariance). The metric has two independent functions,
+g_tt ~ U/I and g_ss ~ U/K, set by how the medium's stiffness K, gap U and inertia I change near mass. The earlier
+one-function form corresponds to the extra constraint U^2 = I K; GR's black hole needs it broken at second order
+(0.986 at 3 r_s). So the soup CAN reproduce Schwarzschild exactly; what is missing is a derived rule for how K, U, I
+respond to mass. "Thickening" means stiffness/gap/inertia changes, not grain density.
+
+## SG1-C Swirl for spinning bodies (frame dragging) -> SURVIVES, with a new consequence
+Frame dragging has nonzero vorticity outside the body (dipolar gravitomagnetic field). A superfluid's flow is
+irrotational except on quantized vortex lines, so the swirl must be carried by a lattice of vortex lines with density
+2 Omega / kappa (Feynman's rule, as in rotating helium). Gravity Probe B rate Omega = 6.0e-15 rad/s:
+- quanta of Planck mass: kappa = 3.0e-26 m^2/s -> 4e11 lines per m^2, spacing ~1.6 micrometres;
+- quanta of electron mass: kappa = 7.3e-4 m^2/s -> spacing ~250 km.
+Prediction beyond GR: frame dragging is granular (quantized vortex lines threading space around spinning bodies).
+Observability not yet estimated. Kill test next: does a spinning knot cluster nucleate vortices at all?
+
+## R5 Grain size vs Lorentz-violation limits -> PASS for light; one serious risk
+Lattice waves: group velocity c (1 - (ka)^2/8), no linear term (parity-symmetric lattice) and no polarization
+dependence at leading order. With a = 2 l_P, the quadratic Lorentz-violation scale is ~1.7e19 GeV, far above published
+quadratic limits from gamma-ray bursts. Random jammed packing (earlier packing test) averages direction dependence over
+~(lambda/a)^3 grains: negligible. RISK: Collins, Perez, Sudarsky, Urrutia, Vucetich (Phys. Rev. Lett. 93, 191301, 2004)
+showed Planck-scale discreteness can feed large Lorentz violation into low-energy physics through quantum loops unless a
+symmetry protects it. The soup needs such a protection; untested.
+
+## O2 Formation splash and N_eff -> PASS if the splash is ordinary soup radiation
+To leave no N_eff trace the splash must thermalise before ~1 MeV: coupling g > ~3e-6 suffices (rate g^4 T vs Hubble
+T^2/M_P). The splash is radiation of the knots' own twist field, which couples like electromagnetism (g ~ 0.3), so it
+thermalises early. Side effect for P4: if the splash (2.1x the radiation energy) thermalises after the matter bias is
+set, the entropy it adds dilutes the matter ratio by ~2.3x, which would worsen v172's 2.2x shortfall to ~5x. Check the
+ordering of bias-setting and splash in the P4 chain.
