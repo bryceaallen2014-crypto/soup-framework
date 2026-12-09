@@ -1333,3 +1333,14 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
 S3D: find a soup-native stabilizer for 3D knots (one-bit floor, zero-point pressure, or a Faddeev-Skyrme term fixed by an
 existing soup number); paper brainstorm first (METHOD.md). It unblocks A1 (shedding from a mother knot), any revival of
 the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity closed. See problems/open_problems.yaml.
+
+## v179 (2026-12-09) S3D check, the soup's light as stabilizer (variant 1 of 3): FAIL
+- Registered 310d38ca (knot/s3d_predeclared.md); knot/s3d.py -> s3d_V.json (validation), s3d_R.json (registered).
+- Disclosed code change during validation (allowed): L-BFGS jumped across topology in one step -> replaced by small-step Adam.
+- V (no gap) and R (gap U = 1): starting Hopf charge only -0.74 (under-resolved at 4.5 grains), then the knot unwound
+  (charge -> 0, energy -> ~0). Q1 FAIL; Q2/Q3 not meaningful.
+- Post-hoc (unscored, s3d_posthoc.py): rms 9 grains on 57^3 with the gap: start charge -0.93, unwound by step 750.
+  A no-gap rerun at 9 grains was cut off by a timeout (no result).
+- Reading: the continuum mechanism (light balances stiffness) is established (knot.py, 4 Dec, fine grid), but knots only a
+  few grains wide cannot keep their topology on the grain lattice. Real particles are ~1e19-1e22 grains wide, so the
+  4.52-grain toy width is the problem, not the stabilizer.
