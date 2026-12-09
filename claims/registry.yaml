@@ -330,3 +330,9 @@ claims:
     preregistration: code/r4_derive23_predeclared.md
     sha256: 2a711ad7a35b54b5095e4d2ede8f8ad2d9bf893325bb7feecda1dc5110f2f07f
     summary: "L^3 = a^2 R follows from saturating bulk cells <= screen bits (one new rule, published as Ng-van Dam holographic foam, C15); no fitted number. Number 1.7e20 known beforehand so not evidence. Predicts a lasting accelerating future with finite final horizon. Weak PASS for the form."
+  - id: v184
+    title: "One shell twist for both light rotation and matter excess (paper)"
+    result: failed
+    preregistration: code/twist_size_predeclared.md
+    sha256: e7e8dcdcee02a47695cb5c514b11b20f50be85a54efe9d7f1dea3a855b7bcdbc
+    summary: "Handed-medium mapping off by ~23 orders and frequency-dependent (disfavoured ~2.8 sigma by Planck); geometric mapping off by 8e6. Post hoc beta^4 ~ eta coincidence flagged, not evidence."

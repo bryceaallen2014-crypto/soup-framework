@@ -18,3 +18,9 @@ Remaining failable predictions: knots need a steady shell pattern (stability tes
 - Coincidence (FLAGGED, not evidence; many combinations were possible): sqrt(a/L) = 4e-10 (proton) to 9e-12 (electron), against eta = 6.1e-10.
 - Possible link (unproven): a handed shell could be the reason the weak force acts only on left-handed particles (parity violation).
 - Failable prediction regained: a handed shell should rotate the polarisation of light by the same sign across the whole sky (isotropic cosmic birefringence). Data: ACT DR6 beta = 0.215 +- 0.074 deg; joint ACT+Planck 0.277 +- 0.057 deg (4.8 sigma, systematics still debated). The soup must predict the angle and its sign, not fit them. FAIL if beta -> 0 with better calibration, or if the soup's predicted angle disagrees.
+
+## v184 twist-size test (pre-registered, code/twist_size_predeclared.md): FAIL
+- M1 (handed medium): with eps = eta the rotation would be ~4e20 rad. To get 0.277 deg it needs eps ~ 7e-33, which is 23 orders below eta. Also beta ~ nu, but Planck data give n = -0.35 +0.48/-0.47 (Eskilt 2022), so n = 1 is disfavoured at ~2.8 sigma. FAIL twice.
+- M2 (geometric, frequency independent): eps = 4.8e-3 rad from beta, against eta = 6.1e-10. Ratio 8e6. FAIL.
+- Post hoc coincidence (FLAGGED, five powers were tried): beta^4 = 5.5e-10, close to eta = 6.1e-10. Not evidence. It would count only if a derivation gives the fourth power before checking.
+- Consequence: one plain twist number cannot give both. Either the rotation and the matter excess come from different sources, or the link between them has to be derived (e.g. a fourth power from four-fold knot formation).
