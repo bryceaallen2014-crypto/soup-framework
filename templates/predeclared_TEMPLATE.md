@@ -32,5 +32,11 @@
 - If pass: <next step; which grade or status changes>
 - If fail: <next variant, or stop and return to the sketch if the budget is spent>
 
+## If it fails: pause and analyse (filled in after the result; METHOD.md 'Pause on every failure')
+- Diagnosis:
+- Possible fixes (with kill-test estimates):
+- Questions for the user:
+- Decision (fix / park / drop):
+
 ## Known risks and caveats
 <anything that could make a pass misleading>

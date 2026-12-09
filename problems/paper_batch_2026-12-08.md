@@ -21,6 +21,23 @@ emits Q = N q, so its mass grows as sqrt(N), not N: an object twice as big would
 (flagged as tuning): each knot's outflow would have to grow with the local density in exactly the way that restores
 M ~ N. Radial flow as the source of Newtonian gravity is parked.
 
+### Pause and analyse (E(b) failure)
+- **Diagnosis:** wrong mechanism for Newtonian gravity (a conserved outflow makes mass grow as sqrt(outflow), so
+  masses cannot add). Not a parameter problem: the flow law is unique once speed^2 = 2GM/r is required.
+- **Possible fixes:**
+  1. *Outflow per knot grows with the body's size* (q proportional to total mass). Kill test: a knot would need to
+     sense the whole body's mass, not just its neighbours; nonlocal. Tuning. Likely drop.
+  2. *Different medium law (equation of state).* Kill test: already done; the law is forced to be unique, so any other
+     law gives the wrong 1/r^2. Drop.
+  3. *Newton from static thickening (SG1-B) instead of flow.* Masses add because the thickening responds linearly to
+     each knot in weak fields; flow is kept only for swirl (SG1-C). Kill test: needs the K, U, I response rule
+     (next step 2 in the map). Leading candidate.
+  4. *Allow 2D-to-3D exchange everywhere in space* (the earlier framework question). Then flow speed^2 = 2 x (a
+     potential that adds linearly over masses), the medium appears/disappears as needed, and masses add. Kill test:
+     conflicts with the boundary-surface principle; needs the user's decision.
+- **Question for the user:** keep the boundary-surface principle (then fix 3), or allow exchange everywhere (fix 4)?
+- **Decision:** park radial flow; pursue fix 3 now; fix 4 revives only if the user chooses exchange everywhere or fix 3 fails.
+
 ## SG1-B Two independent responses? -> PASS (freedom exists; not yet derived)
 Local measurements: clock rate^2 ~ U/I, ruler length ~ w = sqrt(K/U). Then local light speed in ruler/clock units is
 w omega0 / c = 1 automatically (local Lorentz invariance). The metric has two independent functions,

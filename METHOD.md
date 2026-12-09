@@ -47,6 +47,16 @@ When several variants are genuinely needed, register them **together as one swee
 advance (for example "the matter amount must land within 3x of the target for at least the central geometry"), rather
 than as separate tests one after another. One sweep = one registration, and the look-elsewhere count is built in.
 
+## Pause on every failure
+
+Every FAIL (registered test or paper kill test) gets a **Pause and analyse** section before the next steps, and work on
+that problem does not move on until the section is filled in:
+1. **Diagnosis:** wrong mechanism, wrong parameter, measurement or protocol flaw, or missing ingredient.
+2. **Possible fixes:** two to four candidates, each with a one-line kill-test estimate and a note if it would be tuning.
+3. **User input:** open questions or framework choices that need the user's decision.
+4. **Decision:** fix now (which one, with budget), park (with the condition that would revive it), or drop.
+Failures that are already explained by a later result say so and link it.
+
 ## Stop rules
 
 - **Variant budget:** spent with no pass → step back to the sketch (step 1).
