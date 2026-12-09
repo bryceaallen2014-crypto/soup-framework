@@ -1,0 +1,113 @@
+# Open-problems map (first version, v172). The wide sketch: what is unsolved, how far along, what depends on what.
+# status: solved_in_toy | partial | open | not_started
+# rank: payoff, odds, cost each 1-3 (cost 3 = cheap); total guides order (see METHOD.md step 3).
+# variants_used: model variants already tried on this problem (look-elsewhere count).
+problems:
+  - id: P1
+    title: "Quantized orbits and energy levels from the soup"
+    status: solved_in_toy
+    evidence: [v134, v137, v143]
+    depends_on: []
+    kill_test: "Done; levels match hbar*omega within 1% in the gate layer."
+    variants_used: 8
+    rank: {payoff: 1, odds: 3, cost: 3}
+    next: "None; re-derives known physics. Keep as a consistency check."
+  - id: P2
+    title: "Swirl quanta h/m (superfluid behaviour of the layer)"
+    status: partial
+    evidence: [v147, v148, v149, v150]
+    depends_on: [P1]
+    kill_test: "Done; h/m_eff within 1%, but the spin-current formula is off by up to 21%."
+    variants_used: 4
+    rank: {payoff: 1, odds: 2, cost: 2}
+    next: "Low priority: derive the spin-current correction on paper before any new run."
+  - id: P3
+    title: "Why quantum mechanics is linear"
+    status: solved_in_toy
+    evidence: [v146]
+    depends_on: []
+    kill_test: "Done; reproduces the Gisin/Polchinski theorem."
+    variants_used: 1
+    rank: {payoff: 1, odds: 3, cost: 3}
+    next: "None."
+  - id: P4
+    title: "The matter-antimatter amount (baryon asymmetry, about 6e-10)"
+    status: open
+    evidence: [v151, v152, v153, v154, v156, v158, v159, v160, v161, v162, v163, v164, v165, v169, v171, v172]
+    depends_on: [B1]
+    kill_test: "Results range from 157x too little to 743x too much depending on wall geometry; best (skin) 2.2x too little."
+    variants_used: 8
+    rank: {payoff: 3, odds: 1, cost: 1}
+    next: "Variant budget spent. Do not run more geometries until B1 (skin picture) passes an independent check."
+  - id: B1
+    title: "Boundary-surface principle: all 2D-to-3D translation happens on a balloon-skin boundary"
+    status: open
+    evidence: [v172]
+    depends_on: []
+    kill_test: "Needed: one independent cold check of the skin picture that is not the matter amount (prediction fixed in advance)."
+    variants_used: 1
+    rank: {payoff: 3, odds: 2, cost: 2}
+    next: "Priority for next session: pick the check, write the kill test, register with budget 3."
+  - id: R1
+    title: "Light in 3D: Maxwell's equations, two polarizations, one speed in all directions"
+    status: not_started
+    evidence: []
+    depends_on: []
+    kill_test: "Known physics says possible (C06); emergent light needs 3 or more dimensions. Check soup lattice size vs compute before building."
+    variants_used: 0
+    rank: {payoff: 3, odds: 2, cost: 1}
+    next: "First soup-lab module after B1."
+  - id: R2
+    title: "Charge and the electron: unit charge, spin-1/2, Coulomb law, g close to 2, and alpha (about 1/137)"
+    status: not_started
+    evidence: []
+    depends_on: [R1]
+    kill_test: "None possible until R1; computing alpha from geometry is the landmark target."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 1}
+    next: "Wait for R1."
+  - id: R3
+    title: "Chirality: left- and right-handed particles treated differently (weak force)"
+    status: not_started
+    evidence: []
+    depends_on: [R1, R2]
+    kill_test: "Must get around the Nielsen-Ninomiya lattice theorem; first a literature check of known escapes."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 2}
+    next: "Literature map only (a connections entry), no simulation yet."
+  - id: R4
+    title: "The full particle content: SU(3)xSU(2)xU(1), three generations, mass ratios"
+    status: not_started
+    evidence: []
+    depends_on: [R1, R2, R3]
+    kill_test: "Not yet."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 1}
+    next: "Long term."
+  - id: R5
+    title: "Gravity at large scales and an invisible grain at small scales"
+    status: not_started
+    evidence: []
+    depends_on: [R1]
+    kill_test: "Compare the soup grain size with existing limits on direction-dependent light speed."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 2}
+    next: "A cheap kill test is possible now: estimate the grain size the soup needs vs published limits."
+  - id: O1
+    title: "Cosmic birefringence prediction beta = +alpha/2 = +0.209 deg"
+    status: partial
+    evidence: []
+    depends_on: []
+    kill_test: "Current data (0.30-0.35 +/- 0.11-0.14 deg) sit about 1 sigma above it."
+    variants_used: 1
+    rank: {payoff: 3, odds: 2, cost: 3}
+    next: "No work needed; track new measurements and update C04."
+  - id: O2
+    title: "Formation splash must re-thermalise (N_eff limit)"
+    status: open
+    evidence: [v167, v170]
+    depends_on: [P4]
+    kill_test: "Delta N_eff about 6 if the splash escapes; must thermalise to survive."
+    variants_used: 2
+    rank: {payoff: 1, odds: 2, cost: 2}
+    next: "Paper estimate of the thermalisation rate before any run."

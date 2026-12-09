@@ -44,3 +44,15 @@ def test_connections_registry_wellformed():
         assert re.search(r'sources:\n      - ',b), f'{cid} has no sources'
         for t in re.search(r'soup_tests: \[(.*)\]',b).group(1).replace(' ','').split(','):
             assert t=='' or t in claims, f'{cid} cites unknown claim {t}'
+
+def test_open_problems_map_wellformed():
+    txt=(ROOT/'problems/open_problems.yaml').read_text()
+    claims=set(c for c,_,_ in registry())
+    blocks=txt.split('  - id: ')[1:]; ids=[b.split('\n')[0].strip() for b in blocks]
+    for b,pid in zip(blocks,ids):
+        assert re.search(r'status: (solved_in_toy|partial|open|not_started)\n',b), pid
+        for t in re.search(r'evidence: \[(.*)\]',b).group(1).replace(' ','').split(','):
+            assert t=='' or t in claims, f'{pid} cites unknown claim {t}'
+        for d in re.search(r'depends_on: \[(.*)\]',b).group(1).replace(' ','').split(','):
+            assert d=='' or d in ids, f'{pid} depends on unknown problem {d}'
+        r=re.search(r'rank: \{payoff: (\d), odds: (\d), cost: (\d)\}',b); assert r and all(1<=int(x)<=3 for x in r.groups()), pid
