@@ -85,3 +85,21 @@ from the grains), and whether the sign makes couplings grow toward large scales.
     Planck area, Jacobson's first law); (2) take J from the soup's earlier gate-layer rules (coin angle) if they imply an
     exchange; (3) accept "order one, not derived" and move on.
   - Decision: pending the user.
+
+## Fix 1 for condition 3: the bit coupling from shared horizons (paper, 2026-12-09 15:35) -> FAIL (plain form)
+- With bits 2 l_P apart, each bit carries exactly 1 nat of Bekenstein-Hawking entropy (1/4 per Planck area x 4 Planck
+  areas), and a grain-scale local horizon has T = E_grain / 2 pi.
+- Natural horizon assignments of the exchange J, with stiffness rho_s = 0.175 J (spin-1/2 quantum magnet):
+  J = T x 1 nat -> rho_s/T = 0.18; J = 2T (Smarr) -> 0.35; J = E_grain -> 1.10. Patch sizes: a few to ~1e3 grains at
+  most (lattice prefactor included), versus 6.5e18-1.2e22 needed (rho_s/T ~ 8.3-9.5).
+- So horizon thermodynamics, taken plainly, gives knots a few grains wide: exactly the toy regime that failed in 3D.
+### Pause and analyse
+- **Diagnosis:** the exponential mechanism is natural, but because the size depends on exp(2 pi rho_s/T), order-one
+  factors (which energy J equals, lattice factor, spin size) move the answer between "a few grains" and "1e22 grains".
+  Predicting the hierarchy needs the grain-scale stiffness to about 1%. This is a known feature of dimensional
+  transmutation (QCD's scale is not predicted from the Planck scale without the coupling's exact value).
+- **Possible fixes:** (1) a first-principles derivation of J (and the spin size per grain) from the 2D layer's rules:
+  a real calculation, high effort; (2) grains holding several qubits (larger effective spin; stiffness grows as S^2):
+  tuning-like unless S is fixed by something else; (3) accept the qualitative result: R4 candidate 1 explains WHY a
+  huge ratio is natural, not its value.
+- **Decision:** pending the user. Recommendation: (3), recorded as "mechanism identified, value not predicted".
