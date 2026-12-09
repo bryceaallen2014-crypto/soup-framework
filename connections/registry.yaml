@@ -195,3 +195,28 @@ connections:
       - "Perlman et al., New constraints on quantum foam models from X-ray and gamma-ray observations of distant quasars, arXiv:1607.08551"
       - "Ng, Perlman, Probing spacetime foam with extragalactic sources of high-energy photons, arXiv:2205.12852"
     caveats: "Observational status contested: ruled out if fluctuations accumulate along the path; soup must say whether its cells are matter cells or geometry jitter."
+  - id: C16
+    title: "Skyrme model: baryons as topological solitons of the pion field"
+    theories: [Skyrme model, chiral perturbation theory, Faddeev-Skyrme knots, soup knots]
+    link: "Nucleons are S^3 solitons whose small ripples are the three pions; size ~ 1/(e f_pi); fermionic via Finkelstein-Rubinstein."
+    grade: 4
+    soup_grade: 2
+    soup_link: "v190 (problems/gapwindow_check.md): natural-strength knot ripples are excluded at all ranges except ~1 fm, where they coincide with pion exchange; S^2 gives 2 ripple modes vs 3 pions, so an S^3 (Skyrme) field is proposed for baryons."
+    soup_tests: [v190]
+    sources:
+      - "Skyrme, A unified field theory of mesons and baryons, Nucl. Phys. 31 (1962) 556"
+      - "Adkins, Nappi, Witten, Static properties of nucleons in the Skyrme model, Nucl. Phys. B 228 (1983) 552"
+      - "Auckly, Speight, Fermionic quantization and configuration spaces for the Skyrme and Faddeev-Hopf models, Commun. Math. Phys. 263 (2006) 173, arXiv:hep-th/0411010"
+    caveats: "Skyrme model is an effective theory of QCD at low energy; its numerical predictions are good to ~30%."
+  - id: C17
+    title: "Dimensional transmutation: the proton/Planck hierarchy from logarithmic running of the strong coupling"
+    theories: [QCD asymptotic freedom, 2D O(3) sigma model, soup hierarchy R4]
+    link: "A coupling that runs logarithmically turns an order-one number into an exponentially small scale: Lambda = M exp(-2 pi/(b0 alpha))."
+    grade: 4
+    soup_grade: 1
+    soup_link: "v181/v182 tried this with the 2D layer (fell short); v190 shows the soup's knot scale is the QCD scale if baryons are Skyrmions, needing alpha_s ~ 1/49 at the grain scale."
+    soup_tests: [v181, v182, v190]
+    sources:
+      - "Gross, Wilczek, Ultraviolet behavior of non-Abelian gauge theories, Phys. Rev. Lett. 30 (1973) 1343"
+      - "Politzer, Reliable perturbative results for strong interactions?, Phys. Rev. Lett. 30 (1973) 1346"
+    caveats: "Explains the size of the hierarchy given one coupling value; does not explain that value."

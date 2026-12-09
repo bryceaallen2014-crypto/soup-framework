@@ -366,3 +366,9 @@ claims:
     preregistration: code/spinhalf_predeclared.md
     sha256: 86741e6d543b0fd140d130b58a3dcfd6970d279846d8b59eededc0a1f3604c4c
     summary: "Hopf solitons can be quantised as fermions for odd Q (Krusch-Speight 2006); honeycomb sublattices give Dirac structure regardless of grain spin. Allowed, not forced: fermion choice and S^2 (not nematic) phase are conditions."
+  - id: v190
+    title: "Fifth-force check of the weak 3D gap window (paper)"
+    result: failed
+    preregistration: code/gapwindow_predeclared.md
+    sha256: cbb4deca5629e113e1290dedac7c7da8edc7f23cd2666a590413e885020c51c8
+    summary: "Natural-strength knot ripples (~2e39 x gravity) excluded at every range except ~1 fm, where they are pion exchange; S^2 has 2 ripple modes vs 3 pions. Points to S^3 Skyrme baryons (C16) and QCD running for the hierarchy (C17), alpha_s ~ 1/49 at grain scale."

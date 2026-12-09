@@ -37,6 +37,11 @@ E = integral [ (f^2/2) |d n|^2 + (1/(4 e^2)) F_ij F_ij + V(n) ]
 - **Time**: kinetic term (f^2/2c^2)|dn/dt|^2 + light's electric part; light speed c. Moving knots contract correctly
   (v174, 1D). ADOPTED.
 
+## 3b. PROPOSED change after v190 (needs the user's sign-off)
+The weak-gap window fails the fifth-force check at natural coupling; the knot's ripples must be the pions. An S^2 field has 2 ripple modes,
+nature has 3. Proposal: baryons are Skyrmions of a unit 4-vector (S^3) field (Skyrme model, C16); Hopf structure enters through the Hopf map.
+Then the hierarchy is QCD's running coupling (C17), with alpha_s ~ 1/49 at the grain scale as the one open number.
+
 ## 4. What the hierarchy question becomes
 **Correction (v188, 2026-12-09):** the electron cannot be a Compton-size knot (LEP: radius < 2.8e-19 m, i.e. < 10^15.9 grains).
 The hierarchy target is the proton (0.84 fm, 10^19.4 grains). Lepton masses are not hbar c / L; they need a light mode on a small
