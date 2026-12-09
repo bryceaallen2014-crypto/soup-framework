@@ -112,3 +112,13 @@ the river's thinning costs nothing observable, so fix 4 needs no visible drain.
 - What remains is the dynamics: what makes the flow speed^2 equal 2 x a potential that adds linearly over masses.
   That is the same question as fix 3 (how stiffness, gap and inertia respond to mass). Fixes 3 and 4 merge into one task:
   derive the soup's gravity dynamics.
+
+## To finish this thread (gravity, SG1), recorded 2026-12-08 23:01
+Done-condition: one registered test of the soup's own gravity dynamics, scored against Newton, mass additivity, the
+solar-system tests and the Schwarzschild second-order factor, with the result entered in claims/registry.yaml.
+1. Derive the soup rule for how flow (or stiffness K, gap U, inertia I) responds to knots (paper).
+2. Check on paper: masses add; Newton's 1/r^2; light bending and Mercury (beta = gamma = 1); the second-order factor
+   (clock^2 x space-stretch = 0.986 at 3 r_s).
+3. Write the pre-registration from the template (brainstorm summary, kill test, budget 3) and run it.
+4. Vortex nucleation for spinning bodies (SG1-C): one paper estimate; park if indeterminate.
+5. Update claims registry, connections C11, the open-problems map, and PRINCIPLES.md if a principle changes.
