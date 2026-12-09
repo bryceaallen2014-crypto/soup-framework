@@ -324,3 +324,9 @@ claims:
     preregistration: code/hierarchy2_predeclared.md
     sha256: fa0330c289deb437b747f96e4affea285a90ac18a5039ede022622d2da6f9e7a
     summary: "T = T_set = 3.9e17 GeV (T/E_grain = 0.064, chosen after v181; flagged): exponent 37.8, xi ~ 1e15.9 grains (band 1e14.2-1e17.6) vs 1e18.8-1e22.1 needed. Closer (about 1,000x short at the centre, ~20x at the band edge) but still a FAIL."
+  - id: v183
+    title: "Derive the 2/3 weight: knot size from 2D-to-3D bit counting (R4 fix 1, paper)"
+    result: partial
+    preregistration: code/r4_derive23_predeclared.md
+    sha256: 2a711ad7a35b54b5095e4d2ede8f8ad2d9bf893325bb7feecda1dc5110f2f07f
+    summary: "L^3 = a^2 R follows from saturating bulk cells <= screen bits (one new rule, published as Ng-van Dam holographic foam, C15); no fitted number. Number 1.7e20 known beforehand so not evidence. Predicts a lasting accelerating future with finite final horizon. Weak PASS for the form."

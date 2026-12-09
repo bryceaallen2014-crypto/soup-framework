@@ -181,3 +181,17 @@ connections:
       - "Bjerknes, Fields of Force (Columbia University Press, 1906)"
       - "Lagally, Berechnung der Kraefte und Momente, die stroemende Fluessigkeiten auf ihre Begrenzung ausueben, ZAMM 2 (1922) 409"
     caveats: "Historical analogies; all known versions conflict with observations, consistent with the soup checks."
+  - id: C15
+    title: "Holographic spacetime foam: bulk cells counted by boundary bits (Ng-van Dam)"
+    theories: [Holographic principle, Ng-van Dam spacetime foam, Karolyhazy uncertainty, soup knot size]
+    link: "If a region of size R holds only (R/l_P)^2 bits, its smallest distinguishable cells have size (R l_P^2)^(1/3); alpha = 2/3 foam."
+    grade: 3
+    soup_grade: 1
+    soup_link: "v183 (problems/R4_derive23.md): the same counting with grains a = 2 l_P and the eternal horizon gives knot size L/a = 1.7e20, inside the particle range; derived form, not new evidence for the number."
+    soup_tests: [v183]
+    sources:
+      - "Ng, van Dam, Limit to space-time measurement, Mod. Phys. Lett. A 9 (1994) 335"
+      - "Christiansen, Floyd, Ng, Perlman, Limits on spacetime foam, Phys. Rev. D 83 (2011) 084003, arXiv:0912.0535"
+      - "Perlman et al., New constraints on quantum foam models from X-ray and gamma-ray observations of distant quasars, arXiv:1607.08551"
+      - "Ng, Perlman, Probing spacetime foam with extragalactic sources of high-energy photons, arXiv:2205.12852"
+    caveats: "Observational status contested: ruled out if fluctuations accumulate along the path; soup must say whether its cells are matter cells or geometry jitter."
