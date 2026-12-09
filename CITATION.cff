@@ -4,9 +4,9 @@ title: "The soup framework: code, pre-registrations and claims registry"
 authors:
   - family-names: Allen
     given-names: Bryce
-version: v172
+version: v199
 doi: 10.5281/zenodo.24990868
-date-released: 2026-12-08
+date-released: 2026-12-09
 license: MIT
 identifiers:
   - type: doi
