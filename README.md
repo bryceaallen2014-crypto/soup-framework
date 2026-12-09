@@ -26,6 +26,7 @@ The long-term aim is to explain *why* the Standard Model works, from a larger pi
 | `claims/registry.yaml` | One entry per tested claim (v131-v172 so far): statement, result, pre-registration file, hash, summary |
 | `claims/build_registry.py` | Rebuilds the registry from the hash list |
 | `problems/open_problems.yaml` | The wide sketch: every open problem, status, dependencies, kill test, rank and variant count |
+| `LAYER_MODEL.md` | Draft rules of the 2D layer (bits, lattice, neighbour gates, tick, temperature) |
 | `CORE_MODEL.md` | The core 3D model (fields, energy terms, scales), decided on paper before further simulations |
 | `PRINCIPLES.md` | Framework decisions made by the user, dated |
 | `METHOD.md`, `templates/` | The standard workflow and the pre-registration template |
