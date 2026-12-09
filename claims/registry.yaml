@@ -390,3 +390,9 @@ claims:
     preregistration: code/d1_predeclared.md
     sha256: 2561b068acef9f9b2291f517d63a53ccbceec73a2ea036f93d09aa004609cc03
     summary: "AdS4/CFT3 holographic fermions do the 2+1D->3+1D spinor count (PARTIAL: no de Sitter dictionary); domain-wall reverse FAIL; honeycomb trigonal warping would give first-order Lorentz violation eta ~0.1-1 vs Crab ~1e-5, so any map must suppress it. Adopted: layer supplies counting, not particles; v143/v145/v146 re-read as consistent, not derived."
+  - id: v194
+    title: "Maximum knot density vs neutron-star cores (check of v188 prediction)"
+    result: passed
+    preregistration: code/nsdensity_predeclared.md
+    sha256: f71fc8e2fd42c9fda5c65caf2c817745ebd757a2b75c4c26e3e5da6bedc3cc26
+    summary: "Limit 10.5 n0 vs heaviest-star central density 5.53 (+1.07 -1.24) n0 (Golomb et al. 2024): pass with 1.6x margin. Not sharp: cell side = diameter would give 1.3 n0 (ruled out); the O(1) factor c must be derived. Data seen before pre-registration (disclosed); prediction fixed in v188."
