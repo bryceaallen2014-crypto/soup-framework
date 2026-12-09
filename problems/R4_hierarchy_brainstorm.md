@@ -140,3 +140,23 @@ xi ~ 1e15.9 grains (band 1e14.2-1e17.6) vs 1e18.8-1e22.1: closer, still short. O
   3. Optics limits: a projected spot cannot be sharper than the wavelength x distance / aperture (diffraction), which
      gives a natural minimum image size, possibly the knot size itself.
 - Combination with candidate 1: the layer's exponential growth (1e6-1e16) times a modest magnification could also close the gap.
+
+## Candidate 4 brainstorm (paper, 2026-12-09 16:10): the projection, defined and kill-tested
+**Geometry.** Lens = one grain (aperture a = 2 l_P) on the 2D layer; screen = the bubble's eternal horizon (the
+de Sitter radius set by dark energy, R = c/(H0 sqrt(Omega_L)) = 1.66e26 m); image = the knot.
+**Law tried.** L^3 = a^2 R: a knot's volume equals a one-grain-wide throat (one bit across) running the horizon
+radius, gathered into a ball (ties to the user's throat/strand picture). Then L/a = (R/a)^(1/3).
+**Numbers.** R/a = 5.1e60 -> L/a = 1.7e20 (log10 20.2), L = 5.6 fm, hbar c / L = 35 MeV. The needed band is
+log10 18.8 (proton) to 22.1 (electron): it lands inside, between the two, without matching either particle.
+**Kill tests.**
+1. Frozen magnification: with today's Hubble radius it would drift (masses ~ R^(-1/3)); with the eternal (dark-energy)
+   horizon it is constant IF dark energy is a true constant. CONFLICT: the soup's own flagship result prefers evolving dark
+   energy; any evolution of the horizon by 1% would shift all masses by 0.3%, versus limits ~1e-7 on mass-ratio drift
+   (and on absolute masses via G-dot-type tests). Either the projection uses a constant horizon (and the soup's evolving
+   dark energy must not change it) or this candidate fails. Decisive, cheap, needs the user's call.
+2. Derived law: NOT derived. The cube-root form is the known large-number coincidence (Weinberg 1972; Zel'dovich's
+   vacuum-energy relation rho ~ G m^6 c^2 / hbar^4 is the same statement), and the throat-volume story was written after
+   choosing it. Numerology risk high: weak evidence at best.
+3. Diffraction limit: not used; no clean optics law found yet that gives the cube root.
+**Verdict:** PARTIAL. Order of magnitude right with no free number, but post hoc in form and in tension with the soup's
+evolving dark energy.
