@@ -123,6 +123,15 @@ problems:
     rank: {payoff: 2, odds: 2, cost: 2}
     failure_diagnosis: "v141 (knots radiate and spiral in): wrong mechanism, the knot was treated as the light source (problems/K2_paper.md)."
     next: "Paper stage done (problems/K2_paper.md): light must come from the wave layer, not the knot (point-charge knots fail rates, line sharpness and m=0 decay; wave emission gives 6.27e8/s). Remaining: one ripple per jump needs quantized light (R1). Candidate 3 (knotted photons) passes the energy-per-knot test on paper and gives an alpha target (problems/K2_candidate3.md)."
+  - id: PR1
+    title: "Pinch-off rule for force strengths: does the soup strand break up at the Rayleigh-Plateau spacing (4.51 x thickness)?"
+    status: not_started
+    evidence: []
+    depends_on: []
+    kill_test: "Post-hoc coincidence 4.507 vs knot width 4.523 (0.36%). Naive bundle rules for weak/strong fail (40.0/32.7, 56.6 vs 48.3/51.1). Blind 3D strand breakup test registered (code/pinchrule_predeclared.md)."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 1}
+    next: "Build the 3D twisted-strand breakup simulation and score Q1."
   - id: O1
     title: "Cosmic birefringence prediction beta = +alpha/2 = +0.209 deg"
     status: partial

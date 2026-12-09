@@ -94,3 +94,13 @@ matter becomes ~6.3x too little (4.1 knots/photon). Budget spent; no more B1 var
   requires a strand mode near the expansion rate H, but the knot's own frequency (73 T, period ~2.7 t_P) is ~130x H. No resonance.
 - Result: vibrations do not change v177 materially. Possible future refinement: small corrections from the thermal
   spread of pinch-off times (some strands separate faster than average).
+
+## Blind test of the pinch-off coincidence (2026-12-09 00:35)
+Registered code/pinchrule_predeclared.md (hash in the list). Naive closed-form bundle rules for the weak and strong forces
+fail post hoc (40.0/32.7 and 56.6/56.6 vs 48.3/51.1). The blind test is a 3D simulation of the soup's own strand
+breaking up: spacing/thickness must be 4.51 +/- 5%. To build next.
+### Pause and analyse (naive bundle rules)
+- Diagnosis: wrong mechanism, or a missing rule for how multi-strand (SU(2), SU(3)) knots share twist.
+- Fixes: (1) run the registered simulation first: if a soup strand does not break at the RP spacing, the whole idea goes;
+  (2) only then look for the multi-strand rule, from the bit-pattern picture (v-compat: colour as 2-bit patterns).
+- Decision: (1) first.
