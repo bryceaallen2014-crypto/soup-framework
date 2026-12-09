@@ -122,3 +122,20 @@ solar-system tests and the Schwarzschild second-order factor, with the result en
 3. Write the pre-registration from the template (brainstorm summary, kill test, budget 3) and run it.
 4. Vortex nucleation for spinning bodies (SG1-C): one paper estimate; park if indeterminate.
 5. Update claims registry, connections C11, the open-problems map, and PRINCIPLES.md if a principle changes.
+
+## Thread item 4: do spinning bodies create vortex lines? (paper, 2026-12-08 23:05) -> SURVIVES, with a mass bound
+Rotating-superfluid rule (as in helium): vortex lines appear when the rotation rate exceeds
+Omega_c1 = kappa / (2 pi R^2) ln(R / core), and their number is N = 2 Omega A / kappa, with kappa = h/m for the soup's
+flow quanta of mass m. Earth: frame-dragging rate Omega = 6.0e-15 rad/s (Gravity Probe B), R = 6371 km.
+| flow quanta | Omega_c1 (rad/s) | lines form? | lines through Earth | spacing |
+|---|---|---|---|---|
+| Planck mass | 1e-38 | yes | 5e25 | 1.6 micrometres (smooth for any instrument) |
+| electron mass | 1.3e-16 | yes | ~2100 | ~250 km (granular frame dragging; possible test) |
+| lightest neutrino, 2.24 meV | 1.6e-8 | no | 1e-5 | none: no frame dragging, contradicts GP-B |
+- **Constraint:** frame dragging around Earth (measured by GP-B and laser-ranged satellites) requires the soup's flow
+  quanta to be heavier than ~240 eV (at least one line through Earth) and in practice ~keV or more. Rules out a
+  neutrino-scale superfluid as the carrier of frame dragging.
+- **Possible prediction:** with electron-scale quanta, frame dragging comes in lines ~250 km apart; satellites crossing
+  them would see it in steps. Detectability not yet estimated.
+- **Open:** which quanta the soup's superfluid is made of (v150 found swirl in units of h/m_eff of the knots themselves).
+- **Decision:** survives; parked until the gravity dynamics (thread item 1) fixes the flow quanta.
