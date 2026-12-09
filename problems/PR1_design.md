@@ -66,4 +66,4 @@ fluid spacing 4.507 x thickness that the coincidence needs?
      own throat physics; expect a different number, so the coincidence is dropped.
   3. Drop the coincidence now; keep principle 7 as a qualitative picture (one-bit floor, bits returned to 2D on pinch-off).
 - Question for the user: adopt principle 7 (horizon strands, coincidence likely lost) or treat strands as fluid-like throats?
-- Decision: pending.
+- Decision (user, 00:41): fix 1. Strands are liquid-like throats (PRINCIPLES.md 7). Amendment hashed: code/pinchrule_amendment.md.

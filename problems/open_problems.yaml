@@ -131,7 +131,7 @@ problems:
     kill_test: "Post-hoc coincidence 4.507 vs knot width 4.523 (0.36%). Naive bundle rules for weak/strong fail (40.0/32.7, 56.6 vs 48.3/51.1). Blind 3D strand breakup test registered (code/pinchrule_predeclared.md)."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "Build the 3D twisted-strand breakup simulation and score Q1."
+    next: "Model fixed and hashed (code/pinchrule_amendment.md; strands are liquid-like throats, principle 7). Build, validate, run thicknesses 3-5, extrapolate, score Q1."
   - id: O1
     title: "Cosmic birefringence prediction beta = +alpha/2 = +0.209 deg"
     status: partial

@@ -11,3 +11,5 @@
    light speed, knot size, clock and energy; physics is written in the grains' own frame.)
 6. **Strands pinch off at the speed of the bubble's expansion.** (2026-12-09) Knot-forming strings are drawn out and
    separate at the rate the universe-bubble expands, not by snapping on their own.
+7. **Knot-forming strands are liquid-like throats, not gravitational horizons.** (2026-12-09) They carry conserved
+   3D content and have surface tension, but do not obey horizon (Gregory-Laflamme) beading.
