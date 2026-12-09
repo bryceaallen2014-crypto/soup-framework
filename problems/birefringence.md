@@ -13,3 +13,19 @@ What is soup and what is borrowed:
 Sharp, failable predictions now on record:
 1. Future measurements converge to 0.209 deg (to the precision of Simons Observatory / LiteBIRD, ~0.01-0.05 deg), not 0.28.
 2. No frequency dependence. 3. No large direction dependence. 4. Lensed quasar images show the same rotation (no wall between).
+
+## v198 (pre-registered, code/onewinding_predeclared.md): why one twist - PARTIAL
+- W1 rolling exactly one period: FAIL. A field rolling down a tilted periodic potential has no reason to stop after exactly 2 pi;
+  generic outcomes are a fraction of a period or many periods.
+- W2 closed wall: PASS on (a)-(c), with a new ingredient flagged.
+  (a) Any closed 2 pi wall that contains us and lies inside the last-scattering sphere gives exactly one crossing on every line of sight,
+      wherever we sit inside it: isotropy and quantization without fine-tuning our position.
+  (b) New ingredient: the medium's twist angle must have a tiny mass, 1e-33 eV < m < 3e-29 eV, so walls form after recombination.
+      This is the published string-axion domain-wall picture (Lee, Murai, Takahashi, Yin 2025) in soup language.
+  (c) Failable predictions (moratorium satisfied):
+      1. The rotation of CMB light from reionization (z ~ 8, large angular scales) is quantized too: either 0 deg (the wall lies between
+         z ~ 8 and z ~ 1100) or 0.209 deg (the wall is closer than z ~ 8). Nothing in between.
+         LiteBIRD can measure this separately.
+      2. No extra direction dependence from the wall's position (every line crosses once).
+      3. Polarised sources beyond the wall (radio galaxies, quasars) show 0.209 deg; nearer ones show 0. Too small for current radio data (~1-2 deg).
+- Open: why the soup's medium would form one closed wall around us (not none, not several). Probability, not derivation.
