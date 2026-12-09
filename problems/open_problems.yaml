@@ -121,7 +121,8 @@ problems:
     kill_test: "Levels exist in the toy layer (P1). Jumps between them must emit light at the right rates (e.g. hydrogen 2p to 1s about 6.3e8 per second) and the atom must weigh less by its binding energy."
     variants_used: 0
     rank: {payoff: 2, odds: 2, cost: 2}
-    next: "Needs R1 (3D light) for emission; on paper first: does a knot dropping a rung release one ripple with the energy difference?"
+    failure_diagnosis: "v141 (knots radiate and spiral in): wrong mechanism, the knot was treated as the light source (problems/K2_paper.md)."
+    next: "Paper stage done (problems/K2_paper.md): light must come from the wave layer, not the knot (point-charge knots fail rates, line sharpness and m=0 decay; wave emission gives 6.27e8/s). Remaining: one ripple per jump needs quantized light (R1)."
   - id: O1
     title: "Cosmic birefringence prediction beta = +alpha/2 = +0.209 deg"
     status: partial
