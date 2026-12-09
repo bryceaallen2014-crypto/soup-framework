@@ -67,3 +67,20 @@ fluid spacing 4.507 x thickness that the coincidence needs?
   3. Drop the coincidence now; keep principle 7 as a qualitative picture (one-bit floor, bits returned to 2D on pinch-off).
 - Question for the user: adopt principle 7 (horizon strands, coincidence likely lost) or treat strands as fluid-like throats?
 - Decision (user, 00:41): fix 1. Strands are liquid-like throats (PRINCIPLES.md 7). Amendment hashed: code/pinchrule_amendment.md.
+
+## User (2026-12-09 01:04): not beading at all; aerosolization from something more solid
+Picture: a single large knot; as the bubble expands, smaller knots shoot off it, like small vortices spinning away from a
+large one. (Paper notes, unscored.)
+- Real analogues: vortex shedding behind an obstacle (von Karman street); a stretched quantum vortex ring breaking into
+  a cascade of smaller rings after reconnections (superfluid helium; e.g. Kursa, Bajer and Lipniacki 2011).
+- Consequences:
+  1. Daughter size would be set by the shedding/cascade physics (core size, Kelvin waves), not by thread pinch-off, so
+     the 4.507 coincidence loses its mechanism in this picture.
+  2. Topology: each shedding must conserve the total twist (helicity is approximately conserved in reconnections), so the
+     parent must carry the twist of everything it sheds: a "mother knot" holding the universe's total, close to the
+     earlier marble/flash picture.
+  3. A cascade naturally produces a range of sizes (masses), a possible handle on generations and mass ratios.
+- Look-elsewhere warning: once we hunt for a process with a ratio near 4.5 we will find several (pinch-off 4.51;
+  vortex-street spacing ~1/Strouhal ~ 4.7-5). Any such match counts only if registered blind.
+- Common blocker (also for PR1 and R1): every 3D picture needs knots that do not collapse (Derrick). The soup has no
+  stabilizing ingredient yet. This is now the first thing to settle for any 3D work.
