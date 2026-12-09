@@ -432,3 +432,9 @@ claims:
     preregistration: code/numass_predeclared.md
     sha256: 39ed71dbc3ddfb7ce003f1e8ab0039543862ba9fe712ffd6cc8182feb77d4dbb
     summary: "Plain rule: no solution (max Q 0.585). Flagged sign-flip variant (Brannen, prior art): normal ordering, m1 = 0.37 meV, sum 0.0591 eV (passes DESI < 0.0642; inverted 0.104 excluded), but sits on the oscillation floor and needs an unexplained sign."
+  - id: v201
+    title: "Fine-structure constant from a topological bare charge (paper)"
+    result: failed
+    preregistration: code/alpha_predeclared.md
+    sha256: 736e80742db0ccd7d860846698034dc4c8a3d21450feece6714b179350b11b47
+    summary: "Needed 1/alpha = 105.9 at the grain scale; Ranada charge gives 4 pi = 12.6 (8.4x off), self-dual ~2; the old 0.303 target was alpha restated (circular, withdrawn). Alpha is an input, as in the Standard Model."

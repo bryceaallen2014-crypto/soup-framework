@@ -1389,3 +1389,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v198 (onewinding) closed 2 pi twist wall around us gives one crossing everywhere; ultralight twist mass needed; reionization rotation 0 or 0.209 deg. PARTIAL.
 - v199 (f5fa6e0d) Koide from three-state grains + sqrt-SWAP: Q 0.666664 +- 0.000005 (0.4 sigma), weak pass; quarks fail; LAYER_MODEL gate label fixed.
 - v200 (39ed71db) neutrinos: plain Koide rule has no solution (FAIL); sign-flip variant gives NO, sum 0.0591 eV (prior art, weak).
+- v201 (736e8074) alpha from topology: 4 pi vs needed 105.9 FAIL; 0.303 target was circular. Alpha stays an input.
