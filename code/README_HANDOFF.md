@@ -1377,3 +1377,5 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - Review: problems/REVIEW_2026-12-09.md.
 - 17:20 user: "go with your intuition" -> Skyrme upgrade ADOPTED (CORE_MODEL v2), R4 CLOSED as consistent (QCD running, alpha_s ~ 1/49 input).
 - v191 (fa247680) electron core = electroweak-scale soliton: size marginal vs LEP, excitation 775 GeV vs ~5.6 TeV FAIL; needs e ~1.9x (problems/R1R2_electron.md).
+- v192 (a15ace03) electron candidate C: passes experiments as the SM electron but fails the 2D->3+1D dimension check; leptons = ordinary
+  fields (principle 1); new open problem D1 (layer -> bulk particle map), which affects every 'from the layer' claim.

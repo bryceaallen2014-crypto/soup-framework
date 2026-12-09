@@ -378,3 +378,9 @@ claims:
     preregistration: code/ewcore_predeclared.md
     sha256: fa2476805e4f9cdee90c16125d62fab0359ed6f9793a7a3bdc07aa481fd4cb53
     summary: "Scale v/f_pi = 2645: size 2.2-3.2e-19 m vs LEP 2.8e-19 (marginal); first excitation 775 GeV vs ~5.6 TeV excited-lepton limits (fail). Needs Skyrme coupling ~1.9x QCD-like (fitted)."
+  - id: v192
+    title: "Electron as an elementary Dirac field from the layer (candidate C, paper)"
+    result: failed
+    preregistration: code/electronC_predeclared.md
+    sha256: a15ace037ce431d1ebef4c632edaed30f9dab2de9a53fb6f42432120005236c4
+    summary: "Passes size, spin, no excitations, g-2; charge equality and mass only borrowed. Fails on dimension: honeycomb modes are 2+1D two-component; no stated map to 3+1D particles. Leptons treated as ordinary fields (principle 1); new framework problem D1."
