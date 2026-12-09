@@ -1,0 +1,26 @@
+[
+ {
+  "model": "Lambda",
+  "w0": -1.0,
+  "wa": 0.0,
+  "accel_ends_at_a": null,
+  "comoving_horizon_to_1e4": 1.1465155237695452,
+  "integrand_at_1e4": 1.2038585308574216e-08
+ },
+ {
+  "model": "DESI CPL (DR2+CMB+DESY5)",
+  "w0": -0.75,
+  "wa": -0.86,
+  "accel_ends_at_a": 1.3899526312133532,
+  "comoving_horizon_to_1e4": 353.66360669346614,
+  "integrand_at_1e4": 0.01796053020267749
+ },
+ {
+  "model": "constant w0 = -0.75",
+  "w0": -0.75,
+  "wa": 0.0,
+  "accel_ends_at_a": null,
+  "comoving_horizon_to_1e4": 1.840226829729304,
+  "integrand_at_1e4": 3.806934937279224e-07
+ }
+]

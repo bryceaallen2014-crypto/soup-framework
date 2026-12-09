@@ -1382,3 +1382,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v193 (D1): AdS4/CFT3 does the spinor count, no dS dictionary; domain-wall reverse fails; lattice LV must be suppressed 1e4-1e6.
   Adopted: layer = counting, particles = ordinary bulk physics; v143/v145/v146 re-read as consistent, not derived.
 - v194 (f71fc8e2) density limit 10.5 n0 vs heaviest neutron-star core 5.5 (+1.1) n0: PASS (1.6x margin), not sharp (8x between radius/diameter readings).
+- v195 (838703bc) acceleration.py: DESI CPL extrapolated ends acceleration at a ~1.39; counting rule needs w -> -1 exactly. TENSION.

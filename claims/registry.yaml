@@ -396,3 +396,9 @@ claims:
     preregistration: code/nsdensity_predeclared.md
     sha256: f71fc8e2fd42c9fda5c65caf2c817745ebd757a2b75c4c26e3e5da6bedc3cc26
     summary: "Limit 10.5 n0 vs heaviest-star central density 5.53 (+1.07 -1.24) n0 (Golomb et al. 2024): pass with 1.6x margin. Not sharp: cell side = diameter would give 1.3 n0 (ruled out); the O(1) factor c must be derived. Data seen before pre-registration (disclosed); prediction fixed in v188."
+  - id: v195
+    title: "Does acceleration last forever? Counting-rule screen vs DESI dark energy (paper + numerics)"
+    result: partial
+    preregistration: code/acceleration_predeclared.md
+    sha256: 838703bc58271fff018e0d0b2877d3aed799d1015632154392aa4bb4556903fa
+    summary: "DESI DR2+CMB+DESY5 CPL extrapolated: acceleration ends at a ~ 1.39, horizon unbounded; constant w=-0.75 also has no fixed final horizon. Counting rule needs w -> -1 exactly; DESI trend points away (tension, not a kill: extrapolation)."
