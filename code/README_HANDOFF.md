@@ -1362,3 +1362,16 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 ## v182 (2026-12-09) Layer hierarchy at the knot-setting temperature (R4 variant 2 of 3): FAIL
 - Registered fa0330c2 (hierarchy2_predeclared.md; temperature chosen after v181, flagged; probable fail disclosed).
 - T/E_grain = 0.064: exponent 37.8, xi ~ 1e15.9 grains (band 1e14.2-1e17.6) vs 1e18.8-1e22.1. FAIL (~20x short at the band edge).
+
+## v183-v190 (2026-12-09, afternoon; v186 onward run by Claude under the user's delegation)
+- v183 (r4_derive23_predeclared.md, 2a711ad7): L^3 = a^2 R from 2D-to-3D bit counting (Ng-van Dam foam, C15). Weak PASS (form, not number).
+- Shell-wave knot candidate (problems/shell_waves_candidate.md): random handedness cannot make the matter excess (paper);
+  v184 (e7e8dcdc) one twist for CMB rotation + matter excess FAIL; v185 (17d7f197) power link FAIL (symmetry forbids beta^4).
+- v186 (d2764d48) knot count, 8-wavelength box: 0 knots / 437 loops, size ~0.36 wavelengths, no handedness. FAIL.
+- v187 (34599d96) 16-wavelength box + linking: 1 trefoil / ~4,700 loops, no handedness signal. FAIL. Candidate PARKED.
+- v188 (8f70b235) R4 audit: LEP electron radius < 2.8e-19 m excludes Compton-size electron knots; target = proton (10^19.4);
+  counting rule fits with c = 0.15; densest packing 1.7e45/m^3 vs neutron-star cores 1.3e45. PARTIAL. Earlier claims audited: no verdict changes.
+- v189 (86741e6d) spin-1/2 with three-state grains: allowed (Hopf FR quantisation; honeycomb sublattice Dirac). PASS (conditions noted).
+- v190 (cbb4deca) gap-window fifth-force check: natural ripples excluded except ~1 fm = pions; S^2 has 2 modes vs 3 pions. FAIL.
+  PROPOSED: S^3 Skyrme baryons (C16); hierarchy = QCD running (C17), alpha_s ~ 1/49 at grain scale. Needs user sign-off.
+- Review: problems/REVIEW_2026-12-09.md.
