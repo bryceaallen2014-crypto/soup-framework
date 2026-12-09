@@ -100,3 +100,28 @@
 - Fixes: (1) add a grain contact stiffness tied to the jiggle energy U and fix U independently (from the knot formation
   scale, registered); (2) get the stiffness from the 2D bit picture (one bit per 2 l_P) via the area law; (3) park.
 - Decision: pending the user.
+
+## Item 3, both fixes (user: "fix both then decide", 23:45)
+Mapping used (order-one factors uncertain by ~2): grain contact stiffness ~ U/a^2 -> shear modulus ~ U/a^3 ->
+eps = U a in Planck units; with a = 2 l_P, eps = 2U (U in Planck energies). Needed eps = 0.080.
+- **Fix 1 (U fixed independently):**
+  - U = zero-point energy of a grain at the lattice's top frequency c/a: U = 0.25 E_P -> eps = 0.50 (6.3x too stiff). FAIL.
+  - U from the knot setting temperature (v115: T_set = 3.9e17 GeV, knot mass 73.45 T, 72 U per knot): U = 0.033 E_P ->
+    eps = 0.065 (0.82 of needed). PASS within the factor-2 mapping uncertainty, BUT circular: T_set came from the knots
+    surviving their own gravity fold, which used the measured G. So this is a self-consistency loop (G in -> G back
+    within ~20%), not a prediction.
+- **Fix 2 (stiffness from the 2D bit picture):** the bit spacing 2 l_P was fixed from G via the area law (1/G = 4 x bit
+  density), so the stiffness it implies returns G by construction. Circular; adds nothing.
+- **Insight (why every route is circular):** in any theory where gravity emerges from grains, G in Planck units only
+  restates the grain scale. The non-circular target is a dimensionless ratio between particle masses and the grain scale:
+  the gravitational coupling alpha_G = G m^2 / hbar c (proton 5.9e-39, electron 1.75e-45). In the soup that is the
+  knot width in grains: ~6.5e18 for the proton, ~1.2e22 for the electron, i.e. stiffness ratios K/U ~ 4e37 and 1.4e44
+  instead of the toy's 20.46. Predicting gravity's strength = explaining why particles are so much wider than grains
+  (the hierarchy problem).
+### Pause and analyse
+- Diagnosis: wrong target. G in Planck units cannot be predicted by an emergent model; only alpha_G (mass hierarchy) can.
+- Possible fixes: (1) retarget: derive the knot width in grains (K/U) for the electron/proton from the soup (joins R2/R4,
+  particle masses); (2) keep fix 1's self-consistency as a recorded check.
+- Decision (recommended): best candidate = fix 1 via T_set as a self-consistency check (recorded, not claimed); close the
+  gravity derivation as "consistent and self-consistent, not predictive"; move the real target (alpha_G, K/U hierarchy)
+  to the particle-mass program (R4).
