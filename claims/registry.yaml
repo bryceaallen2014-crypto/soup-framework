@@ -408,3 +408,9 @@ claims:
     preregistration: code/cderive_predeclared.md
     sha256: ea530d1dba51968f891729a73d092229b1d9b1f6d8c74eea1c83c32121e9125a
     summary: "Natural factors give c = 0.69 (cells 2.4-3.9 fm, 3-5x the proton) and max density 0.11 n0, below ordinary nuclei. c = 0.15 needs ~0.01 nat per cell. Counting rule = order-of-magnitude coincidence, not a packing limit; density prediction withdrawn; R4 rests on QCD running."
+  - id: v197
+    title: "Light-rotation angle from one full twist of the medium (paper)"
+    result: passed
+    preregistration: code/biref_predeclared.md
+    sha256: 9011dab7520618a0a09e9844422c15a466c7b2821462874e572abe291d5004e3
+    summary: "beta = alpha/2 = 0.209 deg (theta-term, c_gamma = 1 because light is built from the medium; one 2 pi winding): 1.2 sigma from ACT+Planck joint, 0.1 sigma from ACT; n=0 and n=2 excluded. Same number published for string-axion domain walls (prior art; connection, not discovery). One winding not derived."

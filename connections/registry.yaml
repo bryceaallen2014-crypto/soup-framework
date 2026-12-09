@@ -46,9 +46,9 @@ connections:
     theories: [cosmic birefringence measurements, axion-like fields, soup prediction beta = +alpha/2]
     link: "Planck data hint that CMB polarization is rotated by a small angle beta; the usual explanation is an axion-like field coupled to light."
     grade: 2
-    soup_grade: 1
-    soup_link: "The soup predicts beta = +alpha/2 = +0.209 deg (published on Zenodo). Measurements so far (about 0.30-0.35 +/- 0.11-0.14 deg) are roughly 1 sigma away from it; not yet a decisive test."
-    soup_tests: []
+    soup_grade: 2
+    soup_link: "The soup predicts beta = +alpha/2 = +0.209 deg (published on Zenodo). Measurements so far (about 0.30-0.35 +/- 0.11-0.14 deg) are roughly 1 sigma away from it; not yet a decisive test. v197: one full twist of the medium gives beta = alpha/2 = 0.209 deg with c_gamma = 1 (light built from the medium); 1.2 sigma from ACT+Planck; matches string-axion domain-wall prior art."
+    soup_tests: [v197]
     soup_note: "Prediction made before v131; see the Zenodo papers record 10.5281/zenodo.24957763."
     sources:
       - "Minami, Komatsu, New extraction of the cosmic birefringence from the Planck 2018 polarization data, Phys. Rev. Lett. 125 (2020) 221301, arXiv:2011.11254"

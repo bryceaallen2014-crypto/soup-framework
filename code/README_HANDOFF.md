@@ -1385,3 +1385,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v195 (838703bc) acceleration.py: DESI CPL extrapolated ends acceleration at a ~1.39; counting rule needs w -> -1 exactly. TENSION.
 - v196 (ea530d1d) derive c: natural factors give cells 2.4-3.9 fm and max density 0.11 n0 (below nuclei). FAIL. Counting rule demoted
   to an order-of-magnitude coincidence; density prediction withdrawn; C15 soup_grade 0.
+- v197 (9011dab7) birefringence: beta = alpha/2 = 0.209 deg from one twist winding (c_gamma = 1): PASS, 1.2 sigma; prior art (axion domain walls).
