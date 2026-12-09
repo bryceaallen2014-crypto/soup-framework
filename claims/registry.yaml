@@ -336,3 +336,9 @@ claims:
     preregistration: code/twist_size_predeclared.md
     sha256: e7e8dcdcee02a47695cb5c514b11b20f50be85a54efe9d7f1dea3a855b7bcdbc
     summary: "Handed-medium mapping off by ~23 orders and frequency-dependent (disfavoured ~2.8 sigma by Planck); geometric mapping off by 8e6. Post hoc beta^4 ~ eta coincidence flagged, not evidence."
+  - id: v185
+    title: "Derive the power linking twist to matter excess (paper, variant 2)"
+    result: failed
+    preregistration: code/twist_power_predeclared.md
+    sha256: 17d7f1978dd99cf37963eb6f2f7d32d707e98d33627efd7e3c5c46a0b834a4ee
+    summary: "Mirror symmetry (antiparticle = mirror knot) requires an odd power; beta^4 is even so excluded. Odd powers miss: beta^3 185x high, beta^5 230x low."

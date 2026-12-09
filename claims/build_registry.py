@@ -59,6 +59,7 @@ C=[
 ("v182","Layer hierarchy at the knot-setting temperature (R4 variant 2 of 3)","failed","hierarchy2_predeclared.md","T = T_set = 3.9e17 GeV (T/E_grain = 0.064, chosen after v181; flagged): exponent 37.8, xi ~ 1e15.9 grains (band 1e14.2-1e17.6) vs 1e18.8-1e22.1 needed. Closer (about 1,000x short at the centre, ~20x at the band edge) but still a FAIL."),
 ("v183","Derive the 2/3 weight: knot size from 2D-to-3D bit counting (R4 fix 1, paper)","partial","r4_derive23_predeclared.md","L^3 = a^2 R follows from saturating bulk cells <= screen bits (one new rule, published as Ng-van Dam holographic foam, C15); no fitted number. Number 1.7e20 known beforehand so not evidence. Predicts a lasting accelerating future with finite final horizon. Weak PASS for the form."),
 ("v184","One shell twist for both light rotation and matter excess (paper)","failed","twist_size_predeclared.md","Handed-medium mapping off by ~23 orders and frequency-dependent (disfavoured ~2.8 sigma by Planck); geometric mapping off by 8e6. Post hoc beta^4 ~ eta coincidence flagged, not evidence."),
+("v185","Derive the power linking twist to matter excess (paper, variant 2)","failed","twist_power_predeclared.md","Mirror symmetry (antiparticle = mirror knot) requires an odd power; beta^4 is even so excluded. Odd powers miss: beta^3 185x high, beta^5 230x low."),
 ]
 KNOWN={"v143":"quantum walks are known to reproduce the Dirac equation","v146":"Gisin 1990 / Polchinski 1991 theorem"}
 out=["# Claims registry, v131-v172. Older results (v1-v130): see code/README_HANDOFF.md (migration pending).",

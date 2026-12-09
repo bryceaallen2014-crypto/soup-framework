@@ -24,3 +24,9 @@ Remaining failable predictions: knots need a steady shell pattern (stability tes
 - M2 (geometric, frequency independent): eps = 4.8e-3 rad from beta, against eta = 6.1e-10. Ratio 8e6. FAIL.
 - Post hoc coincidence (FLAGGED, five powers were tried): beta^4 = 5.5e-10, close to eta = 6.1e-10. Not evidence. It would count only if a derivation gives the fourth power before checking.
 - Consequence: one plain twist number cannot give both. Either the rotation and the matter excess come from different sources, or the link between them has to be derived (e.g. a fourth power from four-fold knot formation).
+
+## v185 deriving the power (fix 2, variant 2 of 3): FAIL
+- S1 symmetry: antiparticle = mirror knot (soup rule), so flipping the shell twist must flip the matter excess. eta must be odd in eps. eps^4 is even: a mirrored shell would give the SAME matter excess, which contradicts the rule. The beta^4 ~ eta coincidence is ruled out by symmetry.
+- S3 odd powers: beta^3 = 1.1e-7 (185x too big), beta^5 = 2.6e-12 (230x too small). No odd power within a factor 10. FAIL.
+- S2 not needed after S1/S3; no formation count tried.
+- Result: the CMB rotation angle and the matter excess cannot be one twist raised to a power. One variant left for this link.
