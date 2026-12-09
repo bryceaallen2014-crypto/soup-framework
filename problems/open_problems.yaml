@@ -48,7 +48,7 @@ problems:
     kill_test: "Needed: one independent cold check of the skin picture that is not the matter amount (prediction fixed in advance)."
     variants_used: 1
     rank: {payoff: 3, odds: 2, cost: 2}
-    next: "Priority for next session: pick the check, write the kill test, register with budget 3."
+    next: "Brainstorm done (problems/B1_brainstorm.md). Top candidate: release splash from skin stretch 1.5 (up to 48.7% of rest energy); skin picture survives only if <= 6-10% is radiated. Register v175 (release simulation) next."
   - id: R1
     title: "Light in 3D: Maxwell's equations, two polarizations, one speed in all directions"
     status: not_started
