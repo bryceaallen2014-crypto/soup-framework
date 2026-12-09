@@ -142,3 +142,16 @@ connections:
       - "Hamilton, Lisle, The river model of black holes, Am. J. Phys. 76 (2008) 519, arXiv:gr-qc/0411060"
       - "Puthoff, Polarizable-vacuum (PV) approach to general relativity, Found. Phys. 32 (2002) 927, arXiv:gr-qc/9909037"
     caveats: "The river's flow is not a conserved fluid; analogue metrics reproduce black-hole kinematics, not Einstein's dynamics. Soup gravity results predate v131 and are not yet in claims/registry.yaml."
+  - id: C12
+    title: "Photon count as linking of light's field lines; charge and alpha from topology"
+    theories: [electromagnetic helicity, photon number (N_R - N_L), Ranada topological electromagnetism, soup knots]
+    link: "Electromagnetic helicity counts linked field lines and equals hbar times the difference of right- and left-handed photons; topology then gives E = n hbar omega and a fundamental charge sqrt(hbar c eps0) = 3.30 e (alpha0 = 1/4pi)."
+    grade: 3
+    soup_grade: 1
+    soup_link: "Paper check (problems/K2_candidate3.md): knotted photons give E = n hbar omega at all frequencies; the soup would need its knots' twist charge screened to 0.303 of the topological value to give alpha = 1/137."
+    soup_tests: []
+    sources:
+      - "Ranada, Trueba, A topological mechanism of discretization for the electric charge, Phys. Lett. B 422 (1998) 196, arXiv:hep-th/9802166"
+      - "Ranada, Topological Planck-Einstein law, arXiv:hep-th/0111214"
+      - "Ranada, The fine structure constant at the unification scale equal to 1/4pi?, arXiv:hep-th/9904158"
+    caveats: "Helicity-photon number relation is established; the charge and alpha0 claims are from one research program and alpha0 = 1/4pi is 10.9x the measured value."

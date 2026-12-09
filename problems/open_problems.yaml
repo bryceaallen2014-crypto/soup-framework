@@ -63,7 +63,7 @@ problems:
     status: not_started
     evidence: []
     depends_on: [R1]
-    kill_test: "None possible until R1; computing alpha from geometry is the landmark target."
+    kill_test: "Sharp target from K2 candidate 3: knot twist charge screened to 0.303 (= sqrt(4 pi alpha)) of the topological charge sqrt(hbar c eps0)."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
     next: "Wait for R1."
@@ -122,7 +122,7 @@ problems:
     variants_used: 0
     rank: {payoff: 2, odds: 2, cost: 2}
     failure_diagnosis: "v141 (knots radiate and spiral in): wrong mechanism, the knot was treated as the light source (problems/K2_paper.md)."
-    next: "Paper stage done (problems/K2_paper.md): light must come from the wave layer, not the knot (point-charge knots fail rates, line sharpness and m=0 decay; wave emission gives 6.27e8/s). Remaining: one ripple per jump needs quantized light (R1)."
+    next: "Paper stage done (problems/K2_paper.md): light must come from the wave layer, not the knot (point-charge knots fail rates, line sharpness and m=0 decay; wave emission gives 6.27e8/s). Remaining: one ripple per jump needs quantized light (R1). Candidate 3 (knotted photons) passes the energy-per-knot test on paper and gives an alpha target (problems/K2_candidate3.md)."
   - id: O1
     title: "Cosmic birefringence prediction beta = +alpha/2 = +0.209 deg"
     status: partial
