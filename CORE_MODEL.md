@@ -1,0 +1,50 @@
+# Core 3D model of the soup (draft 1, 2026-12-09)
+
+Purpose: one written model that every 3D test uses, decided on paper before any further simulation. Each ingredient
+has a reason and a known-physics check. Status labels: ADOPTED (used in tests), PROPOSED (needs the user's sign-off),
+OPEN (unknown).
+
+## 1. Two scales, kept apart
+- **Grain scale a** (bits of the 2D layer, a = 2 Planck lengths). Grains set symmetry, counting and the cutoff. Their
+  density is invisible (principle 5); their flow is not. ADOPTED.
+- **Knot scale L** (particles). Real knots are L/a ~ 1e19 (proton) to 1e22 (electron) grains wide. All 3D simulations
+  of knots work in this continuum regime: the simulation grid is a numerical device, NOT the grains, and must resolve
+  the knot's core with >= 10 points. PROPOSED (this rule would have prevented v178-v180).
+
+## 2. Fields at the knot scale
+- **n**, a unit 3-vector (twist direction of the medium). Particles are knotted textures of n; the Hopf charge Q counts
+  them. Reason: the soup's knots are pi3(S^2) textures (earlier compat step). Check: Faddeev-Niemi knots exist and are
+  stable (Battye and Sutcliffe 1998; soup knot/knot.py 4 Dec reproduces E = 1.204). ADOPTED.
+- **Light**: the field strength F_ij = n . (d_i n x d_j n) (Ranada). Not an extra field: built from n. Its line linking
+  counts photons (C12). ADOPTED.
+- **The 2D layer** lives on horizons (principle 2), not in the bulk model; it supplies the quantum rules (linearity v146,
+  Born rule v145, spin-1/2 v143). ADOPTED.
+
+## 3. Energy at the knot scale
+E = integral [ (f^2/2) |d n|^2 + (1/(4 e^2)) F_ij F_ij + V(n) ]
+- **Stiffness f^2**: pulls knots inward. ADOPTED.
+- **Light 1/(4 e^2) F^2** (the Faddeev-Skyrme term): pushes knots outward; balances stiffness (Derrick), so knots have a
+  definite size L ~ 1/(e f) and energy ~ f/e, with the Vakulenko-Kapitanskii lower bound E >= c |Q|^(3/4) f/e. ADOPTED.
+- **Gap V(n)**: PROPOSED to be absent or very weak in 3D. The 1D chain needs a gap to have kinks; 3D knots do not, and
+  v180 showed a grain-scale gap crushes knots to ~6 grains. If a gap exists, it must be weak: V << f^2 e^2 (so it does
+  not set the size). The 1D chain's K/U (and its hypercharge link) is then a 1D device, not a 3D property.
+- **Time**: kinetic term (f^2/2c^2)|dn/dt|^2 + light's electric part; light speed c. Moving knots contract correctly
+  (v174, 1D). ADOPTED.
+
+## 4. What the hierarchy question becomes
+L/a ~ 1/(e f a). Knots 1e19-1e22 grains wide require e f a ~ 1e-19 to 1e-22: the stiffness f (or the light coupling e)
+must be tiny compared with the grain scale. This is the same question as gravity's weakness (G m^2 / hbar c) and particle
+masses. OPEN; next main thread (R4).
+
+## 5. Effective rules taken from earlier work (consistent, not derived)
+- Gravity: two linear fields (compression sets rulers, tension sets clocks) reproduce single-body GR (v173, v174).
+- Light emitted by the wave layer (K2); knotted photons give E = n hbar omega (K2 candidate 3).
+
+## 6. Open items
+1. The hierarchy (f a, e). 2. What fixes e (the fine-structure constant; target: twist charge screened to 0.303).
+3. How Hopf charges map to Standard Model charges and three generations. 4. Chirality (weak force).
+5. Whether a weak 3D gap exists at all.
+
+## 7. Working rules while this draft is open
+- No new framework principle unless it comes with a written prediction it could fail (moratorium, user 2026-12-09).
+- Every simulation is preceded by a written scale/resolution kill test.

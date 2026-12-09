@@ -35,6 +35,12 @@ going down the wrong rabbit holes, and to keep every result honest.
 5. **Record and feed back.** Report the result exactly as registered (pass, fail or partial). Add it to
    `claims/registry.yaml`, then update the maps: change grades, statuses and dependencies, and re-rank.
 
+## Scale check before every run (added 2026-12-09 after v178-v180)
+
+Before any simulation, write a one-paragraph scale estimate: the sizes the model will settle at (balance of its terms)
+and the grid resolution needed (>= 10 points across the smallest feature). If the estimate predicts the outcome, do not run.
+The simulation grid is a numerical device, not the soup's grains (CORE_MODEL.md section 1).
+
 ## When simulation is the right tool
 
 Simulate only when at least one of these holds; otherwise solve it on paper:

@@ -13,3 +13,6 @@
    separate at the rate the universe-bubble expands, not by snapping on their own.
 7. **Knot-forming strands are liquid-like throats, not gravitational horizons.** (2026-12-09) They carry conserved
    3D content and have surface tension, but do not obey horizon (Gregory-Laflamme) beading.
+
+**Moratorium (2026-12-09):** no new principle unless it comes with a written prediction it could fail. Principles 6 and 7
+were adopted right after failures; they stand, but are flagged as rescue principles to be tested.
