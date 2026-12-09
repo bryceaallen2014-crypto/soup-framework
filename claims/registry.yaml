@@ -264,3 +264,9 @@ claims:
     preregistration: code/skin_predeclared.md
     sha256: faf921094f718264916e979af373d46e924f934f59ceccb8fb533ec45be46b86
     summary: "Matter 2.2x too little; weak evidence (7th geometry variant)."
+  - id: v173
+    title: "Gravity as two linear fields; knots source both equally"
+    result: failed
+    preregistration: code/gravity2f_predeclared.md
+    sha256: 703cf0f8dea2f08d79ba6ca2a3a6bffc44cb5504b50eeaa6098dd6f9b0b323bc
+    summary: "Two-field rule reproduces Newton, beta=gamma=1, 0.986 factor (reverse-engineered GR). Virial test failed as registered (1.3%, 3.2% vs <1%); post-hoc: mismatch = 0.27 (grain/width)^2, ~1e-45 for real particles (tolerance too tight for a 4.5-grain toy knot)."

@@ -47,6 +47,7 @@ C=[
 ("v170","N_eff with the model's own knot mass","failed","neff2_predeclared.md","Delta N_eff ~6, excluded; splash must re-thermalise."),
 ("v171","Knot clock versus stretch","failed","clock_predeclared.md","No internal mode; de Broglie clock changes 0.8% with stretch."),
 ("v172","Boundary layer as a balloon skin","passed","skin_predeclared.md","Matter 2.2x too little; weak evidence (7th geometry variant)."),
+("v173","Gravity as two linear fields; knots source both equally","failed","gravity2f_predeclared.md","Two-field rule reproduces Newton, beta=gamma=1, 0.986 factor (reverse-engineered GR). Virial test failed as registered (1.3%, 3.2% vs <1%); post-hoc: mismatch = 0.27 (grain/width)^2, ~1e-45 for real particles (tolerance too tight for a 4.5-grain toy knot)."),
 ]
 KNOWN={"v143":"quantum walks are known to reproduce the Dirac equation","v146":"Gisin 1990 / Polchinski 1991 theorem"}
 out=["# Claims registry, v131-v172. Older results (v1-v130): see code/README_HANDOFF.md (migration pending).",

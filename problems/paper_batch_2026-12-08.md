@@ -139,3 +139,17 @@ flow quanta of mass m. Earth: frame-dragging rate Omega = 6.0e-15 rad/s (Gravity
   them would see it in steps. Detectability not yet estimated.
 - **Open:** which quanta the soup's superfluid is made of (v150 found swirl in units of h/m_eff of the knots themselves).
 - **Decision:** survives; parked until the gravity dynamics (thread item 1) fixes the flow quanta.
+
+## Thread items 1-3: v173 registered test (two-field rule + knot virial) -> FAIL as registered
+See code/README_HANDOFF.md v173. G1 pass (by construction); V1 1.30%, V2 3.20% vs < 1%.
+### Pause and analyse (v173)
+- **Diagnosis:** measurement/protocol flaw. The 1% tolerance ignored graininess of a 4.5-grain toy knot. Post-hoc
+  (unscored) the mismatch is 0.27 (grain/width)^2 at all widths tried, vanishing for real particles (~1e-45).
+- **Possible fixes:**
+  1. Blind re-test (variant 2 of 3): a single 360-deg knot at widths 9 and 18 grains, predicting mismatch x width^2 in
+     0.20-0.35 and an extrapolated real-particle value below 1e-15. Near-blind (the 720-deg coefficient is now known).
+  2. Accept the post-hoc explanation, keep v173 as failed-but-explained, and move to moving knots: do kinetic energy
+     and binding energy also source both fields equally (the real equivalence-principle question)?
+  3. Derive the two-field rule from the soup instead of reverse-engineering it (why A ~ compression, B ~ tension).
+- **Question for the user:** spend variant 2 on the blind re-test (fix 1), or accept the explanation and go to fix 2 or 3?
+- **Decision:** pending the user's choice.

@@ -1278,3 +1278,13 @@ B = a B_1D; skin tearing a_sp = 3/2 from the jiggle-vs-gravity balance). No othe
 First task: an independent, cold second check of the skin picture (not the matter amount), e.g. the splash released when a knot
 relaxes from skin stretch 1.5 into the bulk, or the twist carried across the boundary (link to the alpha/2 birefringence).
 Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight (look-elsewhere); the principle was stated after it.
+
+## v173 (2026-12-08) Gravity as two linear fields (A compression, B tension); virial source test: FAIL as registered
+- Registered 703cf0f8 (gravity2f_predeclared.md); gravity2f.py -> gravity2f.json; post-hoc gravity2f_posthoc.py (unscored).
+- Rule: ruler w ~ A^-2, clock ~ B/A, A = 1 + sum GM/2c^2r, B = 1 - same. G1 PASS (reproduces isotropic Schwarzschild:
+  gamma 1.0002, beta 0.9999, product factor 0.98616 at 3 r_s; masses add). Reverse-engineered: re-derivation, not evidence.
+- V1 FAIL: relaxed 720-deg knot |E_grad - E_pot|/E = 1.30% (limit 1%). V2 FAIL: stretched a = 1.5: 3.20%.
+- Post-hoc (unscored): mismatch x width^2 = 0.267, 0.267, 0.267, 0.238 for widths 4.5, 4.5 (longer chain), 9, 18 grains:
+  a graininess effect ~0.27 (a/w)^2, independent of chain length. Real electron ~2e-45, proton ~6e-39 (MICROSCOPE 1e-15).
+- Diagnosis: protocol flaw (1% tolerance too tight for a 4.5-grain toy knot); physics consistent. Pause section in
+  problems/paper_batch_2026-12-08.md.
