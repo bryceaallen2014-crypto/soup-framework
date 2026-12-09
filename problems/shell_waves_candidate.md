@@ -12,3 +12,9 @@ Paper check (matter vs antimatter):
 - Not a kill of the candidate; it removes one prediction it could have made.
 
 Remaining failable predictions: knots need a steady shell pattern (stability test); knot size tracks the shell wavelength (wavelength test, R4).
+
+## User decision revised (16:33): the bits are twisted one way
+- A fully one-handed shell makes only one hand of knot, but antimatter exists (pair creation inside the bubble). So the twist must be a tiny bias, about 1e-9. Unless derived, that is a fitted number.
+- Coincidence (FLAGGED, not evidence; many combinations were possible): sqrt(a/L) = 4e-10 (proton) to 9e-12 (electron), against eta = 6.1e-10.
+- Possible link (unproven): a handed shell could be the reason the weak force acts only on left-handed particles (parity violation).
+- Failable prediction regained: a handed shell should rotate the polarisation of light by the same sign across the whole sky (isotropic cosmic birefringence). Data: ACT DR6 beta = 0.215 +- 0.074 deg; joint ACT+Planck 0.277 +- 0.057 deg (4.8 sigma, systematics still debated). The soup must predict the angle and its sign, not fit them. FAIL if beta -> 0 with better calibration, or if the soup's predicted angle disagrees.
