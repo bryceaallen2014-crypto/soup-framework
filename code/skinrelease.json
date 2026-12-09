@@ -1,0 +1,16 @@
+{
+ "E_bulk_relaxed": 71.918489809289,
+ "E_skin_profile_in_bulk": 78.20276489611075,
+ "static_release": 6.284275086821751,
+ "splash": 5.919258320485124,
+ "fraction": 0.0823050975650575,
+ "S2_ratio": 0.9419158516624974,
+ "S2": true,
+ "S3": true,
+ "max_twist": 0.7114488822288063,
+ "widths": {
+  "skin": 38,
+  "bulk": 52
+ },
+ "verdict": "PARTIAL"
+}

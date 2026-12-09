@@ -43,12 +43,12 @@ problems:
   - id: B1
     title: "Boundary-surface principle (now: translation happens on horizons, PRINCIPLES.md 2): balloon-skin check of the bubble boundary"
     status: open
-    evidence: [v172]
+    evidence: [v172, v175]
     depends_on: []
     kill_test: "Needed: one independent cold check of the skin picture that is not the matter amount (prediction fixed in advance)."
     variants_used: 1
     rank: {payoff: 3, odds: 2, cost: 2}
-    next: "Brainstorm done (problems/B1_brainstorm.md). Top candidate: release splash from skin stretch 1.5 (up to 48.7% of rest energy); skin picture survives only if <= 6-10% is radiated. Register v175 (release simulation) next."
+    next: "Brainstorm done (problems/B1_brainstorm.md). Top candidate: release splash from skin stretch 1.5 (up to 48.7% of rest energy); skin picture survives only if <= 6-10% is radiated. v175 PARTIAL: splash 8.23% -> matter 12.5x too little under the chain's own 4.1 knots/photon. Pause: splash into the boundary? bias timing? (B1_brainstorm.md)"
   - id: R1
     title: "Light in 3D: Maxwell's equations, two polarizations, one speed in all directions"
     status: not_started

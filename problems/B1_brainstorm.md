@@ -30,3 +30,21 @@ Prediction set from the constraint, not from a guess at the dynamics: PASS if th
 <= 6% (skin picture survives at 4.1 knots/photon); FAIL if > 10%; between 6 and 10%: depends on knots per photon.
 Pre-mortem: a FAIL kills the skin picture for the matter amount (the splash dilutes it 30-45x); a PASS adds an
 independent dynamical check to the skin picture.
+
+## v175 result (2026-12-08 23:59): PARTIAL, leaning FAIL
+Splash 8.23% of rest energy. Under the chain's own 4.1 knots/photon: matter 12.5x too little (fails factor 10); under 2.47: 9.0x.
+### Pause and analyse (v175)
+- **Diagnosis:** the skin picture is internally consistent (release behaves as predicted: Derrick scaling, no unwinding),
+  but its matter amount does not survive the entropy its own knots release. Possibly a missing ingredient (where the
+  splash goes) or the wrong order (bias set after release?).
+- **Possible fixes:**
+  1. *Splash stays in the boundary:* if the knot's excess radiates back into the skin/2D layer (translation on horizons,
+     PRINCIPLES.md 2) instead of into the bulk plasma, no dilution. Kill test: in the chain, does a splash launched at the
+     skin edge travel inward or outward? (direction of release; ties to the outward-release birefringence sign).
+  2. *Bias set after release:* if the twist bias is fixed only when the knot settles in the bulk, the splash entropy comes
+     first and does not dilute. Kill test: timing of bias-setting in the v151/v158 chain.
+  3. *Fewer knots per photon (2.47, v115 setting chain):* survives marginally (9.0x). Tuning-like; v115 and the KZ count
+     come from different arguments.
+  4. *Accept:* the skin picture fails for the matter amount; problem 4 stays open (budget for B1: 2 variants left).
+- **Question for the user:** which fix to examine (1 and 2 are paper checks), or accept the failure?
+- **Decision:** pending.

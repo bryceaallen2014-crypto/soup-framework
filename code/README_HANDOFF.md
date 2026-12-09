@@ -1295,3 +1295,11 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
 - M1 PASS: knot at v = 0.5c: stress/energy 0.2531 (0.25 +/- 0.01). M2 PASS: width ratio 0.862 vs 1/gamma 0.866 (-0.4%).
 - Cross-check: resting knot stress/energy 0.31% = graininess law 0.27/w^2 (v173 post-hoc), now confirmed independently.
 - Gravity thread closed: two-field rule (reverse-engineered GR) + soup knots source it correctly in 1D. Parked items in open_problems SG1.
+
+## v175 (2026-12-08) Skin release splash (B1 independent check): PARTIAL (leaning fail)
+- Registered b4e9e4c5 (skinrelease_predeclared.md; Derrick estimate 8.3% disclosed before running). skinrelease.py -> skinrelease.json.
+- Skin profile (links K, sites U a^2, a = 1.5) released into the bulk: splash 5.92 of 71.92 = 8.23% (S2 static estimate 6.28, ratio 0.94 PASS; S3 no unwinding PASS).
+- Verdict by registered band: PARTIAL (6% < f <= 9.7%). Dilution of the matter ratio by post-bias splash entropy:
+  4.1 knots/photon (the count the v158-v172 chain itself used) -> 5.7x, v172 becomes 12.5x too little (outside S1 factor 10);
+  2.47 (v115) -> 4.1x, 9.0x too little (just inside).
+- The skin picture's matter result does not survive its own splash under its own knot count. Pause in problems/B1_brainstorm.md.

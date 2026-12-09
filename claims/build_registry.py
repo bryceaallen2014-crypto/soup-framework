@@ -49,6 +49,7 @@ C=[
 ("v172","Boundary layer as a balloon skin","passed","skin_predeclared.md","Matter 2.2x too little; weak evidence (7th geometry variant)."),
 ("v173","Gravity as two linear fields; knots source both equally","failed","gravity2f_predeclared.md","Two-field rule reproduces Newton, beta=gamma=1, 0.986 factor (reverse-engineered GR). Virial test failed as registered (1.3%, 3.2% vs <1%); post-hoc: mismatch = 0.27 (grain/width)^2, ~1e-45 for real particles (tolerance too tight for a 4.5-grain toy knot)."),
 ("v174","Moving and bound knots source gravity correctly (equal falling)","passed","equalsource_predeclared.md","Bound breather (13.4% binding): stress/energy -0.14% (needs <1%); moving knot v=0.5c: stress/energy 0.2531 (0.25 predicted), width 0.862 vs 1/gamma 0.866. Rest-knot offset 0.31% matches the v173 graininess law."),
+("v175","Release splash when a knot leaves the stretched skin (B1 independent check)","partial","skinrelease_predeclared.md","Splash 8.23% of rest energy (Derrick estimate 8.3%, disclosed before running): inside the 6-9.7% band. With the skin chain's own 4.1 knots/photon the splash dilutes matter 5.7x (v172 2.2x low -> 12.5x low, outside factor 10); with 2.47 (v115) 4.1x (-> 9.0x low)."),
 ]
 KNOWN={"v143":"quantum walks are known to reproduce the Dirac equation","v146":"Gisin 1990 / Polchinski 1991 theorem"}
 out=["# Claims registry, v131-v172. Older results (v1-v130): see code/README_HANDOFF.md (migration pending).",

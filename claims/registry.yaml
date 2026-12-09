@@ -276,3 +276,9 @@ claims:
     preregistration: code/equalsource_predeclared.md
     sha256: d891bcabe4d86060fce6439d7acfc9fb6a0c0906a65c0e0ef11658f9163464ff
     summary: "Bound breather (13.4% binding): stress/energy -0.14% (needs <1%); moving knot v=0.5c: stress/energy 0.2531 (0.25 predicted), width 0.862 vs 1/gamma 0.866. Rest-knot offset 0.31% matches the v173 graininess law."
+  - id: v175
+    title: "Release splash when a knot leaves the stretched skin (B1 independent check)"
+    result: partial
+    preregistration: code/skinrelease_predeclared.md
+    sha256: b4e9e4c5b54a8bd732468e59a5ec166850c2c3d14b01b57024aa9a476955b878
+    summary: "Splash 8.23% of rest energy (Derrick estimate 8.3%, disclosed before running): inside the 6-9.7% band. With the skin chain's own 4.1 knots/photon the splash dilutes matter 5.7x (v172 2.2x low -> 12.5x low, outside factor 10); with 2.47 (v115) 4.1x (-> 9.0x low)."
