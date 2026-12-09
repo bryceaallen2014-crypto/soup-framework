@@ -1,0 +1,24 @@
+{
+ "S1": {
+  "E4_over_E2": 1.4283681130017207,
+  "f_full": 2.4283681130017207,
+  "f_conservative": 1.7141840565008604,
+  "needed": 1.6097560975609757,
+  "verdict": "PASS",
+  "continuum_virial_check": {
+   "E4_over_E2": 1.0,
+   "f_full": 2.0,
+   "f_conservative": 1.5,
+   "note": "Derrick virial E2=E4 in the continuum; grid value 1.43 is a discretisation artifact. Conservative version fails (1.50<1.61); full passes. S1 = pass-as-worded, not robust."
+  }
+ },
+ "S2": {
+  "beta_pred_deg": 0.2090537520476,
+  "pulls": {
+   "ACT_DR6": -0.08035470205945956,
+   "Planck_WMAP": -1.41432178672766,
+   "Planck_PR4": -1.818924959048
+  },
+  "verdict": "PASS"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "VA_geometric": {
+  "pred": {
+   "us": 0.10171,
+   "cb": 0.09271,
+   "ub": 0.00943
+  },
+  "ratio_to_measured": {
+   "us": 0.45,
+   "cb": 2.26,
+   "ub": 2.47
+  },
+  "result": "FAIL"
+ },
+ "VB_down": {
+  "pred": {
+   "us": 0.22243,
+   "cb": 0.14117,
+   "ub": 0.0314
+  },
+  "ratio_to_measured": {
+   "us": 0.99,
+   "cb": 3.44,
+   "ub": 8.22
+  },
+  "result": "FAIL"
+ },
+ "VC_up": {
+  "pred": {
+   "us": 0.04651,
+   "cb": 0.06089,
+   "ub": 0.00283
+  },
+  "ratio_to_measured": {
+   "us": 0.21,
+   "cb": 1.49,
+   "ub": 0.74
+  },
+  "result": "FAIL"
+ },
+ "ladder_check": {
+  "Vus_times_Vcb": 0.009204500000000001,
+  "Vub_measured": 0.00382,
+  "ratio": 2.41
+ },
+ "verdict": "FAILS"
+}

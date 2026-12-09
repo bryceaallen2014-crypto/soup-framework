@@ -1,0 +1,12 @@
+{
+ "lep": {
+  "core_area_change": -0.010702012098317516,
+  "outside_area_change_mean": 0.0004498071408754658,
+  "outside_area_change_rms": 0.00046613541630956837
+ },
+ "qrk": {
+  "core_area_change": 7.67104861311724e-06,
+  "outside_area_change_mean": -9.985749547531746e-08,
+  "outside_area_change_rms": 0.00028621491799091166
+ }
+}

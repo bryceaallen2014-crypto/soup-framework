@@ -1,0 +1,20 @@
+{
+ "E1": {
+  "r": 11.914112679020736,
+  "D": 6.412779059785802,
+  "verdict": "FAIL"
+ },
+ "E2": {
+  "D": 1.681792830507429,
+  "verdict": "FAIL"
+ },
+ "E3": {
+  "D": 1.0,
+  "verdict": "FAIL"
+ },
+ "targets": {
+  "supercooling_factor": 61.26925675228416,
+  "heavy_knot_release_T_GeV": 8102766798418.971,
+  "heavy_knot_lifetime_planck_times": 132178540368.8474
+ }
+}

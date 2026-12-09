@@ -1,0 +1,9 @@
+B0 0.0 tau 200 seed 0 {1.2: {'nv': 511, 'net': 3, 'Bin': 0.0, 'flux_in': 0.0001, 'psi': 0.007}, 0.5: {'nv': 0, 'net': 0, 'Bin': 0.0, 'flux_in': 0.0, 'psi': 0.7037}, 0.1: {'nv': 0, 'net': 0, 'Bin': -0.0, 'flux_in': -0.0, 'psi': 0.9473}}
+B0 0.0 tau 200 seed 1 {1.2: {'nv': 508, 'net': 2, 'Bin': 0.0, 'flux_in': 0.0003, 'psi': 0.0073}, 0.5: {'nv': 0, 'net': 0, 'Bin': 0.0, 'flux_in': 0.0001, 'psi': 0.7034}, 0.1: {'nv': 0, 'net': 0, 'Bin': 0.0, 'flux_in': 0.0, 'psi': 0.9471}}
+B0 0.0 tau 1600 seed 0 {1.2: {'nv': 589, 'net': -3, 'Bin': -0.0, 'flux_in': -0.0007, 'psi': 0.007}, 0.5: {'nv': 0, 'net': 0, 'Bin': 0.0, 'flux_in': 0.0, 'psi': 0.7067}, 0.1: {'nv': 0, 'net': 0, 'Bin': 0.0, 'flux_in': 0.0, 'psi': 0.9485}}
+B0 0.0 tau 1600 seed 1 {1.2: {'nv': 556, 'net': 2, 'Bin': 0.0, 'flux_in': 0.0009, 'psi': 0.007}, 0.5: {'nv': 0, 'net': 0, 'Bin': -0.0, 'flux_in': -0.0, 'psi': 0.7064}, 0.1: {'nv': 0, 'net': 0, 'Bin': 0.0, 'flux_in': 0.0, 'psi': 0.9485}}
+B0 0.02 tau 200 seed 0 {1.2: {'nv': 526, 'net': 6, 'Bin': 0.02, 'flux_in': 19.8453, 'psi': 0.007}, 0.5: {'nv': 3, 'net': 3, 'Bin': 0.0201, 'flux_in': 19.9631, 'psi': 0.676}, 0.1: {'nv': 4, 'net': 4, 'Bin': 0.021, 'flux_in': 20.8455, 'psi': 0.9264}}
+B0 0.02 tau 1600 seed 0 {1.2: {'nv': 617, 'net': 3, 'Bin': 0.02, 'flux_in': 19.8441, 'psi': 0.0069}, 0.5: {'nv': 4, 'net': 4, 'Bin': 0.0213, 'flux_in': 21.1533, 'psi': 0.6757}, 0.1: {'nv': 4, 'net': 4, 'Bin': 0.0231, 'flux_in': 22.8932, 'psi': 0.9246}}
+B0 0.02 tau 1600 seed 1 {1.2: {'nv': 544, 'net': 2, 'Bin': 0.02, 'flux_in': 19.8452, 'psi': 0.007}, 0.5: {'nv': 4, 'net': 4, 'Bin': 0.021, 'flux_in': 20.833, 'psi': 0.6759}, 0.1: {'nv': 4, 'net': 4, 'Bin': 0.0225, 'flux_in': 22.2964, 'psi': 0.9247}}
+KZ fast 0.0 slow 0.0
+M1 True M2 False M3 False M4 True PASS False

@@ -1,0 +1,73 @@
+{
+ "summary": {
+  "0.02": {
+   "verdicts": [
+    "FREE",
+    "FREE",
+    "FREE",
+    "FREE"
+   ],
+   "state": "free"
+  },
+  "0.05": {
+   "verdicts": [
+    "FREE",
+    "FREE",
+    "FREE",
+    "LOCKED"
+   ],
+   "state": "free"
+  },
+  "0.06": {
+   "verdicts": [
+    "FREE",
+    "FREE",
+    "FREE",
+    "FREE"
+   ],
+   "state": "free"
+  },
+  "0.07": {
+   "verdicts": [
+    "FREE",
+    "UNCLEAR",
+    "LOCKED",
+    "FREE"
+   ],
+   "state": "unclear"
+  },
+  "0.08": {
+   "verdicts": [
+    "UNCLEAR",
+    "FREE",
+    "UNCLEAR",
+    "UNCLEAR"
+   ],
+   "state": "unclear"
+  },
+  "0.09": {
+   "verdicts": [
+    "LOCKED",
+    "UNCLEAR",
+    "LOCKED",
+    "UNCLEAR"
+   ],
+   "state": "unclear"
+  },
+  "0.1": {
+   "verdicts": [
+    "LOCKED",
+    "LOCKED",
+    "LOCKED",
+    "LOCKED"
+   ],
+   "state": "locked"
+  }
+ },
+ "H1": "PASS",
+ "H2": "PASS",
+ "H3_f_EM": 0.08,
+ "last_free": 0.06,
+ "first_locked": 0.1,
+ "note": "anomalous hot runs (ratio > 1, chi22 > 0.02) at 0.05, 0.07, 0.09 match the v98 trapped-flux signature"
+}

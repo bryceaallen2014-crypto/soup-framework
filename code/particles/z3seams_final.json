@@ -1,0 +1,88 @@
+{
+ "Q1": {
+  "rows": [
+   [
+    20,
+    39
+   ],
+   [
+    40,
+    79
+   ],
+   [
+    60,
+    119
+   ],
+   [
+    80,
+    159
+   ]
+  ],
+  "sigma": 2.0000000000000004,
+  "R2": 1.0,
+  "verdict": "PASS"
+ },
+ "Q2": {
+  "junction": [
+   8.894736842105264,
+   3.0994593398600956
+  ],
+  "n_junction_sites": 19,
+  "seam_dirs": {
+   "01": 90.90667843270982,
+   "12": 214.61120724207825,
+   "20": 351.7313540518518
+  },
+  "angles": [
+   123.70452880936843,
+   137.12014680977353,
+   99.17532438085804
+  ],
+  "verdict": "FAIL"
+ },
+ "run1": {
+  "Q1": {
+   "rows": [
+    [
+     20,
+     78
+    ],
+    [
+     40,
+     158
+    ],
+    [
+     60,
+     123
+    ],
+    [
+     80,
+     229
+    ]
+   ],
+   "sigma": 2.0900000000000007,
+   "R2": 0.71714004268593,
+   "verdict": "FAIL"
+  },
+  "Q2": {
+   "junction": [
+    8.085714285714285,
+    -10.639740675065958
+   ],
+   "n_junction_sites": 35,
+   "seam_dirs": {
+    "01": 325.650199013548,
+    "12": 210.84263741614146,
+    "20": 28.91815821303171
+   },
+   "angles": [
+    181.92447920310974,
+    114.80756159740653,
+    63.26795919948372
+   ],
+   "verdict": "FAIL"
+  }
+ },
+ "method_change": "Run 1 did not settle (H=60 seam cheaper than H=40; leftover patches). Run 2: domains pre-placed with rough seams, longer low-T anneal. Pass rules unchanged.",
+ "Q2_note": "A single junction forms, but angles 124/137/99 deg. The perfect triangular lattice makes seam cost direction-dependent (lattice anisotropy), which distorts junction angles at zero temperature. The mosaic sea (random grains) or thermal roughening would make seam tension isotropic - untested."
+}

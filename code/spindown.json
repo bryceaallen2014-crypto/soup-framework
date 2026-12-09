@@ -1,0 +1,19 @@
+{
+ "theta_dot_rec_over_H_rec": 8.945557820850624,
+ "S1": {
+  "theta_dot_over_H_EW": 34437686856983.75,
+  "needed": 616,
+  "overshoot": 55905335806.7918,
+  "verdict": "YES"
+ },
+ "S2": {
+  "Gamma_over_H_EW": 740654471988.2142,
+  "verdict": "YES (spin erased)"
+ },
+ "S3": {
+  "reion_over_rec": 0.0007220238614778997,
+  "beta_reion_deg": 0.00015093908824195495,
+  "registered_K6": 0.999
+ },
+ "conclusion": "both natural laws miss: no brake overshoots, thermal brake erases; braking law must be a model input"
+}

@@ -1,0 +1,18 @@
+{
+ "KP_by_radius": {
+  "3.5": {
+   "KP": -1,
+   "gamma_bits": 1
+  },
+  "4.5": {
+   "KP": -1,
+   "gamma_bits": 1
+  },
+  "5.5": {
+   "KP": -1,
+   "gamma_bits": 1
+  }
+ },
+ "G2_fixed": "PASS",
+ "note": "Area law exact in v1: S = (boundary balls) - 1 for every disk."
+}

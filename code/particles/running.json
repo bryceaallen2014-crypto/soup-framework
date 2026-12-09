@@ -1,0 +1,80 @@
+{
+ "Planck": {
+  "alpha_inv": 53.01955003496897,
+  "range": [
+   52.957290293195754,
+   53.082783554363466
+  ],
+  "Lambda3_GeV": 0.3503225492775218,
+  "length_fm": 0.5632723340445882,
+  "alpha_inv_window_factor2": [
+   51.91456792895007,
+   54.08468745420406
+  ],
+  "numerology": {
+   "16pi": {
+    "value": 50.26548245743669,
+    "Lambda3_GeV": null,
+    "factor": null,
+    "note": "coupling too strong: hits a Landau pole above 2 GeV (scale far too large)"
+   },
+   "4pi^2": {
+    "value": 39.47841760435743,
+    "Lambda3_GeV": null,
+    "factor": null,
+    "note": "coupling too strong: hits a Landau pole above 2 GeV (scale far too large)"
+   },
+   "48": {
+    "value": 48.0,
+    "Lambda3_GeV": null,
+    "factor": null,
+    "note": "coupling too strong: hits a Landau pole above 2 GeV (scale far too large)"
+   },
+   "64": {
+    "value": 64.0,
+    "Lambda3_GeV": 0.0002166792462337791,
+    "factor": 0.0006185135575218942,
+    "note": "coupling too weak: scale far too small"
+   }
+  }
+ },
+ "reduced_Planck": {
+  "alpha_inv": 51.21311363997665,
+  "range": [
+   51.15084170876065,
+   51.27635950963228
+  ],
+  "Lambda3_GeV": 0.3503225492478362,
+  "length_fm": 0.5632723340923188,
+  "alpha_inv_window_factor2": [
+   50.107910772383974,
+   52.27845517255032
+  ],
+  "numerology": {
+   "16pi": {
+    "value": 50.26548245743669,
+    "Lambda3_GeV": 0.6365786967346005,
+    "factor": 1.817121672873681,
+    "note": "inside factor-2 window"
+   },
+   "4pi^2": {
+    "value": 39.47841760435743,
+    "Lambda3_GeV": null,
+    "factor": null,
+    "note": "coupling too strong: hits a Landau pole above 2 GeV (scale far too large)"
+   },
+   "48": {
+    "value": 48.0,
+    "Lambda3_GeV": null,
+    "factor": null,
+    "note": "coupling too strong: hits a Landau pole above 2 GeV (scale far too large)"
+   },
+   "64": {
+    "value": 64.0,
+    "Lambda3_GeV": 6.307599433717003e-05,
+    "factor": 0.0001800511970257068,
+    "note": "coupling too weak: scale far too small"
+   }
+  }
+ }
+}

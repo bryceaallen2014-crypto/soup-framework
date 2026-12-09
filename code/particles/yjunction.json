@@ -1,0 +1,9 @@
+{
+ "Y1": "PASS: lattice 3Q potential follows the Y-ansatz (sigma_3Q L_min), all fits support Y over Delta (Takahashi, Suganuma, Nemoto, Matsufuru, hep-lat/0204011)",
+ "Y2": "PASS: lattice finds universality sigma_3Q ~= sigma_QQbar (fits accurate to a few %), prediction 1.00",
+ "caveats": [
+  "Y-law and tension universality are also generic to standard flux-tube/dual-superconductor models: consistent, not unique to the soup",
+  "Medium forbids a symmetric half-strength Delta topologically; lattice notes Delta with sigma_Delta ~ 0.53 sigma can approximate the data, and some studies see Delta-like behaviour at short distance - beyond the core scale the soup predicts Y only",
+  "Predicted junction binding = 0 (non-interacting legs); not yet compared with lattice constant terms"
+ ]
+}

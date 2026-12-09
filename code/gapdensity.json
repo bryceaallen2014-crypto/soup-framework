@@ -1,0 +1,24 @@
+{
+ "R1": {
+  "f": 0.0931,
+  "band": "CROSSOVER",
+  "check": "3/4 LOCKED, 1 unclear -> locks EM"
+ },
+ "R1b": {
+  "f": 0.2595,
+  "band": "LOCKS EM",
+  "check": "not run (v98: 20% locked)"
+ },
+ "R2": {
+  "f": 0.0264,
+  "band": "IN WINDOW",
+  "check": "4/4 FREE"
+ },
+ "R2_su2": {
+  "f": 0.0397,
+  "band": "IN WINDOW",
+  "check": "not run (v99: 2%, 5% free)"
+ },
+ "predictions": "R2 in window: PASS; R1 crossover: value in band, check runs locked; R1b locks EM: PASS",
+ "note": "R2 2.6% also sits just above the Z3 global-lock density 2% (v95). Three rules tried (look-elsewhere)."
+}

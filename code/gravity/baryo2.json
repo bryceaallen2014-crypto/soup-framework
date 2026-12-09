@@ -1,0 +1,19 @@
+{
+ "cascade_growth": 22199.85147370184,
+ "B_over_Tstar2": 0.017787427812952124,
+ "strong_branch": true,
+ "start_lambdaT_needed": 450453.464152501,
+ "hubble_T_tie": 1700000000.0,
+ "B4": "PASS",
+ "B2_minimum_was": 39000.0,
+ "note": "B2 minimum (3.9e4) too small by ~12x for their window; need start size >= 4.6e5 thermal lengths (2.7e-4 of Hubble)",
+ "B5": {
+  "our_B0_G": 2.8e-14,
+  "HESS_Fermi_bound_G": [
+   2e-14,
+   4e-14
+  ],
+  "MAGIC_Fermi_G": 1e-17,
+  "verdict": "marginal vs HESS+Fermi, PASS vs conservative"
+ }
+}

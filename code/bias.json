@@ -1,0 +1,14 @@
+{
+ "A": {
+  "x_f": 42.186386865543554,
+  "sym_leftover_per_photon": 5.846394747445917e-19,
+  "verdict": "PASS"
+ },
+ "B": {
+  "eps_required": 1.485884101040119e-10,
+  "eps_twist": 3.41796370983867e-05,
+  "ratio": 230028.95767214248,
+  "verdict": "FAIL",
+  "dilution_needed": 230028.95767214248
+ }
+}

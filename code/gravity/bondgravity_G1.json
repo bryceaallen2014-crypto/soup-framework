@@ -1,0 +1,35 @@
+{
+ "G1": {
+  "L3": {
+   "N": 9,
+   "bonds": 27,
+   "gauge_rank": 8,
+   "flux_rank": 17,
+   "physical_bits": 19,
+   "predicted": 19,
+   "flux_plus_holonomy": 19,
+   "anticommuting_pairs": 0
+  },
+  "L4": {
+   "N": 16,
+   "bonds": 48,
+   "gauge_rank": 15,
+   "flux_rank": 31,
+   "physical_bits": 33,
+   "predicted": 33,
+   "flux_plus_holonomy": 33,
+   "anticommuting_pairs": 0
+  },
+  "L6": {
+   "N": 36,
+   "bonds": 108,
+   "gauge_rank": 35,
+   "flux_rank": 71,
+   "physical_bits": 73,
+   "predicted": 73,
+   "flux_plus_holonomy": 73,
+   "anticommuting_pairs": 0
+  }
+ },
+ "G1_result": "PASS"
+}

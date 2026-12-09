@@ -1,0 +1,16 @@
+{
+ "U1": {
+  "E_numeric": 0.46077934892877753,
+  "E_analytic_cut_h2": 0.6284574086865514,
+  "ratio": 0.7331910525039179,
+  "verdict": "FAIL (grid-cut ambiguity)"
+ },
+ "U2": {
+  "a_over_l0": 2.1623112012164215e-14,
+  "Eb_over_knot_mass": 1080688319585.8567,
+  "Eb_GeV": 1.4265085818533309e+17,
+  "Eb_over_Trel": 3242064958757.5703,
+  "threshold": 30.413960284308818,
+  "verdict": "FAIL"
+ }
+}

@@ -1,0 +1,65 @@
+"""Builds claims/registry.yaml from the list below + hashes in code/soup_predictions_SHA256.txt. Run from repo root."""
+H={}
+for line in open('code/soup_predictions_SHA256.txt'):
+    p=line.split()
+    if len(p)>=2: H[p[-1]]=p[0]
+C=[
+("v131","Self-made guide wave (droplet-type wake) quantizes orbits","failed","wake_predeclared.md","P2 failed: no half-wavelength plateaus; long memory gives disordered orbits."),
+("v131b","Radius pile-up follow-up","failed","wake2_predeclared.md","One broad peak; no levels."),
+("v132","Continuous pushes and memory sweep","failed","wake3_predeclared.md","Registered plateau rule found no ladder; steps seen unscored."),
+("v133","Replication of the step ladder","failed","wake4_predeclared.md","Near miss: memory 15 on ladder 74% vs 36% control; memory 10 short."),
+("v134","Theory-derived orbit ladder vs simulation","passed","ladder_predeclared.md","Knots land on the theory-predicted ladder 74%/66% vs 16%/29% control."),
+("v135","Background jiggle removes start-dependence","failed","noise_predeclared.md","Orbits wobble around rungs; multistability not supported."),
+("v136","de Broglie wavelength (instantaneous speed)","failed","db_predeclared.md","2 of 4: Bohr-like signature when knots land, but speed jitter keeps most off the ladder."),
+("v137","de Broglie wavelength from smoothed speed","passed","dbs_predeclared.md","Speed-independent angular-momentum ladder (steps pi*hbar/m, not Bohr's hbar/m; wording corrected)."),
+("v138","Sea-derived (Klein-Gordon) wake","failed","kg_predeclared.md","Knots stall; theory: de Broglie smoothing automatic, step ~8.5x Bohr."),
+("v139","Frictionless knot, causal sea wake: ground orbit","superseded","inert_predeclared.md","Passed as registered, but the ground orbit is destroyed once time dilation is included (v140)."),
+("v140","Clock time dilation destroys the v139 ground orbit","passed","dilate_predeclared.md","Theory confirmed: no ground orbit or ladder with dilation."),
+("v141","Self-consistent sea + knot","failed","field_predeclared.md","Every knot radiates and spirals inward (classical collapse)."),
+("v142","Zero-point jiggle (SED-type)","failed","zpf_predeclared.md","Runaway heating; <R^2> ~1e10 vs 20."),
+("v143","2D layer as reversible gate network in a bowl","partial","qwalk_predeclared.md","hbar*omega ladder, zero-point energy and ground size within 1% (pass); degeneracy 2,4,6 vs registered 1,2,3 (spin-1/2 forgotten)."),
+("v144b","Knot readout from the gate layer (site level)","failed","readout_predeclared.md","Relaxation blocked by checkerboard parity classes (lattice artefact); first run had a disclosed bug."),
+("v145","Block-level readout: Born-rule relaxation","passed","block_predeclared.md","Wrong-start knots relax to |psi|^2: TV 0.86 -> 0.019; size within 1.1%."),
+("v146","No-signalling forces a linear layer","passed","linear_predeclared.md","Linear layer: no signal (4e-16); any nonlinearity signals."),
+("v147","Gate layer as superfluid: circulation in h/m packets","failed","vortex_predeclared.md","Extra spin current; spinor superfluid behaviour."),
+("v148","Spinor superfluid, out of sample","failed","spinor_predeclared.md","Close: h/m packet 6/8, spin law 4/8."),
+("v149","Large packets: which mass sets the swirl?","failed","spinor2_predeclared.md","Packet constant but off; traced to state preparation."),
+("v150","Band-projected vortices carry h/m_eff","passed","spinor3_predeclared.md","Within 0.04-0.84% at all sizes and radii."),
+("v151","Required washout strength for the matter amount","target","washout_predeclared.md","Code check passed; knots must tie/untie ~27,000x faster than expansion (~2.6e13 GeV)."),
+("v152","Torsion-bounce marble sets the knot scale","failed","bounce_predeclared.md","Inflation ends at 4.2e18 GeV, 1.6e5x too hot (start amended before result, disclosed)."),
+("v153","Inherited matter excess survives inflation","failed","inherit_predeclared.md","Diluted by 1e77; only a late crossing could survive."),
+("v154","Condensing sea: expulsion and lock-in","partial","meissner_predeclared.md","2/4: no expulsion; net twist trapped as whole knots."),
+("v155","Kibble-Zurek count at half-condensation","failed","kz2_predeclared.md","Protocol flaw (noise trigger; box too small)."),
+("v156","Only what fits translates (code subspace)","partial","fit_predeclared.md","Toy mechanism passes exactly; soup knot size gives 6e-8, between targets."),
+("v157","Sea's immune response to a fractional intruder","failed","screen_predeclared.md","Rounds up; incomplete compensation."),
+("v158","Wall stretch needed for the matter amount","target","wall_predeclared.md","~18% uniform stretch (1D barrier curve)."),
+("v159","Self-balancing bubble filling","target","feedback_predeclared.md","Tearing stretch ~25-28% needed."),
+("v160","Gravity cohesion sets the tearing stretch","passed","cohesion_predeclared.md","2.9-5.3x too much; glimpse before registering disclosed; many caveats."),
+("v161","Cold test with derived relaxation","superseded","cold_predeclared.md","1.4x too little in 1D; undercut by the 3D check (v162)."),
+("v162","3D embedding of the knot barrier","failed","threeD_predeclared.md","157x too little."),
+("v163","Crossing in the 2D transition layer","failed","layer_predeclared.md","15x too little."),
+("v164","Tidal (spaghettification) stretching","partial","tidal_predeclared.md","5.5x too much; uses an inconsistent stopping point."),
+("v165","One-grain thickness limit on strands","failed","grain_predeclared.md","743x too much."),
+("v166","Release of a stretched strand (knot formation)","passed","release_predeclared.md","Knot forms almost instantly (t=0.6 vs 23); energy as predicted; no unwinding."),
+("v167","Formation splash as neutrino-like radiation","superseded","neff_predeclared.md","Delta N_eff ~0.08 under M = T_f; replaced by v170."),
+("v168","Headfirst dive release","failed","dive_predeclared.md","Splash direction opposite to the prediction (slow entry 96% behind)."),
+("v169","Two-lattice pinning","partial","pin_predeclared.md","Locking real but a devil's staircase; no unique sqrt(3/2) stop."),
+("v170","N_eff with the model's own knot mass","failed","neff2_predeclared.md","Delta N_eff ~6, excluded; splash must re-thermalise."),
+("v171","Knot clock versus stretch","failed","clock_predeclared.md","No internal mode; de Broglie clock changes 0.8% with stretch."),
+("v172","Boundary layer as a balloon skin","passed","skin_predeclared.md","Matter 2.2x too little; weak evidence (7th geometry variant)."),
+]
+KNOWN={"v143":"quantum walks are known to reproduce the Dirac equation","v146":"Gisin 1990 / Polchinski 1991 theorem"}
+out=["# Claims registry, v131-v172. Older results (v1-v130): see code/README_HANDOFF.md (migration pending).",
+"# result: passed | failed | partial | target (a derived requirement, not a prediction) | superseded",
+"# Every entry is a FRAMEWORK claim tested inside the soup model. 'passed' means the model did this when tested",
+"# exactly as pre-registered; it is NOT a claim about nature. 'reproduces_known_physics' marks results that",
+"# re-derive established physics inside the model.",
+"claims:"]
+miss=[]
+for cid,title,res,f,summ in C:
+    h=H.get(f)
+    if h is None: miss.append(cid); h="MISSING"
+    out+=[f"  - id: {cid}",f"    title: \"{title}\"",f"    result: {res}",f"    preregistration: code/{f}",f"    sha256: {h}",f"    summary: \"{summ}\""]
+    if cid in KNOWN: out.append(f"    reproduces_known_physics: \"{KNOWN[cid]}\"")
+open('claims/registry.yaml','w').write("\n".join(out)+"\n")
+print('entries',len(C),'missing hashes',miss)

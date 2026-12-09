@@ -1,0 +1,50 @@
+{
+ "A1_wall_charges": {
+  "2": -0.5000000000000003,
+  "3": -0.3332517465613958,
+  "4": -0.24999999999998793,
+  "5": -0.20005855036817435
+ },
+ "A1": "PASS",
+ "A1_detail": {
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true
+ },
+ "A2": {
+  "2": {
+   "SU3sqY": "0",
+   "SU2sqY": "-1/2",
+   "gravY": "0",
+   "Y3": "3/4",
+   "Witten_doublets": "3",
+   "all_cancel": false
+  },
+  "3": {
+   "SU3sqY": "0",
+   "SU2sqY": "0",
+   "gravY": "0",
+   "Y3": "0",
+   "Witten_doublets": "4",
+   "all_cancel": true
+  },
+  "4": {
+   "SU3sqY": "0",
+   "SU2sqY": "1/2",
+   "gravY": "0",
+   "Y3": "-3/4",
+   "Witten_doublets": "5",
+   "all_cancel": false
+  },
+  "5": {
+   "SU3sqY": "0",
+   "SU2sqY": "1",
+   "gravY": "0",
+   "Y3": "-3/2",
+   "Witten_doublets": "6",
+   "all_cancel": false
+  }
+ },
+ "A2_verdict": "PASS"
+}

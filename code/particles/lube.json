@@ -1,0 +1,24 @@
+{
+ "target_alpha_inv_sea": 105.18968625173379,
+ "alphaY_inv": 56.84643269447084,
+ "alpha2_inv": 48.34325355726295,
+ "H64": 100.53096491487338,
+ "H64_dev": -0.04428876539959847,
+ "L1": "FAIL",
+ "K_over_U_needed": 70.06910842164116,
+ "kappa_L16": 3.9139736584245424,
+ "kappa_exact": 4.0,
+ "v_c_over_c": 0.021001758129964004,
+ "k_at_min": [
+  -1.5387884498988467,
+  1.5348684146718665,
+  1.542134809580809
+ ],
+ "S1": "PASS",
+ "kappa_note": "Lattice fits (L=10: 3.912, L=16: 3.914) sit ~2% under the analytic 4; the torus adds an r^2 term the A/r+B fit omits. H64 used the analytic kappa = 4.",
+ "v_c_note": "Minimum omega/|k| = 0.021 c occurs at the zone boundary (momentum ~ Planck). A particle with momentum p << Planck can only emit ripples with q <~ 2p, where omega/q -> c; so motion is frictionless up to ~c except for Planck-scale momenta.",
+ "hypercharge_only_target": {
+  "alpha_inv": 56.84643269447084,
+  "K_over_U": 20.463819893140325
+ }
+}

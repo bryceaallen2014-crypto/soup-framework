@@ -1,0 +1,18 @@
+{
+ "V1": {
+  "core_over_H": 7113245548974811.0,
+  "verdict": "PASS"
+ },
+ "V2": {
+  "growth_to_eq": 9.033408088881697e+27,
+  "omega_over_H_today": 2.323825059387159e+16,
+  "limit": 5.2e-11,
+  "verdict": "FAIL"
+ },
+ "V3": {
+  "w_turns_per_xi": 1.3579479033187723e-09,
+  "xi_over_R_f": 3.373987279752908,
+  "astar_needed": 4.024757032925805e-10,
+  "verdict": "FAIL"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "peak_mode_cascade": {
+  "lambdaT_star": 2118196488463.8777,
+  "eta": 2.832598407502421e-13,
+  "ratio_to_obs": 0.00325586023850853
+ },
+ "peak_mode_no_cascade": {
+  "lambdaT_star": 95414894.5984217,
+  "eta": 6.288326393119811e-09,
+  "ratio_to_obs": 72.27961371402081
+ },
+ "hubble_cascade": {
+  "lambdaT_star": 36999752456169.734,
+  "eta": 1.621632470949004e-14,
+  "ratio_to_obs": 0.0001863945368906901
+ },
+ "hubble_no_cascade": {
+  "lambdaT_star": 1666666666.6666665,
+  "eta": 3.6e-10,
+  "ratio_to_obs": 4.137931034482759
+ },
+ "needed_lambda_tie_over_hubble": 0.00018639453689069007,
+ "Y1": "FAIL"
+}

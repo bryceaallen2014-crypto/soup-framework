@@ -1,0 +1,14 @@
+{
+ "length_unit_m": 1.2291801760408793e-18,
+ "R_e_limit": 3.2e-19,
+ "R_mu_limit": 7.563180496847135e-20,
+ "G_needed_e": 6.522421516476398,
+ "G_needed_mu": 28.0996140545528,
+ "strength_alpha_like": 26.71074721900979,
+ "gap_edge_GeV": 4510.983906077818,
+ "m_star_mu_GeV": 2609.047615381647,
+ "m_star_e_GeV": 620.0,
+ "LHC_excited_lepton_limit_TeV": 5.7,
+ "G_needed_LHC": 35.50617857340411,
+ "strength_alpha_like_LHC": 42.64746229140354
+}

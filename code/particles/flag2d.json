@@ -1,0 +1,23 @@
+{
+ "fixes": [
+  "central differences let strings unwind (same grid escape as the knot code): E2 switched to forward differences",
+  "coincident composition gave wrong adjoint charges; adjoint built as two separated lumps (charges -0.96,-0.96,+1.92 ok)"
+ ],
+ "results": {
+  "beta0.5_N128": {
+   "r_adj": 1.99976,
+   "r_adj_sep_independent": true
+  },
+  "beta0.5_N96": {
+   "r_sext": 1.882
+  },
+  "beta0.2_N96": {
+   "r_adj": 1.99981,
+   "r_sext": 1.904
+  },
+  "beta2.0": "discarded - core under-resolved, unwound"
+ },
+ "F1": "FAIL: gluon/quark ratio is exactly 2.00 (lumps do not interact) at beta 0.2 and 0.5; 2.25 unreachable",
+ "F2": "not applicable (no fit); sextet/quark = 1.88-1.90",
+ "lesson": "In any classical ground-state cross-section, an adjoint string can split into two quark-type strings, so its tension is at most 2x. Casimir 2.25 is an intermediate-distance (metastable) property, which needs quantum gluon dynamics. String-ratio tests of classical media are therefore not a fair test; earlier crack fails (1.64, 1.84) partly share this issue. Better classical observables: glueball mass ratios from knotted flux loops, baryon Y-junction geometry, healing ratio."
+}

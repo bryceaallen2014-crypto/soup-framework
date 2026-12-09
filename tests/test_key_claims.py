@@ -1,0 +1,33 @@
+"""Automated checks for the soup framework repository.
+1) Integrity: every pre-registration file listed in claims/registry.yaml still has the SHA-256 recorded at registration.
+2) Reruns: key registered results are recomputed from scratch (in a temporary copy of code/) and must reproduce."""
+import hashlib, re, shutil, subprocess, sys, pathlib, pytest
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+def registry():
+    txt=(ROOT/'claims/registry.yaml').read_text(); ent=[]
+    for blk in txt.split('  - id: ')[1:]:
+        cid=blk.split('\n')[0].strip()
+        pre=re.search(r'preregistration: (\S+)',blk).group(1); sha=re.search(r'sha256: (\S+)',blk).group(1)
+        ent.append((cid,pre,sha))
+    return ent
+@pytest.mark.parametrize('cid,pre,sha',registry())
+def test_preregistration_hash_unchanged(cid,pre,sha):
+    assert hashlib.sha256((ROOT/pre).read_bytes()).hexdigest()==sha, f'{cid}: {pre} changed since registration'
+@pytest.fixture(scope='module')
+def work(tmp_path_factory):
+    d=tmp_path_factory.mktemp('code'); shutil.copytree(ROOT/'code',d/'code'); return d/'code'
+def run(work,*args,timeout=900):
+    r=subprocess.run([sys.executable,*args],cwd=work,capture_output=True,text=True,timeout=timeout)
+    assert r.returncode==0, r.stderr[-2000:]; return r.stdout
+def test_v146_linearity_forced_by_no_signalling(work):
+    assert 'PASS True' in run(work,'linear.py')
+def test_v143_gate_layer_levels(work):
+    out=run(work,'qwalk_score.py')
+    # registered verdict is a FAIL only on degeneracy (spin-1/2 doubles levels); Q1, Q3, Q4 must pass at both angles
+    assert out.count('Q1 True')==2 and out.count('Q3 True')==2 and out.count('Q4 True')==2 and out.count('Q2 False')==2
+def test_v145_born_rule_readout(work):
+    assert 'PASS True' in run(work,'block.py','1000')
+def test_v158_barrier_vs_stretch(work):
+    out=run(work,'wall.py'); assert 'W1 True' in out and 'W2 True' in out
+def test_v166_strand_release(work):
+    assert 'PASS True' in run(work,'release.py')

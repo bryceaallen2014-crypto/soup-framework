@@ -1,0 +1,55 @@
+{
+ "Sigma+": {
+  "lattice_r2": 0.67,
+  "err": 0.05,
+  "lattice_R": 0.819,
+  "source": "Lin & Orginos 2009 (arXiv:0812.4456); their p and Sigma- radii are 3-4 sigma off experiment",
+  "pocket": {
+   "R": 0.91,
+   "dev_pct": 11.2,
+   "within10": false
+  },
+  "bits36": {
+   "R": 0.659,
+   "dev_pct": -19.5,
+   "within10": false
+  }
+ },
+ "Xi-": {
+  "lattice_r2": 0.306,
+  "err": 0.015,
+  "lattice_R": 0.553,
+  "source": "Lin & Orginos 2009 (arXiv:0812.4456)",
+  "pocket": {
+   "R": 0.943,
+   "dev_pct": 70.5,
+   "within10": false
+  },
+  "bits36": {
+   "R": 0.593,
+   "dev_pct": 7.2,
+   "within10": true
+  }
+ },
+ "Omega-": {
+  "lattice_r2": 0.348,
+  "err": 0.052,
+  "lattice_R": 0.59,
+  "source": "Alexandrou et al. 2010 (arXiv:1006.0558), extrapolated from m_pi ~ 300-350 MeV",
+  "pocket": {
+   "R": 1.02,
+   "dev_pct": 72.9,
+   "within10": false
+  },
+  "bits36": {
+   "R": 0.469,
+   "dev_pct": -20.5,
+   "within10": false
+  }
+ },
+ "charmed": "Can et al. 2014 (arXiv:1310.5915): charmed baryons compact compared to the proton. Pocket predicts larger; 36-bit smaller.",
+ "verdict": {
+  "pocket": "FAILS secondary check: wrong direction for Xi-, Omega-, charm.",
+  "bits36": "Right direction; Xi- within 7%, Sigma+ and Omega- ~20% too small (trend too steep). Not decisive."
+ }
+}

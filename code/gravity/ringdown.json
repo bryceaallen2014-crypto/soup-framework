@@ -1,0 +1,27 @@
+{
+ "check_schwarzschild_Om_lam_times_3sqrt3": [
+  0.9999999999999912,
+  0.5773502405229152
+ ],
+ "light_ring_exp": 1.9999996585479434,
+ "E2": {
+  "delta_f220": -0.044221175246529465,
+  "delta_tau220": -0.004069248926908742,
+  "band": [
+   -0.0663317628697942,
+   -0.022110587623264732
+  ],
+  "data_f": [
+   0.02,
+   0.02
+  ],
+  "pull_central": -5.2821916640270485,
+  "pull_band_edge": -3.4635958320135245,
+  "verdict": "FAIL"
+ },
+ "E1": {
+  "log10_delay_seconds": 2.3816322392491447e+39,
+  "verdict": "PASS (no echoes within the age of the universe)"
+ },
+ "note": "Lyapunov formula carries a constant normalisation slip (Schwarzschild gives 1/sqrt3 of exact); only ratios are used, so delta_tau is unaffected if the functional form is right. delta_f uses Omega_c, which checks exactly."
+}

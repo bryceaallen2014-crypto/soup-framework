@@ -1,0 +1,17 @@
+{
+ "B1_all_triangles_whole": "PASS",
+ "B2_single_bond_values": [
+  0.6666666666666666,
+  -0.3333333333333333
+ ],
+ "B2": "PASS",
+ "triangle_sums": {
+  "0.0": 7192,
+  "2.0": 8
+ },
+ "interpretation": {
+  "+1": "two frustrated + one satisfied (uud-like) -- impossible for Ising triangles",
+  "0": "one frustrated, two satisfied (udd, neutron-like)",
+  "2": "all frustrated (uuu, Delta++-like defect)"
+ }
+}

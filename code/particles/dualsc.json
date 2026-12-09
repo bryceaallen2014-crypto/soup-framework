@@ -1,0 +1,21 @@
+{
+ "C1": {
+  "lattice_kappa": 0.178,
+  "err": 0.021,
+  "source": "Cea, Cosmai, Cuteri, Papa, arXiv:1404.1172 (SU(3), beta>=6.0); earlier Wilson-loop 0.243(88)",
+  "window": [
+   0.5,
+   2
+  ],
+  "verdict": "FAIL"
+ },
+ "C2": {
+  "verdict": "FAIL (lattice: type-I, tubes attract)"
+ },
+ "lengths": {
+  "lambda_fm": 0.175,
+  "xi_fm": 0.983,
+  "ratio_xi_over_lambda": 5.617142857142857
+ },
+ "note": "Soup FS medium has one natural length; a healing length ~5.6x the field reach needs a second scale (e.g. a potential/stiffness term)."
+}

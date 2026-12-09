@@ -1,0 +1,80 @@
+{
+ "runs": {
+  "rim_0.6666667.log": {
+   "Kt_over_Kb": 0.6666667,
+   "Kb": 4.499999775000012,
+   "untied_E_at_F0": 1.5574022888441793e-23,
+   "barrier": 1.4664591498447095,
+   "barrier_over_Kt": 0.48881971661490314,
+   "start_twist": 1.9999999999999998,
+   "end_twist": -3.606794083360494e-16
+  },
+  "rim_3.log": {
+   "Kt_over_Kb": 3.0,
+   "Kb": 1.0,
+   "untied_E_at_F0": 3.042275918016986e-07,
+   "barrier": 1.4667636526619106,
+   "barrier_over_Kt": 0.48892121755397017,
+   "start_twist": 1.9999999999999998,
+   "end_twist": -3.7146396928402437e-16
+  },
+  "rim_0.8.log": {
+   "Kt_over_Kb": 0.8,
+   "Kb": 3.75,
+   "untied_E_at_F0": 4.720975847782848e-23,
+   "barrier": 1.4664498891219466,
+   "barrier_over_Kt": 0.48881662970731554,
+   "start_twist": 1.9999999999999998,
+   "end_twist": -3.6067940833601727e-16
+  },
+  "rim_1.5.log": {
+   "Kt_over_Kb": 1.5,
+   "Kb": 2.0,
+   "untied_E_at_F0": 1.0576266069576036e-13,
+   "barrier": 1.4664510942635474,
+   "barrier_over_Kt": 0.48881703142118244,
+   "start_twist": 2.0,
+   "end_twist": -3.6067940833592083e-16
+  },
+  "rim_1.log": {
+   "Kt_over_Kb": 1.0,
+   "Kb": 3.0,
+   "untied_E_at_F0": 1.2187921492917015e-19,
+   "barrier": 1.466623558690884,
+   "barrier_over_Kt": 0.488874519563628,
+   "start_twist": 1.9999999999999998,
+   "end_twist": -3.6067940833601727e-16
+  },
+  "rim_2.log": {
+   "Kt_over_Kb": 2.0,
+   "Kb": 1.5,
+   "untied_E_at_F0": 1.4595709936180437e-10,
+   "barrier": 1.4664433952522558,
+   "barrier_over_Kt": 0.48881446508408527,
+   "start_twist": 1.9999999999999993,
+   "end_twist": -3.6067940832473577e-16
+  },
+  "rimN_40.log": {
+   "Kt_over_Kb": 3.0,
+   "Kb": 1.0,
+   "untied_E_at_F0": 0.00012064006347985344,
+   "barrier": 1.8343594228034021,
+   "barrier_over_Kt": 0.6114531409344673,
+   "start_twist": 2.0,
+   "end_twist": 2.1696614553628454e-09
+  },
+  "rimN_50.log": {
+   "Kt_over_Kb": 3.0,
+   "Kb": 1.0,
+   "untied_E_at_F0": 0.003240307257329929,
+   "barrier": 2.532935184549274,
+   "barrier_over_Kt": 0.8443117281830913,
+   "start_twist": 1.9999999999999998,
+   "end_twist": -6.443222450746891e-07
+  }
+ },
+ "R1": "PASS (0.4889 vs 0.489)",
+ "R2": "no ratio reaches 0.603: barrier/Kt = 0.4888 for every Kt/Kb from 3 to 2/3",
+ "R3": "FAIL: incompressible medium gives B = 10.0",
+ "posthoc": "barrier is a single-joint twist phase slip set by the number of links N sharing the 720 deg twist; N=40 -> 0.611 (B=12.5, eps=1.26e-10); N=50 -> 0.844 (path less converged). Not registered."
+}

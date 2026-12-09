@@ -1,0 +1,22 @@
+{
+ "calibration_h_over_s": 267.6716450565583,
+ "required_h_over_s": 5821.858279980143,
+ "B1": {
+  "h_over_s": 6.505334374186834,
+  "eta": 9.721364954905513e-14,
+  "shortfall": 894.9360547985475,
+  "verdict": "FAIL"
+ },
+ "B2": {
+  "lambda_T_required": 38812.38853320095,
+  "hubble_T": 1666666666.6666665,
+  "fraction_of_hubble": 2.3287433119920574e-05,
+  "verdict": "PASS"
+ },
+ "B3": {
+  "B0_G": 2.791385085829212e-14,
+  "lambda0_pc": 2.791385085829212,
+  "blazar_bound_G": 5.985357880153545e-15,
+  "verdict": "PASS"
+ }
+}

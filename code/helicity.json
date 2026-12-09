@@ -1,0 +1,16 @@
+{
+ "H1": "consistent by construction (not independent); literature sign conflict noted",
+ "H2": {
+  "H_GeV": 1.405828033230378e-14,
+  "h_over_s": 1.0211740213483845e-20,
+  "nB_over_s": 2.4876259171626132e-23,
+  "observed": 8.7e-11,
+  "ratio": 2.8593401346696704e-13,
+  "xi": 0.01020408163265306,
+  "verdict": "FAIL"
+ },
+ "H3": {
+  "theta_dot_over_H_for_xi1": 615.7521601035995,
+  "turns_per_Hubble_time": 98.00000000000001
+ }
+}

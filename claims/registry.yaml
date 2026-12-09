@@ -1,0 +1,266 @@
+# Claims registry, v131-v172. Older results (v1-v130): see code/README_HANDOFF.md (migration pending).
+# result: passed | failed | partial | target (a derived requirement, not a prediction) | superseded
+# Every entry is a FRAMEWORK claim tested inside the soup model. 'passed' means the model did this when tested
+# exactly as pre-registered; it is NOT a claim about nature. 'reproduces_known_physics' marks results that
+# re-derive established physics inside the model.
+claims:
+  - id: v131
+    title: "Self-made guide wave (droplet-type wake) quantizes orbits"
+    result: failed
+    preregistration: code/wake_predeclared.md
+    sha256: 45d0931a9413f529da3c52457b5a916d1935eff43f1658aea04efee81771deff
+    summary: "P2 failed: no half-wavelength plateaus; long memory gives disordered orbits."
+  - id: v131b
+    title: "Radius pile-up follow-up"
+    result: failed
+    preregistration: code/wake2_predeclared.md
+    sha256: 4fe7620d39ae493791e7b2d57f78bd92bdd4ff01e23535a4bab5786872f88437
+    summary: "One broad peak; no levels."
+  - id: v132
+    title: "Continuous pushes and memory sweep"
+    result: failed
+    preregistration: code/wake3_predeclared.md
+    sha256: 0d5f6636cf27cbe7612e2e22e3c1d01e1a806c1d66af1288f60fa00d10d51404
+    summary: "Registered plateau rule found no ladder; steps seen unscored."
+  - id: v133
+    title: "Replication of the step ladder"
+    result: failed
+    preregistration: code/wake4_predeclared.md
+    sha256: 01fc341789853b319d07cb0ebfedeaab6d9bb4cf8a7ed7480cf78a8803270bb9
+    summary: "Near miss: memory 15 on ladder 74% vs 36% control; memory 10 short."
+  - id: v134
+    title: "Theory-derived orbit ladder vs simulation"
+    result: passed
+    preregistration: code/ladder_predeclared.md
+    sha256: dcc1118a359dd7c71dbdd68e45a4f7c1465e8962c5584259585960fd6077ce2f
+    summary: "Knots land on the theory-predicted ladder 74%/66% vs 16%/29% control."
+  - id: v135
+    title: "Background jiggle removes start-dependence"
+    result: failed
+    preregistration: code/noise_predeclared.md
+    sha256: 4386072e3c26572ba32d89be5b62f70db6e737a72c6d16d9f650c59b62050f51
+    summary: "Orbits wobble around rungs; multistability not supported."
+  - id: v136
+    title: "de Broglie wavelength (instantaneous speed)"
+    result: failed
+    preregistration: code/db_predeclared.md
+    sha256: 46c9802fc0ef669d323ae185daaa54fc13854078c7c1bbe1104ba5cea80ca5ed
+    summary: "2 of 4: Bohr-like signature when knots land, but speed jitter keeps most off the ladder."
+  - id: v137
+    title: "de Broglie wavelength from smoothed speed"
+    result: passed
+    preregistration: code/dbs_predeclared.md
+    sha256: fb6c716b3aaedada3e86cbd8cfadd37b546b7fe93ccfe5dd40138875f272fe97
+    summary: "Speed-independent angular-momentum ladder (steps pi*hbar/m, not Bohr's hbar/m; wording corrected)."
+  - id: v138
+    title: "Sea-derived (Klein-Gordon) wake"
+    result: failed
+    preregistration: code/kg_predeclared.md
+    sha256: 3b04f2b93197961564192288c341f12baceb7a7f15c5f82f3f6d2299a1960375
+    summary: "Knots stall; theory: de Broglie smoothing automatic, step ~8.5x Bohr."
+  - id: v139
+    title: "Frictionless knot, causal sea wake: ground orbit"
+    result: superseded
+    preregistration: code/inert_predeclared.md
+    sha256: 25e86cbf48d0078252aa3b5be2583cf432337b13c1932d51d03b6c6a3de7b34e
+    summary: "Passed as registered, but the ground orbit is destroyed once time dilation is included (v140)."
+  - id: v140
+    title: "Clock time dilation destroys the v139 ground orbit"
+    result: passed
+    preregistration: code/dilate_predeclared.md
+    sha256: 03d96aed96ef4dcc37137fc5de0f0a3530cb46b78ba61613657f8c1d88aa6328
+    summary: "Theory confirmed: no ground orbit or ladder with dilation."
+  - id: v141
+    title: "Self-consistent sea + knot"
+    result: failed
+    preregistration: code/field_predeclared.md
+    sha256: 5bba9d22e18f2fb16c726d4f420bb77811b6ba534f16c543e65a936e9052338f
+    summary: "Every knot radiates and spirals inward (classical collapse)."
+  - id: v142
+    title: "Zero-point jiggle (SED-type)"
+    result: failed
+    preregistration: code/zpf_predeclared.md
+    sha256: f77180feff65a5380e07146fe63e5f0c53bf576eb281c912adc00a3de56482ff
+    summary: "Runaway heating; <R^2> ~1e10 vs 20."
+  - id: v143
+    title: "2D layer as reversible gate network in a bowl"
+    result: partial
+    preregistration: code/qwalk_predeclared.md
+    sha256: b56f2d886fe35e851ddf8d3caa6e6732eb8d10b206dfdcb8667fda13e63d91c4
+    summary: "hbar*omega ladder, zero-point energy and ground size within 1% (pass); degeneracy 2,4,6 vs registered 1,2,3 (spin-1/2 forgotten)."
+    reproduces_known_physics: "quantum walks are known to reproduce the Dirac equation"
+  - id: v144b
+    title: "Knot readout from the gate layer (site level)"
+    result: failed
+    preregistration: code/readout_predeclared.md
+    sha256: fd76ca8ff06784f877b7443a4597144e228275ce7fdf2c7c23839a9728ef6930
+    summary: "Relaxation blocked by checkerboard parity classes (lattice artefact); first run had a disclosed bug."
+  - id: v145
+    title: "Block-level readout: Born-rule relaxation"
+    result: passed
+    preregistration: code/block_predeclared.md
+    sha256: f541295ebdbc5171a5994b004ebaceecb19b7773945d3dd156b33376b882be64
+    summary: "Wrong-start knots relax to |psi|^2: TV 0.86 -> 0.019; size within 1.1%."
+  - id: v146
+    title: "No-signalling forces a linear layer"
+    result: passed
+    preregistration: code/linear_predeclared.md
+    sha256: c2ec6c352938e8e5385b905e0b3e0700f48dfe745dfa1beb30ae6e8e53c4dbbe
+    summary: "Linear layer: no signal (4e-16); any nonlinearity signals."
+    reproduces_known_physics: "Gisin 1990 / Polchinski 1991 theorem"
+  - id: v147
+    title: "Gate layer as superfluid: circulation in h/m packets"
+    result: failed
+    preregistration: code/vortex_predeclared.md
+    sha256: 0a8567358cc9ad3dc3b24540c28405c33cf1cce4dc6ce0c5564d7f650c2b6b86
+    summary: "Extra spin current; spinor superfluid behaviour."
+  - id: v148
+    title: "Spinor superfluid, out of sample"
+    result: failed
+    preregistration: code/spinor_predeclared.md
+    sha256: c7836ddf9b08ccb2c0ef6e4c94ee7f4b78c2c093c943088bc988c819a341df60
+    summary: "Close: h/m packet 6/8, spin law 4/8."
+  - id: v149
+    title: "Large packets: which mass sets the swirl?"
+    result: failed
+    preregistration: code/spinor2_predeclared.md
+    sha256: 15e9f21879489783a8dae65cf24500e6d762e938e94363916160201973c39d08
+    summary: "Packet constant but off; traced to state preparation."
+  - id: v150
+    title: "Band-projected vortices carry h/m_eff"
+    result: passed
+    preregistration: code/spinor3_predeclared.md
+    sha256: c8abdc579c33da6e8fa935de73f4c9200f71281d4185441af3e4a743c0d86c5f
+    summary: "Within 0.04-0.84% at all sizes and radii."
+  - id: v151
+    title: "Required washout strength for the matter amount"
+    result: target
+    preregistration: code/washout_predeclared.md
+    sha256: f0cee1265b2f3208227430a8edff601d7fda77445f31fe3c2a15c3c5780f7282
+    summary: "Code check passed; knots must tie/untie ~27,000x faster than expansion (~2.6e13 GeV)."
+  - id: v152
+    title: "Torsion-bounce marble sets the knot scale"
+    result: failed
+    preregistration: code/bounce_predeclared.md
+    sha256: 9821c77b8e86e70bd94b1f7e92e71053f8aa53bc9df24e5252c305681bde26bb
+    summary: "Inflation ends at 4.2e18 GeV, 1.6e5x too hot (start amended before result, disclosed)."
+  - id: v153
+    title: "Inherited matter excess survives inflation"
+    result: failed
+    preregistration: code/inherit_predeclared.md
+    sha256: 7bd0af5ef4db0706137cfd34df31911899bfc82c1940e5f67a3d1aaafbd380a9
+    summary: "Diluted by 1e77; only a late crossing could survive."
+  - id: v154
+    title: "Condensing sea: expulsion and lock-in"
+    result: partial
+    preregistration: code/meissner_predeclared.md
+    sha256: 5c4daaee345781e713771d23cc1311841571c157d2174c7cbd2e23e2da8cecda
+    summary: "2/4: no expulsion; net twist trapped as whole knots."
+  - id: v155
+    title: "Kibble-Zurek count at half-condensation"
+    result: failed
+    preregistration: code/kz2_predeclared.md
+    sha256: 1d24bd8972947392898ec5a8bd4702bdc6f2874ea39878501fcdb0e2393dfe3e
+    summary: "Protocol flaw (noise trigger; box too small)."
+  - id: v156
+    title: "Only what fits translates (code subspace)"
+    result: partial
+    preregistration: code/fit_predeclared.md
+    sha256: 509f7c3aebceb895007bd7356f6185bf826ebd419d5f150ba87b967aa2ddb9f0
+    summary: "Toy mechanism passes exactly; soup knot size gives 6e-8, between targets."
+  - id: v157
+    title: "Sea's immune response to a fractional intruder"
+    result: failed
+    preregistration: code/screen_predeclared.md
+    sha256: cfd047a008cb59c3e2baff770f44fea8322d4733b194d6c4ce423f8a8c1a40ad
+    summary: "Rounds up; incomplete compensation."
+  - id: v158
+    title: "Wall stretch needed for the matter amount"
+    result: target
+    preregistration: code/wall_predeclared.md
+    sha256: bb08781e3943dbce7c86d836eb8eca737fca4ec086722c10b94ad0a0271381d5
+    summary: "~18% uniform stretch (1D barrier curve)."
+  - id: v159
+    title: "Self-balancing bubble filling"
+    result: target
+    preregistration: code/feedback_predeclared.md
+    sha256: 94bd92b90fd152fbbbd07821a937e405149a18eaa89be3b0e0778b0bde4cdffa
+    summary: "Tearing stretch ~25-28% needed."
+  - id: v160
+    title: "Gravity cohesion sets the tearing stretch"
+    result: passed
+    preregistration: code/cohesion_predeclared.md
+    sha256: 8c364c6312211c6b25fa1d91a945bf84743b0187a38e59fbce447e789d703b3d
+    summary: "2.9-5.3x too much; glimpse before registering disclosed; many caveats."
+  - id: v161
+    title: "Cold test with derived relaxation"
+    result: superseded
+    preregistration: code/cold_predeclared.md
+    sha256: fa7f7526888630232e99fd2cce4016b3b7a32b3b8ccf0aa65f3c71e07bdaefc2
+    summary: "1.4x too little in 1D; undercut by the 3D check (v162)."
+  - id: v162
+    title: "3D embedding of the knot barrier"
+    result: failed
+    preregistration: code/threeD_predeclared.md
+    sha256: a5afdf4741dd52a6e3582d6697cb2f07920a0f51145c17323d7488dead33c087
+    summary: "157x too little."
+  - id: v163
+    title: "Crossing in the 2D transition layer"
+    result: failed
+    preregistration: code/layer_predeclared.md
+    sha256: a2330d2b1412bca69ea607162761a6d52fba34cc4466e64f081c9f23e5f67298
+    summary: "15x too little."
+  - id: v164
+    title: "Tidal (spaghettification) stretching"
+    result: partial
+    preregistration: code/tidal_predeclared.md
+    sha256: 87a7d7f318ff5cfc7a8a7fb26bf1fe6180384722f7487ce80436f1dc6ecc1bfa
+    summary: "5.5x too much; uses an inconsistent stopping point."
+  - id: v165
+    title: "One-grain thickness limit on strands"
+    result: failed
+    preregistration: code/grain_predeclared.md
+    sha256: 177acf60170120ec94d41c5e0adf7adb1e397aeb957bc05d930e65848d499ef7
+    summary: "743x too much."
+  - id: v166
+    title: "Release of a stretched strand (knot formation)"
+    result: passed
+    preregistration: code/release_predeclared.md
+    sha256: d76619072a42be8889ba50d6d303212760eba5acd2110e84742d09b21663761f
+    summary: "Knot forms almost instantly (t=0.6 vs 23); energy as predicted; no unwinding."
+  - id: v167
+    title: "Formation splash as neutrino-like radiation"
+    result: superseded
+    preregistration: code/neff_predeclared.md
+    sha256: 9a70d301eeebd293b87ce3dd64667e63308003dc3bcccac8ceffeb54b0ef719f
+    summary: "Delta N_eff ~0.08 under M = T_f; replaced by v170."
+  - id: v168
+    title: "Headfirst dive release"
+    result: failed
+    preregistration: code/dive_predeclared.md
+    sha256: a49b38a4ca13a2df1abd35196c840e08bfc11b3ab3249823313d1aacbf238166
+    summary: "Splash direction opposite to the prediction (slow entry 96% behind)."
+  - id: v169
+    title: "Two-lattice pinning"
+    result: partial
+    preregistration: code/pin_predeclared.md
+    sha256: de384d89dfe9e4a43e894e9e5faf42a55dbc742ac00b02f115242fb85de1cd90
+    summary: "Locking real but a devil's staircase; no unique sqrt(3/2) stop."
+  - id: v170
+    title: "N_eff with the model's own knot mass"
+    result: failed
+    preregistration: code/neff2_predeclared.md
+    sha256: d6ffd5707238141fcb3a1fa1de1276b3481c39894ea92c048b5f1af5c263233c
+    summary: "Delta N_eff ~6, excluded; splash must re-thermalise."
+  - id: v171
+    title: "Knot clock versus stretch"
+    result: failed
+    preregistration: code/clock_predeclared.md
+    sha256: ae4cbed4584fa88a6e707f251603d4e5eb3d2ae00ca0822e0864d04769ec1c40
+    summary: "No internal mode; de Broglie clock changes 0.8% with stretch."
+  - id: v172
+    title: "Boundary layer as a balloon skin"
+    result: passed
+    preregistration: code/skin_predeclared.md
+    sha256: faf921094f718264916e979af373d46e924f934f59ceccb8fb533ec45be46b86
+    summary: "Matter 2.2x too little; weak evidence (7th geometry variant)."

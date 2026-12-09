@@ -1,0 +1,60 @@
+{
+ "pred": {
+  "N": 941.5500000000001,
+  "Lambda": 1035.0500000000002,
+  "Sigma": 1035.0500000000002,
+  "Xi": 1128.5500000000002,
+  "Omega": 1222.0500000000002,
+  "Delta": 941.5500000000001,
+  "rho": 627.7,
+  "omega": 627.7,
+  "phi": 814.7,
+  "Kstar": 721.2
+ },
+ "pdg": {
+  "N": 938.9185,
+  "Lambda": 1115.683,
+  "Sigma": 1193.1536666666666,
+  "Xi": 1318.2849999999999,
+  "Delta": 1232.0,
+  "Sigmastar": 1384.5766666666666,
+  "Xistar": 1533.4,
+  "Omega": 1672.45,
+  "rho": 775.26,
+  "omega": 782.66,
+  "phi": 1019.461,
+  "Kstar": 893.6099999999999
+ },
+ "dev_percent": {
+  "N": 0.3,
+  "Lambda": -7.2,
+  "Sigma": -13.3,
+  "Xi": -14.4,
+  "Omega": -26.9,
+  "Delta": -23.6,
+  "rho": -19.0,
+  "omega": -19.8,
+  "phi": -20.1,
+  "Kstar": -19.3
+ },
+ "tests": {
+  "T1": "PASS",
+  "T2": "FAIL",
+  "T3": "FAIL",
+  "T4": "FAIL",
+  "T5": "FAIL"
+ },
+ "verdict": "FAILS",
+ "diagnostic": {
+  "decuplet_steps": [
+   152.5766666666666,
+   148.8233333333335,
+   139.04999999999995
+  ],
+  "octet_step_Lambda_minus_N": 176.7645,
+  "rule_step": 93.5,
+  "spin_split_baryon": 293.0815,
+  "spin_split_meson_rho_minus_pi": 637.22,
+  "octet_plus_decuplet_avg_nonstrange": 1134.3061666666665
+ }
+}

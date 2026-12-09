@@ -1,0 +1,19 @@
+{
+ "beta_pred": -0.2091,
+ "pulls": {
+  "ACT_DR6": -5.731081081081082,
+  "Planck_WMAP": -5.8627659574468085,
+  "Planck_PR4": -10.181999999999999
+ },
+ "sign_match": false,
+ "verdict": "FAIL",
+ "alternative": {
+  "beta": 0.2091,
+  "pulls": {
+   "ACT_DR6": -0.07972972972972958,
+   "Planck_WMAP": -1.4138297872340428,
+   "Planck_PR4": -1.8179999999999996
+  },
+  "note": "requires late twist to continue the tying direction, not relax"
+ }
+}

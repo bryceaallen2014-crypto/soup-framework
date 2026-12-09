@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The soup framework: code, pre-registrations and claims registry"
+authors:
+  - family-names: Allen
+    given-names: Bryce
+version: v172
+date-released: 2026-12-08
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24957763
+    description: "Concept DOI (all versions) of the Zenodo record"
+repository-code: "https://github.com/bryceaallen2014-crypto/soup-framework"
+keywords: [cosmic birefringence, emergent gauge fields, holography, quantum walks, pre-registration]

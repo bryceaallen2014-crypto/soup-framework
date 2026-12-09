@@ -1,0 +1,16 @@
+{
+ "G1": {
+  "b_over_m": 5.43656365691809,
+  "delta": 0.0462671635960652,
+  "pull_VLTI": 1.4029684844007246,
+  "pull_Keck": 0.9585240399562801,
+  "verdict": "PASS"
+ },
+ "W1": {
+  "S_energy_weighted": 5.3833624009063366,
+  "S_volume_in_core": 4.737070065841757,
+  "E4_over_E2_central": 1.4218215776387677,
+  "needed": 1.61,
+  "verdict": "PASS"
+ }
+}

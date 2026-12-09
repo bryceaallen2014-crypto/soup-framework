@@ -1,0 +1,16 @@
+{
+ "reduced_Planck": {
+  "pred_alphaY_inv_MZ": 41.135344149822444,
+  "meas": 98.33333333333334,
+  "ratio_meas_over_pred": 2.39048281631449,
+  "missing_units": 57.1979891835109,
+  "needed_bY_from_extra_modes": 9.501632578149014
+ },
+ "Planck": {
+  "pred_alphaY_inv_MZ": 42.88882444586419,
+  "meas": 98.33333333333334,
+  "ratio_meas_over_pred": 2.292749558977845,
+  "missing_units": 55.444508887469155,
+  "needed_bY_from_extra_modes": 8.833788653015272
+ }
+}

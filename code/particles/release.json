@@ -1,0 +1,13 @@
+{
+ "R1": {
+  "beta_deg": 0.2091,
+  "verdict": "consistent: independent derivation confirms release-outward -> beta>0 (~80% confidence)"
+ },
+ "R2": {
+  "ratio_reion_over_rec": 0.9988490937984678,
+  "verdict": "PASS",
+  "note": "Planck: no significant l-dependence (<1.8 sigma); not blind"
+ },
+ "R3": "registered qualitative: positive cross-correlation of beta map with lensing/LSS",
+ "R4": "puckering predicts small beta: disfavoured"
+}

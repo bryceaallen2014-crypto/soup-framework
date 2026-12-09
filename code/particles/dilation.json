@@ -1,0 +1,19 @@
+{
+ "rows": {
+  "fast": {
+   "growth": 22186.63563008246,
+   "yield_ratio": 0.0032578170573098002
+  },
+  "sweet_parker": {
+   "growth": 5311.549629452625,
+   "yield_ratio": 0.013608081453142466
+  }
+ },
+ "T1": "FAIL",
+ "T2": {
+  "S_minus_1": 7.447063437404348e-43,
+  "verdict": "PASS"
+ },
+ "effective_release_T": 228630.7065990918,
+ "insight": "Helical cascade is self-similar: L ~ (h t^2)^(1/3) set by conserved helicity h and elapsed time, forgetting initial L0. Early slowdown/pinning (T >> T*) cannot change L at T*; only total helicity or physics near T* matters. This also invalidates the release-then-cascade arithmetic in dmrelease.json (catch-up to the attractor)."
+}

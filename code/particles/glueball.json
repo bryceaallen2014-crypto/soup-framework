@@ -1,0 +1,28 @@
+{
+ "method_change": "Full 3D relaxation unwound on the coarse grid (N=32), as in the original knot code. Replaced by: stability test of the converged S^2 knot embedded in the flag medium (6 random smooth out-of-slice perturbations, eps 0.02-0.1) plus published S^2 Skyrme-Faddeev energies. Pass rule unchanged.",
+ "stability": {
+  "E0_embedded": 367.2526341136998,
+  "all_dE_positive": true,
+  "quadratic_scaling": true
+ },
+ "energies": {
+  "E1": 1.204,
+  "E2": 1.967,
+  "E3": 2.754,
+  "source": "Sutcliffe 2007, arXiv:0705.1468, Table 2"
+ },
+ "ratio_E2_E1": 1.6337209302325582,
+ "lattice_2pp_over_0pp": [
+  1.39,
+  0.04
+ ],
+ "window": [
+  1.25,
+  1.53
+ ],
+ "G1": "FAIL",
+ "notes": [
+  "Post hoc, not counted: 1.634 is within 10% of m(0-+)/m(0++) = 1.50(4).",
+  "Classical caveat: in Skyrme-type models higher-spin states are rotational (quantum) excitations of the same soliton, so mapping 2++ to the charge-2 knot may itself be wrong; quantising the Q=1 knot rotations is the fairer test."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "R1": {
+  "winding": -1.0001785090004913,
+  "verdict": "PASS"
+ },
+ "R2": {
+  "bits_per_colour_label": 2,
+  "verdict": "PASS (colour as patterns; bit density and 4pi budget count boundary bits)"
+ },
+ "R3": "registered: theta=2pi/3 = SU(3) centre element; Q = triality/3 mod 1",
+ "caveats": [
+  "Sign of w is orientation convention; |w| = 1.0002.",
+  "Topology protects DM knots, but their energy (mass, 132 TeV) may shift in the larger medium - recompute after building it.",
+  "Risks 2 (extra light modes must be confined) and 4 (new knot types must match hadrons or be confined) remain for the build."
+ ]
+}

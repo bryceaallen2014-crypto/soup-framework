@@ -1,0 +1,71 @@
+{
+ "runs": [
+  [
+   2,
+   0.067,
+   0.00125,
+   8.34e-05,
+   "collapse"
+  ],
+  [
+   3,
+   0.655,
+   0.0015,
+   0.000168,
+   "drifted"
+  ],
+  [
+   4,
+   2.009,
+   0.00173,
+   2.59e-05,
+   "drifted"
+  ],
+  [
+   5,
+   3.202,
+   0.00184,
+   0.000115,
+   "drifted"
+  ],
+  [
+   6,
+   4.097,
+   0.00195,
+   0.000145,
+   "drifted"
+  ],
+  [
+   7,
+   4.752,
+   0.0023,
+   0.000162,
+   "drifted"
+  ],
+  [
+   8,
+   5.488,
+   0.00254,
+   0.000174,
+   "drifted"
+  ],
+  [
+   9,
+   6.281,
+   0.00276,
+   0.000163,
+   "drifted"
+  ],
+  [
+   10,
+   6.974,
+   0.00307,
+   0.000168,
+   "drifted"
+  ]
+ ],
+ "S1": false,
+ "S2": false,
+ "S3": false,
+ "note": "scored by hand from field_log.txt after a scorer syntax error (variable shadowing); criteria unchanged"
+}

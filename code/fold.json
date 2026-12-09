@@ -1,0 +1,41 @@
+{
+ "runs": {
+  "single_nofold": {
+   "B": 17.83389294254019,
+   "slip_link": 129,
+   "a_max": 1.0,
+   "a_min": 1.0,
+   "E_knot": 71.918489809289
+  },
+  "single_fold": {
+   "B": 52.53215226272683,
+   "slip_link": 104,
+   "a_max": 1.0000000000337232,
+   "a_min": 1.000000000004484,
+   "E_knot": 8.091868020186627e-10
+  },
+  "pair_fold": {
+   "B": 52.53212105185078,
+   "slip_link": 75,
+   "a_max": 1.0000000000183469,
+   "a_min": 1.000000000002297,
+   "E_knot": 4.1831269115433273e-10
+  },
+  "pair_nofold": {
+   "B": 17.82296793276248,
+   "slip_link": 73,
+   "a_max": 1.0,
+   "a_min": 1.0,
+   "E_knot": 143.84612442490862
+  }
+ },
+ "G1": "FAIL",
+ "bias_single_fold": 5.24327040746431e-28,
+ "G2_crease_shift": -3.121087605251205e-05,
+ "G2_nofold_pair_shift": -0.010925009777707828,
+ "diagnostic": {
+  "note": "first relaxation: Phi_min = -2.35 (strong field), fold a hits cap 3, knot unties by two 2pi slips (E -> 0); the B = 52.5 values are slips of an already-untied state and are not meaningful",
+  "G1": "FAIL (no rim near 12.3; the Planck-scale fold unties the knot outright)",
+  "rough_unscored": "fold size scales as T/(0.1995 M_P); Delta a ~ 0.18 (comparable to the c~0.75 stretch) would need knot formation near T ~ 0.008 M_P ~ 1e17 GeV; profile differs (non-local), so only indicative"
+ }
+}

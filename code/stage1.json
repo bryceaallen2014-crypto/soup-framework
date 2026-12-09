@@ -1,0 +1,11 @@
+{
+ "D1": "source fixed after setting -> fixed-fold branch",
+ "eta": 3.1644049502829064e-09,
+ "ratio_to_obs": 5.187549098824437,
+ "S1": "FAIL",
+ "S2": {
+  "hubble_time_planck": 56.11126631140645,
+  "fold_light_crossing_planck": 52.0,
+  "ratio": 0.9267301099820179
+ }
+}

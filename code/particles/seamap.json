@@ -1,0 +1,12 @@
+{
+ "inverse_couplings_reduced_Planck": {
+  "hypercharge (unit = electron R charge)": 56.84643269447084,
+  "weak SU(2)": 48.34325355726295,
+  "strong SU(3)": 51.09475596259358
+ },
+ "mean": 52.094814071442464,
+ "max_dev": 0.09121097191194583,
+ "sqrtK_over_U_needed_for_hypercharge": 4.5236953802328825,
+ "K_over_U_hypercharge": 20.463819893140325,
+ "note": "POST HOC observation (not evidence): with natural unit normalisation (k_Y = 1) the three sea-scale couplings lie within about +/-9% of each other; with the grand-unified 5/3 the spread was 37%."
+}

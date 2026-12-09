@@ -1,0 +1,19 @@
+{
+ "F2": {
+  "real_hits": [],
+  "n_real": 0,
+  "chance_mean": 1.0952,
+  "p_value": 1.0,
+  "verdict": "FAIL"
+ },
+ "F3": {
+  "uct": {
+   "offset_yukawa": 0.012700384758467343,
+   "offset_GeV": 2.2111369864491643
+  },
+  "dsb": {
+   "offset_yukawa": 0.00010600773533197007,
+   "offset_GeV": 0.01845594672129599
+  }
+ }
+}

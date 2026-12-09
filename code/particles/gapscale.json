@@ -1,0 +1,27 @@
+{
+ "S1_sqrt_sigma": {
+  "observed": 440,
+  "estimate": 100.524,
+  "ratio": 4.38,
+  "result": "FAIL"
+ },
+ "S2_proton_radius": {
+  "observed": 0.8409,
+  "estimate": 1.963,
+  "ratio": 0.43,
+  "result": "FAIL"
+ },
+ "S3_glueball": {
+  "observed": 1710,
+  "estimate": 100.524,
+  "ratio": 17.01,
+  "result": "FAIL"
+ },
+ "S4_bag": {
+  "observed": 145,
+  "estimate": 100.524,
+  "ratio": 1.44,
+  "result": "PASS"
+ },
+ "verdict": "FAILS"
+}

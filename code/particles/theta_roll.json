@@ -1,0 +1,13 @@
+{
+ "H1": {
+  "xi_soup": 5.709833333333332,
+  "xi_required": 16.46557502935361,
+  "dtheta_per_efold_needed": 6.039654344767662,
+  "verdict": "FAIL"
+ },
+ "H2": {
+  "lambda_T": 1666666666.6666665,
+  "needed": 450000.0,
+  "verdict": "PASS"
+ }
+}

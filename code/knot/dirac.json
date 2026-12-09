@@ -1,0 +1,15 @@
+{
+ "alpha_magnetic": 34.25899975,
+ "G_prime": 31.82326063318857,
+ "radius_m": 6.680260997786289e-20,
+ "gap_edge_GeV": 5108.761147983606,
+ "delta_a_mu": 1.2794454651782602e-09,
+ "delta_a_mu_e11": 127.94454651782603,
+ "muon_measured": "38 +- 63 e-11",
+ "muon_pull_sigma_if_positive": 1.427691214568667,
+ "delta_a_e": 2.9926362798740325e-14,
+ "delta_a_e_e14": 2.9926362798740325,
+ "electron_measured": "Rb: +34 +- 16 e-14; Cs: -101 +- 27 e-14",
+ "LHC_limit_GeV": 5700,
+ "gap_vs_LHC": 0.896273885611159
+}

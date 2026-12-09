@@ -1,0 +1,18 @@
+{
+ "C1": {
+  "f": 0.0264,
+  "consistent": true,
+  "note": "EM untouched; needs a reason EM sea ignores colour gaps"
+ },
+ "C2": {
+  "s": 0.9166666666666666,
+  "f": 0.2451691971848938,
+  "em_effective": 0.2247384307528193,
+  "verdict": "FAIL"
+ },
+ "C3": {
+  "alpha1_inv_GUT": 34.11,
+  "ratio": 1.4978012313104663,
+  "positive_solution": false
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "alphaY_MZ_inv": 98.59920920806891,
+ "alphaY_T_inv": 81.88739981225564,
+ "xi_hypercharge": 10.235924976531955,
+ "xi_photon_lowE": 17.1295,
+ "xi_required": 16.47,
+ "alpha_inv_needed": 131.76,
+ "T1": "FAIL",
+ "note": "mechanism works only with a coupling weaker than ~1/132, i.e. the photon after electroweak breaking (T<~160 GeV), inconsistent with tying at ~4e8 GeV"
+}

@@ -1,0 +1,39 @@
+{
+ "rank_check": {
+  "rankG": 588,
+  "n": 588
+ },
+ "disks": [
+  {
+   "R": 1.5,
+   "S_bits": 5,
+   "cut_bonds": 18,
+   "boundary_sites": 6
+  },
+  {
+   "R": 2.5,
+   "S_bits": 11,
+   "cut_bonds": 30,
+   "boundary_sites": 12
+  },
+  {
+   "R": 3.5,
+   "S_bits": 23,
+   "cut_bonds": 54,
+   "boundary_sites": 24
+  },
+  {
+   "R": 4.5,
+   "S_bits": 29,
+   "cut_bonds": 66,
+   "boundary_sites": 30
+  }
+ ],
+ "linear_fit": {
+  "slope_bits_per_cut_bond": 0.49999999999999994,
+  "intercept_bits": -3.999999999999986
+ },
+ "KP_combination": -4,
+ "gamma_bits": 4,
+ "G2": "FAIL"
+}

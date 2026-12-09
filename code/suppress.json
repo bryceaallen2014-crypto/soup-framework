@@ -1,0 +1,44 @@
+{
+ "combos": {
+  "S_a_twist x B1_knot_rim": {
+   "B": 10.00494,
+   "eps": 1.5450262848466141e-09,
+   "ratio": 10.30017523231076,
+   "verdict": "FAIL"
+  },
+  "S_a_twist x B2_EW_instanton": {
+   "B": 371.9645701850315,
+   "eps": 9.814446482488517e-167,
+   "ratio": 6.542964321659011e-157,
+   "verdict": "FAIL"
+  },
+  "S_a_twist x B3_Y_instanton": {
+   "B": 714.398169426319,
+   "eps": 1.882969314e-315,
+   "ratio": 1.255312875795388e-305,
+   "verdict": "FAIL"
+  },
+  "S_b_parent x B1_knot_rim": {
+   "B": 10.00494,
+   "eps": 1.7975041698848347e-06,
+   "ratio": 11983.361132565564,
+   "verdict": "FAIL"
+  },
+  "S_b_parent x B2_EW_instanton": {
+   "B": 371.9645701850315,
+   "eps": 1.1418257831863395e-163,
+   "ratio": 7.61217188790893e-154,
+   "verdict": "FAIL"
+  },
+  "S_b_parent x B3_Y_instanton": {
+   "B": 714.398169426319,
+   "eps": 2.190671593017e-312,
+   "ratio": 1.4604477286781433e-302,
+   "verdict": "FAIL"
+  }
+ },
+ "B_needed": {
+  "S_a_twist": 12.337100907936577,
+  "S_b_parent": 19.396214394303055
+ }
+}

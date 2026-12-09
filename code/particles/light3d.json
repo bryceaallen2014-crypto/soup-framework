@@ -1,0 +1,27 @@
+{
+ "ice_ok": true,
+ "pinch_ratio": 3.297805813020473e-32,
+ "D1": "PASS",
+ "G": {
+  "0": 0.0,
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.20939326497077604,
+  "5": 0.0,
+  "6": 0.0,
+  "7": 0.0,
+  "8": 0.19608128626994198,
+  "9": 0.0,
+  "10": 0.0,
+  "11": 0.0,
+  "12": 0.19137009380784992
+ },
+ "q": NaN,
+ "D2": "FAIL",
+ "D2_fix_note": "Disclosed fix after seeing D2: along the cube axis, diamond nodes of the same type sit only every 4 units, so r = 2,6,10 had zero counts (invalid points). Refit on the accessible points.",
+ "q_r4_8_12": 0.08330834001755302,
+ "q_r4_8_only(r<=L/3)": 0.09476318619692095,
+ "D2_fixed": "PASS",
+ "D1_note": "Longitudinal field vanishes to rounding error: the ice rule makes the lattice field exactly divergence-free."
+}

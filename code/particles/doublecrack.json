@@ -1,0 +1,28 @@
+{
+ "rows": {
+  "0.157": {
+   "sigma1": 3.1820937114852876,
+   "sigma2": 5.145643930789426,
+   "ratio": 1.6170623486721964
+  },
+  "0.178": {
+   "sigma1": 3.310971645680493,
+   "sigma2": 5.422320940128078,
+   "ratio": 1.6376826866524392
+  },
+  "0.199": {
+   "sigma1": 3.4326800906353196,
+   "sigma2": 5.6864416021405955,
+   "ratio": 1.6565603120587187
+  },
+  "0.707": {
+   "sigma1": 5.456412456104738,
+   "sigma2": 10.443776730622144,
+   "ratio": 1.9140372570144413
+  }
+ },
+ "D1": "FAIL",
+ "solver_check_bps_ratio": 1.9140372570144413,
+ "resolution_note": "N=700 grid: BPS check gives sigma1 13% low and ratio 1.914 (exact 2). Scaling by 2/1.914, central ratio ~1.71; still < 2.03 -> FAIL robust.",
+ "ratio_corrected_central": 1.711267175185412
+}

@@ -1,0 +1,23 @@
+{
+ "I_code": {
+  "x": 318.6517464967085,
+  "y": 315.1839768837838,
+  "z": 164.29329639556494
+ },
+ "I_transverse": 316.9178616902461,
+ "rows": {
+  "l_0.175fm": {
+   "eta": 350.4803963666392,
+   "spin_energy_GeV": 1.8702398650643222,
+   "ratio": 2.0810635058175273
+  },
+  "l_0.983fm": {
+   "eta": 62.3947806349561,
+   "spin_energy_GeV": 0.05927429150864268,
+   "ratio": 1.0342625962477703
+  }
+ },
+ "S1": "FAIL",
+ "post_hoc_l_needed_fm": 0.2913609527437541,
+ "note": "Fail as declared: with l = 0.175 fm the spin-2 energy (1.87 GeV) exceeds M0, outside the semiclassical regime; with the healing length 0.983 fm the ratio is 1.03. Post hoc, not counted: l = 0.29 fm would give 1.39."
+}

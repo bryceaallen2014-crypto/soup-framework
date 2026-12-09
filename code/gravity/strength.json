@@ -1,0 +1,68 @@
+{
+ "S1": {
+  "Gdot_over_G_per_yr": -6.513960592825543e-11,
+  "LLR": 7.6e-14,
+  "factor_over_bound": 857.1000780033609,
+  "G_BBN_over_G0": 9.000031500000001e+31,
+  "verdict": "FAIL"
+ },
+ "S2": {
+  "N_baryons_horizon": 2.7237432904625194e+78,
+  "sqrtN": 1.650376711682069e+39,
+  "MP2_over_mp2": 1.693150534698809e+38,
+  "Gdot_over_G_per_yr": 5.454149543992819e-11,
+  "factor_over_bound": 717.6512557885288,
+  "verdict": "FAIL"
+ },
+ "S3": {
+  "best": {
+   "mass": "m1",
+   "MP": "reduced",
+   "k": 0.5,
+   "dlnMP": 0.6253246033895721,
+   "G_error_pct": 249.26096474670106
+  },
+  "top3": [
+   {
+    "mass": "m1",
+    "MP": "reduced",
+    "k": 0.5,
+    "dln": 0.6253246033895721
+   },
+   {
+    "mass": "m_p",
+    "MP": "Planck",
+    "k": 0.3333333333333333,
+    "dln": -1.6662541680537828
+   },
+   {
+    "mass": "m1",
+    "MP": "Planck",
+    "k": 0.5,
+    "dln": 2.2375430408291805
+   }
+  ],
+  "chance_at_best_tolerance": 0.50945,
+  "required_dln": 1e-05,
+  "verdict": "FAIL"
+ },
+ "S4": {
+  "bit_spacing_m": 3.2325100478571e-35,
+  "bits_per_m2": 9.57018279289467e+68,
+  "horizon_bits": 2.2654412301710247e+122,
+  "bits_written_per_sec": 4.676209502210649e+104,
+  "bits_written_per_year": 1.4756994898696276e+112,
+  "padmanabhan_residual": 4.440892098500626e-16,
+  "note": "(c) is an identity once G is given: consistency, not derivation",
+  "verdict": "PASS (reformulation)"
+ },
+ "S5": {
+  "m1_implied_meV": 2.240365323459296,
+  "registered": 2.279,
+  "diff_pct": 1.7244810985133974,
+  "G_implied_over_G": 0.9338950367164554,
+  "caveat": "registered 2.279 meV was itself set from rho_DE (which used G): circular until m1 is measured independently",
+  "sum_mnu_meV": 61.39577841072102,
+  "verdict": "PASS-as-worded, NOT independent"
+ }
+}

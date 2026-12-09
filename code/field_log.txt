@@ -1,0 +1,16 @@
+2 R_end 0.067 drift first 1.25e-03 last 8.34e-05 collapse
+3 R_end 0.655 drift first 1.50e-03 last 1.68e-04 drifted
+4 R_end 2.009 drift first 1.73e-03 last 2.59e-05 drifted
+5 R_end 3.202 drift first 1.84e-03 last 1.15e-04 drifted
+6 R_end 4.097 drift first 1.95e-03 last 1.45e-04 drifted
+7 R_end 4.752 drift first 2.30e-03 last 1.62e-04 drifted
+8 R_end 5.488 drift first 2.54e-03 last 1.74e-04 drifted
+9 R_end 6.281 drift first 2.76e-03 last 1.63e-04 drifted
+10 R_end 6.974 drift first 3.07e-03 last 1.68e-04 drifted
+Traceback (most recent call last):
+  File "/home/claude/work/field_score.py", line 17, in <module>
+    S1=any(sum(abs(Re-x)<=0.3 for x in Re)>=7 and x>0.5 for x in Re)
+  File "/home/claude/work/field_score.py", line 17, in <genexpr>
+    S1=any(sum(abs(Re-x)<=0.3 for x in Re)>=7 and x>0.5 for x in Re)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()

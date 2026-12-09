@@ -1,0 +1,64 @@
+{
+ "TB1_combinations": {
+  "U:AF/equal D:AF/equal": [],
+  "U:AF/equal D:AF/unequal": [
+   2.0
+  ],
+  "U:AF/unequal D:AF/equal": [
+   -1.0
+  ],
+  "U:AF/unequal D:AF/unequal": [],
+  "U:AF/equal D:F/equal": [],
+  "U:AF/equal D:F/unequal": [
+   2.0
+  ],
+  "U:AF/unequal D:F/equal": [
+   -1.0
+  ],
+  "U:AF/unequal D:F/unequal": [],
+  "U:F/equal D:AF/equal": [],
+  "U:F/equal D:AF/unequal": [
+   2.0
+  ],
+  "U:F/unequal D:AF/equal": [
+   -1.0
+  ],
+  "U:F/unequal D:AF/unequal": [],
+  "U:F/equal D:F/equal": [],
+  "U:F/equal D:F/unequal": [
+   0.0,
+   2.0
+  ],
+  "U:F/unequal D:F/equal": [
+   -1.0,
+   1.0
+  ],
+  "U:F/unequal D:F/unequal": []
+ },
+ "TB1_both_found": [],
+ "TB1": "PASS",
+ "TB2_triangle_charges": [
+  -1.0,
+  0.0,
+  1.0,
+  2.0
+ ],
+ "TB2_switches": [
+  {
+   "flux_before": -1,
+   "flux_after": 1,
+   "dq": -1.0
+  },
+  {
+   "flux_before": -1,
+   "flux_after": 1,
+   "dq": -1.0
+  },
+  {
+   "flux_before": -1,
+   "flux_after": 1,
+   "dq": -1.0
+  }
+ ],
+ "TB2": "PASS"
+}

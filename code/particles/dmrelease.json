@@ -1,0 +1,20 @@
+{
+ "m_over_3": {
+  "T_rel": 44000.0,
+  "ratio": 1.4882592634565928
+ },
+ "m": {
+  "T_rel": 132000.0,
+  "ratio": 0.715480427742097
+ },
+ "freezeout_m_over_25": {
+  "T_rel": 5280.0,
+  "ratio": 6.117271608784701
+ },
+ "D1": "PASS",
+ "D2": {
+  "knots_per_patch": 1.4261780825587405e+22,
+  "verdict": "PASS"
+ },
+ "status_after_unlink": "D1 pass lacks a mechanism: topological unlinking barrier ~1e12 knot masses (permanent pin); if plasma reconnection lets lines slip instead, there is no pin to release at m/3. Withdrawn as support."
+}
