@@ -50,3 +50,23 @@ from the grains), and whether the sign makes couplings grow toward large scales.
   4. Different particles (proton x = 43, electron x = 51) would need different sectors or couplings; the proton's lightness
      is itself transmutation in real QCD, the electron's is not (it comes from a small Higgs coupling).
 - Pre-mortem: if the 2D layer is Abelian or discrete, candidate 1 fails and candidate 2 (self-organized criticality) is next.
+
+## Condition 1: are the 2D layer's bits arrow-like? (paper, 2026-12-09 15:20) -> PASS (conditional)
+- The soup has used two pictures of its bits:
+  (A) spin-ice / ring-flip bits (v76, v87, v90 and the "flips" tests): two-state Ising-type bonds on a 3D diamond lattice.
+      These are switch-like; they are the bulk model of emergent light, not the 2D layer.
+  (B) the 2D gate layer (v143-v150): each site carries a two-component quantum state (the "coin"), which is why its
+      particles have spin 1/2. A two-component quantum state is a qubit, and every qubit state is a point on a sphere
+      (the Bloch sphere): a full 3D arrow with SU(2) / O(3) symmetry. Arrow-like.
+- So the 2D layer qualifies, through picture (B).
+- Known physics for exactly this case: a 2D layer of interacting quantum spins (qubits) is described at long distances
+  by the O(3) sigma model, and at a temperature T its correlation length grows as exp(2 pi rho_s / T)
+  (Chakravarty, Halperin and Nelson 1989; Hasenfratz and Niedermayer 1991), rho_s = spin stiffness. The hierarchy then
+  needs rho_s / T ~ 8.3-9.5 (the "beta" above), a ratio of two ordinary energies.
+- Conditions it adds:
+  (i) neighbouring qubits must interact (an exchange coupling); the v143 gate layer was a single free walker, so the
+      layer-as-a-magnet is a new ingredient to justify.
+  (ii) any easy-axis anisotropy must be weak, or the growth stops early (consistent with the core model's weak 3D gap).
+  (iii) the layer needs a temperature: a natural candidate is the horizon temperature of the layer itself (principle 2),
+      which would make condition 3 (what fixes beta) the ratio of the layer's stiffness to its horizon temperature.
+- Pre-mortem: if the layer's qubits do not interact, or are strongly anisotropic, the mechanism fails.
