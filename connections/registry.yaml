@@ -169,3 +169,15 @@ connections:
       - "Zaanen, Balm, Beekman, Crystal gravity, arXiv:2109.11325"
       - "Weinberg, Witten, Limits on massless particles, Phys. Lett. B 96 (1980) 59"
     caveats: "A minority research program; crystal gravity breaks Lorentz symmetry at the lattice scale, so it inherits the R5 risk."
+  - id: C14
+    title: "Gravity from fluid sources, sinks and pulsating bubbles (historical hydrodynamic gravity)"
+    theories: [Bjerknes pulsating spheres, Riemann aether sinks, Le Sage push gravity, soup knot outflow]
+    link: "In-phase pulsating spheres and like sources/sinks in an ideal fluid attract with an inverse-square force; Le Sage shadowing also gives 1/r^2."
+    grade: 2
+    soup_grade: 0
+    soup_link: "Paper checks (problems/SG1_derive.md): push gravity fails (drag, heating, shielding); pulsating knots fail (mismatched clocks; shared pulse squeezed between radiation and instant action); steady outflow sources give orbit growth ~2e-11/yr vs ~1e-13/yr limits."
+    soup_tests: []
+    sources:
+      - "Bjerknes, Fields of Force (Columbia University Press, 1906)"
+      - "Lagally, Berechnung der Kraefte und Momente, die stroemende Fluessigkeiten auf ihre Begrenzung ausueben, ZAMM 2 (1922) 409"
+    caveats: "Historical analogies; all known versions conflict with observations, consistent with the soup checks."

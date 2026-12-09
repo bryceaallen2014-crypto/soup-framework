@@ -40,3 +40,33 @@
   3. *Stop deriving:* keep the two-field rule as an honest translation ("consistent, not derived").
 - **Question for the user:** pursue the crystal route (fix 1)?
 - **Decision:** pending.
+
+## Repulsion-looks-like-attraction check (user, 23:23)
+- Push gravity (Le Sage): FAIL (drag on orbits, heating, gravitational shielding not observed). Dropped.
+- Pulsating bubbles (Bjerknes; in-phase attract): FAIL for knots with their own clocks (electron and proton rhythms differ
+  1836x, so the attraction averages to zero). Fix 1 = shared pulse (below).
+- Residual-tension attraction: same as the crystal route (fix 2).
+
+## Fix 1: shared pulse / steady sources (paper, 23:30) -> FAIL
+- Steady sources (knots emit soup at a constant rate Q = k m) attract each other in an incompressible medium (Lagally
+  force F = rho Q1 Q2 / 4 pi r^2): universal, 1/r^2, and masses add. If the emitted volume drives cosmic expansion, the
+  medium's inertial density comes out at Omega_m^2/6 = 1.6% of critical density (finite, natural). BUT a source moving
+  through the medium feels a thrust rho Q V along its motion, so orbits would grow at ~2e-11 per year, vs planetary
+  ephemeris and lunar laser ranging limits ~1e-13 per year: FAIL by ~100x (order of magnitude; assumes the medium's
+  rest frame ~ the CMB frame and that creation drives expansion).
+- Shared high-frequency pulse: no average thrust, but pulsating bodies radiate into a compressible medium (power
+  G m^2 omega^2 / c); keeping Earth's loss below its internal heat needs a period longer than ~82 years, which then acts
+  as steady (thrust returns). In a perfectly incompressible medium nothing radiates, but then the attraction acts
+  instantly, contradicting gravitational waves travelling at light speed (GW170817, 1e-15). FAIL (squeezed).
+### Pause and analyse (fix 1)
+- Diagnosis: wrong mechanism (hydrodynamic source forces carry either a velocity thrust or instant action/radiation).
+- Possible fixes: none found that is not tuning (a medium incompressible for some effects but not others).
+- Decision: drop; recorded as a historical-type attempt (Bjerknes 1870s, Riemann's aether sinks).
+
+## Fix 2: crystal route kill test (b): does stiffness give Newton's G? (paper, 23:30) -> PASS weakly (consistency)
+- Dimensional estimate for a world crystal: 1/(16 pi G) ~ eps / a^2 in Planck units (eps = dimensionless shear
+  stiffness). With the soup's grain spacing a = 2 l_P, the measured G needs eps ~ 0.08: an order-one number, no
+  enormous hierarchy (the Sakharov route missed by 1e34-1e62).
+- Not a prediction: a = 2 l_P was itself fixed from G (bit density). A real prediction needs eps from the soup's own
+  microscopic stiffness (K/U = 20.46 in grain units) converted to physical units.
+- Next for the crystal route: kill test (a) (dislocation density of the packing), then derive eps from the chain stiffness.
