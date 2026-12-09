@@ -70,3 +70,18 @@ from the grains), and whether the sign makes couplings grow toward large scales.
   (iii) the layer needs a temperature: a natural candidate is the horizon temperature of the layer itself (principle 2),
       which would make condition 3 (what fixes beta) the ratio of the layer's stiffness to its horizon temperature.
 - Pre-mortem: if the layer's qubits do not interact, or are strongly anisotropic, the mechanism fails.
+
+## Condition 3: what fixes stiffness / temperature ~ 8.3-9.5? (paper, 2026-12-09 15:30) -> PARTIAL (narrowed, not fixed)
+- Which temperature? The cosmological horizon (T = hbar H / 2 pi) gives stiffness/temperature ~ E_P/(hbar H) ~ 1e61:
+  the patches would be effectively infinite, no hierarchy. FAIL for that choice.
+- The local horizons at every point (principle 2), at the grain scale: an Unruh temperature for grain-scale
+  acceleration, T ~ E_grain / (2 pi). Then xi/a ~ exp(2 pi rho_s / T) = exp(4 pi^2 rho_s / E_grain), and the hierarchy
+  needs rho_s ~ 1.3 (proton) to 1.5 (electron) grain energies: an order-one number, so no tuning (PASS for naturalness).
+- Not fixed yet: nothing in the soup sets rho_s in grain energies. For a spin-1/2 square-lattice quantum magnet the
+  stiffness is rho_s ~ 0.175 J, so the exchange would need J ~ 7.5-8.6 grain energies; other lattices give other factors.
+- Pause and analyse (indeterminate):
+  - Diagnosis: missing ingredient: the layer's exchange coupling J in grain energies (ties to the interaction check).
+  - Possible fixes: (1) derive J from how neighbouring bits share a horizon (entanglement per bit = ln 2 or 1/4 per
+    Planck area, Jacobson's first law); (2) take J from the soup's earlier gate-layer rules (coin angle) if they imply an
+    exchange; (3) accept "order one, not derived" and move on.
+  - Decision: pending the user.
