@@ -31,3 +31,16 @@ def test_v158_barrier_vs_stretch(work):
     out=run(work,'wall.py'); assert 'W1 True' in out and 'W2 True' in out
 def test_v166_strand_release(work):
     assert 'PASS True' in run(work,'release.py')
+
+def test_connections_registry_wellformed():
+    txt=(ROOT/'connections/registry.yaml').read_text()
+    claims=set(c for c,_,_ in registry())
+    blocks=txt.split('  - id: ')[1:]
+    assert len(blocks)>=10
+    for b in blocks:
+        cid=b.split('\n')[0].strip()
+        g=int(re.search(r'\n    grade: (\d)',b).group(1)); sg=int(re.search(r'soup_grade: (\d)',b).group(1))
+        assert 1<=g<=4 and 0<=sg<=4, cid
+        assert re.search(r'sources:\n      - ',b), f'{cid} has no sources'
+        for t in re.search(r'soup_tests: \[(.*)\]',b).group(1).replace(' ','').split(','):
+            assert t=='' or t in claims, f'{cid} cites unknown claim {t}'

@@ -1,0 +1,130 @@
+# Connections registry: where existing theories (and the soup) point in the same direction.
+# grade (how strong the link between the theories is; see connections/README.md):
+#   1 analogy | 2 shared mathematics | 3 proven equivalence (within stated models) | 4 tested prediction
+# soup_grade: the same scale applied to the soup's own link to the connection.
+# soup_tests: claim ids in claims/registry.yaml that touch this connection.
+connections:
+  - id: C01
+    title: "A 3D interior as protected information on a 2D boundary"
+    theories: [holography (AdS/CFT), quantum error correction, soup 2D code layer]
+    link: "In AdS/CFT the interior (bulk) can be rebuilt from parts of the boundary the way a quantum error-correcting code rebuilds a message from damaged pieces."
+    grade: 3
+    soup_grade: 1
+    soup_link: "Only states that fit the code subspace translate into the bubble (fit fraction 2^(k-n)); mechanism works in a toy, gives the wrong matter amount at the soup's knot size."
+    soup_tests: [v156]
+    sources:
+      - "Almheiri, Dong, Harlow, Bulk locality and quantum error correction in AdS/CFT, JHEP 04 (2015) 163, doi:10.1007/JHEP04(2015)163, arXiv:1411.7041"
+      - "Pastawski, Yoshida, Harlow, Preskill, Holographic quantum error-correcting codes, JHEP 06 (2015) 149, arXiv:1503.06237"
+    caveats: "Proven in anti-de Sitter space, which is unlike our universe; the soup version is a toy."
+  - id: C02
+    title: "Reversible gate networks give relativistic spin-1/2 particles"
+    theories: [quantum cellular automata / quantum walks, Dirac equation, soup gate layer]
+    link: "Simple unitary update rules on a lattice limit to the Dirac equation."
+    grade: 3
+    soup_grade: 3
+    soup_link: "The soup's gate layer reproduces this (levels, zero-point energy, spin-1/2 doubling). A re-derivation of known physics, not new evidence."
+    soup_tests: [v143]
+    sources:
+      - "Meyer, From quantum cellular automata to quantum lattice gases, J. Stat. Phys. 85 (1996) 551, arXiv:quant-ph/9604003"
+      - "Bialynicki-Birula, Weyl, Dirac, and Maxwell equations on a lattice as unitary cellular automata, Phys. Rev. D 49 (1994) 6920"
+    caveats: "Lattice fermions face the Nielsen-Ninomiya doubling theorem; chirality (the weak force) is not obtained this way."
+  - id: C03
+    title: "Particles guided by their own wave; the Born rule as an equilibrium"
+    theories: [de Broglie-Bohm pilot-wave theory, Valentini quantum equilibrium, walking droplets, soup knots and wake]
+    link: "In pilot-wave theory, |psi|^2 statistics arise by relaxation (an H-theorem). Bouncing droplets guided by their own surface waves show orbit quantization and wave-like statistics at tabletop scale."
+    grade: 2
+    soup_grade: 2
+    soup_link: "Soup knots settle onto a theory-predicted orbit ladder (v134, v137) and relax to |psi|^2 under block readout (v145); collapse and runaway appear without the full guiding structure (v141, v142)."
+    soup_tests: [v131, v134, v137, v141, v142, v145]
+    sources:
+      - "Valentini, Signal-locality, uncertainty, and the subquantum H-theorem I, Phys. Lett. A 156 (1991) 5"
+      - "Couder, Fort, Single-particle diffraction and interference at a macroscopic scale, Phys. Rev. Lett. 97 (2006) 154101"
+      - "Bush, Pilot-wave hydrodynamics, Annu. Rev. Fluid Mech. 47 (2015) 269"
+    caveats: "The droplet double-slit result is disputed (Andersen et al., arXiv:1405.0466; Pucci et al., J. Fluid Mech. 2018). Droplets are classical and lack entanglement; the analogy has limits."
+  - id: C04
+    title: "Polarization of ancient light rotated by a parity-violating vacuum"
+    theories: [cosmic birefringence measurements, axion-like fields, soup prediction beta = +alpha/2]
+    link: "Planck data hint that CMB polarization is rotated by a small angle beta; the usual explanation is an axion-like field coupled to light."
+    grade: 2
+    soup_grade: 1
+    soup_link: "The soup predicts beta = +alpha/2 = +0.209 deg (published on Zenodo). Measurements so far (about 0.30-0.35 +/- 0.11-0.14 deg) are roughly 1 sigma away from it; not yet a decisive test."
+    soup_tests: []
+    soup_note: "Prediction made before v131; see the Zenodo papers record 10.5281/zenodo.24957763."
+    sources:
+      - "Minami, Komatsu, New extraction of the cosmic birefringence from the Planck 2018 polarization data, Phys. Rev. Lett. 125 (2020) 221301, arXiv:2011.11254"
+      - "Diego-Palazuelos et al., Cosmic birefringence from the Planck data release 4, Phys. Rev. Lett. 128 (2022) 091302, arXiv:2201.07682"
+    caveats: "Measurements depend on assumptions about galactic dust; the signal is not yet established. Becomes grade 4 only if future data land on +0.209 deg."
+  - id: C05
+    title: "No faster-than-light signalling forces quantum mechanics to be linear"
+    theories: [relativity (no signalling), linearity of quantum mechanics, soup layer]
+    link: "Adding deterministic nonlinear terms to quantum mechanics allows superluminal signalling through entangled pairs."
+    grade: 3
+    soup_grade: 3
+    soup_link: "Reproduced inside the soup: linear layer gives no signal (4e-16); any tested nonlinearity signals. A re-derivation of a known theorem."
+    soup_tests: [v146]
+    sources:
+      - "Gisin, Weinberg's non-linear quantum mechanics and supraluminal communications, Phys. Lett. A 143 (1990) 1"
+      - "Polchinski, Weinberg's nonlinear quantum mechanics and the Einstein-Podolsky-Rosen paradox, Phys. Rev. Lett. 66 (1991) 397"
+    caveats: "Applies to deterministic nonlinear dynamics with standard measurement; some stochastic or specially constructed nonlinear theories avoid it."
+  - id: C06
+    title: "Light emerging from a lattice medium"
+    theories: [quantum spin ice, string-net condensation, emergent U(1) gauge theory, soup vacuum]
+    link: "Certain 3D frustrated magnets and string-net models have collective excitations that obey Maxwell's equations (artificial photons, charges, monopoles); string-nets also give emergent fermions."
+    grade: 3
+    soup_grade: 0
+    soup_link: "Not yet tested in the soup. This is the planned soup-lab rung 1: show light with two polarizations and one speed emerging in 3D."
+    soup_tests: []
+    sources:
+      - "Hermele, Fisher, Balents, Pyrochlore photons: the U(1) spin liquid in a S=1/2 three-dimensional frustrated magnet, Phys. Rev. B 69 (2004) 064404, arXiv:cond-mat/0305401"
+      - "Levin, Wen, String-net condensation: a physical mechanism for topological phases, Phys. Rev. B 71 (2005) 045110, arXiv:cond-mat/0404617"
+      - "Castelnovo, Moessner, Sondhi, Magnetic monopoles in spin ice, Nature 451 (2008) 42"
+    caveats: "Such emergent light is stable only in 3 or more dimensions (Hermele et al.); a purely 2D layer cannot host it, so the soup's light must live in the 3D bubble. Emergent photons in these models are not perfectly Lorentz invariant."
+  - id: C07
+    title: "Particles as knots in a field"
+    theories: [Kelvin vortex atoms, knotted solutions of Maxwell's equations, soup knots]
+    link: "Kelvin proposed atoms as knotted vortices in the aether (1867). Modern work shows Maxwell's equations allow light whose field lines form knots and links."
+    grade: 2
+    soup_grade: 1
+    soup_link: "Soup knots form almost instantly on release of a stretched strand and do not unwind (v166). Whether knots can carry charge, mass and spin as observed is untested."
+    soup_tests: [v166]
+    sources:
+      - "Thomson (Lord Kelvin), On vortex atoms, Proc. R. Soc. Edinburgh 6 (1867) 94"
+      - "Ranada, A topological theory of the electromagnetic field, Lett. Math. Phys. 18 (1989) 97"
+      - "Irvine, Bouwmeester, Linked and knotted beams of light, Nature Physics 4 (2008) 716"
+      - "Kedia, Bialynicki-Birula, Peralta-Salas, Irvine, Tying knots in light fields, Phys. Rev. Lett. 111 (2013) 150404, arXiv:1302.0342"
+    caveats: "Kelvin's theory failed to reproduce atomic properties. Knotted light in free space spreads out; it is not a stable particle on its own."
+  - id: C08
+    title: "The vacuum as a superfluid; swirl comes in quanta"
+    theories: [superfluid helium vortex quantization, superfluid-vacuum analogies, soup gate layer]
+    link: "Vortices in superfluids carry circulation in units of h/m, and superfluid helium reproduces analogues of gauge fields, gravity and fermions."
+    grade: 2
+    soup_grade: 2
+    soup_link: "The soup layer behaves as a spinor superfluid; band-projected vortices carry h/m_eff within 1% (v150), after three failed attempts that exposed an extra spin current (v147-v149)."
+    soup_tests: [v147, v148, v149, v150]
+    sources:
+      - "Volovik, The Universe in a Helium Droplet (Oxford University Press, 2003)"
+      - "Feynman, Application of quantum mechanics to liquid helium, Progress in Low Temperature Physics 1 (1955) 17"
+    caveats: "Superfluid analogues give emergent relativity only approximately and at low energy."
+  - id: C09
+    title: "Field expulsion in superconductors and the origin of mass"
+    theories: [Meissner effect, Anderson-Higgs mechanism, soup boundary/expulsion idea]
+    link: "A superconductor expels magnetic fields and gives the photon an effective mass inside it; the Higgs mechanism is the relativistic version of the same mathematics."
+    grade: 3
+    soup_grade: 1
+    soup_link: "Tested whether a condensing soup expels net twist like a Meissner state: no expulsion, but net twist was trapped as whole knots (v154, partial)."
+    soup_tests: [v154, v155]
+    sources:
+      - "Anderson, Plasmons, gauge invariance, and mass, Phys. Rev. 130 (1963) 439"
+      - "Higgs, Broken symmetries and the masses of gauge bosons, Phys. Rev. Lett. 13 (1964) 508"
+    caveats: "The soup link so far is a failed expulsion test with a partial lock-in result."
+  - id: C10
+    title: "Our universe inside a black hole; a bounce instead of a singularity"
+    theories: [Einstein-Cartan torsion cosmology, black-hole cosmology, soup bubble]
+    link: "With spin-torsion coupling, collapse inside a black hole can bounce into an expanding universe, and the bounce can replace inflation."
+    grade: 2
+    soup_grade: 2
+    soup_link: "The soup used Poplawski's bounce equations directly: inflation ends at 4.2e18 GeV, about 1.6e5 times too hot for the knot scale the soup needs (v152, failed); inherited matter excess is diluted away (v153)."
+    soup_tests: [v152, v153]
+    sources:
+      - "Poplawski, Cosmology with torsion: an alternative to cosmic inflation, Phys. Lett. B 694 (2010) 181, arXiv:1007.0587"
+    caveats: "Einstein-Cartan cosmology is a minority approach; its predictions are not yet distinguished from standard inflation by data."
