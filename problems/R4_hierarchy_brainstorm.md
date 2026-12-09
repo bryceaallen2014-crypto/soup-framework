@@ -32,3 +32,21 @@ Core model v1: knot size / grain size = L/a ~ 1/(e f a). Need ~6.5e18 (proton), 
 Kill test for candidate 1 on paper: write how the stiffness f and light coupling e would change with scale in the core
 model (Faddeev-type models are not renormalizable in 3+1 dimensions; the running would have to come from the 2D layer or
 from the grains), and whether the sign makes couplings grow toward large scales.
+
+## Kill test, candidate 1 (paper, 2026-12-09 15:10): does anything in the soup run slowly with scale? -> PASS (conditional)
+- The 3D bulk field alone does not: in 3+1 dimensions the stiffness f of a sigma model has units of mass and does not run
+  logarithmically (and the Faddeev-type model is not renormalizable), so the bulk cannot make the hierarchy by itself.
+- The 2D layer can. A unit 3-vector field on a 2D surface (the O(3) sigma model) is the textbook example of a coupling
+  that grows slowly with distance (asymptotic freedom, Polyakov 1975): its correlation length is
+  xi ~ a exp(2 pi beta) (one loop; beta = stiffness at the grain scale), with a known lattice prefactor.
+  Needed: xi/a ~ 6.5e18 (proton) to 1.2e22 (electron) -> beta ~ 6.9-8.1 at one loop, ~8.1-9.3 with the lattice
+  prefactor (xi ~ 0.01 exp(2 pi beta)/(2 pi beta)). Ordinary numbers: no tuning.
+- Conditions (each a later kill test):
+  1. The 2D layer's bits carry a continuous non-Abelian symmetry (an O(3)/SU(2)-type direction, the same 3-vector n as
+     the bulk knots). A U(1)/XY or Ising-type bit would NOT give an exponential hierarchy (power laws or tuning).
+  2. A projection rule: the 2D layer's correlation length becomes the 3D knot size (L ~ xi). Holographically plausible,
+     not derived.
+  3. What fixes beta ~ 8-9 at the grain scale (another soup number needed).
+  4. Different particles (proton x = 43, electron x = 51) would need different sectors or couplings; the proton's lightness
+     is itself transmutation in real QCD, the electron's is not (it comes from a small Higgs coupling).
+- Pre-mortem: if the 2D layer is Abelian or discrete, candidate 1 fails and candidate 2 (self-organized criticality) is next.

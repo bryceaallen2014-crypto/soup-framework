@@ -84,7 +84,7 @@ problems:
     kill_test: "Not yet."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "Brainstorm done (problems/R4_hierarchy_brainstorm.md): candidates = logarithmic running (dimensional transmutation, x ~ 43-51), self-organized criticality, large-number holographic link (numerology risk). Next: kill test for running in the core model."
+    next: "Brainstorm done (problems/R4_hierarchy_brainstorm.md): candidates = logarithmic running (dimensional transmutation, x ~ 43-51), self-organized criticality, large-number holographic link (numerology risk). Kill test 1 PASS (conditional): the bulk cannot run, but a 2D O(3)-type layer is asymptotically free and gives xi/a ~ exp(2 pi beta) with beta ~ 8-9 (no tuning). Conditions: non-Abelian bits, projection L ~ xi, what fixes beta."
   - id: R5
     title: "Gravity at large scales and an invisible grain at small scales"
     status: not_started
