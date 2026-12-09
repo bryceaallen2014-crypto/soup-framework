@@ -125,3 +125,5 @@ eps = U a in Planck units; with a = 2 l_P, eps = 2U (U in Planck energies). Need
 - Decision (recommended): best candidate = fix 1 via T_set as a self-consistency check (recorded, not claimed); close the
   gravity derivation as "consistent and self-consistent, not predictive"; move the real target (alpha_G, K/U hierarchy)
   to the particle-mass program (R4).
+
+## Thread closed (user, 23:44): consistent and self-consistent, not predictive. alpha_G target moved to R4.

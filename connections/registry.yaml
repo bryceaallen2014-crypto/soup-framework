@@ -161,7 +161,7 @@ connections:
     link: "Defects in a crystal give the same non-Euclidean geometry as curved space; with second-gradient elasticity, or ordinary elasticity with proliferated dislocations, the forces between defects reproduce Einstein gravity at long distances."
     grade: 2
     soup_grade: 1
-    soup_link: "The soup's jammed grains form randomly oriented hexagonal patches (dislocation-rich polycrystal); shear is visible while uniform density is not. Candidate route to derive the two-field rule (problems/SG1_derive.md); untested."
+    soup_link: "Derivation route checked on paper (problems/SG1_derive.md): soup packing passes only if quantum-melted (grains < ~10 Planck masses; hexatic in 2D); stiffness gives G self-consistently (0.82) but circularly. Gravity thread closed as consistent and self-consistent, not predictive; real target alpha_G moved to R4."
     soup_tests: []
     sources:
       - "Kleinert, Gravity as theory of defects in a crystal with only second-gradient elasticity, Ann. Phys. (Leipzig) 44 (1987) 117"
