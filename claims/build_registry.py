@@ -62,6 +62,7 @@ C=[
 ("v185","Derive the power linking twist to matter excess (paper, variant 2)","failed","twist_power_predeclared.md","Mirror symmetry (antiparticle = mirror knot) requires an odd power; beta^4 is even so excluded. Odd powers miss: beta^3 185x high, beta^5 230x low."),
 ("v186","Knotted threads from colliding shell waves (simulation, 8-wavelength box)","failed","knotcount_predeclared.md","0 knots among 437 closed loops (A fail); median loop radius 0.36 wavelengths (B pass); no handedness signal in writhe at eps = +-1 (C fail). Box too small: knotting lives in long loops that wrap."),
 ("v187","Bigger box: knots and Hopf-type linking from colliding shell waves (variant 2)","failed","knotcount2_predeclared.md","1 trefoil among ~4,700 closed loops (eps=+1 only; A fail); linking shows no sign flip with twist (C fail). Linear colliding waves make knots rarely, unbiased, not self-holding. Shell-wave candidate parked."),
+("v188","R4 target audit: electron size and counting-rule density (paper)","partial","r4_audit_predeclared.md","T1 FAIL: LEP electron radius < 2.8e-19 m (L/a < 10^15.9) excludes Compton-size electron knots (10^22.1); R4 target corrected to the proton (10^19.4). T2 PASS marginal: c = 0.15 fits proton radius; max density 1.7e45/m^3 vs neutron-star cores 1.3e45. T3: c at edge of order one."),
 ]
 KNOWN={"v143":"quantum walks are known to reproduce the Dirac equation","v146":"Gisin 1990 / Polchinski 1991 theorem"}
 out=["# Claims registry, v131-v172. Older results (v1-v130): see code/README_HANDOFF.md (migration pending).",

@@ -38,6 +38,10 @@ E = integral [ (f^2/2) |d n|^2 + (1/(4 e^2)) F_ij F_ij + V(n) ]
   (v174, 1D). ADOPTED.
 
 ## 4. What the hierarchy question becomes
+**Correction (v188, 2026-12-09):** the electron cannot be a Compton-size knot (LEP: radius < 2.8e-19 m, i.e. < 10^15.9 grains).
+The hierarchy target is the proton (0.84 fm, 10^19.4 grains). Lepton masses are not hbar c / L; they need a light mode on a small
+knot (see the zero-mode result) and move to R2/R3. Best current route: hologram counting L = c (a^2 R)^(1/3), c = 0.15 (v183, v188).
+
 L/a ~ 1/(e f a). Knots 1e19-1e22 grains wide require e f a ~ 1e-19 to 1e-22: the stiffness f (or the light coupling e)
 must be tiny compared with the grain scale. This is the same question as gravity's weakness (G m^2 / hbar c) and particle
 masses. OPEN; next main thread (R4).

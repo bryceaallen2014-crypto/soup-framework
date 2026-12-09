@@ -354,3 +354,9 @@ claims:
     preregistration: code/knotcount2_predeclared.md
     sha256: 34599d9677fac1beffbeca7413c26c05ece31ff87467917ca1ff2b51cc27c84c
     summary: "1 trefoil among ~4,700 closed loops (eps=+1 only; A fail); linking shows no sign flip with twist (C fail). Linear colliding waves make knots rarely, unbiased, not self-holding. Shell-wave candidate parked."
+  - id: v188
+    title: "R4 target audit: electron size and counting-rule density (paper)"
+    result: partial
+    preregistration: code/r4_audit_predeclared.md
+    sha256: 8f70b235f287a024ded847df557bb21678d0d4ba96e08c8041139b6fab000cc0
+    summary: "T1 FAIL: LEP electron radius < 2.8e-19 m (L/a < 10^15.9) excludes Compton-size electron knots (10^22.1); R4 target corrected to the proton (10^19.4). T2 PASS marginal: c = 0.15 fits proton radius; max density 1.7e45/m^3 vs neutron-star cores 1.3e45. T3: c at edge of order one."
