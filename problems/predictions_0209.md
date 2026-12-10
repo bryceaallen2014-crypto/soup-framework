@@ -40,3 +40,15 @@ Intermediate z_step (6-10) gives a ratio between 0 and 1 set by the reionization
 - L-b: a reason for exactly one slip (n = 1) and its epoch (v230); candidate triggers: matter-Lambda equality (z ~ 0.3, A'-late) or an
   event before reionization (A'-early).
 - L-c: why the medium has no compression stiffness (v231), which is what makes light purely twist.
+
+
+## v245 (pre-registered, code/nwind_predeclared.md): n = 1 as the minimal slip - PASS
+With the photon field compact and charges whole (v235-v244), the twist angle is periodic. Reece 2023 (arXiv:2309.03939): in the
+minimal Standard Model gauge group E + (4/3)N is an integer, so a slip of the photon's own twist (no gluon coupling, N = 0) has integer
+E, and a full 2 pi slip rotates light by E alpha/2. Allowed values form a LADDER:
+  beta = k x alpha/2 = k x 0.2091 deg (k integer).
+n = 1 is the smallest non-zero rung: derived as minimal rather than fitted (supersedes v230's "fitted" on this point; why a slip
+happens at all is still assumption A'). ACT DR6 0.204 +- 0.058 deg sits on k = 1 (-0.09 sigma); k = 0 and k = 2 are 3.5-3.7 sigma away.
+NEW PREDICTION P-ladder: a precise future measurement must land on a multiple of 0.2091 deg. Landing on a multiple of alpha/6 =
+0.0697 deg but not of alpha/2 would mean the slip also moved the gluon angle; landing on neither kills a single full slip.
+Caveat: a half slip from a hilltop with E = 2 also gives 0.209 deg.

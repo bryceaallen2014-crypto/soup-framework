@@ -199,3 +199,15 @@ of negative helicity would break it (Kamada-Long also need positive). Literature
   (~10 Mpc - 10 Gpc, Long & Vachaspati 2015). So L3/L4 are not testable this way soon.
 Verdict: the v232 chain stands untested and uncontradicted. Sign thread closed: beta > 0 is a consistency relation resting on one
 assumption (same-sense release), with no current external check.
+
+
+## v245 (pre-registered, code/nwind_predeclared.md): n = 1 as the minimal slip - PASS
+With the photon field compact and charges whole (v235-v244), the twist angle is periodic. Reece 2023 (arXiv:2309.03939): in the
+minimal Standard Model gauge group E + (4/3)N is an integer, so a slip of the photon's own twist (no gluon coupling, N = 0) has integer
+E, and a full 2 pi slip rotates light by E alpha/2. Allowed values form a LADDER:
+  beta = k x alpha/2 = k x 0.2091 deg (k integer).
+n = 1 is the smallest non-zero rung: derived as minimal rather than fitted (supersedes v230's "fitted" on this point; why a slip
+happens at all is still assumption A'). ACT DR6 0.204 +- 0.058 deg sits on k = 1 (-0.09 sigma); k = 0 and k = 2 are 3.5-3.7 sigma away.
+NEW PREDICTION P-ladder: a precise future measurement must land on a multiple of 0.2091 deg. Landing on a multiple of alpha/6 =
+0.0697 deg but not of alpha/2 would mean the slip also moved the gluon angle; landing on neither kills a single full slip.
+Caveat: a half slip from a hilltop with E = 2 also gives 0.209 deg.

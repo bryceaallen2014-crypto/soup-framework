@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v244, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v245, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -41,6 +41,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   light sets the smoothing scale (~1e-20 m). Charge-and-light thread COMPLETE at toy level (problems/R2_events_scope.md;
   CORE_MODEL section V4; release_notes_v244.md; summary doc section "Latest (v234-v244)"). Also open: U/K (alpha).
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
+
+- v245: n = 1 behind 0.209 deg is now the MINIMAL rung of a ladder k x alpha/2 (compact charge + Reece 2023: E integer
+  when the slip does not touch gluons). New prediction: precise beta must sit on a multiple of 0.2091 deg.
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
 - Light rotation, reading A (v230: better as A', a global 2 pi slip of the twist at z_step; 'one' not derived; sign v232: rests on one assumption, same-sense release): one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).
