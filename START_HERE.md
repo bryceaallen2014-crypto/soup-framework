@@ -10,7 +10,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current model (CORE_MODEL.md v2)
+## Current model (CORE_MODEL.md v3, section V3)
 - Grains = random spacetime events (causal sets, C19, v207); no crystal (C13 demoted).
 - Baryons = Skyrme knots of a 4-component field; pions = ripples (C16, v190). Fermions via Finkelstein-Rubinstein (v189).
 - Hierarchy = QCD running; input alpha_s ~ 1/49 at grain scale (C17). Leptons = ordinary point particles (v188, v192).

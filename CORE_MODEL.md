@@ -1,4 +1,28 @@
-# Core 3D model of the soup (version 2, 2026-12-09 evening: Skyrme upgrade adopted under delegation; version 1 kept below for the record)
+# Core 3D model of the soup (version 3, 2026-12-09 night, state at v220; versions 2 and 1 kept below for the record)
+
+## V3. Version 3 summary (supersedes conflicting lines in sections 0-7)
+Bookkeeping only: collects results v207-v220 already in the registry; no new principle.
+- **Grains** = random spacetime events (causal set, Poisson density ~1 per Planck 4-volume), not a crystal or the layer's bits
+  (v207, C19). Reason: a rest-frame grain medium breaks Lorentz symmetry through loops (Collins et al. 2004); random events do not.
+  Section 1's "a = 2 Planck lengths, bits of the 2D layer" is replaced.
+- **Matter** unchanged from version 2: baryons = Skyrmions of a unit 4-vector field, pions = ripples, odd-B knots fermions (FR);
+  leptons = ordinary point fields; hierarchy = QCD running with alpha_s ~ 1/49 at the grain scale (C16, C17).
+- **Gravity** = GR in its 3+1 form: rulers (spatial metric), clocks (lapse) and the flow of space (shift; the river model). Rulers +
+  clocks alone fail preferred-frame tests (v208); with flow it is GR. Consistent, not predictive (C20). Replaces section 5's first rule.
+- **2D layer** = horizon counting (area law, horizon physics), not particles (v193, D1). Open fork LH1 (v209, v218): links crossing
+  horizons (L) vs a three-state honeycomb (H). H predicts black-hole area steps of 4 ln 3 Planck areas; L none. Parked until LISA /
+  Einstein Telescope tidal-heating data. Neither branch escapes fermion doubling for free (C21), so chirality (R3) stays open.
+- **Dark energy = an INPUT** (DE1 closed, all 3 variants spent): grain-count noise swamps the early universe (v216); horizon-link
+  counting is quiet early but evolves opposite to DESI (v217); the published everpresent-Lambda model fails DESI DR2 + Planck +
+  Pantheon+ by delta chi2 = +849 (v220). v213's 4.0e-122 vs 2.9e-122 is an order-of-magnitude coincidence (Sorkin's), not a derivation.
+- **Light rotation** (O1): beta = alpha/2 = 0.209 deg from one full twist (v197). Reading A (one late wall, carrier field f < 1e16 GeV,
+  m ~ 1e-33 eV, an input, v203-v206) vs reading C (matter pushes the twist, reionization/CMB ratio 0.30, v210-v214). Data: ACT DR6
+  0.204-0.215 deg (0.1 sigma), ACT+Planck 0.277 (1.2 sigma). LiteBIRD separates A from C at ~3-4 sigma (v219).
+- **Inputs** (not derived): alpha (v201), Koide phase 2/9 (v202), twist field stiffness and mass (v206), Lambda (DE1), alpha_s at the
+  grain scale (C17).
+- **Predictions carried** (each with a named decider): 0.209 deg (ground CMB, now); reion = rec (A) or ratio 0.30 (C) (LiteBIRD);
+  black-hole area step 4 ln 3 if H (LISA/ET tidal heating); Koide Q = 2/3 for charged leptons from three-state grains (weak lead, v199;
+  fails for quarks and neutrinos; depends on branch H); no first-order Lorentz violation from the grains.
 
 Purpose: one written model that every 3D test uses, decided on paper before any further simulation. Each ingredient
 has a reason and a known-physics check. Status labels: ADOPTED (used in tests), PROPOSED (needs the user's sign-off),
