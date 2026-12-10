@@ -588,3 +588,15 @@ claims:
     preregistration: code/quarkkoide_predeclared.md
     sha256: 99b794ec3e3fa5f62030eb32df16fd340977de24c4276a1593aecb2018315e76
     summary: "Natural triplets miss 2/3 in both mass sets: (u,c,t) 0.849 / 0.888, (d,s,b) 0.731 / 0.748 (PDG 2024 mixed scheme / MSbar at M_Z). Of 20 triplets only (c,b,t) comes within 0.01 (0.669), and only in the mixed scheme; (s,c,b) in neither. A random 6-mass spectrum puts at least one triplet within 0.01 of 2/3 37% of the time. No quark lead; the three-state Koide result stays leptons-only (sanity: leptons 0.66666)."
+  - id: v227
+    title: "Lambda set by the parent black hole's mass via the ledger (paper + arithmetic)"
+    result: failed
+    preregistration: code/parentlam_predeclared.md
+    sha256: 4322a9105fe08ad1b387a244ebb8b57e9ed78408bf47665457b73ad5b651e8e2
+    summary: "Ledger matching S_parent = S_bubble gives M_parent = 5.1e60 Planck masses = 1.1e53 kg (5.6e22 M_sun) = 1.20 x the mass inside our Hubble radius, and 1.20 = 1/sqrt(Omega_Lambda): an identity restating Lambda = 3 Omega_Lambda H0^2, no new observable (P2 FAIL as a predictor). Equivalent to Gaztanaga's r_S = sqrt(3/Lambda) (prior art). A generalised-second-law reading caps Lambda <= 3/(4 M^2), untestable without an independent parent mass. Lambda stays an input, reinterpretable as the parent's size."
+  - id: v228
+    title: "Can soup inheritance of constants avoid Smolin's neutron-star problem? (paper + literature)"
+    result: failed
+    preregistration: code/inherit_predeclared.md
+    sha256: 0d38612628a960dde9f9d9c452ed723c86570d6850416a79f3a2eec104ba77fd
+    summary: "CNS flagship (no neutron star above ~2.0 M_sun) is strained: PSR J0740+6620 2.08 M_sun, PSR J0952-0607 2.35 +- 0.17. With any mutation, counting universes weights lineages by black-hole output, so selection is automatic; the soup has no reason for exact inheritance (alpha, alpha_s, Lambda are continuous inputs) or for a non-counting measure. So 'dials inherited' carries CNS's burden unless an extra assumption is added. Recorded as an open hypothesis, not adopted."

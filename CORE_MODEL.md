@@ -19,6 +19,15 @@ Bookkeeping only: collects results v207-v220 already in the registry; no new pri
 - **Light rotation** (O1): beta = alpha/2 = 0.209 deg from one full twist (v197). Reading A (one late wall, carrier field f < 1e16 GeV,
   m ~ 1e-33 eV, an input, v203-v206) vs reading C (matter pushes the twist, reionization/CMB ratio 0.30, v210-v214). Data: ACT DR6
   0.204-0.215 deg (0.1 sigma), ACT+Planck 0.277 (1.2 sigma). LiteBIRD separates A from C at ~3-4 sigma (v219).
+- **Quarks**: quarks and gluons are ordinary bulk fields (QCD); a baryon knot (Skyrmion) is their bound state seen from outside (Witten
+  1983). Quark masses, charges and mixing are inputs; the three-state Koide rule does not reach them (v226).
+- **Big picture (2026-12-09)**: a parent black hole's torsion bounce makes the bubble (v225, consistent). Its horizon is the 2D ledger, a
+  three-state honeycomb that counts information and fixes the interior's total budget; the 3D interior runs autonomously on its own laws
+  (F3, v223) and makes new ledger wherever it forms horizons of its own. Entanglement is accounted on the ledger (minimal cuts, v129) but
+  carried by ordinary bulk quantum mechanics.
+- **Open hypothesis, not adopted**: "dials inherited, grid fixed" - the continuous inputs (alpha, alpha_s at the grain scale, Lambda) pass
+  through the bounce; the three states and grain spacing do not change. Lambda <-> parent mass is only an identity (v227); with any
+  mutation, inheritance implies Smolin's selection and its strained neutron-star prediction (v228).
 - **Inputs** (not derived): alpha (v201), Koide phase 2/9 (v202), twist field stiffness and mass (v206), Lambda (DE1), alpha_s at the
   grain scale (C17).
 - **Predictions carried** (each with a named decider): 0.209 deg (ground CMB, now); reion = rec (A) or ratio 0.30 (C) (LiteBIRD);
