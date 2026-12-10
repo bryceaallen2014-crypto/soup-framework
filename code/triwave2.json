@@ -1,0 +1,38 @@
+{
+ "alpha": "-1/18",
+ "alpha2": "-1/18",
+ "beta": "1/18",
+ "X3_rel_error": {
+  "1e-3": 1.5707500099475874e-08,
+  "1e-4": 1.5707500000994186e-10,
+  "1e-5": 1.5707502173514818e-12,
+  "1e-6": 1.604142998032843e-14
+ },
+ "S0_check_1e-4": -3.183095063319888,
+ "S2_Pstar_80digits": {
+  "1e-3": -13.48307195494,
+  "1e-4": -20.874990645537324,
+  "1e-5": -28.267296094066896,
+  "1e-6": -35.65960688010937
+ },
+ "first_diff": [
+  -7.391918690597324,
+  -7.392305448529573,
+  -7.392310786042476
+ ],
+ "second_diff": [
+  -0.0003867579322491821,
+  -5.337512902769959e-06
+ ],
+ "S2_BD": {
+  "1e-3": 3.4920634920445444e+19,
+  "1e-4": 3.4920634920634903e+25
+ },
+ "log_coeff_per_efold": 3.2104397828838356,
+ "note": "values transcribed from the run outputs (80-digit runs for S2; the per-run files were removed before this summary was written). A 30-digit pass lost 1e-5, 1e-6 to the delta^-6 cancellation.",
+ "grades": {
+  "X1": true,
+  "X2": true,
+  "X3": true
+ }
+}
