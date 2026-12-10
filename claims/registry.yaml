@@ -450,3 +450,9 @@ claims:
     preregistration: code/wall_predeclared.md
     sha256: 21f60557fc966caa6038e49e7042984629d6eca6699ca14d593e85c655d2c2e1
     summary: "Grain-scale stiffness makes the wall 6.5e4-3.5e10x too heavy (ZKO); twist must live at f < ~1e16 GeV, m ~ 1e-33 eV. Scaling network gives ~3 random-sign crossings (patchy, L~10). Single late wall needed; sharpened prediction: reionization-era rotation = 0.209 deg too."
+  - id: v204
+    title: "Mechanism for a low-energy twist mode (paper)"
+    result: partial
+    preregistration: code/twistmode_predeclared.md
+    sha256: a6625612e2bc3bea9c122b114a074b83c8a9f2f637e2f9391cf80f3e85496e5b
+    summary: "eta-prime-like phase too heavy; dark-energy-scale walls form at z~70 (patchy). Viable: quintessence twist (no walls): beta = (alpha/4pi) dphi/f; DESI-like roll needs f ~ 4e16-3e17 GeV. Links dark energy and light rotation; costs the alpha/2 quantization. Prior art (quintessence-axion birefringence)."

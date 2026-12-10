@@ -44,3 +44,20 @@ Sharp, failable predictions now on record:
   (z above ~1) rotated by 0.209 deg, nearer ones not.
 - Status of the light-rotation thread: the number (alpha/2) stands; the soup's claim that the medium itself does it is weakened (needs a
   lower-scale twist mode, f < ~1e16 GeV, m ~ 1e-33 eV).
+
+## v204 (pre-registered, code/twistmode_predeclared.md): a low-energy twist mode - PARTIAL, one viable mechanism
+- M1 eta'-like overall phase of a U(2) medium field: gets its mass from strong-force instantons (~GeV), far too heavy. FAIL.
+- M2 hidden potential at the dark-energy scale (~2 meV) plus walls: f < 1e16 GeV forces m ~ 5e-31 eV, so walls form at z ~ 70, between
+  recombination and reionization, in a scaling network (patchy, reionization rotation 0). Clashes with the single late wall. FAIL.
+- M3 "quintessence twist" (VIABLE): the twist angle's potential is the dark energy itself; it rolls slowly and forms no walls (so the
+  wall-weight limit does not apply). Light rotation = (alpha/4 pi) x (field roll)/f. With DESI-like dark energy the roll since the
+  oldest light is 0.15 (CPL, w > -1 part only) to 0.92 (constant w = -0.75) reduced Planck masses, so beta ~ 0.28 deg needs
+  f ~ 4e16 to 3e17 GeV: sub-Planckian, GUT-like. Prior art: quintessence-axion birefringence (Carroll 1998; Fujita, Murai, Nakatsuka,
+  Tsujikawa 2021; Lin & Yanagida).
+- Cost: beta is no longer quantized at alpha/2; f is fitted. Gain: ONE field gives dark energy, its evolution, and the light rotation,
+  which ties together three soup threads (the soup's own evolving-dark-energy preference, v195's tension, and v197).
+- Failable consistency relation: beta and the dark energy's w(z) must give the same f. If dark energy turns out to be exactly a
+  cosmological constant (no roll), M3 predicts no rotation, so a confirmed beta ~ 0.2-0.3 deg would kill it. Reionization-era rotation
+  ~ equal to the recombination one (the field rolls late). No large anisotropy.
+Two rival soup readings are now on record: (A) one late wall, beta = 0.209 deg exactly; (B) quintessence twist, beta tied to w(z).
+Future data separate them: a beta pinned at 0.209 favours A; a beta that tracks the dark-energy fit favours B.
