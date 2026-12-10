@@ -1,9 +1,10 @@
-Results v200–v218 (9 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release: v173–v199 (release_notes_v199.md).
+Results v200–v219 (9 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release: v173–v199 (release_notes_v199.md).
 
 **Predictions timestamped in this release**
 - Light rotation, reading A: one late twist wall, beta = alpha/2 = 0.209° for both the CMB and reionization-era light (v203).
 - Light rotation, reading C: matter pushes the twist; reionization/CMB rotation ratio R = 0.30 (v210). Passes equivalence-principle, CP and handedness checks (v211–v212) and is robust to fluctuating dark energy (v214).
-- Black-hole area quantization: if the horizon layer is a honeycomb of three-state grains (soup H), horizon area comes in steps of 4 ln 3 Planck areas (alpha = 4.394). Consistent with LIGO–Virgo today (15.6 +20.5 −13.3); soup L (causal links) predicts no steps. Future ringdown data decide the fork (v218).
+- Black-hole area quantization: if the horizon layer is a honeycomb of three-state grains (soup H), horizon area comes in steps of 4 ln 3 Planck areas (alpha = 4.394). Consistent with LIGO–Virgo today (15.6 +20.5 −13.3); soup L (causal links) predicts no steps. Future ringdown data may decide the fork (v218), though mergers may wash out the lines (Coates et al. 2022).
+- Readings A and C are separable by LiteBIRD at ~3–4 sigma (reionization minus recombination rotation: 0 vs −0.7 beta_rec; v219). Newest ACT fit 0.204 ± 0.058° (A: 0.209°).
 
 **Failures recorded**
 - Fine-structure constant from topology (v201), Koide phase from gates (v202), neutrino Koide (v200, plain form).

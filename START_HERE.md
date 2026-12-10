@@ -33,7 +33,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 
 ## Open
 Fork L vs H (waits on ringdown data, v218); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
-Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v218.md (tag v218).
+Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v219.md (tag v219).
 
 ## Key files
 problems/REVIEW_2026-12-09.md, problems/GAPS_2026-12-09.md, problems/birefringence.md, problems/generations.md,
