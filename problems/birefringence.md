@@ -128,3 +128,17 @@ Readings now on record: A (late wall, R = 1, beta = alpha/2 exactly), C (matter-
 - D3: that analysis excludes several windows in log10(m/eV) = -28 to -26.5 and finds m <~ 3e-29 eV (frozen through recombination) fits
   as well as a constant angle (~84% of posterior). Reading A's m ~ 1e-33 eV is inside; reading C unaffected at ell > 600.
 - Ground-based ACT/SPT/SO cannot test A vs C: reionization only affects ell <~ 20-30. LiteBIRD (or pSZ tomography) is the decider.
+
+## v221 (pre-registered, code/anisoC_predeclared.md, SHA 1e67f8ee...): does reading C's rotation track matter across the sky? - FAIL (on paper)
+User-chosen lead 2 (after the v220 review). Idea: if matter pushes the twist, lines of sight with more matter rotate more, so a map of
+CMB rotation would correlate with lensing/galaxy maps; reading A (one wall) predicts a uniform rotation.
+- The twist's local response to matter is potential-like: dphi = 2 beta M_P Phi (same Poisson structure as a fifth-force scalar), while
+  the background drift since recombination is 12.6 beta M_P. Rotation depends only on the endpoints (Chern-Simons), so the sky-varying
+  part is beta_bar x 2 Phi / 12.6 ~ beta_bar x Phi / 6.3, with Phi ~ 3e-5.
+- Predicted: rms ~1e-6 deg; scale-invariant amplitude A_CB = 2.5e-12 (beta 0.209) to 4.5e-12 (0.277); even x9 for super-horizon factors,
+  4e-11. Pass line 1e-3; SPT-3G limit 0.027 (95%) is 6e9-1e10 times higher. N1 FAIL. Reading A: none (N3).
+Pause and analyse: the lead assumed rotation tracks density contrast (order 1 on small scales). It tracks the potential (1e-5), because
+the twist field is light and long-range, like gravity. A short-range (massive) twist would track density, but then it would not drift
+cosmologically, which reading C needs. So the lead fails for a structural reason, not a parameter choice.
+Consequence: anisotropic rotation cannot separate A from C. Both predict "no anisotropy at any planned sensitivity": a detected
+anisotropic rotation (A_CB well above 1e-10) would therefore count against BOTH readings - a new shared kill condition for O1.

@@ -552,3 +552,9 @@ claims:
     preregistration: code/zas_predeclared.md
     sha256: ef9af4d65e6ad0358e78fa75ab4206e9cf59f278b02009ac8d6bcd2b4d5f3a53
     summary: "DESI DR2 BAO + Planck priors + Pantheon+: LambdaCDM chi2 1402.1 (BAO 11.7); CPL 1395.5 (w0 -0.86, wa -0.51, sane). ZAS model 2 (alpha 0.8824, mu 0.9804), best of 4000 histories refit: chi2 2251.0 (BAO 400.9, SN 1849.8), delta chi2 = +849 vs pass line +6. Reproduces the orphaned ever2 run exactly (906 valid, 2250.95). DE1 closed, all 3 variants spent."
+  - id: v221
+    title: "Does reading C predict light rotation that tracks matter across the sky? (paper)"
+    result: failed
+    preregistration: code/anisoC_predeclared.md
+    sha256: 1e67f8ee4c3751dcd20295ec916992b98d4a198b2b982a24853f69b7da3ab7c3
+    summary: "Matter-sourced twist responds like a potential: dphi = 2 beta M_P Phi, vs background drift 12.6 beta M_P, so the sky-varying rotation is beta_bar x Phi/6.3: rms ~1e-6 deg, scale-invariant A_CB ~ 3-4e-12 (x9 margin: 4e-11) vs pass line 1e-3 and SPT-3G limit 0.027 (6e9-1e10 times below). Reading A also predicts none. Anisotropy cannot separate A from C; LiteBIRD's reionization ratio stays the decider."
