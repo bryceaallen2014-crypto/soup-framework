@@ -253,3 +253,11 @@ to the known large-scale CMB anomalies (a test to pre-register).
 A global slip with a well-chosen switch-on redshift matches the bubble pattern for all but ~0.7% of sources, so 3 sigma needs ~6e7
 sources (IQR 2e7-2e8) - 100-150 times more than detecting the step at all (v222: 4-6e5). Radio surveys can test step vs no step; the
 bubble's direction-dependent onset is too weak to see. The wall's large-angle CMB imprint (v256) is the better route to A''.
+
+
+## v258 (code/wallcmb_predeclared.md; literature read first): the wall's CMB imprint - FAILED (no anomaly explanation, no A''/A' test)
+An off-centre spherical wall is axisymmetric about one axis, so its CMB imprint is pure m = 0; the observed quadrupole and octopole are
+planar (m = +-l) about their shared axis - the opposite shape. The wall does not explain the alignment anomaly, and its imprint (~f^2)
+fades for f below its maximum, so nothing on the CMB separates one bubble from a global slip.
+THREAD STATUS (0.209 deg): complete short of new data. Testable: rotation on the 0.2091 deg ladder; LiteBIRD ratio 1; the radio step
+(4-6e5 sources); twist scale f < 7e15 GeV. Untestable in practice: bubble vs global slip. Assumed: why a slip (bubble rate ~H0^4).
