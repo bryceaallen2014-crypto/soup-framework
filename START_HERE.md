@@ -37,7 +37,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 
 ## Open
 H's lattice kept out of the bulk: discharged under F3 (v223); chirality (R3): route found, not derived (v224: needs a right-handed neutrino per generation + grain-scale mirror sector); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
-Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v220.md (tag v220).
+Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v224.md (tag v224).
 
 ## Key files
 problems/REVIEW_2026-12-09.md, problems/GAPS_2026-12-09.md, problems/birefringence.md, problems/generations.md,
