@@ -14,6 +14,8 @@
 - Inputs remain: alpha (U/K or the triangle coupling); the smoothing scale; Lambda; Koide phase 2/9.
 - Big picture (10 Dec): the snowglobe - our universe is a bubble, finite from outside, infinite and OPEN inside (Coleman-De Luccia
   geometry); no wrap-around. Prediction Omega_k > 0; kill: closed curvature (v248, problems/snowglobe.md).
+  Layers: parent -> black hole (ledger overflow) -> child region in a separate part of the 2D sea -> our open bubble (v249 fork).
+  The 2D boundary seen from inside is distributed: each observer's horizon (the glass) and every black hole horizon (the drains).
 
 ## V3. Version 3 summary (supersedes conflicting lines in sections 0-7)
 Bookkeeping only: collects results v207-v220 already in the registry; no new principle.

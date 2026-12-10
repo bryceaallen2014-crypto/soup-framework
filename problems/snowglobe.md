@@ -30,3 +30,24 @@ FORK SG (to be decided by data, not taste):
 Data now: Omega_k = 0.0018 +- 0.0012 (v248) - leans open, 1.4-1.6 sigma from either kill line. Next surveys (sigma ~ 1e-3 and below)
 can decide. Until then both branches stay; the snowglobe remains the working picture by the user's choice (10 Dec).
 Possible reconciliation to test later: a black-hole interior that nucleates an open bubble (bounce first, then a CDL bubble inside).
+
+
+## Model picture recorded 10 Dec 2026 (user's ideas; literature-checked, no test yet)
+Three layers (resolves fork SG toward SG-open without dropping the black-hole origin):
+  parent universe -> black hole (its 2D ledger overflows) -> child region, a separate part of the 2D sea, growing behind the horizon
+  -> our open snowglobe bubble, born at a point inside that child region.
+- Why open: a bubble that grows from a point is Coleman-De Luccia geometry - open and infinite inside. Poplawski's universe is closed
+  because the collapsed matter itself re-expands; here the black hole feeds NEW space instead.
+- Literature match: false-vacuum "child universes" that inflate behind black-hole horizons, causally disconnected from the parent
+  (Blau-Guendelman-Guth 1987; Farhi-Guth 1987; Garriga-Vilenkin-Zhang 2016). The child region may itself be closed; open bubbles
+  nucleating inside it give our open interior.
+- Continuous feeding (Gyre claim, beyond standard GR): once disconnected, nothing reaches the child through 3D space; Gyre's ledger is
+  not in 3D space, so feeding through the 2D sea is allowed in the model. Candidate imprint: a steady drain setting Lambda (idea only).
+Distributed boundary (3D view of a 2D boundary):
+- Each observer has their own cosmic event horizon (~16 Gly, centred on them): the snowglobe's "glass" is a relation, not a place.
+- Every black hole horizon is a piece of 2D boundary inside the 3D space: the drains (3D -> 2D), and in this picture the doorways to
+  child regions. So the boundary is porous and everywhere, not one shell.
+- Budget: cosmic event horizon ~2.6e122 k vs everything inside (dominated by supermassive black holes) ~3.1e104 k (Egan & Lineweaver
+  2010): the ledger sits almost entirely on horizons; black holes are small but the only places writing the interior back to 2D now.
+Open tests: bubble-collision discs on the CMB (if neighbouring bubbles nucleated in the same child region); signs of draining at black
+holes (area steps of 4 ln 3, v218; merger energy budgets); open curvature (v248).
