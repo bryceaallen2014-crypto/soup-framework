@@ -17,3 +17,18 @@ Reading: a medium that resists twisting but not compressing carries exactly Maxw
 longitudinal wave - and grain-scale structure at 2.1 Planck lengths is far below current reach. Prior art; the gyre's picture is
 mechanically sound. Not shown: (1) why the medium has zero compression stiffness and is stable with it (MacCullagh/Kelvin "labile"
 aether issue); (2) the same from the gyre's n-field (Ranada's construction is nonlinear); (3) charges and the value of alpha (R2, v201).
+
+
+## v238 (pre-registered, code/stlight_predeclared.md, SHA on file): light on random SPACETIME events - FAILED as designed
+Causal-set wave operator (Benincasa-Dowker, smeared, eps 0.05) on Poisson sprinklings of a past light cone; 4000 sprinklings at
+depths 8 and 10 grain lengths (code/stlight.c, stlight_analyse.py, stlight.json).
+- S1 FAIL: right sign, wrong sizes; the rest-frame wave gives 1.42 x m^2 at depth 8 and 0.64 x at depth 10.
+- S2 FAIL: a wave moving at gamma = 10 gives 0.10 + 0.44i against 0.057 at rest (0.13 + 0.28i at depth 10).
+- S3 PASS: a regular grid would shift by 55% at gamma = 10, so the test can tell frames apart.
+Pause and analyse. Diagnosis: the answers change with the sprinkled depth, so the flat cut-off at fixed depth (which itself picks a
+rest frame) dominates; fast-moving waves reach the cut-off along the light cone soonest. Noise per sprinkling (~0.6) is 15x the
+signal (0.04), needing ~1e5 sprinklings. The operator's statistics are Lorentz invariant by construction; the test region was not.
+So relativity is neither confirmed nor refuted. Possible fixes: (1) average over sprinklings exactly - the mean kernel depends only on
+proper time, so E[B phi] becomes a 4D integral that can be pushed to large depth and checked for convergence and frame
+independence; (2) boosted wave packets that die out before the cut-off in every frame tested; (3) brute force, 1e5+ sprinklings.
+Decision: (1) first, pre-registered, since it isolates the mean response from noise and region.
