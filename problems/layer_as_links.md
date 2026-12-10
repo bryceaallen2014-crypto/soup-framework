@@ -33,3 +33,11 @@ ringdown route cannot decide the fork: a GR-like ringdown would NOT kill H. Down
 Foit-Kleban sharp-line assumption. Fork status: H keeps its sharp number (4 ln 3) but the cleanest test may be unobservable; look for a
 non-merger probe (e.g. tidal heating suppression, Agullo et al. 2021, or Hawking-spectrum lines - not accessible). Still a judgement call
 until such a probe is found.
+
+### Fork thread finished (2026-12-09, literature, no new claim): PARKED until LISA / third-generation detectors
+- Merger-independent probe found: with area quantization, tidal heating vanishes for high-spin black holes during the inspiral
+  (Datta & Phukon 2021, arXiv:2105.11140; Agullo et al. 2021). A measured non-zero tidal heating would kill soup H.
+- Current data: first LVK tidal-heating constraints (Chia, Zhou, Ivanov 2024, arXiv:2404.14641) give -13 < H0 < 20 (90%), no detection;
+  zero is allowed, so H survives and nothing separates H from L yet.
+- Decision: the fork is parked with two recorded kill routes for H: (1) sharp-line ringdown (contested: may wash out),
+  (2) tidal heating in EMRIs / high-spin inspirals (LISA, Einstein Telescope). Meanwhile L vs H stays a design choice for the user.
