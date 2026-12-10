@@ -79,3 +79,16 @@ Future data separate them: a beta pinned at 0.209 favours A; a beta that tracks 
   still needs a separate energy scale Lambda ~ 4e-6 to 1e-4 eV that nothing in the soup supplies. FAIL (f possible, m not).
 Conclusion: no soup mechanism fixes both numbers. Reading A's light-rotation angle (alpha/2) does not depend on f or m, so the
    prediction stands, but its carrier field (stiff below ~1e16 GeV, mass ~1e-33 eV) is an input, as in the string-axiverse literature.
+
+## v210 (pre-registered, code/logdrift_predeclared.md; code/logdrift.py): matter-sourced twist drift - PASS as a viable idea (reading C)
+- Soup reading: knots are twisted medium, so matter sources the twist angle (coupling beta). In the matter era the field drifts at a
+  steady 2 beta per e-fold (known attractor; computed slope 1.99 at z = 10). No walls, so no wall-weight limit.
+- Shape prediction (independent of beta and f): rotation grows roughly with ln(1+z). Reionization-era light (z ~ 8) is rotated by
+  R = 0.30 of the oldest light's rotation: ~0.084 deg if the CMB value is 0.277 deg. Reading A predicts R = 1. LiteBIRD can separate them.
+  Other sources: z = 1: 0.020 deg, z = 2: 0.036, z = 20: 0.12, z = 100: 0.19 (scaled to 0.277 at z = 1100).
+- Parameters: matching 0.277 deg needs f = 1.5 beta M_P; the Cassini cap beta < 3.4e-3 gives f < 1.25e16 GeV (GUT-like scale).
+  The coupling is fitted (one number), the shape is not.
+- Owed checks: (1) equivalence principle - the coupling must be universal to mass-energy; if it couples to baryon number, MICROSCOPE-type
+  limits are far tighter; (2) a field that couples to matter as a scalar AND to light's helicity as a pseudoscalar violates CP:
+  check monopole-dipole force and electric-dipole-moment limits; (3) future: BepiColombo-level gamma tests reach beta ~ 1e-3.
+Readings now on record: A (late wall, R = 1, beta = alpha/2 exactly), C (matter-sourced drift, R ~ 0.30, beta fitted). B failed (v205).

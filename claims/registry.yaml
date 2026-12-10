@@ -486,3 +486,9 @@ claims:
     preregistration: code/layerlinks_predeclared.md
     sha256: 2d9fa39d63b8cacbc97f9fe46c1ff43c68f93839473c0bc52fc2542f221ba50f
     summary: "Links give area-law entropy (Dou-Sorkin) and remove the honeycomb Lorentz problem, but drop the three-state grains that the Koide lead (v199) and honeycomb Dirac route rest on. Fork recorded: soup L (links) vs soup H (honeycomb)."
+  - id: v210
+    title: "Matter-sourced twist drift: redshift shape of the light rotation (numerics)"
+    result: passed
+    preregistration: code/logdrift_predeclared.md
+    sha256: 337a82055911d07bea17850440bbacb21390c40809372a815de564da2f4d4ca3
+    summary: "New idea (reading C): matter sources the twist; matter-era drift 2 beta per e-fold. Predicts reionization/CMB rotation ratio R = 0.30 (reading A: 1). Fit needs f = 1.5 beta M_P < 1.25e16 GeV under Cassini. Owed: equivalence-principle and CP checks."
