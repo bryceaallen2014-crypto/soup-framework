@@ -24,3 +24,12 @@ information-only drain - any of these changing the balance law would give a test
 ## Closed routes (for the record)
 Grain noise (v213, v216), horizon links (v217), everpresent Lambda (v220), vacuum step at a wall (v247), holographic dark energy tied
 to the future horizon (v251), black holes as the source (v253 inconclusive, v254 failed). Lambda remains an input.
+
+
+## v255 (pre-registered, code/balance_predeclared.md): can the ledger change the balance law detectably? - NO
+- Three-state cells: a constant factor in the surface count, absorbed into G (measured locally): no change.
+- Ledger discreteness (log corrections to the area law): changes H^2 by ~(H0 l_P/c)^2 = 1e-122 - undetectable.
+- Open curvature: the balance law works in curved space with the areal volume and gives the standard equation with curvature - nothing new.
+- Information-only drain: would add a term, but no Gyre rule fixes its size.
+Conclusion: Planck-scale ledger structure cannot show up in today's expansion (suppressed by 1e-122). "Lambda = ledger capacity" stays an
+interpretation; only a macroscopic rule (for example, for how fast information drains into children) could turn it into a test.

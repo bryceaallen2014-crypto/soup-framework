@@ -207,9 +207,9 @@ problems:
   - id: DE2
     title: "Meaning of dark energy: space emerging to balance 2D ledger and 3D bulk (Lambda = ledger capacity)"
     status: partial
-    evidence: [v227, v251, v253, v254]
+    evidence: [v227, v251, v253, v254, v255]
     depends_on: [SG1]
     kill_test: "Interpretation only (equivalent to standard cosmology in flat space). Becomes testable only if a Gyre-specific counting rule changes the equipartition law."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "problems/dark_energy_meaning.md. Look for a Gyre-specific deviation: three-state counting, open curvature, information-only drain."
+    next: "problems/dark_energy_meaning.md. v255: microscopic ledger features change H^2 by ~1e-122 (undetectable); open curvature adds nothing new. Only a macroscopic rule for the information drain could make it testable."
