@@ -178,7 +178,7 @@ claims:
     title: "Wall stretch needed for the matter amount"
     result: target
     preregistration: code/wall_predeclared.md
-    sha256: bb08781e3943dbce7c86d836eb8eca737fca4ec086722c10b94ad0a0271381d5
+    sha256: 21f60557fc966caa6038e49e7042984629d6eca6699ca14d593e85c655d2c2e1
     summary: "~18% uniform stretch (1D barrier curve)."
   - id: v159
     title: "Self-balancing bubble filling"
@@ -444,3 +444,9 @@ claims:
     preregistration: code/delta_predeclared.md
     sha256: 7b7f6ca08565a6a09095136742eaad1771654198524b8e21531f64348a5b1930
     summary: "Fitted class value 0.2222 rad; sqrt-SWAP phase gives 0.524 (electron 31x too heavy), split -pi/4 gives 0.785, honeycomb loop phases give degenerate masses. Natural phases are multiples of pi; 2/9 rad is not. Delta stays an input."
+  - id: v203
+    title: "Twist wall: formation window, weight and isotropy (paper)"
+    result: failed
+    preregistration: code/wall_predeclared.md
+    sha256: 21f60557fc966caa6038e49e7042984629d6eca6699ca14d593e85c655d2c2e1
+    summary: "Grain-scale stiffness makes the wall 6.5e4-3.5e10x too heavy (ZKO); twist must live at f < ~1e16 GeV, m ~ 1e-33 eV. Scaling network gives ~3 random-sign crossings (patchy, L~10). Single late wall needed; sharpened prediction: reionization-era rotation = 0.209 deg too."

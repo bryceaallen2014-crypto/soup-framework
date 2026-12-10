@@ -1,11 +1,11 @@
-# v158 pre-registration: how much must the bubble wall stretch the medium for knots tunnelling in to give the matter amount?
-Picture (user): empty cavitation bubble; knots are drawn in through its wall, where the medium is under tension (stretched).
-Matter surplus per knot = twist bias 3.42e-5 x exp(-B), B = barrier to untie (v113 single model; needed B* = 12.3).
-Model: v113 compact discrete sine-Gordon chain, K/U = 20.46, 720-deg knot, phase-slip barrier (whole-chain search),
-with a UNIFORM stretch a of the grain spacing (links K/a, sites U a), as at a wall under tension.
-a in {1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.7, 2.0}.
-W1: B(a=1) reproduces v113's c=0 value 17.8 within 0.3 (code check).
-W2: B decreases monotonically with a.
-W3 (derived, reported): a* where B = 12.3 (interpolated) -> the stretch a wall model must produce.
-No pass/fail beyond W1-W2: this sets the target. Gap stated in advance: the soup has no equation of state for grain spacing yet,
-so a* cannot yet be derived; that is the next build.
+# v203 pre-registration: the twist wall - when it forms, how many there are, and whether it is too heavy (paper)
+Date 2026-12-09 18:20. Claude under delegation.
+Setup: compact twist angle theta with decay constant f and mass m. Walls form when H ~ m; tension sigma ~ 8 m f^2.
+T1 Formation after the oldest light: H_0 (1.4e-33 eV) < m < H(z=1100) (~3e-29 eV). Record the window.
+T2 Wall weight (Zel'dovich-Kobzarev-Okun): a Hubble-size wall today must have sigma < ~(1 MeV)^3 = 1e18 eV^3 or it distorts the CMB.
+   Soup identification "theta is the medium's own twist" means f ~ grain scale (~1e27-1e28 eV). PASS if sigma < 1e18 eV^3 anywhere in
+   the T1 window with that f; FAIL otherwise; record the largest f allowed.
+T3 Isotropy: in the usual scaling regime there is ~1 wall per Hubble volume. Comoving distance to the oldest light ~14 Gpc vs Hubble
+   radius ~4.4 Gpc today: estimate wall crossings per line of sight and the resulting patchiness (quantized steps of 0.209 deg,
+   patch size ~ Hubble radius seen at the last-scattering distance). Compare with current anisotropic-birefringence searches,
+   noting they are weakest on the largest angular scales.

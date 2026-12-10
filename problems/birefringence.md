@@ -29,3 +29,18 @@ Sharp, failable predictions now on record:
       2. No extra direction dependence from the wall's position (every line crosses once).
       3. Polarised sources beyond the wall (radio galaxies, quasars) show 0.209 deg; nearer ones show 0. Too small for current radio data (~1-2 deg).
 - Open: why the soup's medium would form one closed wall around us (not none, not several). Probability, not derivation.
+
+## v203 (pre-registered, code/wall_predeclared.md): when the twist wall forms, and whether it is too heavy - FAIL (T2), prediction sharpened
+- T1 window: walls form after the oldest light if 1.4e-33 eV < m < 3e-29 eV.
+- T2 FAIL: if theta is the medium's own twist with grain-scale stiffness (f ~ 1e27-1e28 eV), the wall is 6.5e4 to 3.5e10 times too heavy
+  for the Zel'dovich-Kobzarev-Okun limit (~(1 MeV)^3). Allowed: f below ~1e16 GeV (m ~ H_0) down to ~6e13 GeV (m ~ H at recombination).
+  So the twist angle that rotates light is NOT the grain-scale medium; it lives at a GUT-like scale or below. The c_gamma = 1 argument
+  (light built from the medium) survives only if this lower-scale twist is itself a mode of the medium's twist field.
+- T3: in the usual scaling regime (~1 wall per Hubble volume) a line of sight to the oldest light crosses ~3 walls, each adding +-0.209 deg
+  with random sign: patches ~18 deg across (multipoles L ~ 10), little net isotropic rotation. That contradicts a clean isotropic 0.209.
+  The single-wall picture needs a NON-scaling, late wall: m near H_0, formed at z of order 1, enclosing us.
+- Sharpened prediction (replaces v198's "0 or 0.209"): a late wall lies closer than the reionization era, so the reionization-era
+  rotation must EQUAL the recombination one, 0.209 deg. Also: little large-scale anisotropy; polarised radio sources beyond the wall
+  (z above ~1) rotated by 0.209 deg, nearer ones not.
+- Status of the light-rotation thread: the number (alpha/2) stands; the soup's claim that the medium itself does it is weakened (needs a
+  lower-scale twist mode, f < ~1e16 GeV, m ~ 1e-33 eV).
