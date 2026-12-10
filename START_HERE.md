@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v251, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v252, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -54,6 +54,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   Recorded picture (10 Dec): parent -> black hole -> child region (separate in the 2D sea) -> our open bubble; the 2D boundary is
   distributed - every observer's horizon is the glass, every black hole a drain (problems/snowglobe.md).
   v250: CMB bubble-collision bound allows it. v251 EXCLUDED: horizon (holographic) dark energy is worse than Lambda by +44.
+  v252: black holes cannot be draining MASS (GW250114 area law; X-ray binary orbits shrink: drain < 1.6e-8 /yr); the drain is information-only.
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
 - Light rotation, reading A (v230: better as A', a global 2 pi slip of the twist at z_step; 'one' not derived; sign v232: rests on one assumption, same-sense release): one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).

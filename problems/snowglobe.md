@@ -66,3 +66,11 @@ time history. Possible fixes: other horizon choices (Hubble radius - known to fa
 cutoffs) - each a new model with its own free numbers, i.e. fishing. Decision: record; the horizon-dark-energy line is now closed in
 noise form (v216, v217, v220) and smooth form (v251). The size coincidence rho_Lambda ~ M_P^2 H0^2 (1/Lambda ~ horizon information,
 ~1e122) is real but unexplained; Lambda stays an input.
+
+## v252 (pre-registered, code/drain_predeclared.md): can black holes be draining? - constrained
+- Mergers (GW250114): remnant horizon area exceeds the initial areas - no draining during mergers.
+- X-ray binaries: draining mass would widen the orbits; they shrink. Bound: |Mdot|/M_BH < 1.6e-8 per year (A0620-00), i.e. no faster
+  than ~6e7 years; old black holes push this to roughly the age of the universe.
+Consequence for the picture: the drain carries INFORMATION, not mass-energy. The black hole keeps its mass in our universe; what crosses
+into the child region is ledger content, and the child's energy is its own vacuum energy (as in the child-universe solutions, where
+the outside mass never changes). "Continuous feeding" therefore means information flow, which no mass budget here can see.
