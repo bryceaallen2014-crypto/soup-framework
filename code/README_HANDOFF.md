@@ -1404,3 +1404,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v213 (d9d841fb) translation via links: Lambda ~ V^-1/2 = 4.0e-122 vs 2.9e-122 (Sorkin prior art; reconnects information-universe idea).
 - v214 (a2cafd6d) RvsLambda.py: reading C's R = 0.30 robust to everpresent-style dark-energy noise (0.29-0.32 at eps 0.03).
 - v215 (ec06af18) bit budget: 1/13 used; bridge settles Lambda; framing only, no current test.
+- v216 (b8dbd7a7) early.py: FAIL. Literal +-1 grain noise gives early dark-energy fraction rms 2.73 alpha; 0/4000 histories survive at alpha 1 or 0.72; bridge no rescue; quiet early needs alpha <= 0.05 -> today's DE ~10x too small. Variants (budget 3): ZAS model, horizon-links noise, positive-only.

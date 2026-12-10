@@ -522,3 +522,9 @@ claims:
     preregistration: code/budget_predeclared.md
     sha256: ec06af18021f1e5edaec6f512217aa342ea8e97741f2b3bd71df59726dea23e2
     summary: "Consistent: sqrt(grains so far) 2.5e121 vs final-horizon entropy 3.3e122 (1/13 used; ~1.7 Hubble times left). A fixed budget makes the noise a bridge that settles to a constant. No test with current data; recorded as framing."
+  - id: v216
+    title: "Early-universe quiet test for grain-noise dark energy (numerics)"
+    result: failed
+    preregistration: code/early_predeclared.md
+    sha256: b8dbd7a7647b9c246ca2df4bd6e070fdf2ca1c999fa4e2f4fca6cafff698cc9a
+    summary: "Literal +-1 per grain (alpha = 1, also 0.72): radiation-era dark-energy fraction has rms 2.73 alpha (analytic); 0 of 4000 histories avoid collapse, so none are quiet at z = 1090 and z ~ 1e8 (needed 5%). Bridge (v215) changes early rms by factor 1.0: no rescue. Diagnostic: early quiet needs alpha <= ~0.02-0.05, which leaves dark energy today ~10x too small. v213's match to today's Lambda cannot coexist with a quiet early universe under this rule."

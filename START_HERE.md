@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v215, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v216, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -22,11 +22,13 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Light rotation, reading A: one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).
 - Light rotation, reading C: matter pushes the twist; reionization/CMB ratio R = 0.30 (v210-v214; EP, CP, handedness, DE-noise checks pass).
 - Dark energy = square-root noise of grains processed: 4.0e-122 vs 2.9e-122 Planck units (Sorkin; v213); fixed bit budget framing (v215).
+  v216 FAILED the literal rule: the same noise is ~3x the total density in the early universe (rms 2.73 alpha); quiet early needs
+  alpha <= 0.05, leaving today's DE ~10x short. Bridge no rescue. Variants left (budget 3): ZAS model, horizon-links noise, positive-only.
 - Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos.
 
 ## Open
-Fork L vs H; carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
-Pending user action: publish a GitHub release (session cannot create releases); notes in release_notes_v199.md (update to v215).
+Dark-energy variant (v216 fail; horizon-links noise ties to fork L); fork L vs H; carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
+Pending user action: publish a GitHub release (session cannot create releases); notes in release_notes_v199.md (update to v216).
 
 ## Key files
 problems/REVIEW_2026-12-09.md, problems/GAPS_2026-12-09.md, problems/birefringence.md, problems/generations.md,

@@ -1,0 +1,32 @@
+{
+ "alpha1": {
+  "alpha": 1.0,
+  "n": 2000,
+  "valid": 0,
+  "frac_quiet": 0.0,
+  "rms_early": NaN,
+  "rms_rec": NaN,
+  "rms_today": NaN,
+  "median_abs_rec": NaN,
+  "e3_n": 0,
+  "e3_frac_falling": null
+ },
+ "alpha072": {
+  "alpha": 0.72,
+  "n": 2000,
+  "valid": 0,
+  "frac_quiet": 0.0,
+  "rms_early": NaN,
+  "rms_rec": NaN,
+  "rms_today": NaN,
+  "median_abs_rec": NaN,
+  "e3_n": 0,
+  "e3_frac_falling": null
+ },
+ "E2": {
+  "f_today": 0.07692307692307693,
+  "rms_factor_today": 0.9607689228305228,
+  "rms_factor_early": 1.0
+ },
+ "seconds": 3.1723434925079346
+}
