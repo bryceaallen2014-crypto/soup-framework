@@ -99,3 +99,12 @@ Pause and analyse.
 - Questions for you: none.
 - Decision: branch H's prediction is restated with its spin window. Still decisive with one moderate-spin 3G binary or one EMRI around
   a black hole with a <~ 0.9; silent for rapidly spinning holes. v265's "high-spin" wording withdrawn.
+
+
+## v271 (pre-registered, code/spincensus_predeclared.md, SHA on file): spin census - PASS for 3G, model-dependent for LISA
+- Stellar black holes (GWTC-4.0): the faster-spinning hole in each binary peaks at spin 0.35, 99th percentile 0.92 - about 99% spin
+  below 0.9, inside branch H's testable range. The most useful window (strong suppression, measurable heating) is roughly 0.5-0.85,
+  and the distribution reaches it: Einstein Telescope / Cosmic Explorer will test H routinely.
+- Massive black holes (LISA): if most spin near-maximally (model "a98", a ~ 0.98), LISA cannot see H. X-ray data find many rapid
+  spinners (biased to bright AGN) but hint at slower spins below 2e6 Msun - LISA's mass range. LISA's own EMRI spins will tell.
+Meaning: prediction 6's main decider is 3G (late 2030s); LISA is a bonus if its hosts spin moderately.

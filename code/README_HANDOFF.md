@@ -1468,3 +1468,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v268 chiral2 (paper): free-level doublers absent on random events, revived by gauge invariance; overlap blocked (Lorentzian); R3 closed: allowed with v224 bill.
 - v269 signflip: signed eigenvalues -> Q = 2/3 exactly; nu fit 1.4e-11 with one negative eigenvalue; windows edge at pi/12 (electron light because delta_e near edge). v200 sign withdrawn.
 - v270 linewidth: f_abs 0.06 (a=0) -> 0.28 (0.8) -> 0.70 (0.9) -> 1 (>=0.93); graded bar fails; separations 72 sigma (3G, 0.8), 300 (LISA, 0.9), 0 (0.99). H prediction restated with spin window.
+- v271 spincensus: GWTC-4 chi_A peak 0.35, 99th pct 0.92 -> 3G routine; LISA blind under a98, possible if hosts < 2e6 Msun spin slower.

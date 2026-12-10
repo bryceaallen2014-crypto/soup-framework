@@ -13,7 +13,8 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
 6. HORIZONS (branch H, v218, v265, v270): black-hole area comes in equal steps of 4 ln 3 Planck areas, so tidal heating is suppressed:
    >= 94% for slow spins, 72% at spin 0.8, 30% at 0.9, none above ~0.93 (lines blend). Killed by GR-like tidal heating from a hole with
    spin <~ 0.9. Decided by one loud Einstein Telescope / Cosmic Explorer binary (~72 sigma at spins 0.8) or one LISA EMRI around a
-   hole with a <~ 0.9; LVK cannot (0.09 sigma now).
+   hole with a <~ 0.9; LVK cannot (0.09 sigma now). ~99% of stellar black holes spin below 0.9 (GWTC-4.0), so 3G tests it routinely;
+   LISA only if massive-black-hole spins are not near-maximal (v271).
 Explained: size (light = medium's twist, v231), one rung (quantized charge, v245), one slip everywhere (one bubble, v246), wall allowed
 (v256), sign as a consistency relation (v232). Assumed: why a slip (bubble rate ~8 H0^4). Untestable in practice: one bubble vs a
 global time slip (v257, v258). Dead ends: vacuum step at the wall (v247), wall explaining CMB anomalies (v258).

@@ -189,7 +189,7 @@ problems:
   - id: LH1
     title: "Fork: is the 2D layer causal links (L) or a three-state honeycomb (H)?"
     status: partial
-    evidence: [v209, v218, v229, v265, v267, v270]
+    evidence: [v209, v218, v229, v265, v267, v270, v271]
     depends_on: []
     kill_test: "H predicts black-hole area steps 4 ln 3 = 4.39 Planck areas; L predicts none. LVK ringdown alpha = 15.6 +20.5 -13.3 (consistent); lines may wash out in mergers (Coates et al. 2022). Tidal heating vanishes for quantized high-spin holes (Datta-Phukon 2021); LVK -13 < H0 < 20 allows both."
     variants_used: 0

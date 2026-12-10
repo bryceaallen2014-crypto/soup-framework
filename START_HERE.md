@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v270, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v271, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -67,6 +67,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v268: chirality (paper) - no escape without v224 bill: gauge invariance revives doublers, overlap needs Euclidean signature, horizon domain wall is 2+1. R3 closed at present level.
   v269: neutrino sign flip is native - signed circulant eigenvalues give Q = 2/3 identically; neutrinos sit in the one-negative-eigenvalue phase window, charged leptons in the all-positive one.
   v270: spin widens branch H lines - suppression 94% (a=0), 72% (0.8), 30% (0.9), none >0.93. v265 restated: decidable only for spins <~0.9.
+  v271: spin census - ~99% of stellar BHs spin < 0.9 (3G tests H routinely); LISA model-dependent (blind if hosts spin ~0.98).
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;

@@ -1,4 +1,4 @@
-Results v245–v270 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 11 passed, 4 partial or fork, 11 failed, every failure recorded with a diagnosis.
+Results v245–v271 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 12 passed, 4 partial or fork, 11 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -32,6 +32,8 @@ Results v245–v270 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 
 **Branch H and spin (v270)**: spin widens branch H's absorption lines and narrows their spacing. H suppresses tidal heating by 94% for slowly spinning holes, 72% at spin 0.8, 30% at 0.9, and not at all above about 0.93, where the lines blend. v265's "high-spin" wording is withdrawn. H is decidable only with holes spinning below about 0.9: about 72 sigma for a 3G binary at spin 0.8, and about 300 sigma for a LISA EMRI at 0.9.
 
+**Spin census (v271)**: about 99% of stellar black holes in GWTC-4.0 spin below 0.9, so third-generation detectors will test branch H routinely. LISA depends on the model: it cannot see H if massive black holes spin near-maximally, but it can if hosts below 2e6 Msun spin more slowly.
+
 **Neutrino sign (v269)**: the "one negative square root" in v200's neutrino rule is native to the three-state circulant. Masses are squares of its eigenvalues, and with signed eigenvalues Q = 2/3 holds identically. Neutrinos sit in the phase window with one negative eigenvalue; charged leptons sit in the all-positive window, close to its edge, which is why the electron is so light.
 
 **Λ and the ledger (v267, decision)**: Padmanabhan's CosMIn fixes Λ from the inflation scale if the information budget is fixed. Gyre's Dec 6 rule (budget = one ledger cell's surface) allows it for a bit-valued ledger. Branch H's three-state cells give mu = 1.27, above the allowed 1.042, which would need inflation at 9e21 GeV. This was never checked when H was adopted. Decision (user): keep branch H; Λ is an input; the Λ thread is closed.
@@ -57,4 +59,4 @@ v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v25
 5. Space is open (Omega_k > 0).
 6. Black-hole area steps of 4 ln 3: tidal heating suppressed for holes spinning below about 0.9 (94% at low spin), not above about 0.93.
 
-**Records**: claims registry (145 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (146 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
