@@ -1,0 +1,40 @@
+Results v245–v263 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 8 passed, 3 partial or fork, 8 failed, every failure recorded with a diagnosis.
+
+**Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
+- A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
+- That window was an artifact. Averaged over the events a real wave covers, the noise falls as N^-0.470 ± 0.012, close to independent events (v260). Clean light then needs a smoothing length of only about 1e-31 m. The allowed range is now about 1e-31 to 1e-19 m.
+- The derived triangle action fixes alpha = 12.5 eps^3 / beta exactly, where beta is the bare link coupling and eps = (grain / smoothing length)^4. Any natural beta, including the compact-U(1) critical point, forces the smoothing length down to about 2 grains, which clean light forbids (v261).
+- With no bare coupling at all, Standard Model matter could build up 1/137 only with a cutoff near 1e-57 m, far below the grain (v262).
+- Three routes have now failed: a topological number (v201), a natural coupling (v261) and an induced coupling (v262). alpha is an input, as in the Standard Model.
+- Correction: the "log running" reported for v243b is a higher-derivative correction of order (l_k/lambda)^2, not a running of the charge.
+
+**Headline 2: the snowglobe and its curvature test (v248–v250, v263)**
+- The picture: our universe is a bubble, finite from outside and open (infinite) from inside, grown from a point in a separate region of the 2D sea on the far side of a black hole. The 2D boundary appears everywhere, not as one shell.
+- Data: Omega_k = 0.0018 ± 0.0012, on the open side at about 1.5 sigma (v248).
+- Fork: Poplawski's torsion bounce, Gyre's origin story, gives a closed universe. Data sit 1.4 to 1.6 sigma from either kill line (v249).
+- Bubble collisions: an allowed collision rate requires gamma (H_f/H_i)^2 < 38 (v250).
+- Forecast (v263, literature disclosed): crossing the ±1e-4 kill lines at 3 sigma needs sigma(Omega_k) <= 3.3e-5, below every planned survey and at the cosmic-variance floor. If today's hint is real, Stage IV combinations reach about 4 sigma and a Stage V or 21 cm survey about 20 sigma. If space is flat to about 1e-4, the fork can never be decided. Only a clear closed result kills the snowglobe.
+
+**Headline 3: the 0.209° rotation sharpened (v245, v246, v256–v258)**
+- Quantized charge puts the rotation on a ladder of alpha/2 = 0.2091° steps. ACT DR6 (0.204 ± 0.058) sits on rung 1; rungs 0 and 2 are 3.5 to 3.7 sigma away (v245).
+- One light-speed bubble wall crosses every CMB line of sight exactly once. The typical slip happened at z ~ 1.3 and needs a nucleation rate of ~8 H0^4 (v246).
+- The wall is allowed if the twist field's scale is f < 7e15 GeV (v256).
+- Telling one bubble from a global slip would take about 6e7 radio sources (v257). The wall's CMB imprint is axial while the anomalies are planar, so it does not explain them (v258).
+
+**Dark energy (v251–v255)**
+- Holographic dark energy is excluded: Δchi² = +44 at best (v251).
+- Black-hole "draining" can carry information only; GW250114 and X-ray binaries rule out mass loss (v252).
+- Cosmologically coupled black holes with k = 3 improve the fit slightly (Δchi² −2.4) but are ruled out by LVK and Gaia (k < 2.1; v253, v254).
+- Interpretation recorded: Lambda is the 2D ledger's capacity (~1e122 cells, after Padmanabhan). Grain-scale corrections are suppressed by about 1e-122, so it adds no testable deviation (v255).
+
+**Failures recorded (with diagnoses)**
+v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
+
+**Five live predictions** (problems/predictions_0209.md):
+1. The rotation sits on the 0.2091° ladder.
+2. LiteBIRD's reionization-to-recombination rotation ratio is 1.
+3. A radio-source step: 0.209° beyond the slip; needs 4–6e5 sources.
+4. f < 7e15 GeV.
+5. Space is open (Omega_k > 0).
+
+**Records**: claims registry (138 entries); problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
