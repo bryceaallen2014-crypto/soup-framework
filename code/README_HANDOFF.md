@@ -1410,3 +1410,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v218 (788930a0) forkbh.py: PARTIAL. Soup H predicts BH area step alpha = 4 ln 3 = 4.394 (= Hod's QNM number); LIGO-Virgo 15.6 +20.5 -13.3 consistent; soup L predicts no ladder. Fork now decided by future ringdown data (few-% alpha).
   Caveat (lit. update): Coates-Volkel-Kokkotas 2022 say BM lines wash out in mergers; ringdown may not decide the fork.
 - v219 (fbd74041) readAC: LiteBIRD sigma(delta_beta) ~0.05 deg separates reading A (0) from C (-0.7 beta_rec) at 2.9-3.9 sigma. New ACT fit 0.204 +- 0.058 vs 0.209 (0.09 sigma).
+- Audit 2026-12-09: fork parked (tidal heating, LVK -13<H0<20); K1 done (v122); DE1, LH1 added to map; R3 literature map C21 (doubling not escaped by either branch); orphaned ever2 runs = ZAS model 2, best BAO chi2 146+ for 13 pts (unverified lead).

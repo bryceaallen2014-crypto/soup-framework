@@ -64,3 +64,14 @@ Looked for any soup ingredient that is quiet early AND gives weakening dark ener
 Verdict: the soup has no dark-energy mechanism. Lambda is an INPUT; v213's 4.0e-122 vs 2.9e-122 is an order-of-magnitude coincidence
 (shared with Sorkin's argument), not a derivation. One variant held in reserve: revisit only if DESI's next release (DR3) moves wa toward
 0 (then the v217 holographic count is back in play: it already passes early quiet) or if a new soup ingredient gives a paper reason for wa < 0.
+
+## Orphaned runs identified (2026-12-09 audit, NOT a pre-registered result): code/ever2.py = Zwane-Afshordi-Sorkin model 2
+- ever2.py implements ZAS 2017 model 2: Omega_DE(ln a) = tanh(G), G a Gaussian process with amplitude alpha and correlation mu;
+  ever2_run.py fits DESI DR2 BAO + compressed CMB + Pantheon+ (cosmo.py), 4000 histories per (alpha, mu), best 10 refit in (wb, wc).
+- Stored results (ever2_*.json, date and pre-registration unknown): best total chi2 1826-2910 across (alpha, mu) = (0.5, 1), (0.8824, 0.9804)
+  x2 seeds, (0.8824, 3), (1.2, 0.5). BAO chi2 of the best histories 146-1354 for 13 DESI DR2 points (LambdaCDM typically ~10-15);
+  SN 1471-1849. No LambdaCDM baseline was stored and the data files are not in this checkout, so the gap could not be re-measured.
+- Reading: if these runs are sound, the ZAS route (DE1's held variant) already fails DESI DR2 BAO badly. Treat as a lead, not a result:
+  to use it, pre-register a rerun with a LambdaCDM baseline on the same likelihood (needs the DESI DR2 BAO, Pantheon+ files restored).
+- ever.py (ADGS model 1) and ever_run.py: alpha 0.05-0.1 gave 0 valid histories, alpha 0.2 gave 4/... valid with chi2 ~2900 - consistent
+  with v216's finding that untuned grain noise is far too loud.

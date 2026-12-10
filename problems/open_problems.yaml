@@ -185,7 +185,7 @@ problems:
     kill_test: "v216: volume noise (alpha = 1) swamps the early universe (rms 2.73 alpha); v217: horizon-link count (holographic) is quiet early but gives wa = +0.44 vs DESI wa < 0."
     variants_used: 2
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "CLOSED 2026-12-09 after paper hunt: no soup ingredient is quiet early AND weakening now; Lambda is an input. One variant held: revisit if DESI DR3 moves wa toward 0 (v217's holographic count passes early quiet) or a new paper reason for wa < 0 appears."
+    next: "CLOSED 2026-12-09 after paper hunt: no soup ingredient is quiet early AND weakening now; Lambda is an input. One variant held (orphaned ever2 runs suggest the ZAS route already fails DR2 BAO badly - unverified, see translation_links.md): revisit if DESI DR3 moves wa toward 0 (v217's holographic count passes early quiet) or a new paper reason for wa < 0 appears."
   - id: LH1
     title: "Fork: is the 2D layer causal links (L) or a three-state honeycomb (H)?"
     status: open
