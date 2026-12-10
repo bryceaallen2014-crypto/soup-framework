@@ -20,3 +20,17 @@ Reading: the 0.209 deg lead points to a concrete architecture - "light and charg
 model (spin ice) showing it works. If adopted, the soup predicts quantized charge (known), magnetic monopoles (heavy, grain scale;
 consistent with none seen) and a periodic theta, which turns 0.209 deg into a consequence of n = 1. Not yet built; the random-lattice and
 Lorentz questions decide whether it can be.
+
+### Feasibility survey (literature, 2026-12-09 23:15, no claim): emergent compact U(1) on random events?
+- Exists: gauge fields formulated directly on causal sets - SU(n) Yang-Mills and charged scalars written with holonomies, volumes and
+  causal relations only (Sverdlov, arXiv:0807.2066, 0807.4709). So electromagnetism on the soup's random events can at least be written.
+- Exists: emergent light is robust to disorder - in spin ice with random couplings, gauge invariance lets disorder couple only to E and
+  gradients of A, so the photon stays gapless (Savary & Balents, arXiv:1604.04630).
+- Exists: classical Maxwell on unstructured random meshes is routine (discrete exterior calculus / unstructured FDTD), isotropic on average.
+- Missing: an ice-rule (Gauss-law) constrained discrete medium on random spacetime events giving emergent COMPACT U(1) light that is
+  Lorentz invariant. Lattice spin ice violates Lorentz symmetry (Pace, Castelnovo, Laumann 2021). Nobody has built the soup's route.
+- Caveat to check: spin-model (Ising-like) routes to a Coulomb phase usually need a bipartite structure to orient the emergent field;
+  a direct U(1) link variable on an arbitrary graph does not. Random point sets are generally not bipartite.
+Verdict: not ruled out, not built. The soup's lead is an open research question with all its parts separately in the literature.
+Next concrete step: a classical toy - compact U(1) link angles (or an ice rule) on a 3D random Delaunay graph - checking (i) two transverse
+light modes with one speed on average, (ii) quantized defect charges, (iii) direction-averaged isotropy versus graph size.
