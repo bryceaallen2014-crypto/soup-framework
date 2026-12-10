@@ -178,7 +178,7 @@ claims:
     title: "Wall stretch needed for the matter amount"
     result: target
     preregistration: code/wall_predeclared.md
-    sha256: 21f60557fc966caa6038e49e7042984629d6eca6699ca14d593e85c655d2c2e1
+    sha256: 39f43c99d509606373e590b3989cc23f386c20bb97858ef082dc30b022511bc5
     summary: "~18% uniform stretch (1D barrier curve)."
   - id: v159
     title: "Self-balancing bubble filling"
@@ -448,7 +448,7 @@ claims:
     title: "Twist wall: formation window, weight and isotropy (paper)"
     result: failed
     preregistration: code/wall_predeclared.md
-    sha256: 21f60557fc966caa6038e49e7042984629d6eca6699ca14d593e85c655d2c2e1
+    sha256: 39f43c99d509606373e590b3989cc23f386c20bb97858ef082dc30b022511bc5
     summary: "Grain-scale stiffness makes the wall 6.5e4-3.5e10x too heavy (ZKO); twist must live at f < ~1e16 GeV, m ~ 1e-33 eV. Scaling network gives ~3 random-sign crossings (patchy, L~10). Single late wall needed; sharpened prediction: reionization-era rotation = 0.209 deg too."
   - id: v204
     title: "Mechanism for a low-energy twist mode (paper)"
@@ -786,3 +786,9 @@ claims:
     preregistration: code/balance_predeclared.md
     sha256: 70911a25d77476c32cbc6cb9f59e76daff008d195ccca3028f5b792461f2bbc7
     summary: "NO TESTABLE DEVIATION (B3: interpretation non-predictive in present form). F1 three-state cells: a constant factor in surface counting, absorbed into G, which is measured locally - zero change. F2 discreteness (log corrections to the area law): fractional change in H^2 ~ (H0 l_P / c)^2 = 1.4e-122 - undetectable by ~120 orders. F3 open curvature: the balance law extends to non-flat space with the areal volume and returns standard Friedmann with curvature - no new term (Chang-Young & Lee 2013). F4 information-only drain: would add a source term, but Gyre has no rule fixing its size - a free function. Meaning: any Planck-scale ledger detail is suppressed by (H l_P)^2 ~ 1e-122 at late times, so the interpretation 'Lambda = ledger capacity' cannot be tested through microscopic ledger structure; only a macroscopic rule (e.g. for the drain) could make it predictive."
+  - id: v256
+    title: "Is the 0.209 deg slip wall light enough to be allowed? (literature + arithmetic)"
+    result: passed
+    preregistration: code/wall_predeclared.md
+    sha256: 39f43c99d509606373e590b3989cc23f386c20bb97858ef082dc30b022511bc5
+    summary: "PASSED W1-W3. Updated Zel'dovich-Kobzarev-Okun bound G sigma L0 <= 5.6e-6 gives sigma_max = 1.2e18 eV^3 = (1.06 MeV)^3. For an axion-like twist wall sigma = 8 m f^2 with m = H(z = 1.3) = 3.1e-33 eV (v246 median slip), the twist field's scale must satisfy f <= 7.0e15 GeV - natural (just below the GUT scale). The photon coupling there, g = alpha/(2 pi f) = 1.7e-19 / GeV, is 6 orders below current ultralight-axion limits (6.3e-13). The 0.209 deg rotation is independent of f and m. New prediction: f < 7e15 GeV; if f is near its maximum, the wall's gravity imprints a large-angle CMB anisotropy up to ~5e-6 - a possible link to the large-scale CMB anomalies, worth a pre-registered look."

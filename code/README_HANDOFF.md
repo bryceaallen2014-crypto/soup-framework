@@ -1453,3 +1453,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v253 ccbh: INCONCLUSIVE/leaning favourable. k=3: dchi2 -2.4; best k 2.85: -5.9; k pinned near 3. Next: published k limits.
 - v254 untie: FAILED U1. Stellar BHs: LVK k<2.1 (2 sigma), k=3 ~3.7 sigma tension; Gaia BH1/2 70-77%; NGC 3201. Escapes ad hoc. v253 undermined.
 - v255 balance: no testable deviation. Ledger corrections ~ (H l_P)^2 = 1.4e-122; three-state factor absorbed in G; curvature standard; drain rule absent.
+- v256 wall: PASSED. ZKO sigma <= (1.06 MeV)^3; f <= 7.0e15 GeV for m = H(1.3); g = 1.7e-19/GeV. Possible CMB large-angle imprint near f_max.

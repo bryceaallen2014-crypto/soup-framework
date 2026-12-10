@@ -80,3 +80,11 @@ lower at z ~ 1 than today (or a bump near z ~ 0.5), the opposite of a discharge 
 0.209 deg - reading A'' requires only the twist slip at the wall, and the vacuum step may be tiny. A direction-dependent supernova test
 (the bubble is off-centre) could still look for a small step. Decision: record the bound; keep A'' with "vacuum step <~ few % of Lambda";
 drop the hoped-for link to DESI.
+
+
+## v256 (pre-registered, code/wall_predeclared.md): is the slip wall light enough? - PASS
+Updated Zel'dovich-Kobzarev-Okun bound: G sigma L0 <= 5.6e-6 -> wall tension <= (1.06 MeV)^3. For a twist wall (sigma = 8 m f^2) with
+m = H at the slip (z ~ 1.3, 3.1e-33 eV), the twist field's scale must be f <= 7.0e15 GeV - natural, just under the GUT scale. Photon
+coupling 1.7e-19 /GeV, far below limits. The rotation itself (alpha/2) does not depend on f or m.
+New prediction: f < 7e15 GeV. Near that limit the wall's gravity would leave a large-angle CMB imprint of up to ~5e-6 - possibly tied
+to the known large-scale CMB anomalies (a test to pre-register).
