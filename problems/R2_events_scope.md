@@ -64,3 +64,12 @@ operator), the charge-and-light chain now has a relativistic average form. Gauss
 Sign: S ~ B^2 - E^2, so the coupling must be negative overall for the healthy sign (a convention choice, reported).
 Still open: (1) realising P* as a weight on integer counts; (2) single-sprinkling noise for this action; (3) momentum-dependent
 (non-constant) fields; (4) whether the same weights give charge quantization dynamically (compactness is built in).
+
+
+## v242 (pre-registered, code/tricount_predeclared.md): the weight on integer counts, on real sprinklings - PASS
+- I1: the integer-count weight g(n') (falling factorials, like Benincasa-Dowker's f(n)) reproduces P* exactly (1e-41).
+- I2: 2000 sprinklings agree with the exact mean within 2.4 sigma (post hoc 6000 more: within 1.3 sigma).
+- I3: with a sharp, finite region the exact mean approaches Maxwell (-/+10/pi, ratio -1) as 1/T^2: ratio -1.013 at depth 24.
+- Reported: one sprinkling is ~20x noisier than the signal - the same single-universe problem as light (v239).
+So the charge structure on random events is now fully order-only: count events, weight triangles by g(n'), sum (1 - cos holonomy).
+Remaining for this thread: wave (momentum-dependent) response; noise scaling (as v239 for light).
