@@ -17,3 +17,16 @@ Disclosure: literature searches ran before the pre-registration.
 Reading: "black holes make bubbles" is consistent with the current soup and with data via the torsion bounce. The soup adds the picture,
 not a number: the parent's horizon is a honeycomb layer (branch H) whose area could fix the bubble's total bit budget (v215 framing).
 A soup number would need that link made quantitative (e.g. parent hole mass <-> our horizon entropy 3.3e122).
+
+## v227 (SHA 4322a910...) and v228 (SHA 0d386126...): inherited dials - both FAIL as predictors; recorded as an open hypothesis
+User idea (2026-12-09 22:00): the grain scale / constants are inherited from the parent. Refined: the GRID (three states, spacing
+2.096 l_P) cannot drift; the DIALS (alpha, alpha_s at the grain scale, Lambda) are continuous and could pass through a bounce
+(couplings are laws, not densities, so v153's dilution does not apply).
+- v227 P1: ledger matching gives M_parent = 5.1e60 m_P = 1.1e53 kg = 5.6e22 M_sun = 1.20 x M inside the Hubble radius; 1.20 = 1/sqrt(Omega_L).
+  P2 FAIL: an identity, no new observable. P3: same as Gaztanaga's r_S = sqrt(3/Lambda). P4: a GSL reading caps Lambda <= 3/(4 M^2).
+- v228 I1: Smolin's CNS flagship (neutron stars <= ~2.0 M_sun) is strained by PSR J0740+6620 (2.08 M_sun, Fonseca et al. 2021) and
+  PSR J0952-0607 (2.35 +- 0.17). I2 FAIL: any mutation + one universe per black hole => automatic selection; the soup has no reason for
+  exact inheritance or a non-counting measure. I3: exact inheritance would explain nothing about the values and is untestable from inside.
+Pause and analyse: inheritance is attractive but, in its only falsifiable form (CNS), already strained. A soup-specific escape would need
+the dials to be discrete (like the three states) - e.g. alpha_s at the grain scale fixed by a counting rule - which v201/v202-type
+attempts have not found. Status: open hypothesis in CORE_MODEL V3, not adopted.

@@ -148,7 +148,7 @@ claims:
     title: "Inherited matter excess survives inflation"
     result: failed
     preregistration: code/inherit_predeclared.md
-    sha256: 7bd0af5ef4db0706137cfd34df31911899bfc82c1940e5f67a3d1aaafbd380a9
+    sha256: 0d38612628a960dde9f9d9c452ed723c86570d6850416a79f3a2eec104ba77fd
     summary: "Diluted by 1e77; only a late crossing could survive."
   - id: v154
     title: "Condensing sea: expulsion and lock-in"
