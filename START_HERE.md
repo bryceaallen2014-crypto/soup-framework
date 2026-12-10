@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v229, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v230, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -25,7 +25,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record
-- Light rotation, reading A: one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).
+- Light rotation, reading A (v230: better as A', a global 2 pi slip of the twist at z_step; 'one' not derived): one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).
 - Light rotation, reading C: matter pushes the twist; reionization/CMB ratio R = 0.30 (v210-v214; EP, CP, handedness, DE-noise checks pass).
   v219: LiteBIRD (sigma ~0.05 deg on reion - rec) separates A from C at ~3-4 sigma. Newest ACT fit 0.204 +- 0.058 deg (A: 0.209).
   v221: neither reading predicts sky-varying rotation (C: A_CB ~ 4e-12); a detected anisotropy would kill both.

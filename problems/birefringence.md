@@ -155,3 +155,22 @@ User-chosen lead 1. Reading A: one wall at z of order 1; sources beyond it rotat
 - R3: any detected late rotation of O(1 deg) at z < 3 kills A (its total is fixed at 0.209 deg); C allows at most ~0.03 deg there.
 Combined decision table for O1 (light rotation): A = 0 below the wall, 0.209 above, same at reionization and CMB, no anisotropy.
 C = smooth ln(1+z) growth (0.02 deg at z = 1), 0.30 ratio at reionization, no anisotropy. Plain LambdaCDM = 0 everywhere.
+
+## v230 (pre-registered, code/winding_predeclared.md, SHA 54fd06c6...): why exactly one winding? - PARTIAL (weak point not solved)
+The flagship needs a net 2 pi change of the twist angle along every line of sight to the CMB; data force n = 1 (n = 0 out at 4.9 sigma,
+n = 2 at 2.5 sigma) and show no anisotropy. Three candidates, judged on isotropy, a reason for "one", and energy:
+- W1 FAIL - spatial wall network (reading A as written, v203): walls forming at z_f ~ 1 sit ~one comoving Hubble radius apart (5.0 Gpc);
+  CMB photons can only meet walls that exist after z_f, i.e. within 3.4 Gpc of us, so ~0.7 crossings per line of sight with random signs.
+  Generic sky: patches of n = 0 and n = +-1 at least ~20 deg across - strong large-angle anisotropy. Isotropic n = 1 needs us inside a
+  closed wall (a special, Copernicus-violating position). No reason for one.
+- W3 FAIL - winding fixed by the bubble's boundary: between two interior points (CMB emission, us) the net winding is zero unless the
+  wall is a surface centred on us.
+- W2 PARTIAL - temporal phase slip: the twist angle steps by 2 pi everywhere at once at some z_step (e.g. one step down a tilted periodic
+  "staircase" potential, or a global roll by one period). Isotropic by construction, no walls, no anisotropy; kinetic cost of one turn
+  per Hubble time = (2 pi)^2 f^2 / (6 M_P^2) = 1.1e-4 of critical for f = 1e16 GeV. But "exactly one step" is set by free parameters
+  (tilt and barrier height), not derived.
+Pause and analyse: the flagship's 0.209 deg rests on n = 1, which is fitted by observation, not derived. W2 (call it reading A') is the
+cleanest form: it removes A's centring problem and makes the same observable predictions - rotation 0.209 deg for sources beyond z_step,
+0 nearer, identical in every direction, reionization = recombination. z_step is one new free number; radio jets (v222) and LiteBIRD (v219)
+test it exactly as they test A. Still owed: a soup reason why the staircase took ONE step since recombination (e.g. the step triggered by
+a cosmic event at a definite epoch - matter-Lambda equality at z ~ 0.3 is a natural candidate, untested).

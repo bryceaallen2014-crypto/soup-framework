@@ -1,0 +1,8 @@
+{
+ "comoving_Hubble_radius_zf1_Mpc": 4974.304865289109,
+ "dist_to_zf1_Mpc": 3396.0363966947248,
+ "dist_to_CMB_Mpc": 13960.435809863628,
+ "patch_angle_deg_at_CMB": 20.415313581477765,
+ "W2_kinetic_fraction_f1e16": 0.00011097126972568769,
+ "W2_energy_pass": true
+}

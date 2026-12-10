@@ -606,3 +606,9 @@ claims:
     preregistration: code/qutrit_predeclared.md
     sha256: b88c35e236e8dacba9da5bbed578a6b29a41f8570f8fb00a6d754fe2b682b24c
     summary: "Three-qutrit code [[3,1,2]]_3: one physical qutrit holds 0 information about the logical state, any two hold all of it (2 ln 3); two linked logical qutrits give CGLMP 2.87293 from patch-local measurements (= unencoded value; local bound 2); a link costs exactly ln 3 (one honeycomb cell, C22); chain of three AME(4,3) perfect tensors: entropy = min cut x ln 3 on all 56 arcs; no-signalling to 8e-17. Two pre-result code fixes disclosed (CGLMP term list; Bob's phase order calibrated to the known plain value). Storage half survives for qutrits; steering half not tested (dropped by F3/v223). Standard results, expected."
+  - id: v230
+    title: "Why exactly one winding of the twist between recombination and today? (paper + arithmetic)"
+    result: partial
+    preregistration: code/winding_predeclared.md
+    sha256: 54fd06c61f0f4ae5f4ad8831ec0084c136b3c20ea621e6a6e185de4f92b9922b
+    summary: "Not solved. W1 spatial walls (Kibble, z_f ~ 1): comoving Hubble radius 5.0 Gpc, photons meet walls only within 3.4 Gpc, so ~0.7 crossings per line of sight; generic outcome is patchy n in {0, +-1} over >~20 deg patches; isotropic n = 1 needs us inside a closed wall: FAIL. W3 boundary topology: zero net winding between two interior points unless the wall is centred on us: FAIL. W2 temporal phase slip (one global step of theta by 2 pi, e.g. one step of a tilted periodic potential): isotropic by construction, energy 1.1e-4 of critical for f = 1e16 GeV, but the count of one step is a free parameter (tilt, barrier): partial. Best reading of the flagship: A' = a global slip at z_step, observationally a sky-uniform step in rotation versus source redshift (same radio test as v222)."
