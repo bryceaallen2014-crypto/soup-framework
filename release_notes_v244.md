@@ -9,7 +9,7 @@ Results v225–v244 (9–10 Dec 2026). Every test pre-registered with SHA-256 ha
 **Other results**
 - Entanglement storage works with three-state (qutrit) ledger cells (v229). One winding (n = 1) behind 0.209° is fitted, not derived (v230); the sign is a convention-free consistency relation (v232). Full 0.209° prediction sheet (v233).
 - A twist-only 3D medium carries exactly Maxwell light; grain-scale dispersion is inside LHAASO bounds (v231).
-- Quark masses do not obey a Koide relation (v228-series); "constants inherited through the bounce" kept as an open hypothesis, not adopted (v227–v228).
+- Quark masses do not obey a Koide relation (v226); "constants inherited through the bounce" kept as an open hypothesis, not adopted (v227–v228).
 
 **Failures recorded (with diagnoses)**
 - v238: sprinkled light test dominated by the fixed-depth region; v238b, v238c: graded failures on the way to v238d (frame-dependent damping; a pre-registration sign error).
