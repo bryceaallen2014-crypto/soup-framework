@@ -31,3 +31,12 @@ Open next: derive delta = 2/9 (or show it is an input); explain why quarks diffe
   under strain: if cosmology settles below 0.059 eV, every normal-ordering model including this one is in trouble.
 - Reading: the Koide structure does not carry over to neutrinos as-is. Either neutrinos get their mass differently (plausible:
   they may be their own antiparticles), or the sign rule needs a reason.
+
+## v202 (pre-registered, code/delta_predeclared.md): derive the Koide phase delta - FAIL
+Fitted delta class value 0.2222 rad (2/9). Candidates (class value; resulting e, mu, tau masses with the same overall scale):
+- D1 sqrt-SWAP relative phase -pi/2: 0.524 -> 15.9, 314, 1553 MeV. FAIL (electron 31x too heavy).
+- D2 split per neighbour -pi/4: 0.785 -> 42, 586, 1255 MeV. FAIL.
+- D3 honeycomb loop phases pi/3, 2pi/3: give two equal masses. FAIL.
+- Note: every geometric or gate phase comes as a multiple of pi; 2/9 rad is not one. The electron mass is extremely sensitive to delta
+  (it sits near a zero of sqrt m), so delta must be known to ~1e-4. 2/9 = Q/3 is numerology without a mechanism (recorded, not tested).
+Conclusion: the three-state structure fixes the 2/3 but not the phase; the electron/muon/tau masses need one input angle. Thread closed.
