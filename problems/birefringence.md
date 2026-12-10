@@ -174,3 +174,18 @@ cleanest form: it removes A's centring problem and makes the same observable pre
 0 nearer, identical in every direction, reionization = recombination. z_step is one new free number; radio jets (v222) and LiteBIRD (v219)
 test it exactly as they test A. Still owed: a soup reason why the staircase took ONE step since recombination (e.g. the step triggered by
 a cosmic event at a definite epoch - matter-Lambda equality at z ~ 0.3 is a natural candidate, untested).
+
+## v232 (pre-registered, code/sign2_predeclared.md, SHA 1476b7e0...; code/sign2.py): the sign, re-derived without conventions - PASS (consistency)
+The 6 Dec sign chain used four coupling conventions (~80% confidence). This version uses only physical statements:
+- L1 PASS (algebra): with omega_pm = k -/+ (g/2) theta_dot, for either sign of g theta_dot the helicity made tachyonic (amplified) while the
+  twist winds is the same helicity slowed while the twist keeps winding in the same sense.
+- L2 PASS (numerics): positive-helicity light (E turning counterclockwise for an observer facing the source) lagging by 0.2 rad turns the
+  linear polarisation by -5.73 deg = clockwise for that observer, i.e. beta > 0 in the CMB convention (Komatsu 2022; Cosmoglobe).
+- L3 sourced: the matter (not antimatter) excess needs POSITIVE hypermagnetic helicity (Kamada & Long 2016); the photon inherits the
+  hypercharge twist with a positive factor (cos^2 theta_W).
+- L4 soup assumption: the late twist keeps turning in the sense that made matter.
+Result: beta > 0, as measured. The convention bookkeeping is gone; the sign rests on L4 alone. Honest grade: L4 was adopted after the
+first (convention-based) chain gave beta < 0, so the sign is a CONSISTENCY RELATION, not a blind prediction:
+  matter (not antimatter) + same-sense release  =>  clockwise rotation.  CP mirror (antimatter universe) => anticlockwise.
+Corollary (testable in principle): the chain needs the primordial (hyper)magnetic helicity to be positive; intergalactic magnetic fields
+of negative helicity would break it (Kamada-Long also need positive). Literature check of measured intergalactic helicity sign: owed.

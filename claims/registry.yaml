@@ -618,3 +618,9 @@ claims:
     preregistration: code/light3d_predeclared.md
     sha256: b44bb3afbd4e6d640fb11d43002e80494eeffd0807e028137e3fc9cd3111b77a
     summary: "MacCullagh-type medium (energy only in the curl of displacement): E1 two transverse modes at c to 0.04% in 13 directions, polarisation exactly transverse; E3 pulses along an axis and a body diagonal move at 0.998 c, a compression pulse stays (shift 6e-6); E4 grain spacing 2.096 l_P gives quadratic dispersion with E_QG2 >= 1.65 E_Planck vs LHAASO bound 6e-8 (margin 2.8e7). E2 failed only by its registered tolerance (omega_L = 9e-10 vs 1e-10: double-precision noise on an exactly-zero analytic mode). One pre-result code fix disclosed (force sign). Prior art (MacCullagh 1839); not shown: charges, gauge origin, why no compression stiffness."
+  - id: v232
+    title: "Independent, convention-free re-derivation of the sign of the 0.209 deg rotation (paper + numerics)"
+    result: passed
+    preregistration: code/sign2_predeclared.md
+    sha256: 1476b7e0b4e000d2015a4b88fcde09dbb4912d1b2332d69f4e71e5367ec49873
+    summary: "Chain in physical terms: L1 (algebra, both coupling signs) the helicity amplified while the twist winds is the one slowed while it keeps winding the same way; L2 (numerics) slower positive helicity turns linear polarisation clockwise for the observer (0.2 rad lag -> -5.73 deg); L3 (Kamada-Long) matter needs positive hypermagnetic helicity; L4 (soup assumption) the late twist keeps turning in the sense that made matter. Then beta > 0, as measured. The sign now rests on L4 alone, which was chosen after the 6 Dec chain gave the wrong sign: a consistency relation (matter + same-sense release => beta > 0), not a prediction. Corollary: the soup needs positive-helicity primordial magnetic fields."
