@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v238, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v238d, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -30,7 +30,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v235 PASS: angle links on RANDOM points give light (0.33% at 8000 points) and exactly quantized monopoles. v236 PASS: three-state links obey an ice rule
   on random points (Coulomb phase, free 1/r charges; two states fail). v237 PASS: uniform ring exchange on random grains
   gives massless light with one speed (isotropic to 1.6%). v238 FAILED as designed: causal-set light test
-  dominated by the finite sprinkled region (no verdict on relativity). Next: exact mean-kernel version; then U/K (alpha).
+  dominated by the finite sprinkled region (no verdict on relativity). v238b/c failed as graded; v238d PASS: the averaged
+  light operator on random events depends only on the Lorentz invariant (5e-7). Open: single-universe noise; ice rule on events; U/K (alpha).
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)

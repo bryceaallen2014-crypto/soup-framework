@@ -32,3 +32,17 @@ So relativity is neither confirmed nor refuted. Possible fixes: (1) average over
 proper time, so E[B phi] becomes a 4D integral that can be pushed to large depth and checked for convergence and frame
 independence; (2) boosted wave packets that die out before the cut-off in every frame tested; (3) brute force, 1e5+ sprinklings.
 Decision: (1) first, pre-registered, since it isolates the mean response from noise and region.
+
+
+## v238b-d: the exact average over random spacetime events - frame independent (v238d PASS after two graded failures)
+- v238b (stmean_predeclared.md) FAILED as graded: soft damping e^{-delta t} replaced the sharp cut; numerics exact (1e-9), and the
+  sharp-cut version reproduced v238's sprinkled numbers without noise (diagnosis confirmed). But at the smallest damping boosted
+  waves still differed (24% at gamma = 10), halving with each halving of the damping.
+- v238c (stmean2_predeclared.md) FAILED as graded: delta -> 0 limits agreed to < 0.5% in every frame, but one stability clause missed
+  (1.34% > 1%) and the stated invariant had a sign error. Post hoc (not counted): correct sign agrees to 6e-7.
+- v238d (stmean3_predeclared.md) PASSED at new, unseen parameters: every boosted response equals the rest-frame formula at the same
+  complex invariant to 5e-7; limits agree across frames to < 0.5%; the response is a wave operator (1.12 m^2).
+Meaning: averaged over random spacetime events, the order-only light operator depends only on the Lorentz invariant - relativity
+holds for the average. Every frame dependence seen came from the rest-frame region or damping we imposed, which damps a wave of
+boost gamma about gamma times harder. Still open: (1) per-sprinkling noise, 15x the signal at these settings, i.e. whether ONE random
+universe carries clean light; (2) links, ice rule and Gauss law on events (the charge structure of v236 without time slices).
