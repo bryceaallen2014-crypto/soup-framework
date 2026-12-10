@@ -11,3 +11,13 @@ T3: in this picture Lambda fluctuates in size and sign about once per Hubble tim
    Caution: everpresent-Lambda fits to data are stochastic; only some random histories fit (Zwane, Afshordi, Sorkin 2018).
 Reading: the 2D -> 3D translation survives in two established forms - horizon emission seeds structure, and the count of processed
    bits sets dark energy. Neither makes particles directly (D1 still stands), but both are information-to-matter steps.
+
+## v215 (pre-registered, code/budget_predeclared.md): the bubble's bit budget as the reason for our history - FRAMING (no test yet)
+- B1 PASS (consistency): the final-horizon entropy for today's Lambda is S_tot = 3.3e122; the square root of the grains processed so far
+  is 2.5e121. We have used 1/13 of the budget in these units; the 4-volume must still grow ~170x before it runs out.
+- B2: in a near-de Sitter future that takes ~1.7 Hubble times (~24 billion years). A fixed budget turns the random walk into a bridge
+  that must land on Lambda_inf: the noise shrinks as the budget runs out, so dark energy settles toward a true constant. (This is the
+  "w -> -1" ending that v195 asked for, though the counting rule that needed it was demoted in v196.)
+- B3: no number current data can test. Recorded as a framing that answers the user's earlier question (a fixed budget at bubble
+  formation), not as a result. A testable version would need the bridge's effect on the PAST noise (smaller early fluctuations than
+  free everpresent Lambda), which needs a full stochastic model.
