@@ -10,9 +10,10 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
 5. CURVATURE (snowglobe, v248, v263): space is open, Omega_k > 0 (sign only, no size). Killed by Omega_k < -1e-4 at 3 sigma. Now
    0.0018-0.0021 +- 0.0011 (1.6-1.9 sigma open). If real: Stage IV combined ~4 sigma, Stage V / 21 cm ~20 sigma (also excluding the
    closed bounce). If flat to ~1e-4: undecidable (cosmic-variance floor ~2e-5).
-6. HORIZONS (branch H, v218, v265): black-hole area comes in equal steps of 4 ln 3 Planck areas, so tidal heating in high-spin
-   inspirals is suppressed by >= 91%. Killed by GR-like tidal heating. Decided by one loud high-spin Einstein Telescope / Cosmic
-   Explorer binary (~90 sigma) or one LISA EMRI; LVK cannot (0.09 sigma now).
+6. HORIZONS (branch H, v218, v265, v270): black-hole area comes in equal steps of 4 ln 3 Planck areas, so tidal heating is suppressed:
+   >= 94% for slow spins, 72% at spin 0.8, 30% at 0.9, none above ~0.93 (lines blend). Killed by GR-like tidal heating from a hole with
+   spin <~ 0.9. Decided by one loud Einstein Telescope / Cosmic Explorer binary (~72 sigma at spins 0.8) or one LISA EMRI around a
+   hole with a <~ 0.9; LVK cannot (0.09 sigma now).
 Explained: size (light = medium's twist, v231), one rung (quantized charge, v245), one slip everywhere (one bubble, v246), wall allowed
 (v256), sign as a consistency relation (v232). Assumed: why a slip (bubble rate ~8 H0^4). Untestable in practice: one bubble vs a
 global time slip (v257, v258). Dead ends: vacuum step at the wall (v247), wall explaining CMB anomalies (v258).

@@ -83,3 +83,19 @@ consistent with GR kills H and revives branch L (causal links).
 ## v267: tension with CosMIn (see problems/dark_energy_meaning.md)
 Branch H's trit cell puts the CosMIn budget at mu = 1.27 (allowed <= 1.042): with Gyre's Dec 6 rule W1, H cannot fix Lambda through
 CosMIn. Either Lambda stays an input under H, or LH1 is revisited (bits fit). DECIDED (user, 10 Dec 17:28): keep H; Lambda an input.
+
+
+## v270 (pre-registered, code/linewidth_predeclared.md, SHA on file): spin and branch H's line widths - PARTIAL; v265 restated
+(code/linewidth.py, linewidth.json; literature disclosed: Hod 2019, Coates et al. 2019, Datta & Phukon 2021 width fit)
+- Spin widens branch H's lines and narrows their spacing. Share of classical tidal heating that H still absorbs: 6% (a = 0),
+  10% (0.5), 18% (0.7), 28% (0.8), 70% (0.9), 100% for a >= 0.93 (lines blended: H looks like an ordinary horizon).
+- Graded (bar: >= 80% suppression): all three of v265's deciding cases FAIL - 3G spins 0.8 (72%), LISA a = 0.9 (30%), a = 0.99 (0%).
+- Reported, not graded: with v265's forecast precisions the separations are still ~72 sigma (3G, 0.8) and ~300 sigma (LISA, 0.9),
+  but zero for a = 0.99.
+Pause and analyse.
+- Diagnosis: v265 used the Schwarzschild width and called the test decisive "for high spins"; spin is exactly where H's lines blend.
+- Possible fixes: restrict the claim to spins below ~0.9 (cleanly below ~0.73); choose events with measured moderate spins; ringdown
+  and echoes are separate, merger-phase probes (contested, Coates et al. 2022).
+- Questions for you: none.
+- Decision: branch H's prediction is restated with its spin window. Still decisive with one moderate-spin 3G binary or one EMRI around
+  a black hole with a <~ 0.9; silent for rapidly spinning holes. v265's "high-spin" wording withdrawn.

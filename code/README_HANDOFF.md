@@ -1467,3 +1467,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v267 cosminH: branch H trit cell -> mu 1.269 (window 0.337-1.042), V^1/4 9e21 GeV: FAIL; tension H vs CosMIn, DECIDED: keep H, Lambda an input.
 - v268 chiral2 (paper): free-level doublers absent on random events, revived by gauge invariance; overlap blocked (Lorentzian); R3 closed: allowed with v224 bill.
 - v269 signflip: signed eigenvalues -> Q = 2/3 exactly; nu fit 1.4e-11 with one negative eigenvalue; windows edge at pi/12 (electron light because delta_e near edge). v200 sign withdrawn.
+- v270 linewidth: f_abs 0.06 (a=0) -> 0.28 (0.8) -> 0.70 (0.9) -> 1 (>=0.93); graded bar fails; separations 72 sigma (3G, 0.8), 300 (LISA, 0.9), 0 (0.99). H prediction restated with spin window.

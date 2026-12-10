@@ -29,9 +29,9 @@
 **Live predictions (problems/predictions_0209.md current sheet)**
 1. CMB rotation on the 0.2091 deg ladder (v245). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3
-(branch H): tidal heating suppressed >= 91% (v218, v265).
-Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed by >= 91% (v218, v265); decided by one loud high-spin
-Einstein Telescope / Cosmic Explorer binary or one LISA EMRI. No first-order Lorentz violation from the grains.
+(branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270).
+Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed (>= 94% at low spin, 72% at 0.8, none above ~0.93;
+v218, v265, v270); decided by one moderate-spin Einstein Telescope / Cosmic Explorer binary or one LISA EMRI with a <~ 0.9. No first-order Lorentz violation from the grains.
 Neutrinos (same circulant, phase in the one-negative-eigenvalue window, v269; the sign is native, not ad hoc): normal ordering,
 sum 0.0591 eV - at the DESI limit, generic (v266).
 **Corrections made by this audit**
