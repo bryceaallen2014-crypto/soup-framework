@@ -1465,3 +1465,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v265 tidalfore: H absorbs 4-9% of GR tidal heating; LVK 0.09 sigma, 3G one event ~90 sigma, LISA EMRI ~1e3 sigma. Late 2030s.
 - v266 numass2: m1 0.36 meV, sum 0.05905+-0.00026 eV; DESI 0.0592 pass (0.15 meV margin); 0.0565 excludes all NO; generic content.
 - v267 cosminH: branch H trit cell -> mu 1.269 (window 0.337-1.042), V^1/4 9e21 GeV: FAIL; tension H vs CosMIn, DECIDED: keep H, Lambda an input.
+- v268 chiral2 (paper): free-level doublers absent on random events, revived by gauge invariance; overlap blocked (Lorentzian); R3 closed: allowed with v224 bill.

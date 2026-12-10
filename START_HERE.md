@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v267, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v268, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -15,7 +15,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 ## Current state at a glance (audit 10 Dec 2026; full list in CORE_MODEL.md section V5, audit log problems/AUDIT_2026-12-10.md)
 - Inputs: alpha (= 12.5 eps^3/beta), smoothing length (1e-31 - 1e-19 m), Koide loop flux (0.6667 rad), Lambda (CosMIn excluded under H, v267), alpha_s at grain scale,
   twist field scale (< 7e15 GeV) and slip rate. Five live predictions: problems/predictions_0209.md (current sheet).
-- Closed today: light and charge (toy level), alpha, Koide phase, snowglobe (waits on curvature data).
+- Closed today: light and charge (toy level), alpha, Koide phase, Lambda (input, branch H kept), chirality (allowed with a bill), snowglobe (waits on curvature data).
 - Lines below are the history; where they conflict with V5 (e.g. the 1e-20 m smoothing requirement, v243b's "log running"), V5 wins.
 
 ## Current model (CORE_MODEL.md, sections V5 then V3)
@@ -64,6 +64,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v265: branch H tidal-heating forecast - H suppresses tidal heating by >= 91%; LVK/O5 cannot decide, one 3G high-spin event (~90 sigma) or LISA EMRI decides.
   v266: neutrino sign-flip Koide with JUNO 2026: sum 0.05905 eV, under DESI DR2 0.0592 by 0.15 meV (pass, narrow); not distinct from m1 = 0.
   v267: CosMIn (Dec 6 rule W1) vs branch H - H gives mu 1.27 > 1.042 (inflation 9e21 GeV): incompatible. DECIDED (user): keep H; Lambda an input; thread closed.
+  v268: chirality (paper) - no escape without v224 bill: gauge invariance revives doublers, overlap needs Euclidean signature, horizon domain wall is 2+1. R3 closed at present level.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;
