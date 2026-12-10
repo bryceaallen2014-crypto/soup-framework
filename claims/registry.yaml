@@ -600,3 +600,9 @@ claims:
     preregistration: code/inherit_predeclared.md
     sha256: 0d38612628a960dde9f9d9c452ed723c86570d6850416a79f3a2eec104ba77fd
     summary: "CNS flagship (no neutron star above ~2.0 M_sun) is strained: PSR J0740+6620 2.08 M_sun, PSR J0952-0607 2.35 +- 0.17. With any mutation, counting universes weights lineages by black-hole output, so selection is automatic; the soup has no reason for exact inheritance (alpha, alpha_s, Lambda are continuous inputs) or for a non-counting measure. So 'dials inherited' carries CNS's burden unless an extra assumption is added. Recorded as an open hypothesis, not adopted."
+  - id: v229
+    title: "Does branch H's three-state ledger do the entanglement bookkeeping? Qutrit rerun of v127-v130 (numerics)"
+    result: passed
+    preregistration: code/qutrit_predeclared.md
+    sha256: b88c35e236e8dacba9da5bbed578a6b29a41f8570f8fb00a6d754fe2b682b24c
+    summary: "Three-qutrit code [[3,1,2]]_3: one physical qutrit holds 0 information about the logical state, any two hold all of it (2 ln 3); two linked logical qutrits give CGLMP 2.87293 from patch-local measurements (= unencoded value; local bound 2); a link costs exactly ln 3 (one honeycomb cell, C22); chain of three AME(4,3) perfect tensors: entropy = min cut x ln 3 on all 56 arcs; no-signalling to 8e-17. Two pre-result code fixes disclosed (CGLMP term list; Bob's phase order calibrated to the known plain value). Storage half survives for qutrits; steering half not tested (dropped by F3/v223). Standard results, expected."

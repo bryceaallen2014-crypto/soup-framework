@@ -51,3 +51,17 @@ Owed by H: (1) the layer's lattice must not reach the bulk - DISCHARGED under F3
 Soup L (causal links) is ARCHIVED as the fallback, not deleted: it is revived automatically if LISA / Einstein Telescope tidal-heating
 or ringdown data exclude an area step of 4.39 Planck areas, or find decisively GR-like absorption (v218 F4, layer_as_links caveats).
 Bulk grains stay random spacetime events (v207, C19): the honeycomb is the horizon layer only, not the bulk.
+
+## v229 (pre-registered, code/qutrit_predeclared.md, SHA b88c35e2...; code/qutrit.py): branch H's qutrit ledger stores entanglement - PASS
+The storage half of the v127-v130 bridge, rerun with branch H's three-state units (the steering half was dropped by F3/v223).
+- U1 PASS: three-qutrit code [[3,1,2]]_3 (Cleve-Gottesman-Lo; Almheiri-Dong-Harlow's toy). One physical qutrit: I(R:q) = 0 (1e-16);
+  any two: 2 ln 3 = 2.1972 (all the information). Two linked logical qutrits: CGLMP = 2.87293 from patch-local measurements, equal to
+  the unencoded value (local bound 2).
+- U2 PASS: a link costs exactly ln 3 = 1.0986 nats - one honeycomb cell, the same unit as the 4 ln 3 area step (C22).
+- U3 PASS: AME(4,3) perfect tensor verified; chain of three, 8 boundary qutrits: entropy = (min cut) x ln 3 on all 56 contiguous arcs.
+- U4 PASS: 20 random unitaries on Alice's patch change Bob's state by at most 8e-17.
+Disclosure: two pre-result fixes to the CGLMP code (a mis-assembled term list; Bob's two phase settings swapped), both calibrated on the
+known unencoded value 2.8729 before any criterion was judged; criteria unchanged.
+Reading: with three-state cells the ledger does the same bookkeeping the qubit toy did - entanglement = minimal cut x ln 3, Bell-violating
+correlations readable patch by patch, no signals. Standard quantum information, expected; it shows branch H is not worse off, not that the
+soup's horizon IS such a code.

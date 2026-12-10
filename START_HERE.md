@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v228, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v229, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -18,6 +18,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork DECIDED (user, 9 Dec 21:08): layer = three-state honeycomb H (L archived as fallback) (v209);
   v218 makes it a data question: H predicts BH area steps alpha = 4 ln 3 = 4.39 (LIGO-Virgo now 15.6 +20.5 -13.3), L predicts none.
   Caveat: mergers may wash out the lines (Coates et al. 2022), so ringdown may not decide it.
+  v229: H's qutrit ledger stores entanglement as the qubit toy did (link = ln 3 = one cell; RT and CGLMP pass).
   Kill route for H that survives mergers: tidal heating (vanishes with quantized area); LVK now -13 < H0 < 20, LISA/ET will decide.
 - Origin: our bubble may come from a black hole's torsion bounce (C10; v225 consistent: v152's objection obsolete). Matter excess forms after.
   Open hypothesis (v227-v228, not adopted): constants inherited through the bounce; Lambda<->parent mass is only an identity; inheritance implies Smolin selection (strained).
