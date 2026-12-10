@@ -1405,3 +1405,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v214 (a2cafd6d) RvsLambda.py: reading C's R = 0.30 robust to everpresent-style dark-energy noise (0.29-0.32 at eps 0.03).
 - v215 (ec06af18) bit budget: 1/13 used; bridge settles Lambda; framing only, no current test.
 - v216 (b8dbd7a7) early.py: FAIL. Literal +-1 grain noise gives early dark-energy fraction rms 2.73 alpha; 0/4000 histories survive at alpha 1 or 0.72; bridge no rescue; quiet early needs alpha <= 0.05 -> today's DE ~10x too small. Variants (budget 3): ZAS model, horizon-links noise, positive-only.
+- v217 (54679530) hlinks.py: FAIL. Sqrt-noise on horizon links off by 1e60; full count = holographic DE (c=1): early quiet PASS (1.2e-4 at z=1090) but w0=-0.91, wa=+0.44 vs DESI wa<0 (5.7 sigma vs DESY5); wa>0 for all c. Variants used 2/3.

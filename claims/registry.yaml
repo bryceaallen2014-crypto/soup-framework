@@ -528,3 +528,9 @@ claims:
     preregistration: code/early_predeclared.md
     sha256: b8dbd7a7647b9c246ca2df4bd6e070fdf2ca1c999fa4e2f4fca6cafff698cc9a
     summary: "Literal +-1 per grain (alpha = 1, also 0.72): radiation-era dark-energy fraction has rms 2.73 alpha (analytic); 0 of 4000 histories avoid collapse, so none are quiet at z = 1090 and z ~ 1e8 (needed 5%). Bridge (v215) changes early rms by factor 1.0: no rescue. Diagnostic: early quiet needs alpha <= ~0.02-0.05, which leaves dark energy today ~10x too small. v213's match to today's Lambda cannot coexist with a quiet early universe under this rule."
+  - id: v217
+    title: "Dark energy from links crossing the horizon (variants 1-2 of 3; paper + numerics)"
+    result: failed
+    preregistration: code/hlinks_predeclared.md
+    sha256: 54679530c2942a9630424034998c1e555116a23d355e27891068db393a9307f7
+    summary: "Square-root noise on horizon links misses Lambda by ~1e60 either way (H1 FAIL). Full link count = holographic dark energy (Li 2004), c = 1, event horizon: early quiet PASSES (Omega_DE 1.2e-4 at z = 1090) but evolves the wrong way vs DESI DR2: CPL fit w0 = -0.91, wa = +0.44 (DESI+CMB+DESY5: -0.75, -0.86; 5.7 sigma in wa). wa > 0 for every c in 0.6-1.5: structural. FAIL pending DESI (its wa < 0 preference is 2.8-4.2 sigma)."

@@ -38,3 +38,19 @@ here with the soup's untuned amplitude. Prior art: Zwane, Afshordi, Sorkin (2018
 some histories, so the rule (not the idea) is what failed. Candidate variants (budget 3): (1) ZAS-style model; (2) noise counted only on
 links crossing the horizon (the v209 layer), which scales as area, not volume; (3) positive-only increments. Each must be pre-registered.
 Status of v213: its order-of-magnitude match stands as arithmetic, but as a mechanism it is FAILED under the literal rule.
+
+## v217 (pre-registered, code/hlinks_predeclared.md, SHA 54679530...): dark energy from links crossing the horizon - FAIL (variants 1-2 of 3)
+Script code/hlinks.py, results code/hlinks.json. Ties dark energy to fork L (v209 links).
+- H1 FAIL: square-root noise on N_L ~ 9e122 horizon links gives Lambda ~ N_L^-1/2 = 3e-62... (1e60x too big) or sqrt(N_L)/V4 = 5e-182
+  (1e60x too small). Square-root noise works only on the 4-volume (v213), which v216 killed.
+- H2: the only area rule with the right size is the full count (one unit per link): holographic dark energy, rho = 3 c^2 M_P^2 / L^2,
+  L = future event horizon, c = 1 (bound saturated). Prior art (Cohen-Kaplan-Nelson 1999, Li 2004). Uses variant 2 of 3.
+- H3 PASS: early quiet, Omega_DE = 1.2e-4 at z = 1090 (v216's killer is cured: the count follows the horizon, not the volume).
+- H4 FAIL: CPL fit over z <= 2 gives w0 = -0.91, wa = +0.44. DESI DR2 (every data combination) prefers w0 > -1, wa < 0;
+  vs DESI+CMB+DESY5 (-0.752, -0.86): -2.9 sigma in w0, +5.7 sigma in wa. Diagnostic c-scan 0.6-1.5: wa = +0.25 to +0.92, always > 0.
+  Structural: holographic DE grows its share over time, so w falls toward today; DESI sees w rising toward today.
+- H5 record: the rule also needs the FUTURE horizon (teleology); the soup has no account of that.
+Pause and analyse: early-time quietness needs area counting; DESI's direction needs dark energy that is weakening now. Holographic DE
+has the first and the opposite of the second. Caveat: DESI's preference is 2.8-4.2 sigma, not settled; if wa < 0 fades, H4 is revisited.
+One variant left (budget 3). Candidates: ZAS-style everpresent model; or sign-flipping noise on the horizon count (the walk on links, not
+volume) whose size is pinned by H3's area scaling. Do not spend it without a paper argument for why it would give wa < 0.
