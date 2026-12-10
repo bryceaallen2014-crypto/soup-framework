@@ -25,7 +25,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Light (R1, v231): a twist-only 3D medium carries exactly Maxwell light (two polarizations, one speed); grain dispersion 2.8e7 inside LHAASO.
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
-## Predictions on record
+## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
 - Light rotation, reading A (v230: better as A', a global 2 pi slip of the twist at z_step; 'one' not derived; sign v232: rests on one assumption, same-sense release): one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).
 - Light rotation, reading C: matter pushes the twist; reionization/CMB ratio R = 0.30 (v210-v214; EP, CP, handedness, DE-noise checks pass).
   v219: LiteBIRD (sigma ~0.05 deg on reion - rec) separates A from C at ~3-4 sigma. Newest ACT fit 0.204 +- 0.058 deg (A: 0.209).
