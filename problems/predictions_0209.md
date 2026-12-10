@@ -1,5 +1,5 @@
-# CURRENT SHEET (v258, 10 Dec 2026) - read this first; sections below are the history
-Four live predictions for the light-rotation (birefringence) signal:
+# CURRENT SHEET (v263, 10 Dec 2026) - read this first; sections below are the history
+Five live predictions: four for the light-rotation (birefringence) signal, one for curvature:
 1. LADDER: any precise measurement of the CMB rotation lands on a multiple of alpha/2 = 0.2091 deg (v245). Now: ACT DR6 0.204 +- 0.058
    (rung 1; rungs 0 and 2 at 3.5-3.7 sigma). Off-ladder but on alpha/6 = 0.0697 deg would mean the slip also moved the gluon angle;
    off both kills a single full slip.
@@ -7,6 +7,9 @@ Four live predictions for the light-rotation (birefringence) signal:
    slip at z ~ 1.3). Ratio 0 would mean an early slip; 0.30 is reading C; anything else kills all readings.
 3. RADIO STEP: polarized radio sources beyond the slip are rotated by 0.209 deg, nearer ones not; 4-6e5 sources needed (v222).
 4. SCALE: the twist field's scale f < 7e15 GeV (wall tension bound, v256); its photon coupling 1.7e-19 /GeV.
+5. CURVATURE (snowglobe, v248, v263): space is open, Omega_k > 0 (sign only, no size). Killed by Omega_k < -1e-4 at 3 sigma. Now
+   0.0018-0.0021 +- 0.0011 (1.6-1.9 sigma open). If real: Stage IV combined ~4 sigma, Stage V / 21 cm ~20 sigma (also excluding the
+   closed bounce). If flat to ~1e-4: undecidable (cosmic-variance floor ~2e-5).
 Explained: size (light = medium's twist, v231), one rung (quantized charge, v245), one slip everywhere (one bubble, v246), wall allowed
 (v256), sign as a consistency relation (v232). Assumed: why a slip (bubble rate ~8 H0^4). Untestable in practice: one bubble vs a
 global time slip (v257, v258). Dead ends: vacuum step at the wall (v247), wall explaining CMB anomalies (v258).
