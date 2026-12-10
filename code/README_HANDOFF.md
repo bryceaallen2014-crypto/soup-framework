@@ -1402,3 +1402,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v211 (d9e28623) reading C survives EP (beta < 7e-7, f < 2.6e12 GeV) and CP (EDM ~1e-56) checks.
 - v212 (handedness) puzzle dissolved (net handedness = baryons after annihilation); chiral-medium alternative recorded.
 - v213 (d9d841fb) translation via links: Lambda ~ V^-1/2 = 4.0e-122 vs 2.9e-122 (Sorkin prior art; reconnects information-universe idea).
+- v214 (a2cafd6d) RvsLambda.py: reading C's R = 0.30 robust to everpresent-style dark-energy noise (0.29-0.32 at eps 0.03).

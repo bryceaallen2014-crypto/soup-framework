@@ -510,3 +510,9 @@ claims:
     preregistration: code/translation_predeclared.md
     sha256: d9d841fb1edfe4a3dbd2ec516f42b6436226cbd8b6e74b0a41886b443f9643aa
     summary: "Causal-past 4-volume 6.4e242 Planck units gives Lambda ~ V^-1/2 = 4.0e-122 vs observed 2.9e-122 (ratio 1.37): Sorkin prior art, reconnecting the user information-universe idea. Horizon emission seeds structure (standard). Lambda fluctuates ~ once per Hubble time."
+  - id: v214
+    title: "Reading C ratio R vs fluctuating dark energy (numerics)"
+    result: passed
+    preregistration: code/RvsLambda_predeclared.md
+    sha256: a2cafd6ddae1e4f11ab9289a260ca4b5669022d23081b4e09e927e3f4197ca96
+    summary: "With dark-energy noise eps = 0.03, R stays 0.29-0.32 (95%); eps = 0.3 gives 0.19-0.46; never near reading A value 1. Bit-count dark energy and matter-pushed twist are consistent."

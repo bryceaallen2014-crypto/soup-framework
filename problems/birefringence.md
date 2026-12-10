@@ -112,3 +112,10 @@ Readings now on record: A (late wall, R = 1, beta = alpha/2 exactly), C (matter-
   so mass itself would push the twist, matter and antimatter alike. The medium's chirality must then be tiny (< ~1e-6, from v211).
   Side prediction (very small): gravity would carry a trace of handedness (left/right gravitational waves slightly unequal).
 - Both routes keep reading C. H1 needs no new ingredient; H2 reuses the user's twisted-bits choice.
+
+## v214 (pre-registered, code/RvsLambda_predeclared.md; code/RvsLambda.py): reading C vs the soup's fluctuating dark energy - PASS
+- R (reionization / oldest-light rotation) with dark-energy noise of relative size eps (300 histories each; Euler step check: eps = 0 gives 0.302,
+  matching v210):
+  eps 0.01: 0.299-0.306; eps 0.03: 0.291-0.315 (PASS); eps 0.1: 0.27-0.35; eps 0.3: 0.19-0.46 (middle 95%).
+- Reading C's prediction is robust at the noise levels data allow; even large noise never brings R near reading A's value of 1.
+- So the soup's two information-thread results (bit-count dark energy, v213; matter-pushed twist, v210) fit together.
