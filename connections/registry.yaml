@@ -160,7 +160,7 @@ connections:
     theories: [Kleinert world crystal, nematic world crystal (Kleinert-Zaanen), crystal gravity, soup grain packing]
     link: "Defects in a crystal give the same non-Euclidean geometry as curved space; with second-gradient elasticity, or ordinary elasticity with proliferated dislocations, the forces between defects reproduce Einstein gravity at long distances."
     grade: 2
-    soup_grade: 1
+    soup_grade: 0
     soup_link: "Derivation route checked on paper (problems/SG1_derive.md): soup packing passes only if quantum-melted (grains < ~10 Planck masses; hexatic in 2D); stiffness gives G self-consistently (0.82) but circularly. Gravity thread closed as consistent and self-consistent, not predictive; real target alpha_G moved to R4."
     soup_tests: []
     sources:
@@ -168,7 +168,7 @@ connections:
       - "Kleinert, Zaanen, Nematic world crystal model of gravity explaining absence of torsion in spacetime, Phys. Lett. A 324 (2004) 361, arXiv:gr-qc/0307033"
       - "Zaanen, Balm, Beekman, Crystal gravity, arXiv:2109.11325"
       - "Weinberg, Witten, Limits on massless particles, Phys. Lett. B 96 (1980) 59"
-    caveats: "A minority research program; crystal gravity breaks Lorentz symmetry at the lattice scale, so it inherits the R5 risk."
+    caveats: "v207: a rest-frame crystal fails the loop Lorentz-violation argument; kept only as an analogy. A minority research program; crystal gravity breaks Lorentz symmetry at the lattice scale, so it inherits the R5 risk."
   - id: C14
     title: "Gravity from fluid sources, sinks and pulsating bubbles (historical hydrodynamic gravity)"
     theories: [Bjerknes pulsating spheres, Riemann aether sinks, Le Sage push gravity, soup knot outflow]
@@ -232,3 +232,17 @@ connections:
       - "Koide, Fermion-boson two-body model of quarks and leptons and Cabibbo mixing, Lett. Nuovo Cimento 34 (1982) 201"
       - "Brannen, The lepton masses (2006), circulant form with phase 2/9"
     caveats: "Empirical relation without accepted explanation; fails for quarks; may be a coincidence."
+  - id: C19
+    title: "Causal sets: spacetime as randomly sprinkled discrete events; Lorentz invariance kept; fluctuating cosmological constant"
+    theories: [Causal set theory, everpresent Lambda, soup grains]
+    link: "A Poisson sprinkling of events is discrete yet picks out no frame (Bombelli-Henson-Sorkin theorem); Sorkin's estimate gives Lambda ~ 1/sqrt(N) in Planck units, of the observed order, varying over time."
+    grade: 3
+    soup_grade: 2
+    soup_link: "v207 (problems/R5_lorentz.md): a rest-frame grain medium fails the Collins et al. loop argument; reading the grains as random events passes and keeps the soup's counting results."
+    soup_tests: [v207]
+    sources:
+      - "Bombelli, Lee, Meyer, Sorkin, Space-time as a causal set, Phys. Rev. Lett. 59 (1987) 521"
+      - "Bombelli, Henson, Sorkin, Discreteness without symmetry breaking: a theorem, Mod. Phys. Lett. A 24 (2009) 2579, arXiv:gr-qc/0605006"
+      - "Collins, Perez, Sudarsky, Urrutia, Vucetich, Lorentz invariance and quantum gravity: an additional fine-tuning problem?, Phys. Rev. Lett. 93 (2004) 191301"
+      - "Ahmed, Dodelson, Greene, Sorkin, Everpresent Lambda, Phys. Rev. D 69 (2004) 103523"
+    caveats: "Causal sets lack a full dynamics; the Lambda estimate is order-of-magnitude."

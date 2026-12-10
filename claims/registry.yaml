@@ -468,3 +468,9 @@ claims:
     preregistration: code/lowtwist_predeclared.md
     sha256: 9b8e499980297c7b3f0cde67462315b249de62f0f0890ffedaba9364d8d0ac89
     summary: "Skyrme phase too heavy (strong-force mass); neutrino schizon needs f ~ 2e21 GeV; forces near-meeting scale can give f but not the mass (needs Lambda ~ 1e-5-1e-4 eV from nowhere). Carrier field is an input; the alpha/2 angle is independent of f and m and stands."
+  - id: v207
+    title: "R5: protecting Lorentz symmetry for the grains (paper + literature)"
+    result: partial
+    preregistration: code/r5_predeclared.md
+    sha256: bf075a7a9c45cfe6683407d61a8efe1a4995aa79bb46d1085533db1748840402
+    summary: "Rest-frame medium (crystal etc.) fails: loop-induced Lorentz violation (Collins et al. 2004). Random spacetime events (causal sets, Bombelli-Henson-Sorkin theorem) pass and keep the counting results; crystal gravity C13 demoted to analogy; PPN preferred-frame check of v173 owed. New connection C19."
