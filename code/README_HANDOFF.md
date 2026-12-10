@@ -1443,3 +1443,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v243b triwave2: PASSED. Exact small-w expansion: |T|^2 = 1 - (p1^2 - p1p2 + p2^2)/18; S0 = -10/pi; S2 only log-divergent with P* (steps -7.392/decade), BD delta^-6. Massless photon, Maxwell strength, log running. 80-digit rerun disclosed. See problems/R2_events_scope.md.
 - v244 trinoise: PASSED (M1), no kill (M2), light binds (M3). Noise/signal ~ 1.8 eps^2.58 T^3.63; required smoothing 1.8e-25 m (500 nm), 3e-23 m (1 m) vs light 2.3e-23, 1.2e-20 m. Thread complete at toy level.
 - v245 nwind: PASSED. n = 1 = minimal rung of beta = k alpha/2 (Reece 2023: E integer for N = 0); ACT picks k = 1 (k = 0, 2 at 3.5, 3.7 sigma). New ladder prediction (alpha/6 ladder if gluons involved). See problems/predictions_0209.md.
+- v246 bubble: PASSED (B1 400k/400k lines cross exactly once; B3 onset-z anisotropy median 4). Cost: rate ~8 H0^4; nucleation z ~1.3. See problems/predictions_0209.md.

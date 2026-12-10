@@ -52,3 +52,19 @@ happens at all is still assumption A'). ACT DR6 0.204 +- 0.058 deg sits on k = 1
 NEW PREDICTION P-ladder: a precise future measurement must land on a multiple of 0.2091 deg. Landing on a multiple of alpha/6 =
 0.0697 deg but not of alpha/2 would mean the slip also moved the gluon angle; landing on neither kills a single full slip.
 Caveat: a half slip from a hilltop with E = 2 also gives 0.209 deg.
+
+
+## v246 (pre-registered, code/bubble_predeclared.md): the slip as ONE vacuum bubble containing us (reading A'') - PASS
+Literature first (disclosed): Kaloper's Discretely Evanescent Dark Energy (arXiv:2506.04317) - membranes nucleate, discharge a
+4-form flux, step the vacuum energy down, and a wall crossing rotates polarization discretely (arXiv:2605.11065).
+Gyre version: one bubble of new vacuum nucleates after recombination; its wall is a 2D layer across which the twist winds once (2 pi).
+- B1: in flat LambdaCDM, 400,000/400,000 CMB lines of sight cross the wall exactly once. A light-speed wall can be entered once and
+  never left, so every CMB photon gets ONE slip, from every direction, wherever we sit inside. "Why one, and why isotropic" now come
+  from geometry instead of a tuned staircase.
+- B3 NEW SIGNATURE: the redshift where rotation switches on for radio sources depends on direction (we are generically off-centre):
+  median spread (max-min)/mean = 4 across the sky. A global time slip (A') has one onset redshift everywhere. Radio-polarization
+  surveys (v222 sample sizes) can tell A'' from A'.
+- B4 COST: about one such bubble needs a nucleation rate ~8 H0^4 - the coincidence is moved, not removed (like Lambda ~ H0^2).
+  Typical nucleation redshift 1.3 (0.8-2.0), so reionization-era light is rotated too: LiteBIRD ratio 1 (as A'-late).
+Possible bonus (not tested): in DEDE the vacuum energy steps down inside the bubble, so distant supernovae beyond the wall would sit
+in a different vacuum - an evolving-dark-energy-like signal at z ~ 1. Worth a pre-registered look against DESI.

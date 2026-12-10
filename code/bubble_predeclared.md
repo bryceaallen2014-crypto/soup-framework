@@ -1,21 +1,25 @@
-# Do quark-gaps tip the sea into a locking bubble? — pre-declared (2026-12-07)
-Picture (Bryce): quarks (gaps) alter the phase of the sea around them; we only see the action inside the proton; quarks
-are glints of something bigger.
+# v246 pre-registration: the A' trigger as ONE nucleated vacuum bubble that contains us (reading A'')
+Filed 10 Dec 2026 before any code was run. Literature read first (disclosed): Kaloper, "Discretely evanescent dark energy",
+JCAP 11 (2025) 075 (arXiv:2506.04317), and arXiv:2605.11065 (single wall crossing rotates polarization discretely).
 
-Sea: Z3 gauge sea (the v93 "cancel" sea), heat-bath Monte Carlo, cubic lattice.
-Step 0 (fixes the bulk, no free choice): find the transition beta_c from hot/cold-start hysteresis on 12^3,
-beta from 1.0 to 1.5 in steps of 0.05; beta_c = midpoint of the hysteresis window (or of the steepest plaquette jump).
-Bulk set to beta_bulk = beta_c + 0.05: just inside the FREE (no-lock) phase, the most favourable setting for a bubble.
-Gap rule (a gap = a missing ball): every plaquette with the gap site as a corner gets beta = 0 (its links lose stiffness).
-Nothing else is changed by hand; any wider effect must be emergent.
-Runs on 16^3: (i) no gaps, (ii) 1 gap, (iii) 3 gaps on a triangle of side 2 (like three quarks).
-Local phase map: time-averaged plaquette value, shells around the gap centroid (plaquettes with beta=0 excluded).
-Midpoint m = average of uniform-run plaquettes at beta_c - 0.05 (locked) and beta_c + 0.05 (free).
-Bubble radius R = outermost shell radius whose average plaquette < m (0 if none beyond the gaps' own corners).
+## Idea
+A bubble of new vacuum nucleates at one event after recombination and expands at the speed of light; we are inside it today.
+Its wall is a 2D layer across which the twist angle changes by 2 pi (the Gyre picture: bubbles bounded by 2D layers). With v245, one
+crossing rotates light by alpha/2. Claim: this gives EXACTLY one crossing for every CMB line of sight, isotropically, wherever we sit
+inside - the "one" comes from geometry, not tuning of a staircase.
 
-T1 Bubble exists: R(3 gaps) >= 2.0 lattice spacings.
-T2 Grows with gaps: R(3 gaps) > R(1 gap).
-T3 Proton number: R * sqrt(sigma) within 20% of 1.87 (real proton 0.84 fm x 0.44 GeV), with sigma = Creutz chi(2,2)
-   from a uniform run at beta_c - 0.05 (the locked phase just across the line). Only scored if T1 passes.
-My expectation, stated now: the transition is weakly first-order and the gap effect is local, so I expect T1 to FAIL
-(a dip at the gaps but no bubble).
+## Method (flat LambdaCDM, Omega_m 0.315, h 0.674, conformal coordinates)
+Nucleation events sampled with weight proportional to physical 4-volume (a^4 d eta d^3x), restricted to after recombination
+(z < 1090) and to events whose light-speed bubble contains us today. For each event, 400 random directions.
+
+## Criteria
+- B1 (exactly one): every sampled CMB line of sight (z = 1090 to us) crosses the wall exactly once, inward: 100% of 4e5 lines.
+- B2 (size and isotropy): the CMB rotation is the same in every direction (alpha/2 per crossing, v245): follows if B1 holds.
+- B3 (a distinct prediction): the redshift at which radio-source rotation switches on varies across the sky; graded PASS if the median
+  over nucleation events of (max - min)/mean of that onset redshift across directions exceeds 0.2 (a global time slip, A', gives 0).
+- B4 (cost, reported): the expected number of such bubbles is Gamma x V4 (V4 = physical 4-volume of allowed nucleation sites);
+  report V4 in units of H0^-4, i.e. the nucleation rate needed for "about one". Also report the median nucleation redshift.
+
+## Recorded limits
+Thin wall expanding exactly at light speed; wall energy and gravity ignored (a light wall is assumed); one bubble; no claim that the
+Gyre model PREDICTS the nucleation rate. A Lambda step at the wall (as in DEDE) is allowed but not modelled.
