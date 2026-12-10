@@ -1,0 +1,17 @@
+{
+ "E1_max_speed_dev": 0.00041661458643338367,
+ "E1_max_pol_overlap": 5.117904665995666e-16,
+ "E2_max_long_omega": 9.313225746154784e-10,
+ "E3_axis_speed": 0.9976331466180817,
+ "E3_diag_speed": 0.9987282678052766,
+ "E3_long_shift_frac": 6.050426731718517e-06,
+ "E4_a_over_lP": 2.09629414793641,
+ "E4_EQG2_worst_EPl": 1.6524883297259656,
+ "E4_EQG2_best_EPl": 2.862193746000004,
+ "E4_LHAASO_bound_EPl": 6e-08,
+ "E4_margin": 27541472.16209943,
+ "E1": true,
+ "E2": false,
+ "E3": true,
+ "E4": true
+}

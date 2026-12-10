@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v230, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v231, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -22,6 +22,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   Kill route for H that survives mergers: tidal heating (vanishes with quantized area); LVK now -13 < H0 < 20, LISA/ET will decide.
 - Origin: our bubble may come from a black hole's torsion bounce (C10; v225 consistent: v152's objection obsolete). Matter excess forms after.
   Open hypothesis (v227-v228, not adopted): constants inherited through the bounce; Lambda<->parent mass is only an identity; inheritance implies Smolin selection (strained).
+- Light (R1, v231): a twist-only 3D medium carries exactly Maxwell light (two polarizations, one speed); grain dispersion 2.8e7 inside LHAASO.
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record

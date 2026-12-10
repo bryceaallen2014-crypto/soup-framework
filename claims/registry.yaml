@@ -612,3 +612,9 @@ claims:
     preregistration: code/winding_predeclared.md
     sha256: 54fd06c61f0f4ae5f4ad8831ec0084c136b3c20ea621e6a6e185de4f92b9922b
     summary: "Not solved. W1 spatial walls (Kibble, z_f ~ 1): comoving Hubble radius 5.0 Gpc, photons meet walls only within 3.4 Gpc, so ~0.7 crossings per line of sight; generic outcome is patchy n in {0, +-1} over >~20 deg patches; isotropic n = 1 needs us inside a closed wall: FAIL. W3 boundary topology: zero net winding between two interior points unless the wall is centred on us: FAIL. W2 temporal phase slip (one global step of theta by 2 pi, e.g. one step of a tilted periodic potential): isotropic by construction, energy 1.1e-4 of critical for f = 1e16 GeV, but the count of one step is a free parameter (tilt, barrier): partial. Best reading of the flagship: A' = a global slip at z_step, observationally a sky-uniform step in rotation versus source redshift (same radio test as v222)."
+  - id: v231
+    title: "R1: light with two polarizations and one speed from a 3D twist-only medium (numerics)"
+    result: partial
+    preregistration: code/light3d_predeclared.md
+    sha256: b44bb3afbd4e6d640fb11d43002e80494eeffd0807e028137e3fc9cd3111b77a
+    summary: "MacCullagh-type medium (energy only in the curl of displacement): E1 two transverse modes at c to 0.04% in 13 directions, polarisation exactly transverse; E3 pulses along an axis and a body diagonal move at 0.998 c, a compression pulse stays (shift 6e-6); E4 grain spacing 2.096 l_P gives quadratic dispersion with E_QG2 >= 1.65 E_Planck vs LHAASO bound 6e-8 (margin 2.8e7). E2 failed only by its registered tolerance (omega_L = 9e-10 vs 1e-10: double-precision noise on an exactly-zero analytic mode). One pre-result code fix disclosed (force sign). Prior art (MacCullagh 1839); not shown: charges, gauge origin, why no compression stiffness."
