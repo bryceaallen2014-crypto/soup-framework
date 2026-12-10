@@ -47,3 +47,20 @@ suppression; (2) derive the cancellation conditions (the coefficient of the dive
 solve for a polynomial - a construction rather than a guess; (3) avoid an action for the gauge field entirely: sparse integer
 currents (charged worldlines as chains) carry conservation without summing over infinitely many links.
 Decision: (2) - derive, then test cold - rather than trying weights one by one.
+
+
+## v241, v241b: a derived triangle weight gives Maxwell exactly (v241 failed numerically; v241b PASS)
+Disclosure: v240's first grid missed jointly boosted triangles (angle sliver ~1e-10); corrected (tri2.py) - same verdict.
+Derivation: integrate out the triangle's middle event; the average becomes a Benincasa-Dowker-type average of (F P)^2 with
+kernel tau^6 W. Three moment conditions make it finite; with W = e^{-xi} P(xi) they give the unique cubic
+   P*(xi) = 1 - (9/5) xi + (7/10) xi^2 - (1/15) xi^3   (the scalar BD cubic fails the first condition by exactly -1).
+- v241 (tri3_predeclared.md) FAILED as graded: R0 confirmed the derivation's divergence structure (1 : 2 : 6 : 24 to 0.05%), but the
+  8D grid could not resolve the 1e-12 cancellation.
+- v241b (tri4_predeclared.md) PASSED: exact 1D Bessel form, 40 digits. Finite (0.008% change per decade of damping), electric/magnetic
+  ratio -1 to 1e-10, converged; the BD cubic diverges as delta^-4 in the same form. Post hoc: the limit is exactly 10/pi (to 1e-10).
+Meaning: compact link angles on random spacetime events with a gauge-invariant triangle action, weighted by a derived (not
+fitted) function of the event count, average to Maxwell's action in every frame. With v236 (classical ice rule) and v238d (light
+operator), the charge-and-light chain now has a relativistic average form. Gauss's law follows from the gauge invariance.
+Sign: S ~ B^2 - E^2, so the coupling must be negative overall for the healthy sign (a convention choice, reported).
+Still open: (1) realising P* as a weight on integer counts; (2) single-sprinkling noise for this action; (3) momentum-dependent
+(non-constant) fields; (4) whether the same weights give charge quantization dynamically (compactness is built in).

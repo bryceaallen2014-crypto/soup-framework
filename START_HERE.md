@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v240, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v241b, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -34,7 +34,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   light operator on random events depends only on the Lorentz invariant (5e-7). v239 PARTIAL: one-universe noise demands a smoothing
   length >= 1e-20 m (radio) - below collider bounds but close. Open: ice rule on events (scoped:
   problems/R2_events_scope.md - Gauss law must come from gauge invariance, not a per-event rule).
-  v240 FAILED: BD-pattern triangle action diverges (E^2+B^2); next: derive cancelling weights. Also open: U/K (alpha).
+  v240 FAILED (BD weight diverges); v241b PASS: DERIVED weight P* = 1 - 9/5 xi + 7/10 xi^2 - 1/15 xi^3
+  gives exactly Maxwell on random events (E/B = -1 to 1e-10). Open: integer counts, noise, non-constant fields. Also open: U/K (alpha).
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
