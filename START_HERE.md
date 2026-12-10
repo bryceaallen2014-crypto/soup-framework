@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v217, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v218, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -15,7 +15,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Baryons = Skyrme knots of a 4-component field; pions = ripples (C16, v190). Fermions via Finkelstein-Rubinstein (v189).
 - Hierarchy = QCD running; input alpha_s ~ 1/49 at grain scale (C17). Leptons = ordinary point particles (v188, v192).
 - Gravity = rulers + clocks + flow = GR's 3+1 form / river model (C20, v208). Consistent, not predictive.
-- 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork open: layer = causal links (L) vs honeycomb (H) (v209).
+- 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork open: layer = causal links (L) vs honeycomb (H) (v209);
+  v218 makes it a data question: H predicts BH area steps alpha = 4 ln 3 = 4.39 (LIGO-Virgo now 15.6 +20.5 -13.3), L predicts none.
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record
@@ -25,12 +26,12 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v216 FAILED the literal rule: the same noise is ~3x the total density in the early universe (rms 2.73 alpha); quiet early needs
   alpha <= 0.05, leaving today's DE ~10x short. Bridge no rescue. Variants left (budget 3): ZAS model, horizon-links noise, positive-only.
   v217 FAILED: horizon-link noise off by 1e60; full link count = holographic DE: quiet early but wa = +0.44 vs DESI wa < 0.
-  Variants used 2/3; last one needs a paper reason to give wa < 0.
+  Variants used 2/3. Line CLOSED after paper hunt: Lambda is an input (1 variant held for DESI DR3).
 - Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos.
 
 ## Open
-Dark energy: 1 variant left (v216, v217 fail); fork L vs H; carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
-Pending user action: publish a GitHub release (session cannot create releases); notes in release_notes_v199.md (update to v217).
+Fork L vs H (waits on ringdown data, v218); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
+Pending user action: publish a GitHub release (session cannot create releases); notes in release_notes_v199.md (update to v218).
 
 ## Key files
 problems/REVIEW_2026-12-09.md, problems/GAPS_2026-12-09.md, problems/birefringence.md, problems/generations.md,

@@ -11,3 +11,17 @@ Reading: there are two consistent soups, and the choice is a judgement call:
    Soup L (links): one kind of grain; Lorentz-safe by construction; horizon entropy from links; loses the Koide lead.
    Soup H (honeycomb): keeps the Koide lead; needs the horizon layer to be a separate structure whose lattice effects never reach the bulk.
 Not decided here (a fork for the user).
+
+## v218 (pre-registered, code/forkbh_predeclared.md, SHA 788930a0...; code/forkbh.py): the fork becomes a data question - PARTIAL
+- Soup H: a honeycomb horizon of three-state grains gives equal area steps dA = 4 ln 3 l_P^2 (alpha = 4.394, Bekenstein-Mukhanov k = 3).
+  Soup L: Poisson-sprinkled links give N +- sqrt(N) links per area: no sharp ladder, plain GR ringdown.
+- F1 PASS (weak): LIGO-Virgo quantised-ringdown fit (Laghi et al. 2021) alpha = 15.6 +20.5 -13.3 contains 4.394; data do not yet prefer
+  quantisation over GR (log odds 0.1 +- 0.6).
+- F2 record: Hod (1998) got the same 4 ln 3 from GR's own highly damped quasinormal modes (Bohr correspondence); Dreyer used it for loop
+  quantum gravity's j = 1 (three-state) choice. Contested: Maggiore (2008) reinterprets to 8 pi; Kerr modes do not give ln 3.
+  The soup's three states land on that number with no tuning - a coincidence worth noting, not evidence.
+- F3: Schwarzschild lines at spacing M omega = 0.0437; the 220 mode (0.3737) sits at n = 8.55, between lines, with ~4 lines inside its width.
+  The observable signature (reflection/echoes) depends on the line-width model.
+- F4 decision rule (fixed now): a future fit excluding 4.394 kills H's horizon layer; alpha = 4.39 +- few % kills L; decisive GR kills H.
+  Laghi et al.: ~20 GW150914-like events at design sensitivity probe alpha at the few-% level (O4/O5 era).
+Reading: the fork no longer needs a judgement call; it waits on ringdown data. Note: binary horizon bits would give 4 ln 2, distinct.

@@ -534,3 +534,9 @@ claims:
     preregistration: code/hlinks_predeclared.md
     sha256: 54679530c2942a9630424034998c1e555116a23d355e27891068db393a9307f7
     summary: "Square-root noise on horizon links misses Lambda by ~1e60 either way (H1 FAIL). Full link count = holographic dark energy (Li 2004), c = 1, event horizon: early quiet PASSES (Omega_DE 1.2e-4 at z = 1090) but evolves the wrong way vs DESI DR2: CPL fit w0 = -0.91, wa = +0.44 (DESI+CMB+DESY5: -0.75, -0.86; 5.7 sigma in wa). wa > 0 for every c in 0.6-1.5: structural. FAIL pending DESI (its wa < 0 preference is 2.8-4.2 sigma)."
+  - id: v218
+    title: "Fork L vs H via black-hole area quantization (paper + numerics)"
+    result: partial
+    preregistration: code/forkbh_predeclared.md
+    sha256: 788930a0694f6708c35dfbc0c2f8414008397ec6d2514a223e9dc44e74febeeb
+    summary: "Soup H (three-state honeycomb horizon) predicts equal area steps alpha = 4 ln 3 = 4.394 (same number as Hod 1998 QNM argument, contested). Consistent with LIGO-Virgo alpha = 15.6 +20.5 -13.3 (log odds 0.1 +- 0.6): weak PASS. Soup L (Poisson links) predicts no ladder, plain GR ringdown. Decidable: ~20 GW150914-like events at design sensitivity probe alpha at few %, separating 4 ln 3 from 4 ln 2 (37%) and 8 ln 2 (26%). Lines sit 0.0437 apart in M omega, ~4 inside the 220 mode width (signature model-dependent)."

@@ -54,3 +54,13 @@ Pause and analyse: early-time quietness needs area counting; DESI's direction ne
 has the first and the opposite of the second. Caveat: DESI's preference is 2.8-4.2 sigma, not settled; if wa < 0 fades, H4 is revisited.
 One variant left (budget 3). Candidates: ZAS-style everpresent model; or sign-flipping noise on the horizon count (the walk on links, not
 volume) whose size is pinned by H3's area scaling. Do not spend it without a paper argument for why it would give wa < 0.
+
+## Dark-energy line CLOSED (2026-12-09, after v217; paper hunt, no new claim)
+Looked for any soup ingredient that is quiet early AND gives weakening dark energy now (wa < 0):
+- volume noise (v213 rule): too loud early (v216 FAIL);  area count (holographic): quiet early, wrong direction (v217 FAIL);
+- twist field as thawing quintessence: already reading B, FAILED in v205 (compact angle cannot roll far enough at c_gamma = 1);
+- reading C's matter-pushed twist: coupling beta < 7e-7 (v211), energy exchange ~beta^2 ~ 1e-12 of rho_DE: cannot bend w;
+- horizon (Gibbons-Hawking) emission: rho ~ H^4, ~1e-122 of rho_DE.
+Verdict: the soup has no dark-energy mechanism. Lambda is an INPUT; v213's 4.0e-122 vs 2.9e-122 is an order-of-magnitude coincidence
+(shared with Sorkin's argument), not a derivation. One variant held in reserve: revisit only if DESI's next release (DR3) moves wa toward
+0 (then the v217 holographic count is back in play: it already passes early quiet) or if a new soup ingredient gives a paper reason for wa < 0.
