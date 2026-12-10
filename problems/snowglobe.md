@@ -96,3 +96,22 @@ Gyre reason, otherwise ad hoc; note the AVERAGE density inside a horizon falls a
 ~ water), the opposite of what a density threshold would select; (b) coupling switches on slowly (age or size dependent) - more free
 choices. Decision: record the failure; keep "dark energy = tension-state medium" as an interpretation, but black holes as its main
 source is disfavoured at ~3 sigma. v253's favourable fit therefore does not stand on its own.
+
+
+## v263 (pre-registered, code/curvfore_predeclared.md, SHA on file): when can curvature decide? - PASS (forecast as expected)
+Literature read and disclosed in the pre-registration (DESI DR2 IV; Euclid XCIII; Leonard, Bull & Allison 2016; Waterhouse & Zibin
+2008; Wilson et al. 2019). code/curvfore.py, curvfore.json.
+| Data | sigma(Omega_k) | "Open" if today's hint is real |
+|---|---|---|
+| Now: DESI DR2 + CMB | 1.1e-3 | 1.6-1.9 sigma |
+| DESI final + CMB (my estimate) | ~8e-4 | 2.2-2.6 sigma |
+| Euclid alone | 3-4.4e-3 | < 1 sigma |
+| Stage IV combined | ~5e-4 | 3.6-4.2 sigma |
+| Stage V / cosmic-variance-limited BAO, 21 cm | ~1e-4 | 18-21 sigma |
+| Cosmic-variance floor | 1.5-2e-5 | - |
+- F1: crossing the +-1e-4 kill lines at 3 sigma needs sigma <= 3.3e-5 - below every planned survey, at the cosmic-variance floor.
+- F2: if Omega_k really is ~0.002, Stage IV makes "open" ~4 sigma and Stage V settles it (~20 sigma), excluding the closed bounce.
+- F3: if the universe is flat to ~1e-4, nothing ever decides between the snowglobe and the bounce; the snowglobe (sign only, no size)
+  is falsifiable only by a clear CLOSED result.
+Meaning: the snowglobe's fate rests on whether today's ~2 sigma open hint grows. The first strong verdict comes with Stage IV
+combinations; the definitive one with a Stage V spectroscopic or 21 cm survey.

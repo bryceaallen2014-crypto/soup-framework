@@ -97,7 +97,7 @@ problems:
   - id: SG1
     title: "Strong gravity: horizon, merger ringdown and spin"
     status: partial
-    evidence: [v173, v174]
+    evidence: [v173, v174, v263]
     depends_on: [R5]
     kill_test: "See problems/SG1_brainstorm.md. Radial inflow fails on paper (needs drain everywhere). Static two-response thickening (B) and swirl (C) survive."
     failure_diagnosis: "One-function exponential metric: missing ingredients (independent clock/light responses; rotation)."

@@ -1,0 +1,65 @@
+{
+ "F1_sigma_needed": 3.3333333333333335e-05,
+ "rows": {
+  "now DESI DR2+CMB": {
+   "sigma": 0.0011,
+   "reaches_kill_lines_3sigma": false,
+   "open_sig_if_0018": 1.6363636363636362,
+   "open_sig_if_0021": 1.909090909090909,
+   "closed_line_excluded_sigma_if_0018": 1.727272727272727
+  },
+  "DESI final+CMB (est.)": {
+   "sigma": 0.0008,
+   "reaches_kill_lines_3sigma": false,
+   "open_sig_if_0018": 2.25,
+   "open_sig_if_0021": 2.6249999999999996,
+   "closed_line_excluded_sigma_if_0018": 2.375
+  },
+  "Euclid alone (opt.)": {
+   "sigma": 0.003,
+   "reaches_kill_lines_3sigma": false,
+   "open_sig_if_0018": 0.6,
+   "open_sig_if_0021": 0.7,
+   "closed_line_excluded_sigma_if_0018": 0.6333333333333333
+  },
+  "Euclid alone (pess.)": {
+   "sigma": 0.0044,
+   "reaches_kill_lines_3sigma": false,
+   "open_sig_if_0018": 0.40909090909090906,
+   "open_sig_if_0021": 0.47727272727272724,
+   "closed_line_excluded_sigma_if_0018": 0.43181818181818177
+  },
+  "Stage IV combined": {
+   "sigma": 0.0005,
+   "reaches_kill_lines_3sigma": false,
+   "open_sig_if_0018": 3.5999999999999996,
+   "open_sig_if_0021": 4.199999999999999,
+   "closed_line_excluded_sigma_if_0018": 3.8
+  },
+  "Stage V / CV-limited BAO, 21 cm": {
+   "sigma": 0.0001,
+   "reaches_kill_lines_3sigma": false,
+   "open_sig_if_0018": 18.0,
+   "open_sig_if_0021": 20.999999999999996,
+   "closed_line_excluded_sigma_if_0018": 19.0
+  },
+  "cosmic-variance floor (2e-5)": {
+   "sigma": 2e-05,
+   "reaches_kill_lines_3sigma": true,
+   "open_sig_if_0018": 89.99999999999999,
+   "open_sig_if_0021": 104.99999999999999,
+   "closed_line_excluded_sigma_if_0018": 94.99999999999999
+  },
+  "cosmic-variance floor (1.5e-5)": {
+   "sigma": 1.5e-05,
+   "reaches_kill_lines_3sigma": true,
+   "open_sig_if_0018": 120.0,
+   "open_sig_if_0021": 140.0,
+   "closed_line_excluded_sigma_if_0018": 126.66666666666666
+  }
+ },
+ "F1": [
+  "cosmic-variance floor (2e-5)",
+  "cosmic-variance floor (1.5e-5)"
+ ]
+}
