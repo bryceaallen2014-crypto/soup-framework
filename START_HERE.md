@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v225, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v226, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -33,7 +33,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   alpha <= 0.05, leaving today's DE ~10x short. Bridge no rescue. Variants left (budget 3): ZAS model, horizon-links noise, positive-only.
   v217 FAILED: horizon-link noise off by 1e60; full link count = holographic DE: quiet early but wa = +0.44 vs DESI wa < 0.
   Variants used 3/3. Line CLOSED: Lambda is an input. v220 spent the last variant (ZAS everpresent Lambda: delta chi2 +849 vs LCDM). Data: code/fetch_data.sh.
-- Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos.
+- Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos
+  (v226: no quark triplet passes with a look-elsewhere control; quark masses stay inputs).
   C22: the same three states give the 4 ln 3 area step (v218) in branch H; exact S = A/4 then needs grain spacing 2.096 l_P.
 
 ## Open

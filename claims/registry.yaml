@@ -582,3 +582,9 @@ claims:
     preregistration: code/bhorigin_predeclared.md
     sha256: 234ea3c17e9fd6af34643b80ad91931f20a22b4bd5e292995d6230699f624740
     summary: "Consistent. B1 v152's failure (bounce too hot for a 1e13 GeV knot-setting scale) is obsolete: v3 sets the hierarchy by QCD running and needs no setting scale. B2 bounce peak 9.9e18 GeV = 0.81 T_Planck. B3 Desai-Poplawski 2016 report r ~10x below limits and n_s matching Planck (only ~20 e-folds before the end, some parameter range). B4 record: Gaztanaga et al.'s closed curvature (-0.07 +- 0.02 <= Omega_k < 0) vs DESI DR2+CMB 0.0023 +- 0.0011: even the edge is 2.1 sigma off. B5 matter excess must form after the bounce (v153)."
+  - id: v226
+    title: "Can three-state grains say anything about quarks? Koide for quark triplets with look-elsewhere control (numerics)"
+    result: failed
+    preregistration: code/quarkkoide_predeclared.md
+    sha256: 99b794ec3e3fa5f62030eb32df16fd340977de24c4276a1593aecb2018315e76
+    summary: "Natural triplets miss 2/3 in both mass sets: (u,c,t) 0.849 / 0.888, (d,s,b) 0.731 / 0.748 (PDG 2024 mixed scheme / MSbar at M_Z). Of 20 triplets only (c,b,t) comes within 0.01 (0.669), and only in the mixed scheme; (s,c,b) in neither. A random 6-mass spectrum puts at least one triplet within 0.01 of 2/3 37% of the time. No quark lead; the three-state Koide result stays leptons-only (sanity: leptons 0.66666)."
