@@ -1,0 +1,67 @@
+{
+ "spacing_M": 0.04371239407075748,
+ "B1": {
+  "cases": {
+   "P0.00015_e0.1": {
+    "Gamma_M": 0.0014999999999999998,
+    "f_abs": 0.05390220646296243
+   },
+   "P0.00015_e0.15": {
+    "Gamma_M": 0.001,
+    "f_abs": 0.03593480430864163
+   },
+   "P0.0002_e0.1": {
+    "Gamma_M": 0.002,
+    "f_abs": 0.07186960861728325
+   },
+   "P0.0002_e0.15": {
+    "Gamma_M": 0.0013333333333333335,
+    "f_abs": 0.04791307241152218
+   },
+   "P0.00025_e0.1": {
+    "Gamma_M": 0.0025,
+    "f_abs": 0.08983701077160408
+   },
+   "P0.00025_e0.15": {
+    "Gamma_M": 0.0016666666666666668,
+    "f_abs": 0.059891340514402716
+   }
+  },
+  "f_abs_range": [
+   0.03593480430864163,
+   0.08983701077160408
+  ],
+  "grade": "PASS (testable)"
+ },
+ "B2": {
+  "f_abs_used": 0.08983701077160408,
+  "sigma_needed_3sigma": 0.30338766307613196
+ },
+ "B3": {
+  "LVK O1-O3 population": {
+   "sigma": 10.0,
+   "separation_sigma": 0.09101629892283959,
+   "decides": false
+  },
+  "O5 (est., x3)": {
+   "sigma": 3.3333333333333335,
+   "separation_sigma": 0.27304889676851873,
+   "decides": false
+  },
+  "3G one loud high-spin binary": {
+   "sigma": 0.01,
+   "separation_sigma": 91.01629892283958,
+   "decides": true
+  },
+  "LISA EMRI (|R|^2 bound 1e-3)": {
+   "sigma": 0.001,
+   "separation_sigma": 910.1629892283959,
+   "decides": true
+  },
+  "LISA EMRI (|R|^2 bound 1e-4)": {
+   "sigma": 0.0001,
+   "separation_sigma": 9101.629892283958,
+   "decides": true
+  }
+ }
+}

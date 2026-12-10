@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v264, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v265, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -61,6 +61,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v262: induced coupling (no bare stiffness) needs l_k ~ 1e-57 m with SM matter: FAIL. Alpha thread CLOSED - alpha is an input (v201, v261, v262).
   v263: curvature forecast - +-1e-4 kill lines unreachable at 3 sigma (floor); if the ~0.002 open hint is real, Stage IV gives ~4 sigma, Stage V ~20 sigma.
   v264: Koide phase - with exact Q = 2/3, delta = 0.2222220471 (450 sigma from 2/9); no Gyre loop flux gives it. Phase is an input (thread closed).
+  v265: branch H tidal-heating forecast - H suppresses tidal heating by >= 91%; LVK/O5 cannot decide, one 3G high-spin event (~90 sigma) or LISA EMRI decides.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;

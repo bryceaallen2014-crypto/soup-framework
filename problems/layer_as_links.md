@@ -65,3 +65,16 @@ known unencoded value 2.8729 before any criterion was judged; criteria unchanged
 Reading: with three-state cells the ledger does the same bookkeeping the qubit toy did - entanglement = minimal cut x ln 3, Bell-violating
 correlations readable patch by patch, no signals. Standard quantum information, expected; it shows branch H is not worse off, not that the
 gyre's horizon IS such a code.
+
+
+## v265 (pre-registered, code/tidalfore_predeclared.md, SHA on file): when can tidal heating decide branch H? - PASS (forecast)
+(code/tidalfore.py, tidalfore.json; literature disclosed in the pre-registration)
+- B1: branch H's absorption lines (spacing 0.0437/M, width set by the Hawking lifetime, Gamma M ~ 1-2.5e-3) absorb only 4-9% of what a
+  classical horizon absorbs. Branch H therefore predicts tidal heating suppressed by >= 91%: testable.
+- B2-B3: a 3-sigma decision needs sigma(H) <= 0.30. LVK O1-O3 (-13 < H0 < 20) gives 0.09 sigma; O5 (my estimate) ~0.3 sigma - no.
+  One loud high-spin binary in Einstein Telescope or Cosmic Explorer (sigma ~0.01): ~90 sigma. One LISA EMRI (reflectivity bound
+  1e-3 - 1e-4): ~900-9000 sigma.
+- B4 (scope): decisive for high-spin inspirals; not for low spins or the merger phase; and not if real line widths far exceed the
+  Hawking lifetime width (H must then say why).
+Meaning: branch H stands or falls with the first loud high-spin 3G event or the first LISA EMRI (late 2030s). A measured tidal heating
+consistent with GR kills H and revives branch L (causal links).

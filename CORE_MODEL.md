@@ -25,7 +25,8 @@
 **Live predictions (problems/predictions_0209.md current sheet)**
 1. CMB rotation on the 0.2091 deg ladder (v245). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263).
-Also carried: black-hole area step 4 ln 3 if branch H (LISA/ET tidal heating, v218); no first-order Lorentz violation from the grains.
+Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed by >= 91% (v218, v265); decided by one loud high-spin
+Einstein Telescope / Cosmic Explorer binary or one LISA EMRI. No first-order Lorentz violation from the grains.
 **Corrections made by this audit**
 - v243b's "mild log running" is a higher-derivative correction ~(l_k/lambda)^2 ln, not charge running (found in v261).
 - The ~1e-20 m smoothing requirement (v239, V4 first wording) was a per-event artifact (v260).

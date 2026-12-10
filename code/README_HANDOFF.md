@@ -1462,3 +1462,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v262 induced: 1/alpha(Lambda)=0 needs Lambda 1.7e41 GeV (hypercharge), l_k 1e-57 m: FAIL. Alpha thread closed; alpha is an input.
 - v263 curvfore: kill lines need sigma 3.3e-5 (floor only); open hint real -> Stage IV ~4 sigma, Stage V ~20 sigma; flat -> fork undecidable.
 - v264 koidephase: delta(Q exact) = 0.2222220471 +- 4e-10, not 2/9 (450 sigma); no Gyre flux mechanism; m_tau(Q=2/3) 1776.969. Thread closed.
+- v265 tidalfore: H absorbs 4-9% of GR tidal heating; LVK 0.09 sigma, 3G one event ~90 sigma, LISA EMRI ~1e3 sigma. Late 2030s.
