@@ -73,3 +73,17 @@ Still open: (1) realising P* as a weight on integer counts; (2) single-sprinklin
 - Reported: one sprinkling is ~20x noisier than the signal - the same single-universe problem as light (v239).
 So the charge structure on random events is now fully order-only: count events, weight triangles by g(n'), sum (1 - cos holonomy).
 Remaining for this thread: wave (momentum-dependent) response; noise scaling (as v239 for light).
+
+
+## v243 (pre-registered, code/triwave_predeclared.md): wave response of the triangle action - FAILED as graded
+5D quadrature (code/triwave.c, triwave.json). W0 pass (after a disclosed pre-grading fix: the diamond integral was split at its
+kink; then the code matches the exact constant-field form to 2e-8). W3 pass (the BD control drifts 65%).
+- W1 FAIL: with the derived weight the response still drifts 12%, 3%, 3.4% between damping 0.02 and 0.01 (w = 0.1, 0.2, 0.4).
+- W2 FAIL: extrapolated w -> 0 value -4.36, 37% from -10/pi, pulled by the w = 0.1 point.
+Pause and analyse. Diagnosis: two problems mixed. Numerical: the weight's terms are 1e5-1e7 each and must cancel to ~3; refining
+the grid shifts them by 2e-6, i.e. ~0.05 on the answer, the same size as the drifts at w = 0.2, 0.4. Regime: at w = 0.1 the damping
+is only 10x below the frequency, so the frequency is not yet the effective cut-off. Possible fixes: do the boost integral
+analytically (it is a sum of exponentials over powers - exponential-integral functions) and evaluate at 30+ digits, with
+damping 100-1000x below the frequency; or subtract the known divergent pieces analytically before integrating.
+Suggestive, not graded: at w = 0.2 and 0.4 the response is -3.2 to -3.4, within ~5% of the Maxwell value -10/pi.
+Decision: rebuild the calculation with analytic boost integration before drawing any physics conclusion.
