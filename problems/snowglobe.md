@@ -51,3 +51,8 @@ Distributed boundary (3D view of a 2D boundary):
   2010): the ledger sits almost entirely on horizons; black holes are small but the only places writing the interior back to 2D now.
 Open tests: bubble-collision discs on the CMB (if neighbouring bubbles nucleated in the same child region); signs of draining at black
 holes (area steps of 4 ln 3, v218; merger energy budgets); open curvature (v248).
+
+## v250 (pre-registered, code/collide_predeclared.md): bubble collisions - not killed
+N ~ gamma sqrt(Omega_k) (H_f/H_i)^2; WMAP N_s < 1.6 => gamma (H_f/H_i)^2 < 38 at Omega_k = 0.0018. With a Planck-density child region
+and inflation at the current tensor limit, gamma < 7e-8 (natural). Joint signature: collisions and open curvature rise and fall
+together; a collision disc with flat or closed space would contradict the picture.

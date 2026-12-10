@@ -750,3 +750,9 @@ claims:
     preregistration: code/bounce_curv_predeclared.md
     sha256: 4330721faf3bd695264a947632cd52862263092a1f780c3014716dd98ec172a2
     summary: "FORK RECORDED (K1 confirmed, K2 conflict, K3 data). K1: Poplawski's torsion bounce makes a CLOSED (k = +1), nearly flat universe on the far side of the horizon (arXiv:1410.3881; closed-universe condition in 1808.08327). K2: the snowglobe (v248) needs OPEN, infinite space - the two Gyre pieces predict opposite curvature signs; recorded as fork SG-fork (snowglobe/open vs bounce/closed). K3: data lean open (0.0018 +- 0.0012, 1.5 sigma); a closed value is 1.6 sigma away, an open detection beyond +1e-4 is 1.4 sigma away - neither branch is threatened yet. Kill lines: closed Omega_k < -1e-4 at 3 sigma kills the snowglobe; open Omega_k > +1e-4 at 3 sigma kills the closed bounce (as a source of OUR universe). A null result decides nothing (inflation can make |Omega_k| tiny)."
+  - id: v250
+    title: "Bubble collisions on the CMB vs the three-layer snowglobe picture (literature + arithmetic)"
+    result: passed
+    preregistration: code/collide_predeclared.md
+    sha256: de3e46ac222c197629ef7ade1b2fea8a73f6c988a18ad7b143b0beea294e4e2d
+    summary: "PASSED C1 (not killed); C2, C3 recorded. Expected visible collisions N ~ gamma sqrt(Omega_k) (H_f/H_i)^2 (Freivogel et al.); WMAP7 search N_s < 1.6 (68%, Feeney et al. 2011). C1: with Omega_k = 0.0018 the picture needs gamma (H_f/H_i)^2 < 38 - allowed. C2: if the child region is Planck-density (H_f = 1.41e18 GeV) and inflation in our bubble is at the r < 0.036 limit (H_i <= 6.07e13 GeV), (H_f/H_i)^2 >= 5.4e8 and the nucleation rate must be gamma < 7e-8 - natural for tunnelling (exponentially small). C3 joint signature: open curvature at 3 sigma makes collisions likelier; closed curvature kills both; a collision disc without open curvature contradicts the picture. No number of collisions is predicted."
