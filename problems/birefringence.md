@@ -70,3 +70,12 @@ Future data separate them: a beta pinned at 0.209 favours A; a beta that tracks 
 - Reading B survives only with c_gamma ~ 10-13, which drops the soup's "light built from the medium" (c_gamma = 1) argument.
 - Consequence: the soup's reading of the light rotation is A: one late twist wall, beta = alpha/2 = 0.209 deg, with the v203 caveat
   that the wall's field must be stiff only below ~1e16 GeV (not the grain scale).
+
+## v206 (pre-registered, code/lowtwist_predeclared.md): why a low-energy twist mode? - FAIL
+- L1 Skyrme-field phase: stiffness f_pi passes the weight limit, but any such phase gets its mass from the strong force (~100 MeV
+  to GeV), 40 orders above 1e-33 eV. FAIL.
+- L2 neutrino-mass schizon (m ~ m_nu^2/f): m ~ H_0 needs f ~ 1.8e21 GeV, far above the 9e15 GeV limit. FAIL.
+- L3 stiffness at the forces' near-meeting scale: alpha1-alpha2 (~1e13 GeV) passes, alpha2-alpha3 (~1e17) fails; either way the mass
+  still needs a separate energy scale Lambda ~ 4e-6 to 1e-4 eV that nothing in the soup supplies. FAIL (f possible, m not).
+Conclusion: no soup mechanism fixes both numbers. Reading A's light-rotation angle (alpha/2) does not depend on f or m, so the
+   prediction stands, but its carrier field (stiff below ~1e16 GeV, mass ~1e-33 eV) is an input, as in the string-axiverse literature.
