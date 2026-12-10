@@ -74,3 +74,12 @@ noise form (v216, v217, v220) and smooth form (v251). The size coincidence rho_L
 Consequence for the picture: the drain carries INFORMATION, not mass-energy. The black hole keeps its mass in our universe; what crosses
 into the child region is ledger content, and the child's energy is its own vacuum energy (as in the child-universe solutions, where
 the outside mass never changes). "Continuous feeding" therefore means information flow, which no mass budget here can see.
+
+## v253 (pre-registered, code/ccbh_predeclared.md): black holes as the dark energy - INCONCLUSIVE, leaning favourable
+User's question: is dark energy tied to the black holes? Candidate: cosmologically coupled black holes (Farrah et al. 2023) - black-hole
+interiors hold vacuum energy, masses grow as a^k, and the population acts as dark energy. In the three-layer picture the region
+behind every horizon IS a vacuum-energy child region, so this fits naturally (energy grows with expansion; nothing drains - v252 safe).
+- k = 3 (no free parameter; dark energy follows cumulative star formation): 2.4 better in chi2 than Lambda.
+- k free: best k = 2.85, 5.9 better than Lambda (CPL with two parameters: 6.6); data demand k close to 3 (2.5 and 3.5 badly excluded).
+Open before any claim: published limits on k (Gaia isolated black holes, LVK mass spectrum, binaries); baryon depletion; the
+elliptical-galaxy evidence is disputed (arXiv:2506.19589).

@@ -1450,3 +1450,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v250 collide: PASSED (not killed). gamma (H_f/H_i)^2 < 38; Planck-density child gives gamma < 7e-8. Collisions tied to open curvature.
 - v251 hde: FAILED/EXCLUDED. Li holographic DE: delta chi2 +44 vs LCDM (best c 0.72); profile confirms; wrong-way w crossing. Horizon-DE closed (noise and smooth).
 - v252 drain: constraints. No mass drain (GW250114; A0620-00 |Mdot|/M < 1.6e-8/yr). Picture keeps information-only drain.
+- v253 ccbh: INCONCLUSIVE/leaning favourable. k=3: dchi2 -2.4; best k 2.85: -5.9; k pinned near 3. Next: published k limits.
