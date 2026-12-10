@@ -91,3 +91,17 @@ Pause and analyse.
   m_bb = 1.2-3.9 meV (next generation reaches 10-20 meV); m_beta = 8.8 meV.
 Meaning: the prediction survives, but its testable content is generic - normal ordering with a nearly massless lightest neutrino.
 The real risk is shared: if LambdaCDM cosmology settles below ~0.0587 eV, every normal-ordering model fails together.
+
+
+## v269 (pre-registered, code/signflip_predeclared.md, SHA on file): the neutrino "sign flip" is native - PASS
+(code/signflip.py, signflip.json)
+- S1: in the three-state circulant, masses are the squares of its eigenvalues lambda_k = M (1 + sqrt2 cos(delta + 2 pi k / 3)). With
+  signed eigenvalues, Q = 2/3 holds identically (sum lambda = 3M, sum lambda^2 = 6 M^2). The signed root IS the circulant's quantity;
+  the sign of a fermion mass can be removed by a chiral phase. v200's "unexplained sign" is withdrawn.
+- S2: one phase reproduces all three v266 neutrino masses (to 1.4e-11) with exactly one negative eigenvalue.
+- S3: the phase circle splits into windows (mod 2 pi/3): all three eigenvalues positive within pi/12 of a multiple of 2 pi/3, one
+  negative elsewhere. Charged leptons (delta_e = 0.2222) sit inside the all-positive window, 0.040 from its edge - where the electron
+  eigenvalue vanishes, which is why the electron is so light. Neutrinos sit in the one-negative window.
+- S4 (not graded): delta_nu - delta_e mod 2 pi/3 = 1.395. Post hoc, using the spectrum's delta -> -delta symmetry: 0.2553 vs pi/12 =
+  0.2618 (-2.5%), i.e. Brannen's delta_nu ~ delta_e + pi/12 holds approximately. Observation only (look-elsewhere), not claimed.
+Meaning: one circulant rule covers both lepton families; they differ only in which phase window they occupy. Both phases are inputs.

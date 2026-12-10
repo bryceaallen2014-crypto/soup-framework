@@ -1,0 +1,50 @@
+{
+ "S1_max_dev": 7.771561172376096e-16,
+ "windows": {
+  "edges": [
+   0.26180985977466137,
+   1.8326061865695578
+  ],
+  "neg_counts": [
+   0,
+   1
+  ]
+ },
+ "S2": {
+  "delta_nu": 5.805618569175241,
+  "delta_nu_mod": 1.6168283643888506,
+  "spread": 1.787014980436652e-12,
+  "max_rel_mass_err": 1.4271650948114737e-11,
+  "n_negative": 1,
+  "eigs": [
+   0.2238106421703989,
+   0.09275143857539099,
+   -0.01893964449448434
+  ]
+ },
+ "S3": {
+  "delta_e": 0.2222220471,
+  "eigs_rel": [
+   2.3794382262169886,
+   0.04035009013334301,
+   0.5802116836496681
+  ],
+  "n_negative": 0,
+  "min_factor": 0.04035009013334301
+ },
+ "S4": {
+  "diff_mod": 1.3946063172888505,
+  "pi_over_12": 0.2617993877991494,
+  "dev": 1.1328069294897012
+ },
+ "S4_posthoc_mirror": {
+  "note": "NOT pre-registered: delta -> -delta is a symmetry of the circulant spectrum",
+  "delta_nu_mirror": 0.4775667380043447,
+  "diff": 0.2553446909043447,
+  "rel_dev_from_pi12": -0.024655126007233852
+ },
+ "posthoc_edge": {
+  "note": "NOT graded: electron eigenvalue vanishes at delta = pi/12 (window edge)",
+  "delta_e_to_edge": 0.03957734069914942
+ }
+}

@@ -1,4 +1,4 @@
-Results v245–v268 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 10 passed, 3 partial or fork, 11 failed, every failure recorded with a diagnosis.
+Results v245–v269 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 11 passed, 3 partial or fork, 11 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -30,6 +30,8 @@ Results v245–v268 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 
 **Neutrinos (v266)**: v200's sign-flip Koide variant, recomputed with JUNO 2026 splittings, gives m1 = 0.36 meV and a sum of 0.05905 ± 0.00026 eV. That is 0.15 meV under DESI DR2's ΛCDM limit of 0.0592 eV. Normal ordering is favoured (JUNO + accelerators ≥ 2.1 sigma; DESI excludes inverted ordering at > 3 sigma). The result is not distinct from a massless lightest neutrino.
 
+**Neutrino sign (v269)**: the "one negative square root" in v200's neutrino rule is native to the three-state circulant. Masses are squares of its eigenvalues, and with signed eigenvalues Q = 2/3 holds identically. Neutrinos sit in the phase window with one negative eigenvalue; charged leptons sit in the all-positive window, close to its edge, which is why the electron is so light.
+
 **Λ and the ledger (v267, decision)**: Padmanabhan's CosMIn fixes Λ from the inflation scale if the information budget is fixed. Gyre's Dec 6 rule (budget = one ledger cell's surface) allows it for a bit-valued ledger. Branch H's three-state cells give mu = 1.27, above the allowed 1.042, which would need inflation at 9e21 GeV. This was never checked when H was adopted. Decision (user): keep branch H; Λ is an input; the Λ thread is closed.
 
 **Chirality (v268, paper)**: averaged over random events, a Dirac operator has no lattice doublers. Gauge invariance brings them back (Griffin & Kieu, random lattices), and so does the anomaly argument for any finite region. The two known escapes do not fit Gyre: overlap fermions need Euclidean signature, which causal sets lack, and a domain wall on the horizon layer would give 2+1-dimensional modes. Chirality is allowed with v224's bill (three right-handed neutrinos, plus a grain-scale mirror sector gapped by symmetric mass generation) but not derived. Thread closed.
@@ -53,4 +55,4 @@ v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v25
 5. Space is open (Omega_k > 0).
 6. Black-hole area steps of 4 ln 3: tidal heating suppressed by at least 91% in high-spin inspirals.
 
-**Records**: claims registry (143 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (144 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.

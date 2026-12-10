@@ -32,7 +32,8 @@
 (branch H): tidal heating suppressed >= 91% (v218, v265).
 Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed by >= 91% (v218, v265); decided by one loud high-spin
 Einstein Telescope / Cosmic Explorer binary or one LISA EMRI. No first-order Lorentz violation from the grains.
-Neutrinos (sign-flip Koide, v200, v266; no Gyre mechanism for the sign): normal ordering, sum 0.0591 eV - at the DESI limit, generic.
+Neutrinos (same circulant, phase in the one-negative-eigenvalue window, v269; the sign is native, not ad hoc): normal ordering,
+sum 0.0591 eV - at the DESI limit, generic (v266).
 **Corrections made by this audit**
 - v243b's "mild log running" is a higher-derivative correction ~(l_k/lambda)^2 ln, not charge running (found in v261).
 - The ~1e-20 m smoothing requirement (v239, V4 first wording) was a per-event artifact (v260).
