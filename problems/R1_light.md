@@ -46,3 +46,18 @@ Meaning: averaged over random spacetime events, the order-only light operator de
 holds for the average. Every frame dependence seen came from the rest-frame region or damping we imposed, which damps a wave of
 boost gamma about gamma times harder. Still open: (1) per-sprinkling noise, 15x the signal at these settings, i.e. whether ONE random
 universe carries clean light; (2) links, ice rule and Gauss law on events (the charge structure of v236 without time slices).
+
+
+## v239 (pre-registered, code/stnoise_predeclared.md, SHA on file): single-universe noise - PARTIAL
+One random universe is one sprinkling. Noise of the causal-set wave operator, 300 sprinklings per setting (code/stnoise.c,
+stnoise_analyse.py, stnoise.json):
+- N1 PASS: noise falls with smoothing as eps^1.45 (predicted 1.25 +- 0.25).
+- N2 FAIL: noise grows with region size as T^0.48, not T^1 (my near-light-cone count was too pessimistic).
+  Pause and analyse. Diagnosis: events hugging the light cone do not all add as independent unit-weight terms; growth is only
+  about sqrt(T). Possible fixes: derive b analytically from the two-point statistics of n(x,y); extend T to see whether b keeps
+  falling (b -> 0 would mean bounded noise). Decision: record; the consequence below uses the MEASURED law, so it does not depend
+  on the failed guess.
+- N3 (consequence): for noise below the wave's own term, the smoothing length must be at least 2.3e-23 m for visible light and
+  1.2e-20 m for 1 m radio waves - below the 1e-19 m kill line, so no kill. Post hoc (not graded): it rises as lambda^0.43, so
+  kilometre radio waves would need ~2e-19 m, at the edge of what colliders exclude. This is a concrete pressure point: the model's
+  light must be smoothed over a scale between ~1e-20 and ~1e-19 m - a NEW length scale far above the grain, and testable.
