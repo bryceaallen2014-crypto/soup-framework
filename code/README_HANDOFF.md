@@ -1397,3 +1397,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v206 (9b8e4999) low-energy twist mode: no soup mechanism fixes f and m (FAIL); alpha/2 prediction unaffected.
 - v207 (r5) Lorentz: rest-frame grain medium fails (Collins et al.); grains = random spacetime events (causal sets, C19); C13 demoted; PPN check owed.
 - v208 (ppn) two-field gravity fails preferred-frame tests without flow; with flow = GR 3+1 / river model (C20).
+- v209 (layerlinks) layer = causal links across horizons: area law + no lattice LV, but loses Koide basis. Fork L vs H left to the user.

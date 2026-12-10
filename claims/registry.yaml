@@ -480,3 +480,9 @@ claims:
     preregistration: code/ppn_predeclared.md
     sha256: b88f10c5ddc495962941b3fcc131f5744163103f20b68b346f36203e4ed0118a
     summary: "Rulers + clocks with no flow term: alpha1 = -8, alpha2 = -1 vs limits 4e-5, 1.8e-4 (stratified theory, ruled out). Adding grain flow as the shift gives GR 3+1 / river model (C20): consistent, not predictive; flow must be field, not streaming grains."
+  - id: v209
+    title: "The 2D layer as causal links crossing horizons (paper + literature)"
+    result: partial
+    preregistration: code/layerlinks_predeclared.md
+    sha256: 2d9fa39d63b8cacbc97f9fe46c1ff43c68f93839473c0bc52fc2542f221ba50f
+    summary: "Links give area-law entropy (Dou-Sorkin) and remove the honeycomb Lorentz problem, but drop the three-state grains that the Koide lead (v199) and honeycomb Dirac route rest on. Fork recorded: soup L (links) vs soup H (honeycomb)."
