@@ -1,8 +1,10 @@
-# Soup framework: start here (handoff for a new chat, state at v235, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v235, 10 Dec 2026)
+
+> **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
-Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
-Summary doc: "The Soup Framework: A Clean Summary" (claude.ai artifact 7dT4uXX6Esa4qYgVPM3k3Q)
+Map: whiteboard "Gyre framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
+Summary doc: "The Gyre Framework: A Clean Summary" (claude.ai artifact 7dT4uXX6Esa4qYgVPM3k3Q)
 
 ## Method (unchanged)
 Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> record in claims/build_registry.py (rebuild registry.yaml)

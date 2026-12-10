@@ -3,7 +3,7 @@ F1 PARTIAL: the AdS4/CFT3 dictionary does exactly this count. A 2+1D boundary (t
    four-component Dirac field's boundary limit splits into a two-component source and a two-component response (standard in holographic
    fermion work, e.g. Iqbal-Liu, Liu-McGreevy-Vegh 2009). But this is anti-de Sitter. For de Sitter (our accelerating universe)
    no working fermion dictionary exists (dS/CFT, Strominger 2001, is incomplete and puts the boundary at future infinity, not on the
-   horizon where the soup puts its layer).
+   horizon where the gyre puts its layer).
 F2 FAIL: domain-wall fermions (Jackiw-Rebbi, Kaplan 1992) need a bulk fermion first; a wall mode cannot create the bulk field. Wrong direction.
 LV CONDITION (fails if the map is direct): graphene-type Dirac cones have a trigonal-warping term ~ (q a) sin 3 theta, i.e. a
    direction-dependent first-order correction. Unsuppressed at a = 2 Planck lengths it gives eta ~ 0.1-1; Crab-nebula bounds on electrons
@@ -15,7 +15,7 @@ Decision (Claude, delegated): F3 for now. The layer supplies counting (bits, hol
    (static-patch) holographic dictionary is found, and it must then pass the LV condition.
 Failable prediction kept: no first-order (E/E_Planck) Lorentz violation for electrons or photons from the grains.
 
-## v223 (pre-registered, code/leak_predeclared.md, SHA 797cb42f...): does soup H's honeycomb layer leak into the bulk? - PASS (under F3)
+## v223 (pre-registered, code/leak_predeclared.md, SHA 797cb42f...): does gyre H's honeycomb layer leak into the bulk? - PASS (under F3)
 After the user adopted branch H (2026-12-09 21:08). Disclosure: Rovelli-Speziale was found while scoping, before the pre-registration.
 - G1 PASS: in CORE_MODEL V3 bulk fields (Skyrme field, leptons, photons) live on the random-event bulk; no dispersion relation contains
   layer quantities, so the honeycomb's trigonal warping never reaches particles. Cost: the honeycomb Dirac route (v189 S2) is unavailable

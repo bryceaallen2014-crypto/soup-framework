@@ -1,6 +1,6 @@
 # v209: the 2D layer as causal links across horizons (pre-registered, code/layerlinks_predeclared.md): PARTIAL - a real fork
 C1 PASS: Dou and Sorkin (2003) count causal links crossing a black-hole horizon and find a number proportional to the area: the links
-   behave as "horizon atoms". The soup's "one bit per grain area on horizons" then has an origin in the bulk grains themselves.
+   behave as "horizon atoms". The gyre's "one bit per grain area on horizons" then has an origin in the bulk grains themselves.
    Principle 2 ("translation happens on horizons") reads naturally: information flows along links, and links crossing a horizon are
    where 3D meets 2D.
 C2 PASS: no lattice, so no honeycomb warping, so v193's direction-dependent-speed problem disappears instead of needing suppression.
@@ -8,18 +8,18 @@ C3 FAIL as a free swap: two passing results rest on the honeycomb and three-stat
    - v189 S2 (Dirac structure from honeycomb sublattices). Spin 1/2 still survives via route S1 (Skyrme/Hopf knots as fermions).
    - v199 Koide 2/3 from three-state grains with the half-swap gate. This has no counterpart in a link picture.
 Reading: there are two consistent soups, and the choice is a judgement call:
-   Soup L (links): one kind of grain; Lorentz-safe by construction; horizon entropy from links; loses the Koide lead.
-   Soup H (honeycomb): keeps the Koide lead; needs the horizon layer to be a separate structure whose lattice effects never reach the bulk.
+   Gyre L (links): one kind of grain; Lorentz-safe by construction; horizon entropy from links; loses the Koide lead.
+   Gyre H (honeycomb): keeps the Koide lead; needs the horizon layer to be a separate structure whose lattice effects never reach the bulk.
 Not decided here (a fork for the user).
 
 ## v218 (pre-registered, code/forkbh_predeclared.md, SHA 788930a0...; code/forkbh.py): the fork becomes a data question - PARTIAL
-- Soup H: a honeycomb horizon of three-state grains gives equal area steps dA = 4 ln 3 l_P^2 (alpha = 4.394, Bekenstein-Mukhanov k = 3).
-  Soup L: Poisson-sprinkled links give N +- sqrt(N) links per area: no sharp ladder, plain GR ringdown.
+- Gyre H: a honeycomb horizon of three-state grains gives equal area steps dA = 4 ln 3 l_P^2 (alpha = 4.394, Bekenstein-Mukhanov k = 3).
+  Gyre L: Poisson-sprinkled links give N +- sqrt(N) links per area: no sharp ladder, plain GR ringdown.
 - F1 PASS (weak): LIGO-Virgo quantised-ringdown fit (Laghi et al. 2021) alpha = 15.6 +20.5 -13.3 contains 4.394; data do not yet prefer
   quantisation over GR (log odds 0.1 +- 0.6).
 - F2 record: Hod (1998) got the same 4 ln 3 from GR's own highly damped quasinormal modes (Bohr correspondence); Dreyer used it for loop
   quantum gravity's j = 1 (three-state) choice. Contested: Maggiore (2008) reinterprets to 8 pi; Kerr modes do not give ln 3.
-  The soup's three states land on that number with no tuning - a coincidence worth noting, not evidence.
+  The gyre's three states land on that number with no tuning - a coincidence worth noting, not evidence.
 - F3: Schwarzschild lines at spacing M omega = 0.0437; the 220 mode (0.3737) sits at n = 8.55, between lines, with ~4 lines inside its width.
   The observable signature (reflection/echoes) depends on the line-width model.
 - F4 decision rule (fixed now): a future fit excluding 4.394 kills H's horizon layer; alpha = 4.39 +- few % kills L; decisive GR kills H.
@@ -36,19 +36,19 @@ until such a probe is found.
 
 ### Fork thread finished (2026-12-09, literature, no new claim): PARKED until LISA / third-generation detectors
 - Merger-independent probe found: with area quantization, tidal heating vanishes for high-spin black holes during the inspiral
-  (Datta & Phukon 2021, arXiv:2105.11140; Agullo et al. 2021). A measured non-zero tidal heating would kill soup H.
+  (Datta & Phukon 2021, arXiv:2105.11140; Agullo et al. 2021). A measured non-zero tidal heating would kill gyre H.
 - Current data: first LVK tidal-heating constraints (Chia, Zhou, Ivanov 2024, arXiv:2404.14641) give -13 < H0 < 20 (90%), no detection;
   zero is allowed, so H survives and nothing separates H from L yet.
 - Decision: the fork is parked with two recorded kill routes for H: (1) sharp-line ringdown (contested: may wash out),
   (2) tidal heating in EMRIs / high-spin inspirals (LISA, Einstein Telescope). Meanwhile L vs H stays a design choice for the user.
 
-## DECISION (user, 2026-12-09 21:08): fork LH1 resolved on design grounds - soup H ADOPTED
+## DECISION (user, 2026-12-09 21:08): fork LH1 resolved on design grounds - gyre H ADOPTED
 The horizon layer is a honeycomb of three-state grains (grain spacing 2 sqrt(ln 3) l_P = 2.096 l_P, C22).
 Kept: Koide Q = 2/3 for charged leptons (v199), black-hole area step 4 ln 3 (v218). (Correction, v223: the honeycomb Dirac route to
 spin 1/2, v189 S2, is NOT available while F3 holds; spin 1/2 comes from Finkelstein-Rubinstein, S1.)
 Owed by H: (1) the layer's lattice must not reach the bulk - DISCHARGED under F3 by v223 (binds again only if F1 reopens);
 (2) chirality needs an extra escape from doubling (C21, R3).
-Soup L (causal links) is ARCHIVED as the fallback, not deleted: it is revived automatically if LISA / Einstein Telescope tidal-heating
+Gyre L (causal links) is ARCHIVED as the fallback, not deleted: it is revived automatically if LISA / Einstein Telescope tidal-heating
 or ringdown data exclude an area step of 4.39 Planck areas, or find decisively GR-like absorption (v218 F4, layer_as_links caveats).
 Bulk grains stay random spacetime events (v207, C19): the honeycomb is the horizon layer only, not the bulk.
 
@@ -64,4 +64,4 @@ Disclosure: two pre-result fixes to the CGLMP code (a mis-assembled term list; B
 known unencoded value 2.8729 before any criterion was judged; criteria unchanged.
 Reading: with three-state cells the ledger does the same bookkeeping the qubit toy did - entanglement = minimal cut x ln 3, Bell-violating
 correlations readable patch by patch, no signals. Standard quantum information, expected; it shows branch H is not worse off, not that the
-soup's horizon IS such a code.
+gyre's horizon IS such a code.

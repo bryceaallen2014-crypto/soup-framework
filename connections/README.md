@@ -1,7 +1,7 @@
 # Connections registry
 
 The aim: collect established theories that point in the same direction, record exactly how strongly they are linked,
-and record where the soup framework touches each link. Working backwards from the connections, rather than from one theory.
+and record where the gyre framework touches each link. Working backwards from the connections, rather than from one theory.
 
 ## Grades
 
@@ -13,12 +13,12 @@ and record where the soup framework touches each link. Working backwards from th
 | 3 | **Proven equivalence** within stated models | holography and quantum error correction |
 | 4 | **Tested prediction**: the connection predicted something new that checked out | (none yet) |
 
-`grade` is the strength of the link between the established theories. `soup_grade` is the strength of the soup's own link
+`grade` is the strength of the link between the established theories. `soup_grade` is the strength of the gyre's own link
 to it, on the same scale. Most entries stop at 1 or 2; the work is pushing a few up honestly.
 
 ## Rules
 
 - Every entry needs at least one checked, published source.
 - Each entry records its weaknesses under `caveats` (disputed results, model limits).
-- A grade goes up only with a new source or a pre-registered soup test (see `claims/registry.yaml`); grade changes are
+- A grade goes up only with a new source or a pre-registered gyre test (see `claims/registry.yaml`); grade changes are
   recorded in the commit message.

@@ -17,7 +17,7 @@ Remaining failable predictions: knots need a steady shell pattern (stability tes
 - A fully one-handed shell makes only one hand of knot, but antimatter exists (pair creation inside the bubble). So the twist must be a tiny bias, about 1e-9. Unless derived, that is a fitted number.
 - Coincidence (FLAGGED, not evidence; many combinations were possible): sqrt(a/L) = 4e-10 (proton) to 9e-12 (electron), against eta = 6.1e-10.
 - Possible link (unproven): a handed shell could be the reason the weak force acts only on left-handed particles (parity violation).
-- Failable prediction regained: a handed shell should rotate the polarisation of light by the same sign across the whole sky (isotropic cosmic birefringence). Data: ACT DR6 beta = 0.215 +- 0.074 deg; joint ACT+Planck 0.277 +- 0.057 deg (4.8 sigma, systematics still debated). The soup must predict the angle and its sign, not fit them. FAIL if beta -> 0 with better calibration, or if the soup's predicted angle disagrees.
+- Failable prediction regained: a handed shell should rotate the polarisation of light by the same sign across the whole sky (isotropic cosmic birefringence). Data: ACT DR6 beta = 0.215 +- 0.074 deg; joint ACT+Planck 0.277 +- 0.057 deg (4.8 sigma, systematics still debated). The gyre must predict the angle and its sign, not fit them. FAIL if beta -> 0 with better calibration, or if the gyre's predicted angle disagrees.
 
 ## v184 twist-size test (pre-registered, code/twist_size_predeclared.md): FAIL
 - M1 (handed medium): with eps = eta the rotation would be ~4e20 rad. To get 0.277 deg it needs eps ~ 7e-33, which is 23 orders below eta. Also beta ~ nu, but Planck data give n = -0.35 +0.48/-0.47 (Eskilt 2022), so n = 1 is disfavoured at ~2.8 sigma. FAIL twice.
@@ -26,7 +26,7 @@ Remaining failable predictions: knots need a steady shell pattern (stability tes
 - Consequence: one plain twist number cannot give both. Either the rotation and the matter excess come from different sources, or the link between them has to be derived (e.g. a fourth power from four-fold knot formation).
 
 ## v185 deriving the power (fix 2, variant 2 of 3): FAIL
-- S1 symmetry: antiparticle = mirror knot (soup rule), so flipping the shell twist must flip the matter excess. eta must be odd in eps. eps^4 is even: a mirrored shell would give the SAME matter excess, which contradicts the rule. The beta^4 ~ eta coincidence is ruled out by symmetry.
+- S1 symmetry: antiparticle = mirror knot (gyre rule), so flipping the shell twist must flip the matter excess. eta must be odd in eps. eps^4 is even: a mirrored shell would give the SAME matter excess, which contradicts the rule. The beta^4 ~ eta coincidence is ruled out by symmetry.
 - S3 odd powers: beta^3 = 1.1e-7 (185x too big), beta^5 = 2.6e-12 (230x too small). No odd power within a factor 10. FAIL.
 - S2 not needed after S1/S3; no formation count tried.
 - Result: the CMB rotation angle and the matter excess cannot be one twist raised to a power. One variant left for this link.

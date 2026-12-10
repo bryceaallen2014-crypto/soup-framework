@@ -1,6 +1,6 @@
 # Paper kill tests, batch 1 (2026-12-08 evening)
 
-Unregistered paper estimates (METHOD.md step 2). Soup knot model used: discrete sine-Gordon chain,
+Unregistered paper estimates (METHOD.md step 2). Gyre knot model used: discrete sine-Gordon chain,
 E = sum[(K/a)(1 - cos dtheta) + U a (1 - cos theta)], K/U = 20.46 (onemodel_predeclared.md), kinetic term per length.
 Continuum quantities: light speed c = sqrt(K/I), knot clock (mass gap) omega0 = sqrt(U/I), knot width w = sqrt(K/U),
 knot energy 8 sqrt(KU). Grain spacing a drops out of all of them.
@@ -43,7 +43,7 @@ Local measurements: clock rate^2 ~ U/I, ruler length ~ w = sqrt(K/U). Then local
 w omega0 / c = 1 automatically (local Lorentz invariance). The metric has two independent functions,
 g_tt ~ U/I and g_ss ~ U/K, set by how the medium's stiffness K, gap U and inertia I change near mass. The earlier
 one-function form corresponds to the extra constraint U^2 = I K; GR's black hole needs it broken at second order
-(0.986 at 3 r_s). So the soup CAN reproduce Schwarzschild exactly; what is missing is a derived rule for how K, U, I
+(0.986 at 3 r_s). So the gyre CAN reproduce Schwarzschild exactly; what is missing is a derived rule for how K, U, I
 respond to mass. "Thickening" means stiffness/gap/inertia changes, not grain density.
 
 ## SG1-C Swirl for spinning bodies (frame dragging) -> SURVIVES, with a new consequence
@@ -61,9 +61,9 @@ dependence at leading order. With a = 2 l_P, the quadratic Lorentz-violation sca
 quadratic limits from gamma-ray bursts. Random jammed packing (earlier packing test) averages direction dependence over
 ~(lambda/a)^3 grains: negligible. RISK: Collins, Perez, Sudarsky, Urrutia, Vucetich (Phys. Rev. Lett. 93, 191301, 2004)
 showed Planck-scale discreteness can feed large Lorentz violation into low-energy physics through quantum loops unless a
-symmetry protects it. The soup needs such a protection; untested.
+symmetry protects it. The gyre needs such a protection; untested.
 
-## O2 Formation splash and N_eff -> PASS if the splash is ordinary soup radiation
+## O2 Formation splash and N_eff -> PASS if the splash is ordinary gyre radiation
 To leave no N_eff trace the splash must thermalise before ~1 MeV: coupling g > ~3e-6 suffices (rate g^4 T vs Hubble
 T^2/M_P). The splash is radiation of the knots' own twist field, which couples like electromagnetism (g ~ 0.3), so it
 thermalises early. Side effect for P4: if the splash (2.1x the radiation energy) thermalises after the matter bias is
@@ -81,7 +81,7 @@ since local conditions inside a body depend on its size. FAIL.
   not tuning. Decision: drop fix 1.
 
 **Fixes 3 and 4 are closer than they looked.** The river (flow) and static (thickening) descriptions of a black hole
-are the same spacetime in different coordinates, so they predict the same observations; in the soup they are
+are the same spacetime in different coordinates, so they predict the same observations; in the gyre they are
 different states of the grains, distinguished only by which dynamics is natural. With grain density invisible (E(a)),
 the river's thinning costs nothing observable, so fix 4 needs no visible drain.
 - **Black holes in fix 4 (user's question):** the place where the inflow reaches light speed and the region is fully
@@ -91,10 +91,10 @@ the river's thinning costs nothing observable, so fix 4 needs no visible drain.
   H^2 = 8 pi G rho / 3, i.e. expansion is outward flow at escape speed (knots/universe flow out, black holes flow in).
   This is standard (flat Friedmann in Painleve-type coordinates), so a re-description, not evidence.
 - **Reconciling with the boundary-surface principle (hypothesis):** Jacobson (1995) derives Einstein's equations from
-  thermodynamics on local horizons that exist around every point; the soup already uses this for strong gravity. If
+  thermodynamics on local horizons that exist around every point; the gyre already uses this for strong gravity. If
   'boundary' means horizons, then exchange 'everywhere' is exchange on the tiny local horizons at every point, and the
   boundary principle survives in generalized form. Needs the user's decision and a kill test (what local horizon
-  exchange rate does the soup's bit density give, and does it match the required 1.5 sqrt(2GM/r^3)?).
+  exchange rate does the gyre's bit density give, and does it match the required 1.5 sqrt(2GM/r^3)?).
 
 ## Decision (user, 22:54): adopt principle 2 (translation happens on horizons, including local ones). See PRINCIPLES.md.
 
@@ -111,12 +111,12 @@ the river's thinning costs nothing observable, so fix 4 needs no visible drain.
   so it is not one universal formula.
 - What remains is the dynamics: what makes the flow speed^2 equal 2 x a potential that adds linearly over masses.
   That is the same question as fix 3 (how stiffness, gap and inertia respond to mass). Fixes 3 and 4 merge into one task:
-  derive the soup's gravity dynamics.
+  derive the gyre's gravity dynamics.
 
 ## To finish this thread (gravity, SG1), recorded 2026-12-08 23:01
-Done-condition: one registered test of the soup's own gravity dynamics, scored against Newton, mass additivity, the
+Done-condition: one registered test of the gyre's own gravity dynamics, scored against Newton, mass additivity, the
 solar-system tests and the Schwarzschild second-order factor, with the result entered in claims/registry.yaml.
-1. Derive the soup rule for how flow (or stiffness K, gap U, inertia I) responds to knots (paper).
+1. Derive the gyre rule for how flow (or stiffness K, gap U, inertia I) responds to knots (paper).
 2. Check on paper: masses add; Newton's 1/r^2; light bending and Mercury (beta = gamma = 1); the second-order factor
    (clock^2 x space-stretch = 0.986 at 3 r_s).
 3. Write the pre-registration from the template (brainstorm summary, kill test, budget 3) and run it.
@@ -125,19 +125,19 @@ solar-system tests and the Schwarzschild second-order factor, with the result en
 
 ## Thread item 4: do spinning bodies create vortex lines? (paper, 2026-12-08 23:05) -> SURVIVES, with a mass bound
 Rotating-superfluid rule (as in helium): vortex lines appear when the rotation rate exceeds
-Omega_c1 = kappa / (2 pi R^2) ln(R / core), and their number is N = 2 Omega A / kappa, with kappa = h/m for the soup's
+Omega_c1 = kappa / (2 pi R^2) ln(R / core), and their number is N = 2 Omega A / kappa, with kappa = h/m for the gyre's
 flow quanta of mass m. Earth: frame-dragging rate Omega = 6.0e-15 rad/s (Gravity Probe B), R = 6371 km.
 | flow quanta | Omega_c1 (rad/s) | lines form? | lines through Earth | spacing |
 |---|---|---|---|---|
 | Planck mass | 1e-38 | yes | 5e25 | 1.6 micrometres (smooth for any instrument) |
 | electron mass | 1.3e-16 | yes | ~2100 | ~250 km (granular frame dragging; possible test) |
 | lightest neutrino, 2.24 meV | 1.6e-8 | no | 1e-5 | none: no frame dragging, contradicts GP-B |
-- **Constraint:** frame dragging around Earth (measured by GP-B and laser-ranged satellites) requires the soup's flow
+- **Constraint:** frame dragging around Earth (measured by GP-B and laser-ranged satellites) requires the gyre's flow
   quanta to be heavier than ~240 eV (at least one line through Earth) and in practice ~keV or more. Rules out a
   neutrino-scale superfluid as the carrier of frame dragging.
 - **Possible prediction:** with electron-scale quanta, frame dragging comes in lines ~250 km apart; satellites crossing
   them would see it in steps. Detectability not yet estimated.
-- **Open:** which quanta the soup's superfluid is made of (v150 found swirl in units of h/m_eff of the knots themselves).
+- **Open:** which quanta the gyre's superfluid is made of (v150 found swirl in units of h/m_eff of the knots themselves).
 - **Decision:** survives; parked until the gravity dynamics (thread item 1) fixes the flow quanta.
 
 ## Thread items 1-3: v173 registered test (two-field rule + knot virial) -> FAIL as registered
@@ -150,7 +150,7 @@ See code/README_HANDOFF.md v173. G1 pass (by construction); V1 1.30%, V2 3.20% v
      0.20-0.35 and an extrapolated real-particle value below 1e-15. Near-blind (the 720-deg coefficient is now known).
   2. Accept the post-hoc explanation, keep v173 as failed-but-explained, and move to moving knots: do kinetic energy
      and binding energy also source both fields equally (the real equivalence-principle question)?
-  3. Derive the two-field rule from the soup instead of reverse-engineering it (why A ~ compression, B ~ tension).
+  3. Derive the two-field rule from the gyre instead of reverse-engineering it (why A ~ compression, B ~ tension).
 - **Question for the user:** spend variant 2 on the blind re-test (fix 1), or accept the explanation and go to fix 2 or 3?
 - **Decision (user, 23:13):** fix 2. Result: v174 PASS (see below).
 
@@ -158,4 +158,4 @@ See code/README_HANDOFF.md v173. G1 pass (by construction); V1 1.30%, V2 3.20% v
 Breather with 13.4% binding: time-averaged stress/energy -0.14% (bound energy gravitates like rest energy).
 Moving knot at half light speed: stress/energy 0.2531 vs 0.25, width 0.862 vs 0.866 (contraction; K1).
 Rest-knot offset 0.31% = the v173 graininess law 0.27/w^2 at w = 9 (independent cross-check).
-Parked items: derive the two-field rule from the soup; flow-quanta mass; 3D version; multi-body dynamics.
+Parked items: derive the two-field rule from the gyre; flow-quanta mass; 3D version; multi-body dynamics.

@@ -8,6 +8,6 @@
 - Sharpened prediction: the counting rule (v183) needs dark energy to approach a TRUE cosmological constant (w -> -1) in the future.
   Any dark energy that stays above -1 or drifts away from it gives no fixed final horizon.
 - Tension with the data: DESI's preferred trend (w rising with time, now above -1) points away from -1. Also in tension with the
-  soup's own earlier evolving-dark-energy fit (noted in candidate 4).
+  gyre's own earlier evolving-dark-energy fit (noted in candidate 4).
 - Kill condition: if DESI DR3 / Euclid / Rubin confirm w drifting away from -1 at > 5 sigma, the counting rule's screen does not exist
   and v183/v188/v194 lose their basis.

@@ -48,7 +48,7 @@ User's long-shot question: can three-state grains say anything about quarks?
 - K2: only (c,b,t) lands within 0.01 of 2/3 (0.669), and only in the mixed-scheme set; at one common scale it does not. The reported
   (s,c,b) triplet is within 0.01 in neither set used here. Null model: a log-uniform random 6-mass spectrum puts at least one of its
   20 triplets within 0.01 of 2/3 in 37% of trials, so a single near-hit is expected by chance.
-- K3: the soup's gate relates generations of one particle type; mixed-charge triplets have no soup reason, and none survives anyway.
+- K3: the gyre's gate relates generations of one particle type; mixed-charge triplets have no gyre reason, and none survives anyway.
 Pause and analyse: quarks carry colour (a three-state label of their own) and get large mass corrections from the strong force, so an
 equal-amplitude generation gate need not show up in their masses at any single scale. That is a possible story, not a test.
 Verdict: the three-state Koide result is leptons-only; quark masses stay inputs.

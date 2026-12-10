@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "The soup framework: code, pre-registrations and claims registry"
+title: "The Gyre framework: code, pre-registrations and claims registry"
 authors:
   - family-names: Allen
     given-names: Bryce

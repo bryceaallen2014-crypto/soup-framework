@@ -1,4 +1,4 @@
-# R3: why the weak force is one-handed - soup H version (after the fork decision, 2026-12-09)
+# R3: why the weak force is one-handed - gyre H version (after the fork decision, 2026-12-09)
 Literature map first: connection C21 (fermion doubling; neither L nor H escapes for free).
 
 ## v224 (pre-registered, code/chiral_predeclared.md, SHA e398f065...): what a discrete bulk demands - PARTIAL (requirement, consistent)
@@ -14,7 +14,7 @@ Disclosure: searches ran before the pre-registration.
   mass for them keeps the Z4. Nothing measured contradicts 16 per generation.
 - X3 how it could fail: only weakly testable. A clean kill would need exact X symmetry together with proof that no right-handed
   neutrinos and no topological sector exist - not accessible now.
-- X4 price: the soup must contain a mirror copy of every fermion, gapped by interactions at the grain scale (invisible, Planck mass).
+- X4 price: the gyre must contain a mirror copy of every fermion, gapped by interactions at the grain scale (invisible, Planck mass).
   Chirality is then not derived; it is allowed, with a definite bill: nu_R x 3, mirror sector at the grain scale.
 - Side note (observation only, not claimed): the same Dai-Freed analysis finds that exact baryon triality has a Z9 anomaly that cancels
   only if the number of generations is a multiple of 3 - another appearance of "three" (C22), conditional on that symmetry.

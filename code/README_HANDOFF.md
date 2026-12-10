@@ -1,6 +1,6 @@
-# Soup framework - analysis code handoff
+# Gyre framework - analysis code handoff
 
-Python fitting code for the speculative "soup" dark-energy framework.
+Python fitting code for the speculative "gyre" dark-energy framework.
 Data (not included; re-download in a new session):
 - DESI DR2 BAO: CobayaSampler/bao_data repo (desi_bao_dr2), expected at /tmp/bao_data/desi_bao_dr2/
 - Pantheon+: PantheonPlusSH0ES/DataRelease, expected at /tmp/DataRelease/Pantheon+_Data/4_DISTANCES_AND_COVAR/
@@ -22,7 +22,7 @@ Docs: summary https://claude.ai/artifact/7dT4uXX6Esa4qYgVPM3k3Q ; working notes 
 
 ## Step 1 - full CMB fit (done 2026-12-03), folder fullcmb/
 - fullcmb.py: CAMB + Cobaya Planck 2018 likelihoods (lowl.TT, lowl.EE_sroll2, plik-lite TTTEEE native, lensing native)
-  + DESI DR2 BAO + Pantheon+ from one CAMB run. Soup models enter as tabulated w(a), DarkEnergyPPF.
+  + DESI DR2 BAO + Pantheon+ from one CAMB run. Gyre models enter as tabulated w(a), DarkEnergyPPF.
 - fit.py: `python fit.py {lcdm|pipe|flag} x MAXFUN [A|B]` (Py-BOBYQA, scaled params). results_step1.json = best fits.
 - Setup: pip install camb cobaya Py-BOBYQA; cobaya-install planck_2018_lowl.TT planck_2018_lowl.EE_sroll2
   planck_2018_highl_plik.TTTEEE_lite_native -p /tmp/packages. Lensing data: git clone --branch v2.1
@@ -139,7 +139,7 @@ decay_rules_predeclared.md / decay.json: bookkeeping decay-scale rules (weak sca
 ## Model-free z=2 check + forecast (4 Dec) — folder forecast/
 recon.py: free DE nodes z=0.5-3, profile of z=2 node (45% vs 100%: dchi2 0.4 today). forecast.py: mock BAO from model, shrink covariance; 3 sigma needs ~0.27x DR2 errors.
 lya_ap.py <rho>: swaps DR2 Lya BAO for joint Lya AP+BAO (arXiv:2607.27410); model DH at z=2.33 pulls +1.9 sigma; overall dchi2 -10.0 (-8.4 uncorrelated), was -10.9.
-fitLy.py <lcdm|soup> <old|new> <maxfun> + lyapatch.py: full-likelihood refit with joint Lya AP+BAO; fullLy.json: dchi2 -14.2 (old point) / -11.2 (new point).
+fitLy.py <lcdm|gyre> <old|new> <maxfun> + lyapatch.py: full-likelihood refit with joint Lya AP+BAO; fullLy.json: dchi2 -14.2 (old point) / -11.2 (new point).
 
 ## Knot simulation (4 Dec) — folder knot/
 knot.py <N> <L> <full|light> <iters> <tag> <cfl>: Faddeev-Skyrme (Ranada light + stiffness) Hopfion gradient flow; E2 forward differences (blocks grid zigzag escape), E4 central. Q=1 knot: E 1.2039 (published 1.204), Q steady, size 1.40; light-only spreads.
@@ -174,10 +174,10 @@ Random jammed (identical circles): phi_J=0.867, freezes into randomly oriented h
 P1 1.3% PASS, P2 0.06% PASS, P3 r=1.051 l_P FAIL (5.07% vs 5% bound; phi_J protocol-dependent).
 First random run was under-compressed (phi 0.70, relaxation not converged): P1 2.1% - superseded, kept in packing.json.
 
-## Step: CosMIn (4pi information budget) for the soup (2026-12-06)
+## Step: CosMIn (4pi information budget) for the gyre (2026-12-06)
 gravity/cosmin_predeclared.md (SHA 7a4ab177...7de4), cosmin.py -> cosmin.json.
 C1 PASS: LCDM mu=1.0001 at V^1/4=1.16e15 GeV (reproduces Padmanabhan & Padmanabhan 2013).
-C2 PASS: soup mu differs by 1.6e-4; required V^1/4 = 1.14e15 GeV (ratio 0.99). Weak discriminator: count is dominated by the early radiation era.
+C2 PASS: gyre mu differs by 1.6e-4; required V^1/4 = 1.14e15 GeV (ratio 0.99). Weak discriminator: count is dominated by the early radiation era.
 C3 registered: r ~ 1.5e-6 (3.8e-6 with g*=106.75); falsified by B-mode detection r > 1e-3 (instant reheating assumed).
 
 ## Step: what's left - why 4pi, why the inflation energy (2026-12-06)
@@ -241,7 +241,7 @@ W1 PASS: short-wave stiffness on relaxed knot <S> = 5.38 (energy-weighted), 4.74
 particles/yield_predeclared.md (SHA 2c66eaf4...50f1), yield.json. Strong-field eta = 0.6/(lambda T*) (arXiv:2504.07937). Y1 FAIL: peak-mode fields + full cascade underproduce (x0.003); bracket spans 0.0002 (Hubble, cascade) to 72 (peak, no cascade). Observed needs coherence 1.9e-4 of Hubble at tying with full cascade. No overproduction in the cascading case; outcome hinges on cascade efficiency.
 
 ## Step: knot pinning (2026-12-06)
-particles/pinning_predeclared.md (SHA db5818c2...7004), pinning.json. K1 FAIL: Sweet-Parker (L ∝ t^4/7) yield 0.014x observed (fast 0.003x). Needed exponent 0.285. Post hoc, not counted: full pin then release at ~8e4 GeV gives the observed amount; soup DM knots are 132 TeV.
+particles/pinning_predeclared.md (SHA db5818c2...7004), pinning.json. K1 FAIL: Sweet-Parker (L ∝ t^4/7) yield 0.014x observed (fast 0.003x). Needed exponent 0.285. Post hoc, not counted: full pin then release at ~8e4 GeV gives the observed amount; gyre DM knots are 132 TeV.
 
 ## Step: DM knots pin then release (2026-12-06)
 particles/dmrelease_predeclared.md (SHA 58cf54f7...e0fd), dmrelease.json. NOT blind (needed ~8e4 GeV known beforehand). D1 PASS: release at m/3 = 44 TeV gives 1.49x observed; at m: 0.72x; freeze-out m/25: 6.1x (fail). D2 PASS: ~1e22 knots per patch. Assumes neutral knots pin by linking.
@@ -262,7 +262,7 @@ E1 PASS: echo delay ~10^(2.4e39) s (bit-scale cutoff) - no echoes, consistent wi
 E2 FAIL: eikonal ringdown shift of the static exponential metric delta f220 = -4.4% (band -2.2 to -6.6%) vs GW250114 +0.02+-0.02 (90%): 3.5-5.3 sigma. Non-spinning approximation. The one-geometry exponential metric is excluded in the strong field; needs the full relabelling-symmetric dynamics (which must reduce to Kerr near merger remnants).
 
 ## Step: relabelling symmetry via Jacobson (2026-12-06)
-gravity/relabel_predeclared.md (SHA 164dc8e7...51cf), relabel.json. Soup gravity dynamics = Jacobson thermodynamic Einstein equations from the bit density; refraction metric kept for 1PN only.
+gravity/relabel_predeclared.md (SHA 164dc8e7...51cf), relabel.json. Gyre gravity dynamics = Jacobson thermodynamic Einstein equations from the bit density; refraction metric kept for 1PN only.
 J1 PASS (by construction): ringdown 0 vs 0.02+-0.02 (1.6 sigma), EHT within 1 sigma. Exponential-metric shadow prediction (+4.6%) withdrawn.
 J2 PASS: waves on a triangular (hex) lattice have no linear term, phase deficit (ka)^2/32, anisotropy 1.7e-8 at ka=0.1 (6th order only). A single global hex sea is allowed for wave propagation; the earlier hop-count isotropy failure measured bit-counting distance, not light travel.
 J3 PASS: quadratic LIV E_QG,2 ~ 2e19 GeV vs limits ~1e11.
@@ -274,13 +274,13 @@ particles/patchy_predeclared.md (SHA 814ab91a...6082), patchy.json. Released twi
 particles/quark2_predeclared.md (SHA 69c3bf50...aad), quark2.json. Q1 FAIL: needed equipartition factor f(1/3)=1.24, f(2/3)=1.66, f(1)=1 is non-monotonic - no steadily varying rule in |q| fits leptons + both quark families. Q2 FAIL: delta_up = 0.0518 (pred 4/27=0.148), delta_down = 0.100 (pred 2/27=0.074). Quark masses (M_Z running) do not follow the lepton displacement pattern in any charge-only form.
 
 ## Step: flux tubes as cracks / dual superconductor (2026-12-06)
-particles/dualsc_predeclared.md (SHA 7f8bea27...803), hashed BEFORE the lattice search. C1 FAIL: lattice SU(3) kappa = 0.178(21) (arXiv:1404.1172; earlier 0.243(88)) vs predicted [0.5,2]: QCD vacuum is type-I. Healing length 0.98 fm vs field reach 0.175 fm (ratio 5.6) - the soup medium needs a second length scale.
+particles/dualsc_predeclared.md (SHA 7f8bea27...803), hashed BEFORE the lattice search. C1 FAIL: lattice SU(3) kappa = 0.178(21) (arXiv:1404.1172; earlier 0.243(88)) vs predicted [0.5,2]: QCD vacuum is type-I. Healing length 0.98 fm vs field reach 0.175 fm (ratio 5.6) - the gyre medium needs a second length scale.
 
 ## Step: second length scale, dual crack (2026-12-06)
 particles/secondscale_predeclared.md (SHA 0bfd5b90...2018), secondscale.py/.json. Solver BPS check 1.0001. S1 FAIL: Dirac-dual coupling g=2pi/g_s with alpha_s=0.5, fitted to lattice lambda=0.175 fm and xi=0.983 fm, predicts sigma = 0.334 GeV^2 (sqrt 0.578 GeV), 1.89x the 0.176 target. Unscored range over alpha_s 0.3-1 and both conventions: 0.28x-3.8x (closest: 2pi/alpha_s=0.3 at 1.14x; 4pi/alpha_s=1 at 0.95x). Too sensitive to alpha_s to be predictive.
 
 ## Step: double crack ratio (2026-12-07)
-particles/doublecrack_predeclared.md (SHA af7c9ef6...73af), doublecrack.py/.json. D1 FAIL: type-I crack (kappa 0.178) gives sigma_2/sigma_1 = 1.64 (1.71 after BPS-calibrated grid correction) vs lattice Casimir 2.25-2.5. A single-condensate dual crack cannot give Casimir scaling; the soup strong sector needs non-Abelian structure (several interacting crack fields).
+particles/doublecrack_predeclared.md (SHA af7c9ef6...73af), doublecrack.py/.json. D1 FAIL: type-I crack (kappa 0.178) gives sigma_2/sigma_1 = 1.64 (1.71 after BPS-calibrated grid correction) vs lattice Casimir 2.25-2.5. A single-condensate dual crack cannot give Casimir scaling; the gyre strong sector needs non-Abelian structure (several interacting crack fields).
 
 ## Step: three-colour crack (2026-12-07)
 particles/threecolour_predeclared.md (SHA 92adb7c9...7801), threecolour.py/.json. SU(3) dual GL with three condensates, kappa=0.178: sigma_adj/sigma_fund = 1.84 (N=700 vs 1400 agree to 0.2%) vs Casimir 2.25 -> T1 FAIL. Improves on the single crack (1.64) but type-I binding still keeps it below 2. Dual-GL fits cannot match lattice kappa and Casimir scaling together; the missing piece is non-Abelian (off-diagonal / gluon) dynamics beyond the crack picture.
@@ -478,7 +478,7 @@ particles/z3seams_predeclared.md (SHA 5642f84e...3d1f), z3seams*.py, z3seams_fin
 
 ## v77 — Literature positioning, 2026-12-07
 - literature_positioning.md: Levin & Wen string-nets already derive photons, electrons, quarks from lattice bits; entanglement-gravity
-  from qubits (incl. topological entropy, G from categorical data) is an active literature. Most soup links reproduce known results.
+  from qubits (incl. topological entropy, G from categorical data) is an active literature. Most gyre links reproduce known results.
   Candidate new content: birefringence alpha/2 = 0.209 deg from a full twist, and the single twist fixing weak handedness + beta sign.
 
 ## v78 — Birefringence derivation, assumptions and kill conditions, 2026-12-07
@@ -683,7 +683,7 @@ C3 GUT normalisation (k_Y = 5/3): alpha1^-1 = 34.11 < 51.09 -> no positive f; R2
 Reading: the v100 2.6% survives only if (a) gaps act on the colour sea alone and (b) hypercharge uses k_Y = 1.
 Both are now explicit, load-bearing assumptions. The result is weaker than v100 suggested.
 
-## v102 — the soup's own EM sea (diamond ice) with 2.6% gaps (2026-12-07), pre-declared dilute_predeclared.md (6957c059)
+## v102 — the gyre's own EM sea (diamond ice) with 2.6% gaps (2026-12-07), pre-declared dilute_predeclared.md (6957c059)
 Q_enc(3-5) of a pinned +2: f=0 1.88; 0.01 2.00; 0.026 2.20; 0.05 1.18. Orphan (3-bond) nodes: 54 / 168 / 278.
 V1 PASS, V2 PASS (2.6% gaps do not screen the field). My stated expectation (fail) was wrong.
 Post-hoc (not registered), 3 vacancy layouts each: f=0.026 -> 2.35, 2.00, 1.35 (all >= 1.2); f=0.05 -> 0.85, 0.93, 3.37.
@@ -899,7 +899,7 @@ Post-hoc continuation (not registered, 10,000 knots, t = 12 pi): H vs |psi|^2 ->
 (sampling floor ~0.013): fully relaxed to Born. H vs |psi| plateaus at ~0.08-0.12 (never relaxes).
 Reading: knots steered by the 2D layer's wave forget their starting odds and settle on |psi|^2 specifically, with no Born
 rule put in; relaxation took ~5 beat periods here (slower than registered). Caveat: the guidance law is assumed, not yet
-derived from the soup; it is nonlocal for entangled knots, as Bell's theorem requires.
+derived from the gyre; it is nonlocal for entangled knots, as Bell's theorem requires.
 
 ## v125 — deriving the steering rule: knots carried by the 2D layer's superflow (2026-12-08), pre-declared guide_predeclared.md (50e42abe)
 2D Gross-Pitaevskii superfluid, vortex-antivortex pair, uniform background flow v_s = 0, 0.049, 0.098, 0.147.
@@ -919,7 +919,7 @@ S (trajectories) = 2.75, S (|psi|^2) = 2.60 (local limit 2). B1 PASS. Residual t
 Product (separately steered) control: S = 1.34. B2 PASS.
 B3 FAIL narrowly: changing only b flips knot 1's outcome in 4.8% of pairs (threshold 5%); a local model gives exactly 0.
 Reading: knots steered by a joint (configuration-space) wave on the 2D layer violate Bell's inequality as quantum mechanics
-does; separately steered knots do not. Open: how the soup's 2D layer comes to hold a JOINT wave for many knots (a superfluid
+does; separately steered knots do not. Open: how the gyre's 2D layer comes to hold a JOINT wave for many knots (a superfluid
 layer in physical space, as in v125, holds one-knot flows; entanglement needs the layer's information to be configuration-like).
 
 ## v127 — a 2D bit layer can hold linked knots' joint state (holographic code) (2026-12-08), pre-declared holocode_predeclared.md (8cd57daa)
@@ -928,7 +928,7 @@ H1 PASS: CHSH from patch-local operators = 2.8284 (exactly 2 sqrt 2). H2 PASS: l
 H3 PASS: erasing any 2 of a patch's 5 balls leaves the knot recoverable (10/10); erasing 3 leaks it (10/10).
 Reading: the joint (entangled) state needn't live in any fluid field: it can be held as information spread across the sea's
 balls, robust to local damage, with each link costing one bit (consistent with the area-law bit counting of v75).
-Standard result, expected; not shown: that the soup's sea IS such a code, or how this information form couples to the
+Standard result, expected; not shown: that the gyre's sea IS such a code, or how this information form couples to the
 pilot-wave steering of positions (v124-v126). That bridge is the open structural problem.
 
 ## v128 — bridge design + T1 no-signalling (2026-12-08), pre-declared nosignal_predeclared.md (6b93e49a)
@@ -945,7 +945,7 @@ hidden-level connection, no usable signal - the throats behave as non-traversabl
 All 306 contiguous boundary arcs: S (bits) = minimum cut (links) exactly. T2a PASS (0 violations), T2b PASS (100% equal).
 Reading: in this toy sea, the information shared between any stretch of balls and the rest equals the width of the
 narrowest throat between them, one bit per link - the storage half of the bridge becomes geometry. Expected (standard exact
-RT case); does not show the soup's sea is built from such blocks.
+RT case); does not show the gyre's sea is built from such blocks.
 
 ## v130 — T3: the bridge closes as one working chain (2026-12-08), pre-declared t3_predeclared.md (0ddadd59)
 2D storage ([[5,1,3]] patches) -> settings applied only on each knot's own patch (logical phase gates from ZZZZZ) ->
@@ -981,7 +981,7 @@ Knot ticks at its de Broglie clock, each tick leaves a ripple J0 in the 2D layer
 - Pre-registered (dcc1118a), fresh data (seed 2, new 70-point grid), hit = within 0.05 of a theory-stable radius at that stiffness.
   Me=10: hit 0.743 vs control 0.157, 4 bands. Me=15: hit 0.657 vs control 0.286, 4 bands. H1/H2/H3 all PASS -> PASS.
 - Unscored: misses cluster at 0.65-0.72 and 1.14-1.23 (and 1.43-1.48 at Me=15), at or just inside the theory's forbidden-gap edges. Likely non-circular (wobbling) orbits that the static stability criterion does not describe. Next: noise + many starts (ingredient C), then speed-dependent wavelength (ingredient B, de Broglie).
-- Meaning: the knot's own wake alone sorts its orbits onto a ladder predicted from the equations in advance. This reproduces the known walking-droplet result inside the soup model; it is not yet de Broglie (wavelength fixed by the medium, not by speed).
+- Meaning: the knot's own wake alone sorts its orbits onto a ladder predicted from the equations in advance. This reproduces the known walking-droplet result inside the gyre model; it is not yet de Broglie (wavelength fixed by the medium, not by speed).
 
 ## v135 (2026-12-08) Ingredient C: background jiggle + two starts: FAIL
 - Pre-registered (4386072e). Three points where static theory gives 2-4 coexisting stable rungs; starts at rest vs on outer rung; sigma 0-0.03.
@@ -1070,7 +1070,7 @@ rungs are lambda/2 apart (zeros of the borrowed droplet J0 ripple), whereas Bohr
 ## v146 (2026-12-08) Open problem 3: no-signalling forces a linear layer (Gisin-type test in the gate model): PASS
 - Registered c2ec6c35. Bob's half of an entangled pair is a packet on a 1D gate layer; Alice's measurement choice prepares {L,R} or {(L+-R)/sqrt2}. Optional intensity-dependent phase (strength lam).
 - N1 PASS: lam=0, max difference in Bob's average pattern 4e-16 (no signal). N2 PASS: lam=0.1 -> 0.22, lam=1 -> 0.43 (Alice's choice visible to Bob). N3 PASS: lam 0.01 gives 0.042 (ratio 0.19, near the top of the 0.05-0.2 window: slightly sublinear).
-- Meaning: if the 2D layer links distant 3D regions (ER=EPR, v129-v130) and those links carry no signals (v127), the layer's rule must be linear; even a 1% nonlinearity opens a faster-than-light channel. Reversibility/norm conservation is separately required for the Born-rule readout to conserve total probability (v145 equivariance), so linear + norm-preserving = unitary. Known theorem (Gisin 1990; Polchinski 1991), here checked inside the soup's own layer model.
+- Meaning: if the 2D layer links distant 3D regions (ER=EPR, v129-v130) and those links carry no signals (v127), the layer's rule must be linear; even a 1% nonlinearity opens a faster-than-light channel. Reversibility/norm conservation is separately required for the Born-rule readout to conserve total probability (v145 equivariance), so linear + norm-preserving = unitary. Known theorem (Gisin 1990; Polchinski 1991), here checked inside the gyre's own layer model.
 - What this does NOT do: derive no-signalling itself, or explain why the layer is a gate network rather than something else. Problem 3 is reduced to: causality + information conservation in the layer -> linear unitary layer.
 
 ## v147 (2026-12-08) Open problem 2: is the gate layer a superfluid (circulation in h/m packets)? FAIL
@@ -1104,7 +1104,7 @@ rungs are lambda/2 apart (zeros of the borrowed droplet J0 ripple), whereas Bohr
   C2: required washout K* = 2.7e4 (knots must tie/untie ~27,000x faster than the expansion when they set).
   C3: if untying runs at the knot's own clock (Gamma ~ M), matter-carrying knots must have M* = 2.6e13 GeV (2.1e-6 M_P).
 - Cross-check: v105 (a different argument) needed heavy-knot release at T ~ 8e12 GeV: within ~3x of M*.
-- Problem 4 is now one question: does the soup have a natural knot mass (or setting temperature) near 1e13 GeV?
+- Problem 4 is now one question: does the gyre have a natural knot mass (or setting temperature) near 1e13 GeV?
   Candidate to test first: light breather/oscillon knots (v111): a sine-Gordon breather's mass 2M sqrt(1-w^2) can sit far below the kink scale.
 
 ## v152 (2026-12-08) Route 1: does the torsion-bounce "marble" + post-bounce inflation set the knot scale? FAIL
@@ -1141,13 +1141,13 @@ rungs are lambda/2 apart (zeros of the borrowed droplet J0 ripple), whereas Bohr
 - With post-bounce inflation (v153): needed a* ~ 1e68 (impossible).
 - Same conclusion as v108 (a* ~ 4e-10). Pattern across v104-v155: every natural twist source in the model is far TOO STRONG; the matter amount needs a suppression of 1e5 (knot bias) to 1e9 (parent spin) that nothing in the model yet supplies.
 
-## v156 (2026-12-08) "Only what fits translates" (user's idea: 2D info must match the seeded 3D bubble): toy PASS, soup number FAIL
+## v156 (2026-12-08) "Only what fits translates" (user's idea: 2D info must match the seeded 3D bubble): toy PASS, gyre number FAIL
 - Registered 509f7c3a. Fixes before any T1 result (disclosed): T2 array-shape bug; local op() to avoid re-running holocode.py.
 - Part 1 toy ([[5,1,3]] perfect-tensor tree): fit fraction = 2^(bulk-boundary): depth1 0.0566 (1/16), seeded 0.0299 (1/32);
   depth2 5.97e-5 (2^-14), seeded 2.95e-5 (2^-15). T1 PASS. Every seeded fit inherits the seed's logical value exactly (error 0). T2 PASS.
-- Part 2 soup numbers: C-a generic knot 25 links -> 2^-24 = 6.0e-8: 74x below knot-bias target (4.4e-6), 54x above parent-spin target (1.1e-9). F1 FAIL (needed within 10x).
+- Part 2 gyre numbers: C-a generic knot 25 links -> 2^-24 = 6.0e-8: 74x below knot-bias target (4.4e-6), 54x above parent-spin target (1.1e-9). F1 FAIL (needed within 10x).
   C-b 43 links 2.3e-13; C-c kink 4.52 -> 0.087; C-d area bits -> ~0. All far off.
-- Reading: the matching mechanism is real and gives natural exponential suppression with the seed pattern inherited exactly; with the soup's own knot size it lands between the two routes' targets but within neither. Assigning one bit per link is itself an assumption.
+- Reading: the matching mechanism is real and gives natural exponential suppression with the seed pattern inherited exactly; with the gyre's own knot size it lands between the two routes' targets but within neither. Assigning one bit per link is itself an assumption.
 
 ## v157 (2026-12-08) The sea's "immune response" to a fractional intruder (fluxoid quantization): FAIL
 - User's idea: the universe is the sea's response walling off an intruder to restore equilibrium; matter = imperfect compensation.
@@ -1155,7 +1155,7 @@ rungs are lambda/2 apart (zeros of the borrowed droplet J0 ripple), whereas Bohr
 - Kept whole knots n: f=0.3 -> 1, 0.7 -> 1, 1.3 -> 2, 2.6 -> 3: the sea ROUNDS UP (pulls in a whole extra knot), not to nearest. P1 FAIL.
 - Total flux inside loop (half-size 8 xi = 4 lambda): 0.556, 1.036, 1.967, 2.849 (vs n): compensation incomplete for f=0.3 and 2.6. P2 FAIL.
 - Reading (unscored): the response is dynamical (state set while condensing), not the equilibrium nearest-integer; it seals the intruder inside whole knots, adding rather than removing twist. Does not supply a small leftover.
-- Session note: recent string v152 FAIL, v153 FAIL, v154 2/4, v155 FAIL, v156 toy pass / soup FAIL, v157 FAIL. Per the user's rule, stopping here for the day.
+- Session note: recent string v152 FAIL, v153 FAIL, v154 2/4, v155 FAIL, v156 toy pass / gyre FAIL, v157 FAIL. Per the user's rule, stopping here for the day.
 
 ## Correction note (2026-12-08): v112 follow-through numbers (wide knot "3x too little") predate v113's factor-2 rim fix and are superseded; the standing bracket is v113: rigid 240x too little, fully stretchy (c=+1) 6x too much.
 
@@ -1164,20 +1164,20 @@ rungs are lambda/2 apart (zeros of the borrowed droplet J0 ripple), whereas Bohr
 - Registered bb08781e. v113 chain (K/U 20.46, 720-deg knot, whole-chain phase-slip search) with uniform stretch a.
 - W1 PASS (a=1: B=17.825 vs 17.8). W2 PASS (monotonic): a = 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.7, 2.0 -> B = 17.8, 14.4, 11.6, 9.36, 7.46, 5.88, 3.45, 1.16.
 - Target: a* = 1.176 (wall stretches grain spacing by ~18%); within x2 of the matter amount for a ~1.15-1.20.
-- Gap (stated in advance): the soup has no equation of state for grain spacing, so the wall stretch is not yet derived. Plausibility only: many real materials cavitate/fail near 10-20% strain. Next build: an equation of state for the soup's grains (energy vs spacing), from which the cavitation (spinodal) stretch follows without fitting.
+- Gap (stated in advance): the gyre has no equation of state for grain spacing, so the wall stretch is not yet derived. Plausibility only: many real materials cavitate/fail near 10-20% strain. Next build: an equation of state for the gyre's grains (energy vs spacing), from which the cavitation (spinodal) stretch follows without fitting.
 
 ## v159 (2026-12-08) Self-balancing filling of the cavitation bubble (user: light inside rebalances what comes in)
 - Registered 94bd92b9. Light enters freely, knots tunnel with exp(-B(a)) (v158 curve); wall stretch relaxes as the bubble fills, a(s) = 1 + (a0-1)(1-s)^q.
 - Independence from opening speed is built into this model (stated, not claimed).
 - Target: the tearing stretch at opening must be a0* = 1.248 (q=1) or 1.278 (q=2): ~25-28%, insensitive to relaxation shape. F2 PASS (inside computed range).
-- GAP (honest): the soup as defined has NO cohesion term for grain spacing (energy does not depend on spacing in the ground state), so it is gas-like and cannot cavitate in the usual sense; its tearing stretch is undefined until a cohesion law is added. The soup's only built-in attraction is gravity (the fold, v114). Next: derive cohesion from the soup's own gravity (or another existing ingredient) and compute its spinodal stretch, with no fitting; compare with 25-28%.
+- GAP (honest): the gyre as defined has NO cohesion term for grain spacing (energy does not depend on spacing in the ground state), so it is gas-like and cannot cavitate in the usual sense; its tearing stretch is undefined until a cohesion law is added. The gyre's only built-in attraction is gravity (the fold, v114). Next: derive cohesion from the gyre's own gravity (or another existing ingredient) and compute its spinodal stretch, with no fitting; compare with 25-28%.
 
-## v160 (2026-12-08) The soup's own cohesion (gravity) sets the tearing stretch -> matter amount: G1 PASS (with caveats)
+## v160 (2026-12-08) The gyre's own cohesion (gravity) sets the tearing stretch -> matter amount: G1 PASS (with caveats)
 - Registered 8c364c63. DISCLOSURE (in the registration): while deriving the formula I glimpsed that d=3, n=1 gives a_sp = 4/3 and roughly estimated the outcome before registering; tolerance x10 matches earlier convention.
-- Equation of state from soup ingredients: jiggle pressure (ideal-gas-like) + gravity between neighbouring grains (1/r); balance at a=1 fixes the ratio (no free parameter). Tearing (spinodal) stretch a_sp = ((n+d)/d)^(1/n) = 4/3 for d=3, n=1.
+- Equation of state from gyre ingredients: jiggle pressure (ideal-gas-like) + gravity between neighbouring grains (1/r); balance at a=1 fixes the ratio (no free parameter). Tearing (spinodal) stretch a_sp = ((n+d)/d)^(1/n) = 4/3 for d=3, n=1.
 - With the v159 feedback model and v158 barrier curve: matter ratio 7.9e-10 (q=1) and 4.3e-10 (q=2) vs needed 1.5e-10 -> 5.3x and 2.9x too much. G1 PASS (within x10).
 - Unscored look-elsewhere: n=2 would give 2.35x / 1.28x.
-- Caveats (must travel with this result): (1) glimpse before registering; (2) B(a) from a 1D chain, cohesion 3D; (3) ideal-gas jiggle pressure assumed; (4) feedback shape q not derived (factor ~2 spread); (5) the chain rests on the cavitation-bubble picture (knots tunnel in through a stretched wall) and the v113 bias-times-barrier rule; (6) nearest-neighbour pair gravity at grain scale is a strong simplification. Status: first route that lands within a factor ~3-5 of the matter amount on the soup's own terms; NOT a robust prediction.
+- Caveats (must travel with this result): (1) glimpse before registering; (2) B(a) from a 1D chain, cohesion 3D; (3) ideal-gas jiggle pressure assumed; (4) feedback shape q not derived (factor ~2 spread); (5) the chain rests on the cavitation-bubble picture (knots tunnel in through a stretched wall) and the v113 bias-times-barrier rule; (6) nearest-neighbour pair gravity at grain scale is a strong simplification. Status: first route that lands within a factor ~3-5 of the matter amount on the gyre's own terms; NOT a robust prediction.
 
 ## v161 (2026-12-08) Cold test: wall relaxation derived from the same equation of state: H1 PASS, H2 PASS
 - Registered fa7f7526 BEFORE any computation. Wall tension = pressure difference; inside pressure ~ light inside (s); stretch follows tau(a) = tau_max (1-s) on the stable branch of the v160 EOS (d=3, n=1). Removes v160's free shape q.
@@ -1204,18 +1204,18 @@ rungs are lambda/2 apart (zeros of the borrowed droplet J0 ripple), whereas Bohr
 - Registered 87a7d7f3 before computing (expected overshoot stated). B_tidal: 17.82 (a=1), 10.02 (1.19), 6.54 (4/3).
 - Matter ratio 8.3e-10 vs 1.5e-10 -> 5.5x too much (eta ~3.4e-9 vs 6.1e-10). T1 PASS (x10), T2 FAIL (x3).
 - LOOK-ELSEWHERE (must travel with this result): four crossing geometries tried tonight (v161 1D 1.4x low, v162 3D 157x low, v163 2D 15x low, v164 tidal 5.5x high), each registered and motivated, but a single x10 pass among four tries is weak evidence.
-- What stands: the matter amount is BRACKETED by physically motivated geometries of the boundary layer (2D layer 15x low ... tidal 5.5x high). Deciding the geometry needs a model of the boundary layer itself (time dilation, tidal stretch, thickness from the soup's own lengths), registered cold. That is the leading open task for problem 4.
+- What stands: the matter amount is BRACKETED by physically motivated geometries of the boundary layer (2D layer 15x low ... tidal 5.5x high). Deciding the geometry needs a model of the boundary layer itself (time dilation, tidal stretch, thickness from the gyre's own lengths), registered cold. That is the leading open task for problem 4.
 
 ## Analysis note after v164 (2026-12-08, unscored): spaghettification throat (user: knots/particles are what spaghettified infall looks like on our side)
 - Parent-mass link washes out: crossing happens at the bounce (near-Planck density for any parent mass, v152), so the tidal stretch at the throat is universal -> the picture predicts the same matter ratio for any parent; the observed ratio cannot fix the parent mass.
 - Gravity+jiggle EOS (v160) has NO resistance to volume-preserving (tidal) stretch: d2F/da2 at a=1 = -1.5 C (unstable; gravity gives no shear rigidity). Twisted knots also lower their energy when stretched. So spaghettification has no natural stopping point in the current soup.
 - INCONSISTENCY FLAGGED in v164: it used the isotropic tearing stretch (4/3) as the stopping point for a tidal stretch, which has no such stop. v164's 5.5x should be read as "tidal geometry with an isotropic stop", not a self-consistent result.
-- Needed next: a source of shear rigidity in the soup (candidates: lattice-like EM sea of v102; structure of the 2D code layer), then the tidal stopping stretch from it, registered cold.
+- Needed next: a source of shear rigidity in the gyre (candidates: lattice-like EM sea of v102; structure of the 2D code layer), then the tidal stopping stretch from it, registered cold.
 
 ## v165 (2026-12-08) One-grain thickness limit on spaghettified strands (reversal picture): FAIL
 - Registered 177acf60 (overshoot disclosed in advance). Strand can't be thinner than one grain -> uniaxial stretch -> B = B_1D(a); gravity+jiggle tearing along one direction -> a_sp = 2; v161-style relaxation.
 - a(s): 2.000 (s=0), 1.519 (0.1), 1.172 (0.5). Matter ratio 1.1e-7 vs 1.5e-10 -> 743x too much. U1 FAIL, U2 FAIL.
-- Tonight's bracket by crossing geometry and stop: 3D isotropic 157x low; 2D layer 15x low; 1D isotropic-stop 1.4x low; tidal with isotropic stop 5.5x high (inconsistent stop); uniaxial one-grain stop 743x high. The answer depends steeply (exponentially) on the stretch geometry and stopping point; none is yet fixed by the soup in a self-consistent way. Missing ingredient unchanged: shear rigidity / a self-consistent stopping stretch.
+- Tonight's bracket by crossing geometry and stop: 3D isotropic 157x low; 2D layer 15x low; 1D isotropic-stop 1.4x low; tidal with isotropic stop 5.5x high (inconsistent stop); uniaxial one-grain stop 743x high. The answer depends steeply (exponentially) on the stretch geometry and stopping point; none is yet fixed by the gyre in a self-consistent way. Missing ingredient unchanged: shear rigidity / a self-consistent stopping stretch.
 - Session: another failure in a string (v162 F, v163 F, v164 partial+inconsistent, v165 F); recommended stop.
 
 ## Exploratory, UNSCORED (2026-12-08): two-lattice "levitation" (user: strand held between the 2D code layer and the EM sea lattice, like a diamagnetic frog between magnets)
@@ -1235,7 +1235,7 @@ rungs are lambda/2 apart (zeros of the borrowed droplet J0 ripple), whereas Bohr
 - Meaning: the "emerge stretched, relax at once into a compact knot" step (user's reversal + droplet picture) is self-consistent in the chain model. Internal consistency check, not contact with observation.
 
 ## v167 (2026-12-08) Rough N_eff from knot-formation splash, if neutrino-like (user: could the splash radiation be neutrinos?)
-- Lead (recorded): neutrinos in the soup would be light, uncharged KNOTS (spin-1/2 needs a knot; a plain splash ripple is boson-like), possibly produced by formation splashes. Observable handle: N_eff (extra invisible radiation).
+- Lead (recorded): neutrinos in the gyre would be light, uncharged KNOTS (spin-1/2 needs a knot; a plain splash ripple is boson-like), possibly produced by formation splashes. Observable handle: N_eff (extra invisible radiation).
 - Registered 9a70d301. Assumptions: splash 1.9% per knot (v166), 4.1 knots/photon at formation (v103), M = T_f, splash decouples at once, standard g* history.
 - Result: Delta N_eff ~ 0.08. N1 PASS (allowed: Planck N_eff ~2.99 +- 0.17). Above ~0.06, i.e. potentially within reach of CMB-S4 (sigma ~0.03).
 - Caveats: order-of-magnitude only (factors of a few from M/T_f, knot count, re-formation cycles, whether splash decouples or thermalises; if it thermalises before ~1 MeV it leaves no trace). Not a firm prediction; a possible future observational handle.
@@ -1294,7 +1294,7 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
 - B1 PASS: breather Omega = 0.5 (binding 13.4%): time-averaged stress/energy = -0.14% (< 1%; alternative 13.4%).
 - M1 PASS: knot at v = 0.5c: stress/energy 0.2531 (0.25 +/- 0.01). M2 PASS: width ratio 0.862 vs 1/gamma 0.866 (-0.4%).
 - Cross-check: resting knot stress/energy 0.31% = graininess law 0.27/w^2 (v173 post-hoc), now confirmed independently.
-- Gravity thread closed: two-field rule (reverse-engineered GR) + soup knots source it correctly in 1D. Parked items in open_problems SG1.
+- Gravity thread closed: two-field rule (reverse-engineered GR) + gyre knots source it correctly in 1D. Parked items in open_problems SG1.
 
 ## v175 (2026-12-08) Skin release splash (B1 independent check): PARTIAL (leaning fail)
 - Registered b4e9e4c5 (skinrelease_predeclared.md; Derrick estimate 8.3% disclosed before running). skinrelease.py -> skinrelease.json.
@@ -1331,10 +1331,10 @@ Context: v172 (skin) gave matter 2.2x too little but was the 7th variant tonight
 
 ## >>> PRIORITY FOR NEXT SESSION (set 2026-12-09 by user) <<<
 S3D: find a soup-native stabilizer for 3D knots (one-bit floor, zero-point pressure, or a Faddeev-Skyrme term fixed by an
-existing soup number); paper brainstorm first (METHOD.md). It unblocks A1 (shedding from a mother knot), any revival of
+existing gyre number); paper brainstorm first (METHOD.md). It unblocks A1 (shedding from a mother knot), any revival of
 the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity closed. See problems/open_problems.yaml.
 
-## v179 (2026-12-09) S3D check, the soup's light as stabilizer (variant 1 of 3): FAIL
+## v179 (2026-12-09) S3D check, the gyre's light as stabilizer (variant 1 of 3): FAIL
 - Registered 310d38ca (knot/s3d_predeclared.md); knot/s3d.py -> s3d_V.json (validation), s3d_R.json (registered).
 - Disclosed code change during validation (allowed): L-BFGS jumped across topology in one step -> replaced by small-step Adam.
 - V (no gap) and R (gap U = 1): starting Hopf charge only -0.74 (under-resolved at 4.5 grains), then the knot unwound
@@ -1350,7 +1350,7 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - Start: charge 0.976, rms 19, but gap energy 61,862 is the largest term. The gap squeezes the knot (rms 10.5 at step 250,
   7.1 at 500) and it unwinds at ~7 grains (charge 0.001 at step 500); energy -> 2.4 by step 1750. Run stopped there
   (disclosed: the 8000-step limit was not reached, but the knot cannot re-tie).
-- Reading: in 3D the soup's gap crushes knots toward its own length sqrt(c2/U) ~ 3 grains; light balances the gap only at
+- Reading: in 3D the gyre's gap crushes knots toward its own length sqrt(c2/U) ~ 3 grains; light balances the gap only at
   size ~(c4 c2 / U)^(1/4) ~ 6 grains. Knots many grains wide need light >> gap, i.e. the same hierarchy as particle sizes.
 
 ## v181 (2026-12-09) Does the 2D layer produce the hierarchy? (R4 derivation, variant 1 of 3): FAIL
@@ -1394,7 +1394,7 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v203 (21f60557) wall: grain-scale twist too heavy (ZKO) FAIL; needs f < 1e16 GeV, m ~ H0, one late wall; reionization rotation = 0.209 deg.
 - v204 (a6625612) twist mode: quintessence twist viable (f ~ 4e16-3e17 GeV links DE roll and beta); two rival readings (late wall vs quintessence).
 - v205 (fe7f6e7b) readingB.py: periodic quintessence twist gives beta <= 0.022 deg with c_gamma = 1 (FAIL); reading A stands.
-- v206 (9b8e4999) low-energy twist mode: no soup mechanism fixes f and m (FAIL); alpha/2 prediction unaffected.
+- v206 (9b8e4999) low-energy twist mode: no gyre mechanism fixes f and m (FAIL); alpha/2 prediction unaffected.
 - v207 (r5) Lorentz: rest-frame grain medium fails (Collins et al.); grains = random spacetime events (causal sets, C19); C13 demoted; PPN check owed.
 - v208 (ppn) two-field gravity fails preferred-frame tests without flow; with flow = GR 3+1 / river model (C20).
 - v209 (layerlinks) layer = causal links across horizons: area law + no lattice LV, but loses Koide basis. Fork L vs H left to the user.
@@ -1406,8 +1406,8 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v215 (ec06af18) bit budget: 1/13 used; bridge settles Lambda; framing only, no current test.
 - v216 (b8dbd7a7) early.py: FAIL. Literal +-1 grain noise gives early dark-energy fraction rms 2.73 alpha; 0/4000 histories survive at alpha 1 or 0.72; bridge no rescue; quiet early needs alpha <= 0.05 -> today's DE ~10x too small. Variants (budget 3): ZAS model, horizon-links noise, positive-only.
 - v217 (54679530) hlinks.py: FAIL. Sqrt-noise on horizon links off by 1e60; full count = holographic DE (c=1): early quiet PASS (1.2e-4 at z=1090) but w0=-0.91, wa=+0.44 vs DESI wa<0 (5.7 sigma vs DESY5); wa>0 for all c. Variants used 2/3.
-- Dark-energy line CLOSED after paper hunt (no soup mechanism quiet early AND wa<0; Lambda is an input; 1 variant held for DESI DR3). See problems/translation_links.md.
-- v218 (788930a0) forkbh.py: PARTIAL. Soup H predicts BH area step alpha = 4 ln 3 = 4.394 (= Hod's QNM number); LIGO-Virgo 15.6 +20.5 -13.3 consistent; soup L predicts no ladder. Fork now decided by future ringdown data (few-% alpha).
+- Dark-energy line CLOSED after paper hunt (no gyre mechanism quiet early AND wa<0; Lambda is an input; 1 variant held for DESI DR3). See problems/translation_links.md.
+- v218 (788930a0) forkbh.py: PARTIAL. Gyre H predicts BH area step alpha = 4 ln 3 = 4.394 (= Hod's QNM number); LIGO-Virgo 15.6 +20.5 -13.3 consistent; gyre L predicts no ladder. Fork now decided by future ringdown data (few-% alpha).
   Caveat (lit. update): Coates-Volkel-Kokkotas 2022 say BM lines wash out in mergers; ringdown may not decide the fork.
 - v219 (fbd74041) readAC: LiteBIRD sigma(delta_beta) ~0.05 deg separates reading A (0) from C (-0.7 beta_rec) at 2.9-3.9 sigma. New ACT fit 0.204 +- 0.058 vs 0.209 (0.09 sigma).
 - Audit 2026-12-09: fork parked (tidal heating, LVK -13<H0<20); K1 done (v122); DE1, LH1 added to map; R3 literature map C21 (doubling not escaped by either branch); orphaned ever2 runs = ZAS model 2, best BAO chi2 146+ for 13 pts (unverified lead).
@@ -1415,9 +1415,9 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v221 (1e67f8ee) anisoC: FAIL. Reading C's sky-varying rotation tracks the potential, not density: A_CB ~ 3-4e-12 vs SPT-3G < 0.027. Shared kill condition for A and C: any detected anisotropic rotation.
 - v222 (00496da5) radioA: PASS (consistency). Radio jets 0.2 +- 1.0 / 0.4 +- 0.9 deg vs 0.209. Need ~4e5 sources beyond the wall (3 sigma) and ~6e5 to separate A from C at z ~ 2; complementary to LiteBIRD.
 - C22 (connection, no claim): the number three - three-state grains give Koide 2/3 (v199) and area step 4 ln 3 (v218) in branch H; Hod/Dreyer prior art (contested). Bookkeeping: branch H needs a = 2 sqrt(ln 3) l_P = 2.096 l_P for exact S = A/4 (LAYER_MODEL item 1).
-- DECISION (user, 2026-12-09 21:08): fork LH1 -> soup H (three-state honeycomb horizon layer). L archived as fallback, revived if LISA/ET exclude the 4 ln 3 step.
+- DECISION (user, 2026-12-09 21:08): fork LH1 -> gyre H (three-state honeycomb horizon layer). L archived as fallback, revived if LISA/ET exclude the 4 ln 3 step.
 - v223 (797cb42f) leak: PASS under F3. H's honeycomb cannot reach bulk particles (no layer terms in bulk dispersion), area ladder boost-compatible (Rovelli-Speziale; dissent noted), orientation residual 3e-40. Cost: v189 S2 Dirac route unavailable while F3 holds.
-- v224 (e398f065) chiral: PARTIAL. Soup H chirality via symmetric mass generation in the discrete bulk: needs all anomalies cancelled; with exact Spin-Z4, 16 Weyl per generation => a right-handed neutrino per generation (or topological sector); mirror sector gapped at grain scale. See problems/R3_chirality.md.
+- v224 (e398f065) chiral: PARTIAL. Gyre H chirality via symmetric mass generation in the discrete bulk: needs all anomalies cancelled; with exact Spin-Z4, 16 Weyl per generation => a right-handed neutrino per generation (or topological sector); mirror sector gapped at grain scale. See problems/R3_chirality.md.
 - v225 (234ea3c1) bhorigin: PASS (consistent). Black-hole (torsion) bounce origin of the bubble fits CORE_MODEL v3: v152's target obsolete, bounce 0.81 T_P, published n_s/r viable (Desai-Poplawski 2016). Gaztanaga closed-curvature version 2.1+ sigma off DESI. See problems/bh_origin.md.
 - v226 (99b794ec) quarkkoide: FAIL. Quark triplets miss Koide 2/3 ((u,c,t) 0.85-0.89, (d,s,b) 0.73-0.75); only (c,b,t) 0.669 in mixed scheme, gone at M_Z; chance of one near-hit 37%. Koide lead stays leptons-only.
 - v227 (4322a910) parentlam: FAIL as predictor - Lambda<->parent mass is an identity (M_parent = 1.1e53 kg = M_Hubble/sqrt(Omega_L)); = Gaztanaga's r_S = sqrt(3/Lambda).
@@ -1425,7 +1425,7 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v229 (b88c35e2) qutrit: PASS. Branch H's three-state ledger reproduces the v127-v130 storage results: [[3,1,2]]_3 erasure, CGLMP 2.8729 patch-locally, link = ln 3, RT on AME(4,3) chain (56/56), no-signalling. Two pre-result CGLMP code fixes disclosed.
 - v230 (54fd06c6) winding: PARTIAL. One winding not derived: spatial walls give patchy ~20 deg skies (FAIL), boundary topology gives zero (FAIL); a global temporal slip by 2 pi (reading A') is isotropic and cheap (1e-4 of critical) but its step count is free. Candidate trigger to test: matter-Lambda equality.
 - v231 (b44bb3af) light3d: PARTIAL (physics passes). Twist-only (MacCullagh) 3D medium: two transverse modes at one speed, no compression wave, pulses at 0.998 c; grain dispersion E_QG2 >= 1.65 E_Pl vs LHAASO 6e-8. E2 failed only by tolerance (fp noise). Force-sign bug fixed pre-judgement (disclosed). See problems/R1_light.md.
-- v232 (1476b7e0) sign2: PASS (consistency). Convention-free chain: amplified helicity = slowed helicity (L1), slower positive helicity -> clockwise (L2), matter needs positive hypermagnetic helicity (L3, Kamada-Long), same-sense release (L4, soup). Sign rests on L4 (chosen after data). Intergalactic helicity sign: no measurement (2014 left-handed hint was a fluctuation, Kachelriess-Martinez 2020); sign thread closed.
+- v232 (1476b7e0) sign2: PASS (consistency). Convention-free chain: amplified helicity = slowed helicity (L1), slower positive helicity -> clockwise (L2), matter needs positive hypermagnetic helicity (L3, Kamada-Long), same-sense release (L4, gyre). Sign rests on L4 (chosen after data). Intergalactic helicity sign: no measurement (2014 left-handed hint was a fluctuation, Kachelriess-Martinez 2020); sign thread closed.
 - v233 prediction sheet (problems/predictions_0209.md, hashed copy code/predictions_0209_registered.md): everything 0.209 deg implies - number, three-way LiteBIRD/radio decision (A'-late 1, A'-early 0, C 0.30) with mass m ~ H(z_step), not-SU(2)/not-gluon exclusions, no anisotropy, sign ties; leads: charge quantization (theta periodicity), slip trigger, no compression stiffness.
 - v234 defects: PARTIAL - lead real. Continuum twist medium can't quantize charge (FAIL); compact U(1) does (standard); Z3 links need a Villain form; quantum spin ice = working model (ice rule = Gauss law, charges = defects, monopoles, theta). Costs: lattice Lorentz, alpha large, needs bulk grains with internal states. See problems/R2_charge.md.
 - R2 feasibility survey: EM on causal sets formulable (Sverdlov 2008); emergent light survives disorder (Savary-Balents); ice-rule on random events giving Lorentz-invariant compact U(1) = not built anywhere. Next: classical toy on a random Delaunay graph.

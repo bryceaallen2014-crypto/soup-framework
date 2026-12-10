@@ -1,11 +1,11 @@
 # v213: rebuilding the 2D -> 3D translation with links (pre-registered, code/translation_predeclared.md): PASS (prior art; reconnection)
 T1 (consistency): an accelerating universe's horizon radiates at T = H/2pi. During inflation this horizon emission is the standard
-   source of the density seeds: the soup's "2D layer makes 3D structure" has a working, established version - the horizon (the links
+   source of the density seeds: the gyre's "2D layer makes 3D structure" has a working, established version - the horizon (the links
    crossing it) feeds fluctuations into the bulk. No new number.
 T2 PASS: dark energy as the statistical noise of all grains processed so far. 4-volume of our causal past (LambdaCDM) = 0.125 (c/H0)^3/H0
    = 6.4e242 Planck units, so Lambda ~ V^(-1/2) = 4.0e-122 against the observed 2.9e-122 (Planck units): ratio 1.37.
    This is Sorkin's causal-set estimate (prior art, made before dark energy was discovered), recomputed here.
-   For the soup it reconnects the user's "information universe" idea (2026-12-04: expansion as outside information being processed):
+   For the gyre it reconnects the user's "information universe" idea (2026-12-04: expansion as outside information being processed):
    the size of dark energy is the square-root noise of the number of bits (events) the universe has processed.
 T3: in this picture Lambda fluctuates in size and sign about once per Hubble time, so dark energy evolves (cf. DESI hints).
    Caution: everpresent-Lambda fits to data are stochastic; only some random histories fit (Zwane, Afshordi, Sorkin 2018).
@@ -34,7 +34,7 @@ Engine: code/ever.py history() (Ahmed-Dodelson-Greene-Sorkin recipe). Script cod
 - Diagnostic (code/early_diag.py, not a rescue): quiet fraction 96% at alpha = 0.01, 55% at 0.02, 14% at 0.05; at those amplitudes the
   rms dark-energy fraction today is 0.02-0.09, vs 0.69 observed. The early universe and today's Lambda want alpha's ~15-50x apart.
 Pause and analyse: the failure is the known "tracks the dominant density" property of everpresent Lambda (Ahmed et al. 2004, Barrow 2007),
-here with the soup's untuned amplitude. Prior art: Zwane, Afshordi, Sorkin (2018) report a modified everpresent model that fits data for
+here with the gyre's untuned amplitude. Prior art: Zwane, Afshordi, Sorkin (2018) report a modified everpresent model that fits data for
 some histories, so the rule (not the idea) is what failed. Candidate variants (budget 3): (1) ZAS-style model; (2) noise counted only on
 links crossing the horizon (the v209 layer), which scales as area, not volume; (3) positive-only increments. Each must be pre-registered.
 Status of v213: its order-of-magnitude match stands as arithmetic, but as a mechanism it is FAILED under the literal rule.
@@ -49,21 +49,21 @@ Script code/hlinks.py, results code/hlinks.json. Ties dark energy to fork L (v20
 - H4 FAIL: CPL fit over z <= 2 gives w0 = -0.91, wa = +0.44. DESI DR2 (every data combination) prefers w0 > -1, wa < 0;
   vs DESI+CMB+DESY5 (-0.752, -0.86): -2.9 sigma in w0, +5.7 sigma in wa. Diagnostic c-scan 0.6-1.5: wa = +0.25 to +0.92, always > 0.
   Structural: holographic DE grows its share over time, so w falls toward today; DESI sees w rising toward today.
-- H5 record: the rule also needs the FUTURE horizon (teleology); the soup has no account of that.
+- H5 record: the rule also needs the FUTURE horizon (teleology); the gyre has no account of that.
 Pause and analyse: early-time quietness needs area counting; DESI's direction needs dark energy that is weakening now. Holographic DE
 has the first and the opposite of the second. Caveat: DESI's preference is 2.8-4.2 sigma, not settled; if wa < 0 fades, H4 is revisited.
 One variant left (budget 3). Candidates: ZAS-style everpresent model; or sign-flipping noise on the horizon count (the walk on links, not
 volume) whose size is pinned by H3's area scaling. Do not spend it without a paper argument for why it would give wa < 0.
 
 ## Dark-energy line CLOSED (2026-12-09, after v217; paper hunt, no new claim)
-Looked for any soup ingredient that is quiet early AND gives weakening dark energy now (wa < 0):
+Looked for any gyre ingredient that is quiet early AND gives weakening dark energy now (wa < 0):
 - volume noise (v213 rule): too loud early (v216 FAIL);  area count (holographic): quiet early, wrong direction (v217 FAIL);
 - twist field as thawing quintessence: already reading B, FAILED in v205 (compact angle cannot roll far enough at c_gamma = 1);
 - reading C's matter-pushed twist: coupling beta < 7e-7 (v211), energy exchange ~beta^2 ~ 1e-12 of rho_DE: cannot bend w;
 - horizon (Gibbons-Hawking) emission: rho ~ H^4, ~1e-122 of rho_DE.
-Verdict: the soup has no dark-energy mechanism. Lambda is an INPUT; v213's 4.0e-122 vs 2.9e-122 is an order-of-magnitude coincidence
+Verdict: the gyre has no dark-energy mechanism. Lambda is an INPUT; v213's 4.0e-122 vs 2.9e-122 is an order-of-magnitude coincidence
 (shared with Sorkin's argument), not a derivation. One variant held in reserve: revisit only if DESI's next release (DR3) moves wa toward
-0 (then the v217 holographic count is back in play: it already passes early quiet) or if a new soup ingredient gives a paper reason for wa < 0.
+0 (then the v217 holographic count is back in play: it already passes early quiet) or if a new gyre ingredient gives a paper reason for wa < 0.
 
 ## Orphaned runs identified (2026-12-09 audit, NOT a pre-registered result): code/ever2.py = Zwane-Afshordi-Sorkin model 2
 - ever2.py implements ZAS 2017 model 2: Omega_DE(ln a) = tanh(G), G a Gaussian process with amplitude alpha and correlation mu;
@@ -84,5 +84,5 @@ Data restored with code/fetch_data.sh (DESI DR2 BAO, Pantheon+; Planck 2018 dist
   (BAO 400.9, CMB 0.2, SN 1849.8, h = 0.55). Delta chi2 = +849 vs the +6 pass line.
 - The orphaned ever2_0.8824_0.9804_1.json is reproduced exactly (906 valid, 2250.95): that old run was sound; it just lacked a baseline.
 Pause and analyse: a random dark-energy history good enough for DESI DR2 BAO is rarer than 1 in 4000 at these settings; ZAS's
-2017 fit used older data and sampled realizations by MCMC, so a rare fitting history cannot be excluded outright - but the soup
+2017 fit used older data and sampled realizations by MCMC, so a rare fitting history cannot be excluded outright - but the gyre
 gains nothing from a mechanism that needs that luck. Dark energy line DE1: all three variants spent (v216, v217, v220). Lambda is an input.

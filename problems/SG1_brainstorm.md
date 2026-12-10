@@ -13,7 +13,7 @@ ringdown at 3.5-5.3 sigma; it has no horizon and cannot spin.
 Missing ingredient(s), not a wrong parameter. Retuning the exponential law is ruled out.
 
 ## Candidates and kill tests
-**A. Radial inflow ("river model"): the soup flows into masses at escape speed and is translated back into the 2D layer.**
+**A. Radial inflow ("river model"): the gyre flows into masses at escape speed and is translated back into the 2D layer.**
 Gullstrand-Painleve form of Schwarzschild is exactly this with a uniform medium. Continuity check:
 - Uniform medium -> it must disappear *everywhere* along the way, at rate 1.5 sqrt(2GM/r^3):
   every ~27 days at Earth's orbit, every ~1 s near the Sun's surface, every ~6 min at Earth's surface.
@@ -26,19 +26,19 @@ Gullstrand-Painleve form of Schwarzschild is exactly this with a uniform medium.
 Exact Schwarzschild outside the horizon is a static medium with index n = (1+x)^3/(1-x), x = r_s/4r, which matches
 exp(r_s/r) to first order (both give the solar-system passes) and has a true horizon where n -> infinity (light and
 clocks freeze there, seen from outside). But GR's clock^2 x space-stretch product is 0.999 at 10 r_s, 0.986 at 3 r_s,
-0.879 at r_s, whereas the soup's one-function form forces exactly 1. So the soup needs knots' clocks and light's speed
-to respond to thickening slightly differently. Kill test (paper): does the soup's knot clock (v171 de Broglie clock)
+0.879 at r_s, whereas the gyre's one-function form forces exactly 1. So the gyre needs knots' clocks and light's speed
+to respond to thickening slightly differently. Kill test (paper): does the gyre's knot clock (v171 de Broglie clock)
 respond to thickening differently from light at second order? If they are forced equal, B dies.
 
 **C. Swirl: the medium circulates around spinning masses (frame dragging).**
 Needed for Kerr. Swirling flow has zero divergence, so it needs **no drain at all** (no conflict with the boundary
-principle), and the soup is already a superfluid (v150). Kill test (paper): does a spinning knot in the soup set up
+principle), and the gyre is already a superfluid (v150). Kill test (paper): does a spinning knot in the gyre set up
 circulation with the 1/r^3 falloff of Lense-Thirring frame dragging, at a strength comparable with Gravity Probe B?
 
 ## Ranking and next step
 B and C survive; A is parked (revive only if a reason appears for space-wide exchange with the 2D layer).
 Order: B first (cheap, decides whether the static part can match GR at all), then C. Variant budget 3 each.
-Honest framing: if B and C pass, the soup reproduces GR's black holes; it does not yet predict anything beyond GR.
+Honest framing: if B and C pass, the gyre reproduces GR's black holes; it does not yet predict anything beyond GR.
 
 ## Candidate D (user, 2026-12-08 21:51): knots are 2D flow OUT, black holes are 2D flow IN
 A source-sink circulation: knots are where the 2D sea emerges into the bubble; black holes are where it returns.
@@ -54,7 +54,7 @@ A source-sink circulation: knots are where the 2D sea emerges into the bubble; b
 - Possible cosmological consequence worth a kill test later: net knot outflow minus black-hole inflow as a driver of expansion.
 
 ## Candidate E (user, 2026-12-08 21:56-22:06): sponge space with self-shielding knots
-- **Sponge:** soup is dense around bodies and thin between them. With knots as the only sources ("knots flow out"),
+- **Sponge:** gyre is dense around bodies and thin between them. With knots as the only sources ("knots flow out"),
   conserved outflow with density ~ r^-3/2 gives flow speed ~ r^-1/2, i.e. Newton's 1/r^2 pull, with no drain or
   creation in empty space (keeps the boundary-surface principle: knots act as tiny pieces of boundary).
 - **Requirement:** light and clocks must not feel density itself (radar timing, clock and light-speed tests agree with
@@ -67,16 +67,16 @@ A source-sink circulation: knots are where the 2D sea emerges into the bubble; b
   the set point is a balance between the knot's own push and the medium's confinement. It drifts unless both respond
   to thinning in exactly the same way. The stored tension is real energy: candidate reading is that the residual
   tension around settled knots IS the thickening around masses, i.e. gravity as the medium's leftover strain
-  (cf. Sakharov's "metric elasticity"; the soup's Sakharov route for G failed earlier, so the strength must come
+  (cf. Sakharov's "metric elasticity"; the gyre's Sakharov route for G failed earlier, so the strength must come
   from elsewhere).
 - **Existing hint:** v171 knot clock changed only ~0.8% under stretch (stiff, magnet-like), far from 1e-15, and stretch
   is not the same as thinning.
-- **Kill tests, in order:** (1) does the soup have any built-in scale other than grain spacing? If not, thinning
+- **Kill tests, in order:** (1) does the gyre have any built-in scale other than grain spacing? If not, thinning
   rescales knots, light and clocks together (exact set point, Dicke-style local units). (2) Force from density
   *differences* around the Sun: equal to Newton's pull (pass) or an extra force excluded by Cassini (fail).
 - **Strong fields shift the set point (user, 22:09):** particles do behave differently in strong electromagnetic fields
   (dressed/effective mass of an electron in an intense laser, m*^2 = m^2 (1 + a0^2/2) for linear polarization, a0 = field
   strength parameter; vacuum birefringence near magnetars; pair creation near the Schwinger field ~1.3e18 V/m).
   Consistency requirement for candidate E: the knot's set point must shift in a strong EM field by the measured/QED amount,
-  yet not at all under soup thinning (gravity). Natural reading: EM pushes on the knot's own twist (charge), a direct force
-  on one side of the balance; thinning rescales both sides equally. Test later: the soup's dressed-mass shift vs QED.
+  yet not at all under gyre thinning (gravity). Natural reading: EM pushes on the knot's own twist (charge), a direct force
+  on one side of the balance; thinning rescales both sides equally. Test later: the gyre's dressed-mass shift vs QED.

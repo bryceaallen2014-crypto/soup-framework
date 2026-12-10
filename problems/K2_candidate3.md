@@ -20,9 +20,9 @@ same hbar?
   3.30 e, i.e. alpha0 = 1/4pi = 1/12.6, which is 10.9x the measured alpha = 1/137.04. The measured electron charge is
   e = sqrt(4 pi alpha) q0 = 0.303 q0.
 - Ranada proposed alpha0 as the value at a unification energy; ordinary running of alpha does not appear to reach 1/12.6,
-  so this remains an open gap. For the soup this becomes a sharp number: **a knot's bare twist charge would have to be
+  so this remains an open gap. For the gyre this becomes a sharp number: **a knot's bare twist charge would have to be
   screened by its surroundings to 0.303 of its topological value** (cf. v157 immune-response screening, and the
-  self-shielding / residual-tension idea, SG1 candidate E). Deriving 0.303 (i.e. alpha) from the soup would be the R2 landmark.
+  self-shielding / residual-tension idea, SG1 candidate E). Deriving 0.303 (i.e. alpha) from the gyre would be the R2 landmark.
 
 ## Limits (why candidate 3 complements rather than replaces candidate 1)
 - Linearly polarized photons have zero helicity: a single linearly polarized packet must be a quantum superposition of a

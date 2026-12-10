@@ -1,4 +1,4 @@
-# Core 3D model of the soup (version 3, 2026-12-09 night, state at v220; versions 2 and 1 kept below for the record)
+# Core 3D model of the gyre (version 3, 2026-12-09 night, state at v220; versions 2 and 1 kept below for the record)
 
 ## V3. Version 3 summary (supersedes conflicting lines in sections 0-7)
 Bookkeeping only: collects results v207-v220 already in the registry; no new principle.
@@ -58,8 +58,8 @@ OPEN (unknown).
 
 ## 2. Fields at the knot scale
 - **n**, a unit 3-vector (twist direction of the medium). Particles are knotted textures of n; the Hopf charge Q counts
-  them. Reason: the soup's knots are pi3(S^2) textures (earlier compat step). Check: Faddeev-Niemi knots exist and are
-  stable (Battye and Sutcliffe 1998; soup knot/knot.py 4 Dec reproduces E = 1.204). ADOPTED.
+  them. Reason: the gyre's knots are pi3(S^2) textures (earlier compat step). Check: Faddeev-Niemi knots exist and are
+  stable (Battye and Sutcliffe 1998; gyre knot/knot.py 4 Dec reproduces E = 1.204). ADOPTED.
 - **Light**: the field strength F_ij = n . (d_i n x d_j n) (Ranada). Not an extra field: built from n. Its line linking
   counts photons (C12). ADOPTED.
 - **The 2D layer** lives on horizons (principle 2), not in the bulk model; it supplies the quantum rules (linearity v146,

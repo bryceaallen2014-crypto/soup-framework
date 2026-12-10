@@ -1,6 +1,6 @@
 # Method: sketch wide, narrow with a budget
 
-This is the standard workflow for every piece of work in the soup framework. It exists to move quickly without
+This is the standard workflow for every piece of work in the gyre framework. It exists to move quickly without
 going down the wrong rabbit holes, and to keep every result honest.
 
 ## The cycle
@@ -39,7 +39,7 @@ going down the wrong rabbit holes, and to keep every result honest.
 
 Before any simulation, write a one-paragraph scale estimate: the sizes the model will settle at (balance of its terms)
 and the grid resolution needed (>= 10 points across the smallest feature). If the estimate predicts the outcome, do not run.
-The simulation grid is a numerical device, not the soup's grains (CORE_MODEL.md section 1).
+The simulation grid is a numerical device, not the gyre's grains (CORE_MODEL.md section 1).
 
 ## When simulation is the right tool
 

@@ -12,7 +12,7 @@ Pre-registered: code/r4_derive23_predeclared.md (SHA-256 2a711ad7...).
 - T2 PASS: failable predictions written:
   (a) The universe must end in a lasting accelerating (de Sitter-like) state with a finite final horizon. If dark energy decays and acceleration stops, there is no final horizon and the rule loses its screen: FAIL.
   (b) Inverting it, particle sizes predict the final horizon: R/a = (L/a)^3 = 10^56.4 (proton) to 10^66.3 (electron); actual 10^60.7. Passes, but only to +-5 decades.
-  (c) If the cells are also spacetime's resolution limit, distant quasars blur (Ng holographic foam). Perlman et al. 2016 say X-ray/gamma data rule this out if the fluctuations accumulate; Ng & Perlman 2022 argue the phase effects may not add up. Contested. The soup can avoid this by saying the cells are matter cells, not geometry jitter. That is a choice to record, not a free pass.
+  (c) If the cells are also spacetime's resolution limit, distant quasars blur (Ng holographic foam). Perlman et al. 2016 say X-ray/gamma data rule this out if the fluctuations accumulate; Ng & Perlman 2022 argue the phase effects may not add up. Contested. The gyre can avoid this by saying the cells are matter cells, not geometry jitter. That is a choice to record, not a free pass.
 - T3 known pass (not evidence).
 - T4 PUBLISHED: this is the Ng-van Dam holographic spacetime foam counting (1994; alpha = 2/3). Recorded as connection C15.
 

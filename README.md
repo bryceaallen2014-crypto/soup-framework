@@ -1,4 +1,6 @@
-# The soup framework
+# The Gyre framework
+
+> **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990868.svg)](https://doi.org/10.5281/zenodo.24990868)
 
@@ -30,7 +32,7 @@ The long-term aim is to explain *why* the Standard Model works, from a larger pi
 | `CORE_MODEL.md` | The core 3D model (fields, energy terms, scales), decided on paper before further simulations |
 | `PRINCIPLES.md` | Framework decisions made by the user, dated |
 | `METHOD.md`, `templates/` | The standard workflow and the pre-registration template |
-| `connections/registry.yaml` | Where established theories point the same way, graded 1-4 (analogy to tested prediction), with sources and where the soup touches each |
+| `connections/registry.yaml` | Where established theories point the same way, graded 1-4 (analogy to tested prediction), with sources and where the gyre touches each |
 | `code/` | All simulation code, pre-registrations, results and the running log `README_HANDOFF.md` |
 | `tests/` | Integrity and rerun checks |
 

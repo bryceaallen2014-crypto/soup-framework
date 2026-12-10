@@ -12,26 +12,26 @@ Why: beta = n alpha/2 needs the twist angle to be periodic; in U(1) gauge theory
 - D4 PASS: quantum spin ice is a working example. Two-state spins on a pyrochlore lattice, with the local "ice rule" (2-in-2-out = Gauss's
   law), give an emergent COMPACT U(1): photons, electric charges as ice-rule-violating defects (3-in-1-out), magnetic monopoles, and
   possible theta terms with the Witten effect (Naik, Hallen, Laumann 2025; Pace, Castelnovo, Laumann 2021).
-- D5 costs: (1) spin-ice light lives on a lattice and is not Lorentz invariant - the soup would need an ice rule on RANDOM events
+- D5 costs: (1) spin-ice light lives on a lattice and is not Lorentz invariant - the gyre would need an ice rule on RANDOM events
   (unknown); (2) the emergent alpha of spin ice is large (Pace et al.: "the emergent fine structure constant of quantum spin ice is
-  large"), so alpha stays an input; (3) the soup's bulk grains (random events, v207) currently carry no internal states - the three
+  large"), so alpha stays an input; (3) the gyre's bulk grains (random events, v207) currently carry no internal states - the three
   states live on the horizon layer. The route needs bulk grains WITH internal states obeying a local constraint: a new ingredient.
 Reading: the 0.209 deg lead points to a concrete architecture - "light and charge from a constrained discrete medium" - with a real-world
-model (spin ice) showing it works. If adopted, the soup predicts quantized charge (known), magnetic monopoles (heavy, grain scale;
+model (spin ice) showing it works. If adopted, the gyre predicts quantized charge (known), magnetic monopoles (heavy, grain scale;
 consistent with none seen) and a periodic theta, which turns 0.209 deg into a consequence of n = 1. Not yet built; the random-lattice and
 Lorentz questions decide whether it can be.
 
 ### Feasibility survey (literature, 2026-12-09 23:15, no claim): emergent compact U(1) on random events?
 - Exists: gauge fields formulated directly on causal sets - SU(n) Yang-Mills and charged scalars written with holonomies, volumes and
-  causal relations only (Sverdlov, arXiv:0807.2066, 0807.4709). So electromagnetism on the soup's random events can at least be written.
+  causal relations only (Sverdlov, arXiv:0807.2066, 0807.4709). So electromagnetism on the gyre's random events can at least be written.
 - Exists: emergent light is robust to disorder - in spin ice with random couplings, gauge invariance lets disorder couple only to E and
   gradients of A, so the photon stays gapless (Savary & Balents, arXiv:1604.04630).
 - Exists: classical Maxwell on unstructured random meshes is routine (discrete exterior calculus / unstructured FDTD), isotropic on average.
 - Missing: an ice-rule (Gauss-law) constrained discrete medium on random spacetime events giving emergent COMPACT U(1) light that is
-  Lorentz invariant. Lattice spin ice violates Lorentz symmetry (Pace, Castelnovo, Laumann 2021). Nobody has built the soup's route.
+  Lorentz invariant. Lattice spin ice violates Lorentz symmetry (Pace, Castelnovo, Laumann 2021). Nobody has built the gyre's route.
 - Caveat to check: spin-model (Ising-like) routes to a Coulomb phase usually need a bipartite structure to orient the emergent field;
   a direct U(1) link variable on an arbitrary graph does not. Random point sets are generally not bipartite.
-Verdict: not ruled out, not built. The soup's lead is an open research question with all its parts separately in the literature.
+Verdict: not ruled out, not built. The gyre's lead is an open research question with all its parts separately in the literature.
 Next concrete step: a classical toy - compact U(1) link angles (or an ice rule) on a 3D random Delaunay graph - checking (i) two transverse
 light modes with one speed on average, (ii) quantized defect charges, (iii) direction-averaged isotropy versus graph size.
 

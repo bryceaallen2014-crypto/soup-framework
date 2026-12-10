@@ -5,5 +5,5 @@ P2 (sensitivity): if each counting cell must hold a whole proton (side = diamete
    ordinary nuclear density and far below neutron-star cores. That version is ruled out.
 P3 NOT SHARP: the two readings differ by 8x in density. The counting rule fixes the scale (~1 fm) but not the O(1) factor needed for
    a sharp density limit.
-Reading: the soup survives, and the counting rule must mean "cell side ~ proton radius" (not diameter). A sharp test needs c derived,
+Reading: the gyre survives, and the counting rule must mean "cell side ~ proton radius" (not diameter). A sharp test needs c derived,
    not fitted. Future test: any neutron star shown to exceed ~10 n0 at its centre kills the v188 form.

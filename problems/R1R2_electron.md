@@ -16,11 +16,11 @@ Candidates: (A) electroweak-scale soliton core + light zero mode (Jackiw-Rebbi; 
 - C1 size: point-like. PASS. C2 spin 1/2 from honeycomb sublattices. PASS (conditional, v189).
 - C3 charge equality: only via the Standard Model's anomaly cancellation (borrowed). PARTIAL.
 - C4 no excited electron. PASS. C5 g - 2 = QED. PASS.
-- C6 dimension: a honeycomb layer gives 2+1D, two-component Dirac modes; the electron is a 3+1D, four-component particle. The soup has
+- C6 dimension: a honeycomb layer gives 2+1D, two-component Dirac modes; the electron is a 3+1D, four-component particle. The gyre has
   no stated map from layer modes to bulk particles (holography in an expanding de Sitter universe is not established). FAIL.
 - C7 mass: input (Yukawa coupling). PARTIAL.
 - Candidate B (any soliton electron): rough bound r < hbar c / 5.6 TeV = 3.5e-20 m for excitations near hbar c / r (rotational
   excitations can sit lower or higher with the coupling, as v191 showed, so this is an order-of-magnitude guide). Needs a new field
   (moratorium) - not pursued.
 Decision (Claude, delegated): leptons are treated as ordinary elementary fields inside the bubble (principle 1). This is the Standard
-Model electron: it passes every experiment, and the soup adds nothing for leptons yet. The real gap found is framework-wide: problem D1.
+Model electron: it passes every experiment, and the gyre adds nothing for leptons yet. The real gap found is framework-wide: problem D1.

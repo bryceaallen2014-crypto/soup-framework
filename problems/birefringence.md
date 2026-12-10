@@ -3,10 +3,10 @@ Prediction: beta = n alpha / 2 = n x 0.2091 deg (theta-term with standard normal
 - n = 1: 0.209 deg vs joint ACT+Planck 0.277 +- 0.057 (1.2 sigma); vs ACT DR6 0.215 +- 0.074 (0.1 sigma). PASS.
 - n = 0 excluded at 4.9 sigma (joint); n = 2 (0.418 deg) excluded at 2.5 sigma. Only n = 1 survives. PASS.
 - Frequency independent: consistent with Planck (Eskilt 2022, n = -0.35 +0.48 -0.47).
-What is soup and what is borrowed:
+What is gyre and what is borrowed:
 - Borrowed: the topological theta-term and its normalisation; the same 0.21 c_gamma deg number is published for string-axion domain
   walls (Lee, Murai, Takahashi, Yin 2025) and quantized rotation from axion strings (Agrawal, Hook, Huang 2020).
-- Soup's contribution: c_gamma = 1 is not a choice, because light is built from the medium itself (C12), so the medium's twist angle
+- Gyre's contribution: c_gamma = 1 is not a choice, because light is built from the medium itself (C12), so the medium's twist angle
   IS the theta angle; and the twisted shell supplies the one winding.
 - Weak point: why exactly ONE winding between last scattering and today (not before, not more)? Not derived. Needs a timing argument
   (e.g. the twist relaxes once as the bubble's horizon passes some scale).
@@ -21,14 +21,14 @@ Sharp, failable predictions now on record:
   (a) Any closed 2 pi wall that contains us and lies inside the last-scattering sphere gives exactly one crossing on every line of sight,
       wherever we sit inside it: isotropy and quantization without fine-tuning our position.
   (b) New ingredient: the medium's twist angle must have a tiny mass, 1e-33 eV < m < 3e-29 eV, so walls form after recombination.
-      This is the published string-axion domain-wall picture (Lee, Murai, Takahashi, Yin 2025) in soup language.
+      This is the published string-axion domain-wall picture (Lee, Murai, Takahashi, Yin 2025) in gyre language.
   (c) Failable predictions (moratorium satisfied):
       1. The rotation of CMB light from reionization (z ~ 8, large angular scales) is quantized too: either 0 deg (the wall lies between
          z ~ 8 and z ~ 1100) or 0.209 deg (the wall is closer than z ~ 8). Nothing in between.
          LiteBIRD can measure this separately.
       2. No extra direction dependence from the wall's position (every line crosses once).
       3. Polarised sources beyond the wall (radio galaxies, quasars) show 0.209 deg; nearer ones show 0. Too small for current radio data (~1-2 deg).
-- Open: why the soup's medium would form one closed wall around us (not none, not several). Probability, not derivation.
+- Open: why the gyre's medium would form one closed wall around us (not none, not several). Probability, not derivation.
 
 ## v203 (pre-registered, code/wall_predeclared.md): when the twist wall forms, and whether it is too heavy - FAIL (T2), prediction sharpened
 - T1 window: walls form after the oldest light if 1.4e-33 eV < m < 3e-29 eV.
@@ -42,7 +42,7 @@ Sharp, failable predictions now on record:
 - Sharpened prediction (replaces v198's "0 or 0.209"): a late wall lies closer than the reionization era, so the reionization-era
   rotation must EQUAL the recombination one, 0.209 deg. Also: little large-scale anisotropy; polarised radio sources beyond the wall
   (z above ~1) rotated by 0.209 deg, nearer ones not.
-- Status of the light-rotation thread: the number (alpha/2) stands; the soup's claim that the medium itself does it is weakened (needs a
+- Status of the light-rotation thread: the number (alpha/2) stands; the gyre's claim that the medium itself does it is weakened (needs a
   lower-scale twist mode, f < ~1e16 GeV, m ~ 1e-33 eV).
 
 ## v204 (pre-registered, code/twistmode_predeclared.md): a low-energy twist mode - PARTIAL, one viable mechanism
@@ -55,11 +55,11 @@ Sharp, failable predictions now on record:
   f ~ 4e16 to 3e17 GeV: sub-Planckian, GUT-like. Prior art: quintessence-axion birefringence (Carroll 1998; Fujita, Murai, Nakatsuka,
   Tsujikawa 2021; Lin & Yanagida).
 - Cost: beta is no longer quantized at alpha/2; f is fitted. Gain: ONE field gives dark energy, its evolution, and the light rotation,
-  which ties together three soup threads (the soup's own evolving-dark-energy preference, v195's tension, and v197).
+  which ties together three gyre threads (the gyre's own evolving-dark-energy preference, v195's tension, and v197).
 - Failable consistency relation: beta and the dark energy's w(z) must give the same f. If dark energy turns out to be exactly a
   cosmological constant (no roll), M3 predicts no rotation, so a confirmed beta ~ 0.2-0.3 deg would kill it. Reionization-era rotation
   ~ equal to the recombination one (the field rolls late). No large anisotropy.
-Two rival soup readings are now on record: (A) one late wall, beta = 0.209 deg exactly; (B) quintessence twist, beta tied to w(z).
+Two rival gyre readings are now on record: (A) one late wall, beta = 0.209 deg exactly; (B) quintessence twist, beta tied to w(z).
 Future data separate them: a beta pinned at 0.209 favours A; a beta that tracks the dark-energy fit favours B.
 
 ## v205 (pre-registered, code/readingB_predeclared.md; code/readingB.py): reading B vs data - FAIL
@@ -67,8 +67,8 @@ Future data separate them: a beta pinned at 0.209 favours A; a beta that tracks 
   starting angle 0.05-3.0. Below f ~ 1e18 GeV the field oscillates instead of acting as dark energy (no solution with Omega_DE = 0.69).
 - Models with DESI-like w0 (-0.85 to -0.65): roll at most 0.66 rad, so beta at most 0.022 deg vs the needed > 0.163 deg. FAIL by ~8x.
 - v204's estimate treated the roll as unbounded; a compact angle with a periodic potential cannot roll far enough.
-- Reading B survives only with c_gamma ~ 10-13, which drops the soup's "light built from the medium" (c_gamma = 1) argument.
-- Consequence: the soup's reading of the light rotation is A: one late twist wall, beta = alpha/2 = 0.209 deg, with the v203 caveat
+- Reading B survives only with c_gamma ~ 10-13, which drops the gyre's "light built from the medium" (c_gamma = 1) argument.
+- Consequence: the gyre's reading of the light rotation is A: one late twist wall, beta = alpha/2 = 0.209 deg, with the v203 caveat
   that the wall's field must be stiff only below ~1e16 GeV (not the grain scale).
 
 ## v206 (pre-registered, code/lowtwist_predeclared.md): why a low-energy twist mode? - FAIL
@@ -76,12 +76,12 @@ Future data separate them: a beta pinned at 0.209 favours A; a beta that tracks 
   to GeV), 40 orders above 1e-33 eV. FAIL.
 - L2 neutrino-mass schizon (m ~ m_nu^2/f): m ~ H_0 needs f ~ 1.8e21 GeV, far above the 9e15 GeV limit. FAIL.
 - L3 stiffness at the forces' near-meeting scale: alpha1-alpha2 (~1e13 GeV) passes, alpha2-alpha3 (~1e17) fails; either way the mass
-  still needs a separate energy scale Lambda ~ 4e-6 to 1e-4 eV that nothing in the soup supplies. FAIL (f possible, m not).
-Conclusion: no soup mechanism fixes both numbers. Reading A's light-rotation angle (alpha/2) does not depend on f or m, so the
+  still needs a separate energy scale Lambda ~ 4e-6 to 1e-4 eV that nothing in the gyre supplies. FAIL (f possible, m not).
+Conclusion: no gyre mechanism fixes both numbers. Reading A's light-rotation angle (alpha/2) does not depend on f or m, so the
    prediction stands, but its carrier field (stiff below ~1e16 GeV, mass ~1e-33 eV) is an input, as in the string-axiverse literature.
 
 ## v210 (pre-registered, code/logdrift_predeclared.md; code/logdrift.py): matter-sourced twist drift - PASS as a viable idea (reading C)
-- Soup reading: knots are twisted medium, so matter sources the twist angle (coupling beta). In the matter era the field drifts at a
+- Gyre reading: knots are twisted medium, so matter sources the twist angle (coupling beta). In the matter era the field drifts at a
   steady 2 beta per e-fold (known attractor; computed slope 1.99 at z = 10). No walls, so no wall-weight limit.
 - Shape prediction (independent of beta and f): rotation grows roughly with ln(1+z). Reionization-era light (z ~ 8) is rotated by
   R = 0.30 of the oldest light's rotation: ~0.084 deg if the CMB value is 0.277 deg. Reading A predicts R = 1. LiteBIRD can separate them.
@@ -113,12 +113,12 @@ Readings now on record: A (late wall, R = 1, beta = alpha/2 exactly), C (matter-
   Side prediction (very small): gravity would carry a trace of handedness (left/right gravitational waves slightly unequal).
 - Both routes keep reading C. H1 needs no new ingredient; H2 reuses the user's twisted-bits choice.
 
-## v214 (pre-registered, code/RvsLambda_predeclared.md; code/RvsLambda.py): reading C vs the soup's fluctuating dark energy - PASS
+## v214 (pre-registered, code/RvsLambda_predeclared.md; code/RvsLambda.py): reading C vs the gyre's fluctuating dark energy - PASS
 - R (reionization / oldest-light rotation) with dark-energy noise of relative size eps (300 histories each; Euler step check: eps = 0 gives 0.302,
   matching v210):
   eps 0.01: 0.299-0.306; eps 0.03: 0.291-0.315 (PASS); eps 0.1: 0.27-0.35; eps 0.3: 0.19-0.46 (middle 95%).
 - Reading C's prediction is robust at the noise levels data allow; even large noise never brings R near reading A's value of 1.
-- So the soup's two information-thread results (bit-count dark energy, v213; matter-pushed twist, v210) fit together.
+- So the gyre's two information-thread results (bit-count dark energy, v213; matter-pushed twist, v210) fit together.
 
 ## v219 (pre-registered, code/readAC_predeclared.md, SHA fbd74041...): A vs C is decidable by LiteBIRD - PASS (forecast)
 - Reading A: beta_reion - beta_rec = 0. Reading C (R = 0.30): -0.70 beta_rec = -0.143 / -0.146 / -0.194 deg for beta_rec = 0.204 / 0.209 / 0.277.
@@ -172,7 +172,7 @@ n = 2 at 2.5 sigma) and show no anisotropy. Three candidates, judged on isotropy
 Pause and analyse: the flagship's 0.209 deg rests on n = 1, which is fitted by observation, not derived. W2 (call it reading A') is the
 cleanest form: it removes A's centring problem and makes the same observable predictions - rotation 0.209 deg for sources beyond z_step,
 0 nearer, identical in every direction, reionization = recombination. z_step is one new free number; radio jets (v222) and LiteBIRD (v219)
-test it exactly as they test A. Still owed: a soup reason why the staircase took ONE step since recombination (e.g. the step triggered by
+test it exactly as they test A. Still owed: a gyre reason why the staircase took ONE step since recombination (e.g. the step triggered by
 a cosmic event at a definite epoch - matter-Lambda equality at z ~ 0.3 is a natural candidate, untested).
 
 ## v232 (pre-registered, code/sign2_predeclared.md, SHA 1476b7e0...; code/sign2.py): the sign, re-derived without conventions - PASS (consistency)
@@ -183,7 +183,7 @@ The 6 Dec sign chain used four coupling conventions (~80% confidence). This vers
   linear polarisation by -5.73 deg = clockwise for that observer, i.e. beta > 0 in the CMB convention (Komatsu 2022; Cosmoglobe).
 - L3 sourced: the matter (not antimatter) excess needs POSITIVE hypermagnetic helicity (Kamada & Long 2016); the photon inherits the
   hypercharge twist with a positive factor (cos^2 theta_W).
-- L4 soup assumption: the late twist keeps turning in the sense that made matter.
+- L4 gyre assumption: the late twist keeps turning in the sense that made matter.
 Result: beta > 0, as measured. The convention bookkeeping is gone; the sign rests on L4 alone. Honest grade: L4 was adopted after the
 first (convention-based) chain gave beta < 0, so the sign is a CONSISTENCY RELATION, not a blind prediction:
   matter (not antimatter) + same-sense release  =>  clockwise rotation.  CP mirror (antimatter universe) => anticlockwise.

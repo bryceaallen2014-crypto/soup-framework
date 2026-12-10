@@ -58,7 +58,7 @@ Splash 8.23% of rest energy. Under the chain's own 4.1 knots/photon: matter 12.5
   than the thread segment they came from (drop radius 1.89 thread radii). Where that goes (drop motion/oscillation ->
   heat in the bulk, or retraction of the remaining strand into the boundary) decides the dilution. Needs simulation.
 - **Unscored coincidence (found post hoc, look-elsewhere applies):** pinch-off spacing / thread diameter = 4.507 for a
-  one-grain-thick strand vs the soup knot width sqrt(K/U) = 4.523 grains (0.36%). K/U = 20.46 was set from the hypercharge
+  one-grain-thick strand vs the gyre knot width sqrt(K/U) = 4.523 grains (0.36%). K/U = 20.46 was set from the hypercharge
   coupling (alpha_Y^-1 = 56.85 = 4 pi sqrt(K/U)), and the log notes "needs a microscopic rule for K/U" (two entropy-based
   rules failed in v88). The pinch-off rule would give alpha_Y^-1 = 4 pi x 4.507 = 56.64. Caveats: definitional mapping
   (knot length vs drop spacing), inviscid fluid-thread physics assumed for a strand of twist, target depends on the
@@ -73,7 +73,7 @@ pinch-off (> ~1.3 knot crossing times) keeps the bulk share under 6%; adiabatic 
 - **Diagnosis:** the outcome hinges on one unknown, the pinch-off speed. The boundary does not absorb the splash
   (gap mismatch reflects it), so fix 1 in its simple form fails; slow separation (energy returned as work) works.
 - **Possible fixes / next:**
-  1. Derive the pinch-off time from the soup instead of the inviscid-fluid estimate: e.g. strand thinning set by the
+  1. Derive the pinch-off time from the gyre instead of the inviscid-fluid estimate: e.g. strand thinning set by the
      bubble's expansion rate (the gumball expanding) vs the knot's crossing time. If expansion-driven, the relevant time is
      the Hubble time at knot setting (v115: ~56 Planck times vs knot crossing ~1 grain/c ~2 Planck times): very slow ->
      adiabatic -> no splash. Kill test on paper; then variant 3 of 3 registered with the derived time.
@@ -97,10 +97,10 @@ matter becomes ~6.3x too little (4.1 knots/photon). Budget spent; no more B1 var
 
 ## Blind test of the pinch-off coincidence (2026-12-09 00:35)
 Registered code/pinchrule_predeclared.md (hash in the list). Naive closed-form bundle rules for the weak and strong forces
-fail post hoc (40.0/32.7 and 56.6/56.6 vs 48.3/51.1). The blind test is a 3D simulation of the soup's own strand
+fail post hoc (40.0/32.7 and 56.6/56.6 vs 48.3/51.1). The blind test is a 3D simulation of the gyre's own strand
 breaking up: spacing/thickness must be 4.51 +/- 5%. To build next.
 ### Pause and analyse (naive bundle rules)
 - Diagnosis: wrong mechanism, or a missing rule for how multi-strand (SU(2), SU(3)) knots share twist.
-- Fixes: (1) run the registered simulation first: if a soup strand does not break at the RP spacing, the whole idea goes;
+- Fixes: (1) run the registered simulation first: if a gyre strand does not break at the RP spacing, the whole idea goes;
   (2) only then look for the multi-strand rule, from the bit-pattern picture (v-compat: colour as 2-bit patterns).
 - Decision: (1) first.

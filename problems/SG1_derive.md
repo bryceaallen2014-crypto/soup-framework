@@ -1,4 +1,4 @@
-# SG1-derive kill test: can the soup itself produce two adding gravity fields? (paper, 2026-12-08 23:25)
+# SG1-derive kill test: can the gyre itself produce two adding gravity fields? (paper, 2026-12-08 23:25)
 
 ## Constraints
 - Gravity is long-range (1/r): it needs a gapless (massless) channel in the medium.
@@ -13,7 +13,7 @@
 - So the chain has no channel for gravity. The old one-field exponential law came from a postulated scalar response,
   which is why it had only one field.
 
-## Result 2: a candidate ingredient already exists in the soup -> the grain network's SHEAR elasticity
+## Result 2: a candidate ingredient already exists in the gyre -> the grain network's SHEAR elasticity
 - Uniform compression is invisible, but shear (direction-dependent stretching of links) is not: it makes light speed and
   ruler length depend on direction, which is what a gravitational field does. Shear waves in a solid are gapless and
   tensor-like (two transverse polarizations).
@@ -22,18 +22,18 @@
   whose dislocations have proliferated (a "nematic" world crystal), which also explains why spacetime has no torsion;
   Zaanen, Balm, Beekman (2021) develop "crystal gravity" further and stress that it breaks Lorentz symmetry at the
   lattice scale (feeds R5).
-- Fit with the soup: the earlier packing test found the soup's grains jam into randomly oriented hexagonal patches
+- Fit with the gyre: the earlier packing test found the gyre's grains jam into randomly oriented hexagonal patches
   (86% locally crystalline), i.e. a polycrystal full of grain boundaries = dislocation arrays. That is the kind of
   dislocation-rich crystal Kleinert and Zaanen need. Knots as defects match their "matter = defects" picture.
 - Weinberg-Witten (1980) forbids an emergent massless spin-2 graviton in a Lorentz-invariant theory with a conserved
   stress tensor; crystal gravity (lattice-scale symmetry breaking) and holographic emergence (graviton in a dimension the
-  2D layer lacks) are both recognised ways around it, and the soup has both.
+  2D layer lacks) are both recognised ways around it, and the gyre has both.
 
 ### Pause and analyse (Result 1 failure)
 - **Diagnosis:** missing ingredient (no gapless channel in the chain).
 - **Possible fixes:**
   1. *Crystal route:* gravity from shear elasticity of the dislocation-rich grain packing (Kleinert-Zaanen). Kill test:
-     (a) is the soup packing's dislocation density high enough to count as "proliferated"? (b) does its shear modulus with
+     (a) is the gyre packing's dislocation density high enough to count as "proliferated"? (b) does its shear modulus with
      grain spacing 2 l_P give Newton's G within a factor ~10 (no tuning)?
   2. *Bit-density route:* keep Jacobson's thermodynamic derivation from the 2D sea's bit density (already used; passes
      by construction, gives no new prediction).
@@ -48,7 +48,7 @@
 - Residual-tension attraction: same as the crystal route (fix 2).
 
 ## Fix 1: shared pulse / steady sources (paper, 23:30) -> FAIL
-- Steady sources (knots emit soup at a constant rate Q = k m) attract each other in an incompressible medium (Lagally
+- Steady sources (knots emit gyre at a constant rate Q = k m) attract each other in an incompressible medium (Lagally
   force F = rho Q1 Q2 / 4 pi r^2): universal, 1/r^2, and masses add. If the emitted volume drives cosmic expansion, the
   medium's inertial density comes out at Omega_m^2/6 = 1.6% of critical density (finite, natural). BUT a source moving
   through the medium feels a thrust rho Q V along its motion, so orbits would grow at ~2e-11 per year, vs planetary
@@ -65,13 +65,13 @@
 
 ## Fix 2: crystal route kill test (b): does stiffness give Newton's G? (paper, 23:30) -> PASS weakly (consistency)
 - Dimensional estimate for a world crystal: 1/(16 pi G) ~ eps / a^2 in Planck units (eps = dimensionless shear
-  stiffness). With the soup's grain spacing a = 2 l_P, the measured G needs eps ~ 0.08: an order-one number, no
+  stiffness). With the gyre's grain spacing a = 2 l_P, the measured G needs eps ~ 0.08: an order-one number, no
   enormous hierarchy (the Sakharov route missed by 1e34-1e62).
-- Not a prediction: a = 2 l_P was itself fixed from G (bit density). A real prediction needs eps from the soup's own
+- Not a prediction: a = 2 l_P was itself fixed from G (bit density). A real prediction needs eps from the gyre's own
   microscopic stiffness (K/U = 20.46 in grain units) converted to physical units.
 - Next for the crystal route: kill test (a) (dislocation density of the packing), then derive eps from the chain stiffness.
 
-## Crystal route item 2: is the soup's packing dislocation-rich enough? (paper, 23:40) -> FAIL classically, PASS (conditional) with zero-point motion
+## Crystal route item 2: is the gyre's packing dislocation-rich enough? (paper, 23:40) -> FAIL classically, PASS (conditional) with zero-point motion
 - Data: the 2D sea's bits jam (phi_J = 0.867) into randomly oriented hexagonal patches, 86% locally crystalline: ~14% of
   grains sit in defect environments, mostly in patch boundaries (dislocation walls). (Positions file not in the package;
   numbers from the log.)
@@ -89,9 +89,9 @@
   freezing later would leave gravity changing with time: constrained by G-dot limits); (3) floppy elasticity instead of
   proliferation (Kleinert 1987). Decision: carry (1) forward; the 3D check and the grain mass are needed.
 
-## Crystal route item 3: derive the stiffness factor 0.08 from the soup (paper, 23:40) -> INDETERMINATE (missing ingredient)
+## Crystal route item 3: derive the stiffness factor 0.08 from the gyre (paper, 23:40) -> INDETERMINATE (missing ingredient)
 - The knot chain's K (= 20.46 U) is the stiffness of the TWIST field, not the grains' positional (shear) stiffness, which
-  is what crystal gravity uses. The soup model has no positional stiffness in physical units yet.
+  is what crystal gravity uses. The gyre model has no positional stiffness in physical units yet.
 - Rough, unscored indication only: if shear stiffness ~ K and U is set by knot formation near T ~ 1e17 GeV
   (v114 rough estimate; knot mass 73.45 T, 72 U per knot), then U ~ 0.008 E_P and eps ~ 0.17 vs 0.08 needed (factor ~2).
   Three loose assumptions; NOT claimed.
@@ -114,13 +114,13 @@ eps = U a in Planck units; with a = 2 l_P, eps = 2U (U in Planck energies). Need
   density), so the stiffness it implies returns G by construction. Circular; adds nothing.
 - **Insight (why every route is circular):** in any theory where gravity emerges from grains, G in Planck units only
   restates the grain scale. The non-circular target is a dimensionless ratio between particle masses and the grain scale:
-  the gravitational coupling alpha_G = G m^2 / hbar c (proton 5.9e-39, electron 1.75e-45). In the soup that is the
+  the gravitational coupling alpha_G = G m^2 / hbar c (proton 5.9e-39, electron 1.75e-45). In the gyre that is the
   knot width in grains: ~6.5e18 for the proton, ~1.2e22 for the electron, i.e. stiffness ratios K/U ~ 4e37 and 1.4e44
   instead of the toy's 20.46. Predicting gravity's strength = explaining why particles are so much wider than grains
   (the hierarchy problem).
 ### Pause and analyse
 - Diagnosis: wrong target. G in Planck units cannot be predicted by an emergent model; only alpha_G (mass hierarchy) can.
-- Possible fixes: (1) retarget: derive the knot width in grains (K/U) for the electron/proton from the soup (joins R2/R4,
+- Possible fixes: (1) retarget: derive the knot width in grains (K/U) for the electron/proton from the gyre (joins R2/R4,
   particle masses); (2) keep fix 1's self-consistency as a recorded check.
 - Decision (recommended): best candidate = fix 1 via T_set as a self-consistency check (recorded, not claimed); close the
   gravity derivation as "consistent and self-consistent, not predictive"; move the real target (alpha_G, K/U hierarchy)
