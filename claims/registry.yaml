@@ -684,3 +684,15 @@ claims:
     preregistration: code/tri_predeclared.md
     sha256: 89a5b7f88797f0d7d007940a2893804ef5cfdd0ba5ace2ede49baa37bfac33d4
     summary: "FAILED (T2); T1 passed as predicted. Exact Poisson average of sum over causal triangles of W Phi^2/2 for constant fields, rest damping delta -> 0, eps 0.1 (grid-converged to 1e-13). T1 PASS: positive weights W0 = e^{-xi} diverge (x4.8, x2.4 per halving of delta) with S_E/S_B = +1.003 - as argued, sums of positive squares cannot give the indefinite E^2 - B^2. T2 FAIL: the scalar Benincasa-Dowker pattern on n(x,z) also diverges (x11, x3.8) with S_E/S_B = +1.004: the divergence is E^2 + B^2 (energy-like, tied to the damping frame) and comes from whole triangles boosted towards the light cone. Meaning: the scalar BD cancellation does not carry over to triangles; a gauge action needs weights built for it (e.g. using n(x,y), n(y,z) too, or tuned moment cancellations). No verdict on whether such weights exist."
+  - id: v241
+    title: "Does a DERIVED triangle weight P*(xi) = 1 - 9/5 xi + 7/10 xi^2 - 1/15 xi^3 give Maxwell's action on random events? (derivation + grid code)"
+    result: failed
+    preregistration: code/tri3_predeclared.md
+    sha256: 4893aaa45b733f9fc3aef241f8002f641b7b074415a9b6fb07e1cc3fcff0b7eb
+    summary: "FAILED as graded (R1-R3), numerically; R0 PASS. Disclosed first: v240's original grid missed jointly boosted triangles; the corrected grid (tri2.py) confirms v240's verdict (delta^-4, E/B = +1). Derivation: integrating out the middle event leaves a BD-type average of (F P)^2 with kernel tau^6 W; finiteness needs Int tau K = Int tau^3 K = Int tau^5 K = 0, solved by P*. R0: leading divergence coefficients of monomials in ratio 1 : 2.0006 : 6.0015 : 24.003 (predicted 1:2:6:24). R1-R3 failed because the 0.3%-accurate 8D grid cannot resolve a cancellation of ~1e-12; the residual grew exactly as grid error x delta^-4."
+  - id: v241b
+    title: "High-precision 1D evaluation of the derived triangle action: finite, Maxwell, Lorentz invariant? (code)"
+    result: passed
+    preregistration: code/tri4_predeclared.md
+    sha256: 805c4e1d140f0183674c1cd46f58b60c7d653b2a6f56385896bd25143922dc84
+    summary: "PASSED H0-H4. Exact 1D Bessel form (mpmath 40 digits). H0: matches the 8D grid within 0.06% for test weights. H1: with P*, S_E and S_B change 0.008% from delta 1e-3 to 1e-4. H2: S_E/S_B = -0.9999994 at 1e-4 (-1 + 9e-11 at 1e-6): Maxwell structure. H3: converged finite limit (6e-7 from 1e-4 to 1e-6). H4: the scalar BD weight diverges as delta^-4 (x1e4 per decade). Post hoc: the limit is 10/pi to 1e-10 (S_B = +10/pi, S_E = -10/pi at eps 0.1, unit field). Sign reported: S proportional to B^2 - E^2, so the healthy Maxwell sign needs an overall negative coupling. Meaning: an order-only, gauge-invariant triangle action for compact link angles on random spacetime events, with weights derived (not fitted), averages exactly to Maxwell's action in every frame. Limits: constant field, small-angle, averages only, weight on n(x,z) only; realising P* on integer counts assumed; flat spacetime."
