@@ -1,4 +1,4 @@
-Results v245–v263 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 8 passed, 3 partial or fork, 8 failed, every failure recorded with a diagnosis.
+Results v245–v264 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 8 passed, 3 partial or fork, 9 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -21,6 +21,13 @@ Results v245–v263 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 - The wall is allowed if the twist field's scale is f < 7e15 GeV (v256).
 - Telling one bubble from a global slip would take about 6e7 radio sources (v257). The wall's CMB imprint is axial while the anomalies are planar, so it does not explain them (v258).
 
+**Koide phase (v264)**
+- In Gyre's three-state circulant, the Koide phase is a loop flux, Phi = 3 delta = 0.6667 rad. With Q = 2/3 exact, the electron and muon masses fix delta = 0.2222220471 ± 4e-10, which is 450 sigma from 2/9. So Q = 2/3 and delta = 2/9 cannot both be exact.
+- No Gyre mechanism (fractional-charge fluxes, Berry phases of the Q = 2/3 cone) gives the flux, so the phase is an input.
+- Q = 2/3 predicts m_tau = 1776.969 MeV, within 1 sigma of PDG and Belle II. Exact Q and exact 2/9 differ by only 2.5 keV in m_tau.
+
+**Audit**: CORE_MODEL.md section V5 consolidates inputs, derivations and predictions; nine stale items were fixed (problems/AUDIT_2026-12-10.md).
+
 **Dark energy (v251–v255)**
 - Holographic dark energy is excluded: Δchi² = +44 at best (v251).
 - Black-hole "draining" can carry information only; GW250114 and X-ray binaries rule out mass loss (v252).
@@ -28,7 +35,7 @@ Results v245–v263 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 - Interpretation recorded: Lambda is the 2D ledger's capacity (~1e122 cells, after Padmanabhan). Grain-scale corrections are suppressed by about 1e-122, so it adds no testable deviation (v255).
 
 **Failures recorded (with diagnoses)**
-v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
+v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
 
 **Five live predictions** (problems/predictions_0209.md):
 1. The rotation sits on the 0.2091° ladder.
@@ -37,4 +44,4 @@ v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v25
 4. f < 7e15 GeV.
 5. Space is open (Omega_k > 0).
 
-**Records**: claims registry (138 entries); problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (139 entries); problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.

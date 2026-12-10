@@ -1,4 +1,38 @@
-# Core 3D model of the gyre (version 3, 2026-12-09 night, state at v220; versions 2 and 1 kept below for the record)
+# Core 3D model of the gyre (version 5, audit of 10 Dec 2026, state at v264; versions 4, 3, 2, 1 kept below for the record)
+
+## V5. Audit of 10 Dec 2026 (state at v264): what Gyre is, derives, assumes and predicts. Supersedes conflicting lines below.
+**Structure (adopted)**
+- Grains = random spacetime events (causal set, density ~1 per Planck 4-volume; v207, C19). Light = the medium's twist; on events,
+  compact angle links with a derived triangle weight give exactly Maxwell's action on average, frame independent (v238d, v241b-v243b).
+- Charges are quantized (compact U(1), v234-v236); single-universe noise averages away over a wave (v260).
+- Baryons = Skyrme knots of a 4-component field (C16); quarks/gluons ordinary QCD fields (v226); leptons ordinary point fields.
+- Gravity = GR in 3+1 form (rulers, clocks, flow; C20). Consistent, not predictive.
+- 2D layer = horizon counting on a three-state honeycomb (branch H, C22); bulk runs on its own laws (F3).
+- Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a
+  separate region of the 2D sea; the 2D boundary appears everywhere (horizons) (v248, problems/snowglobe.md). FORK with the torsion
+  bounce origin, which gives a closed universe (v249); only a clear closed curvature measurement decides it (v263).
+**Derived or explained (toy level unless stated)**
+- Maxwell light and quantized charge from grains (above). Koide Q = 2/3 for charged leptons from the three-state circulant (v199, weak).
+- 0.209 deg = alpha/2 from one full twist slip with quantized charge (v197, v245 ladder); one light-speed bubble wall gives one slip
+  everywhere (v246). Hierarchy = QCD running (C17).
+**Inputs (not derived; each with the tests that closed the attempt)**
+- alpha: alpha = 12.5 eps^3 / beta exactly (v261); topological number (v201), natural coupling (v261), induced coupling (v262) all fail.
+- Smoothing length l_k: anywhere in ~1e-31 - 1e-19 m (v260); nothing in Gyre sets it (v259).
+- Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
+- Lambda: interpretation only (ledger capacity ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
+  v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
+- alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).
+**Live predictions (problems/predictions_0209.md current sheet)**
+1. CMB rotation on the 0.2091 deg ladder (v245). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
+(4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263).
+Also carried: black-hole area step 4 ln 3 if branch H (LISA/ET tidal heating, v218); no first-order Lorentz violation from the grains.
+**Corrections made by this audit**
+- v243b's "mild log running" is a higher-derivative correction ~(l_k/lambda)^2 ln, not charge running (found in v261).
+- The ~1e-20 m smoothing requirement (v239, V4 first wording) was a per-event artifact (v260).
+- Section 6 item 2 (target: twist charge screened to 0.303) is closed: alpha is an input.
+- V3's light-rotation line (f < 1e16 GeV) is sharpened to f < 7e15 GeV (v256); V3's origin line is now the v249 fork.
+- V4's duplicated dark-energy bullet removed; open-problem id clash SG1 fixed (snowglobe = SNOW1).
+
 
 ## V4. Charge and light from the grains (10 Dec 2026, v234-v244; adds to V3, supersedes nothing)
 - Light-rotation prediction 0.209 deg needs a compact U(1): quantized charge, periodic twist (v234).
@@ -8,7 +42,7 @@
 - On random spacetime events (the model's grains): Gauss's law is not imposed per event (each event has infinitely many links); it
   follows from gauge invariance of the action. Action = sum over causal triangles x < y < z of g(n') (1 - cos holonomy), with the
   derived integer-count weight g(n') whose Poisson mean is e^{-xi} P*(xi), P* = 1 - (9/5) xi + (7/10) xi^2 - (1/15) xi^3, xi = eps V(x,z).
-  Averaged: exactly Maxwell for steady fields (v241b), on real sprinklings (v242), for waves with mild log running (v243b).
+  Averaged: exactly Maxwell for steady fields (v241b), on real sprinklings (v242), for waves (v243b; its log term is a higher-derivative correction, not charge running - v261).
   Light operator averaged: exactly frame independent (v238d).
 - Smoothing length l_k: per-event noise suggested >= ~1e-20 m (v239, v259), but noise averages down over a wavelength region as N^-0.47 (v260), so l_k >= ~1e-31 m suffices; allowed range ~1e-31 - 1e-19 m. Charge action less demanding (v244).
 - Inputs remain: alpha (U/K or the triangle coupling; v261: alpha = 12.5 eps^3 / beta, a natural beta is incompatible with clean light, and SM matter cannot induce it (v262) - alpha is an input); the smoothing scale; Lambda; Koide phase (a loop flux of 0.6667 rad; ~2/9 but not exactly 2/9 if Q = 2/3 is exact, v264).
@@ -16,9 +50,6 @@
   geometry); no wrap-around. Prediction Omega_k > 0; kill: closed curvature (v248, problems/snowglobe.md).
   Layers: parent -> black hole (ledger overflow) -> child region in a separate part of the 2D sea -> our open bubble (v249 fork).
   The 2D boundary seen from inside is distributed: each observer's horizon (the glass) and every black hole horizon (the drains).
-- Dark energy (interpretation, 10 Dec; problems/dark_energy_meaning.md): expansion = space emerging to balance 2D ledger and 3D bulk
-  (Padmanabhan's holographic equipartition); Lambda = the capacity of our patch of the 2D sea (~1e122 cells). Not a derivation; Lambda
-  stays an input. Black holes as the source failed (v254).
 - Dark energy (interpretation, 10 Dec; problems/dark_energy_meaning.md): expansion = space emerging to balance 2D ledger and 3D bulk
   (Padmanabhan's holographic equipartition); Lambda = the capacity of our patch of the 2D sea (~1e122 cells). Not a derivation; Lambda
   stays an input. Black holes as the source failed (v254).
@@ -39,19 +70,19 @@ Bookkeeping only: collects results v207-v220 already in the registry; no new pri
 - **Dark energy = an INPUT** (DE1 closed, all 3 variants spent): grain-count noise swamps the early universe (v216); horizon-link
   counting is quiet early but evolves opposite to DESI (v217); the published everpresent-Lambda model fails DESI DR2 + Planck +
   Pantheon+ by delta chi2 = +849 (v220). v213's 4.0e-122 vs 2.9e-122 is an order-of-magnitude coincidence (Sorkin's), not a derivation.
-- **Light rotation** (O1): beta = alpha/2 = 0.209 deg from one full twist (v197). Reading A (one late wall, carrier field f < 1e16 GeV,
+- **Light rotation** (O1): beta = alpha/2 = 0.209 deg from one full twist (v197). Reading A (one late wall, carrier field f < 1e16 GeV [now f < 7e15 GeV, v256],
   m ~ 1e-33 eV, an input, v203-v206) vs reading C (matter pushes the twist, reionization/CMB ratio 0.30, v210-v214). Data: ACT DR6
   0.204-0.215 deg (0.1 sigma), ACT+Planck 0.277 (1.2 sigma). LiteBIRD separates A from C at ~3-4 sigma (v219).
 - **Quarks**: quarks and gluons are ordinary bulk fields (QCD); a baryon knot (Skyrmion) is their bound state seen from outside (Witten
   1983). Quark masses, charges and mixing are inputs; the three-state Koide rule does not reach them (v226).
-- **Big picture (2026-12-09)**: a parent black hole's torsion bounce makes the bubble (v225, consistent). Its horizon is the 2D ledger, a
+- **Big picture (2026-12-09; superseded by the snowglobe fork, V5/v249)**: a parent black hole's torsion bounce makes the bubble (v225, consistent). Its horizon is the 2D ledger, a
   three-state honeycomb that counts information and fixes the interior's total budget; the 3D interior runs autonomously on its own laws
   (F3, v223) and makes new ledger wherever it forms horizons of its own. Entanglement is accounted on the ledger (minimal cuts, v129) but
   carried by ordinary bulk quantum mechanics.
 - **Open hypothesis, not adopted**: "dials inherited, grid fixed" - the continuous inputs (alpha, alpha_s at the grain scale, Lambda) pass
   through the bounce; the three states and grain spacing do not change. Lambda <-> parent mass is only an identity (v227); with any
   mutation, inheritance implies Smolin's selection and its strained neutron-star prediction (v228).
-- **Inputs** (not derived): alpha (v201), Koide phase 2/9 (v202), twist field stiffness and mass (v206), Lambda (DE1), alpha_s at the
+- **Inputs** (not derived; current list in V5): alpha (v201, v261, v262), Koide phase (v202, v264), twist field stiffness and mass (v206), Lambda (DE1), alpha_s at the
   grain scale (C17).
 - **Predictions carried** (each with a named decider): 0.209 deg (ground CMB, now); reion = rec (A) or ratio 0.30 (C) (LiteBIRD);
   black-hole area step 4 ln 3 if H (LISA/ET tidal heating); Koide Q = 2/3 for charged leptons from three-state grains (weak lead, v199;
@@ -124,7 +155,7 @@ masses. OPEN; next main thread (R4).
 - Light emitted by the wave layer (K2); knotted photons give E = n hbar omega (K2 candidate 3).
 
 ## 6. Open items
-1. The hierarchy (f a, e). 2. What fixes e (the fine-structure constant; target: twist charge screened to 0.303).
+1. The hierarchy (f a, e). 2. [CLOSED, V5] What fixes e: alpha is an input (v201, v261, v262).
 3. How Hopf charges map to Standard Model charges and three generations. 4. Chirality (weak force).
 5. The size of the weak 3D gap (m_s) and the strength of its short-range force between knots (fifth-force check).
 

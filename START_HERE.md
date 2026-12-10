@@ -12,7 +12,13 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current model (CORE_MODEL.md v3, section V3)
+## Current state at a glance (audit 10 Dec 2026; full list in CORE_MODEL.md section V5, audit log problems/AUDIT_2026-12-10.md)
+- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (1e-31 - 1e-19 m), Koide loop flux (0.6667 rad), Lambda, alpha_s at grain scale,
+  twist field scale (< 7e15 GeV) and slip rate. Five live predictions: problems/predictions_0209.md (current sheet).
+- Closed today: light and charge (toy level), alpha, Koide phase, snowglobe (waits on curvature data).
+- Lines below are the history; where they conflict with V5 (e.g. the 1e-20 m smoothing requirement, v243b's "log running"), V5 wins.
+
+## Current model (CORE_MODEL.md, sections V5 then V3)
 - Grains = random spacetime events (causal sets, C19, v207); no crystal (C13 demoted).
 - Baryons = Skyrme knots of a 4-component field; pions = ripples (C16, v190). Fermions via Finkelstein-Rubinstein (v189).
 - Hierarchy = QCD running; input alpha_s ~ 1/49 at grain scale (C17). Leptons = ordinary point particles (v188, v192).
