@@ -44,8 +44,9 @@ until such a probe is found.
 
 ## DECISION (user, 2026-12-09 21:08): fork LH1 resolved on design grounds - soup H ADOPTED
 The horizon layer is a honeycomb of three-state grains (grain spacing 2 sqrt(ln 3) l_P = 2.096 l_P, C22).
-Kept: Koide Q = 2/3 for charged leptons (v199), black-hole area step 4 ln 3 (v218), the honeycomb Dirac route to spin 1/2 (v189).
-Owed by H: (1) the layer's lattice must not reach the bulk (first-order Lorentz violation suppressed by 1e4-1e6, v193/D1);
+Kept: Koide Q = 2/3 for charged leptons (v199), black-hole area step 4 ln 3 (v218). (Correction, v223: the honeycomb Dirac route to
+spin 1/2, v189 S2, is NOT available while F3 holds; spin 1/2 comes from Finkelstein-Rubinstein, S1.)
+Owed by H: (1) the layer's lattice must not reach the bulk - DISCHARGED under F3 by v223 (binds again only if F1 reopens);
 (2) chirality needs an extra escape from doubling (C21, R3).
 Soup L (causal links) is ARCHIVED as the fallback, not deleted: it is revived automatically if LISA / Einstein Telescope tidal-heating
 or ringdown data exclude an area step of 4.39 Planck areas, or find decisively GR-like absorption (v218 F4, layer_as_links caveats).
