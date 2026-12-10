@@ -1393,3 +1393,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v202 (7b7f6ca0) Koide phase: no gate/lattice phase gives 2/9 (natural phases are multiples of pi). FAIL; three-generations thread closed.
 - v203 (21f60557) wall: grain-scale twist too heavy (ZKO) FAIL; needs f < 1e16 GeV, m ~ H0, one late wall; reionization rotation = 0.209 deg.
 - v204 (a6625612) twist mode: quintessence twist viable (f ~ 4e16-3e17 GeV links DE roll and beta); two rival readings (late wall vs quintessence).
+- v205 (fe7f6e7b) readingB.py: periodic quintessence twist gives beta <= 0.022 deg with c_gamma = 1 (FAIL); reading A stands.

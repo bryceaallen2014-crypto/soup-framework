@@ -61,3 +61,12 @@ Sharp, failable predictions now on record:
   ~ equal to the recombination one (the field rolls late). No large anisotropy.
 Two rival soup readings are now on record: (A) one late wall, beta = 0.209 deg exactly; (B) quintessence twist, beta tied to w(z).
 Future data separate them: a beta pinned at 0.209 favours A; a beta that tracks the dark-energy fit favours B.
+
+## v205 (pre-registered, code/readingB_predeclared.md; code/readingB.py): reading B vs data - FAIL
+- Periodic twist potential V = Lambda^4 (1 + cos theta), thawing since recombination, c_gamma = 1. Grid f = 1e16-2.4e18 GeV,
+  starting angle 0.05-3.0. Below f ~ 1e18 GeV the field oscillates instead of acting as dark energy (no solution with Omega_DE = 0.69).
+- Models with DESI-like w0 (-0.85 to -0.65): roll at most 0.66 rad, so beta at most 0.022 deg vs the needed > 0.163 deg. FAIL by ~8x.
+- v204's estimate treated the roll as unbounded; a compact angle with a periodic potential cannot roll far enough.
+- Reading B survives only with c_gamma ~ 10-13, which drops the soup's "light built from the medium" (c_gamma = 1) argument.
+- Consequence: the soup's reading of the light rotation is A: one late twist wall, beta = alpha/2 = 0.209 deg, with the v203 caveat
+  that the wall's field must be stiff only below ~1e16 GeV (not the grain scale).
