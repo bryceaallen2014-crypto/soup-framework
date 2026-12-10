@@ -1451,3 +1451,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v251 hde: FAILED/EXCLUDED. Li holographic DE: delta chi2 +44 vs LCDM (best c 0.72); profile confirms; wrong-way w crossing. Horizon-DE closed (noise and smooth).
 - v252 drain: constraints. No mass drain (GW250114; A0620-00 |Mdot|/M < 1.6e-8/yr). Picture keeps information-only drain.
 - v253 ccbh: INCONCLUSIVE/leaning favourable. k=3: dchi2 -2.4; best k 2.85: -5.9; k pinned near 3. Next: published k limits.
+- v254 untie: FAILED U1. Stellar BHs: LVK k<2.1 (2 sigma), k=3 ~3.7 sigma tension; Gaia BH1/2 70-77%; NGC 3201. Escapes ad hoc. v253 undermined.

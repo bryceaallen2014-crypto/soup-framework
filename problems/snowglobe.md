@@ -83,3 +83,16 @@ behind every horizon IS a vacuum-energy child region, so this fits naturally (en
 - k free: best k = 2.85, 5.9 better than Lambda (CPL with two parameters: 6.6); data demand k close to 3 (2.5 and 3.5 badly excluded).
 Open before any claim: published limits on k (Gaia isolated black holes, LVK mass spectrum, binaries); baryon depletion; the
 elliptical-galaxy evidence is disputed (arXiv:2506.19589).
+
+## v254 (code/untie_predeclared.md; literature read first): the untying hypothesis - FAILED (U1)
+Hypothesis: dark energy = medium in pure tension; matter compressed past the knot limit (v194) unties into it inside black holes; such
+regions gain energy as a^3 (k = 3); neutron stars stay knotted (k = 0); dark energy tracks cumulative black-hole formation (v253).
+Problem: STELLAR black holes reject k = 3. LIGO-Virgo-KAGRA masses give k < 2.1 (2 sigma), k = 3 at ~3.7 sigma tension (Amendola et
+al. 2024, assuming formation above 2 Msun); Gaia BH1/BH2 would have formed below 2.2 Msun with 70-77% probability (Andrae & El-Badry
+2023); globular cluster NGC 3201 strongly disfavours it (Rodriguez 2023).
+Pause and analyse. Diagnosis: the hypothesis says every black-hole core unties, so stellar black holes must grow too - they do not
+seem to. Possible fixes: (a) a mass threshold so only supermassive black holes couple (where the k ~ 3 evidence came from) - needs a
+Gyre reason, otherwise ad hoc; note the AVERAGE density inside a horizon falls as 1/M^2 (stellar ~ nuclear density, supermassive
+~ water), the opposite of what a density threshold would select; (b) coupling switches on slowly (age or size dependent) - more free
+choices. Decision: record the failure; keep "dark energy = tension-state medium" as an interpretation, but black holes as its main
+source is disfavoured at ~3 sigma. v253's favourable fit therefore does not stand on its own.
