@@ -259,3 +259,19 @@ connections:
       - "Hamilton, Lisle, The river model of black holes, Am. J. Phys. 76 (2008) 519, arXiv:gr-qc/0411060"
       - "Will, The confrontation between general relativity and experiment, Living Rev. Relativ. 17 (2014) 4"
     caveats: "The 3+1 split is a rewriting of GR; flow is a coordinate choice, not a material current."
+  - id: C21
+    title: "Fermion doubling and its escapes: honeycomb valleys, random lattices, causal sets"
+    theories: [Nielsen-Ninomiya theorem, graphene Dirac points, random-lattice fermions (Christ-Friedberg-Lee), causal-set QFT, Ginsparg-Wilson / domain-wall fermions]
+    link: "Any local, hermitian, translation-invariant lattice with chiral symmetry has equal numbers of left- and right-handed species (doubling). Honeycomb graphene is the textbook case: two valleys of opposite chirality. Random lattices break translation invariance and avoid doubling for free fields, but gauge interactions revive the doublers in the continuum limit."
+    grade: 4
+    soup_grade: 1
+    soup_link: "R3 literature map (2026-12-09). Soup H's honeycomb is doubled by construction (its v189 Dirac route uses exactly the two sublattices/valleys), so a one-handed weak force needs an extra escape (domain wall, Ginsparg-Wilson/overlap, mirror decoupling). Soup L (causal-set links) sits outside the theorem's hypotheses, but the random-lattice evidence says gauge couplings bring doublers back, and causal sets have no settled Dirac operator yet. Neither branch gets chirality for free; R3 does not split the fork."
+    soup_tests: []
+    sources:
+      - "Nielsen, Ninomiya, Absence of neutrinos on a lattice, Nucl. Phys. B185 (1981) 20"
+      - "Christ, Friedberg, Lee, Random lattice field theory, Nucl. Phys. B202 (1982) 89"
+      - "Griffin, Kieu, Fermion doubling and gauge invariance on random lattices, arXiv:hep-lat/9210005"
+      - "Kieu, Markham, Paranavitane, More on random-lattice fermions, arXiv:hep-lat/9412048"
+      - "Barnett, Smolin, Fermion doubling in loop quantum gravity, arXiv:1507.01232"
+      - "Johnston, Quantum fields on causal sets (PhD thesis), arXiv:1010.5514"
+    caveats: "Literature map only; searches were run before any criteria were written, so this is not a pre-registered test. Kieu et al. (1994) report positive evidence that doubling may be absent on one random-lattice type for vector interactions in 2D; the chiral (weak-force) case is untested."

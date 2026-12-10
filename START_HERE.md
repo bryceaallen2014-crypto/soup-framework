@@ -6,7 +6,7 @@ Summary doc: "The Soup Framework: A Clean Summary" (claude.ai artifact 7dT4uXX6E
 
 ## Method (unchanged)
 Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> record in claims/build_registry.py (rebuild registry.yaml)
--> update problems/*.md, code/README_HANDOFF.md -> run tests (pytest tests) -> commit and push.
+-> update problems/*.md, problems/open_problems.yaml, code/README_HANDOFF.md -> run tests (pytest tests) -> commit and push.
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
