@@ -24,7 +24,8 @@
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).
 **Live predictions (problems/predictions_0209.md current sheet)**
 1. CMB rotation on the 0.2091 deg ladder (v245). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
-(4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263).
+(4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3
+(branch H): tidal heating suppressed >= 91% (v218, v265).
 Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed by >= 91% (v218, v265); decided by one loud high-spin
 Einstein Telescope / Cosmic Explorer binary or one LISA EMRI. No first-order Lorentz violation from the grains.
 **Corrections made by this audit**

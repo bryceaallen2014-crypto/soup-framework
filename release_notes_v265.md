@@ -1,4 +1,4 @@
-Results v245–v264 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 8 passed, 3 partial or fork, 9 failed, every failure recorded with a diagnosis.
+Results v245–v265 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 9 passed, 3 partial or fork, 9 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -26,6 +26,8 @@ Results v245–v264 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 - No Gyre mechanism (fractional-charge fluxes, Berry phases of the Q = 2/3 cone) gives the flux, so the phase is an input.
 - Q = 2/3 predicts m_tau = 1776.969 MeV, within 1 sigma of PDG and Belle II. Exact Q and exact 2/9 differ by only 2.5 keV in m_tau.
 
+**Branch H forecast (v265)**: branch H's horizon absorption lines are narrow (Hawking-lifetime width), so they absorb only 4–9% of a classical horizon's tidal heating. That is a suppression of at least 91%. LVK cannot tell this apart from GR (0.09 sigma). One loud high-spin Einstein Telescope / Cosmic Explorer binary would separate them at about 90 sigma, and one LISA EMRI at about 1e3 sigma.
+
 **Audit**: CORE_MODEL.md section V5 consolidates inputs, derivations and predictions; nine stale items were fixed (problems/AUDIT_2026-12-10.md).
 
 **Dark energy (v251–v255)**
@@ -37,11 +39,12 @@ Results v245–v264 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 **Failures recorded (with diagnoses)**
 v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
 
-**Five live predictions** (problems/predictions_0209.md):
+**Six live predictions** (problems/predictions_0209.md):
 1. The rotation sits on the 0.2091° ladder.
 2. LiteBIRD's reionization-to-recombination rotation ratio is 1.
 3. A radio-source step: 0.209° beyond the slip; needs 4–6e5 sources.
 4. f < 7e15 GeV.
 5. Space is open (Omega_k > 0).
+6. Black-hole area steps of 4 ln 3: tidal heating suppressed by at least 91% in high-spin inspirals.
 
-**Records**: claims registry (139 entries); problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (140 entries); problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
