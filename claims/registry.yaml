@@ -498,3 +498,9 @@ claims:
     preregistration: code/readingC_checks_predeclared.md
     sha256: d9e28623f034eb1ed2620ee71ad6e0534358003536df33dce4174c27228eeca6
     summary: "MICROSCOPE-level EP needs beta < 7e-7, so f < 2.6e12 GeV (still fine, no walls); induced EDMs ~1e-56 e cm. Reading C survives; its test is the reionization/CMB rotation ratio 0.30."
+  - id: v212
+    title: "Handedness puzzle for reading C (paper)"
+    result: passed
+    preregistration: code/handedness_predeclared.md
+    sha256: da83f5c89accfab2649ec3f9c31dae3065a1a4b4a283a4cc3eb748ba784c19f5
+    summary: "Puzzle dissolves: after annihilation the net knot handedness is the baryon density, so the source is matter-like and R = 0.30 is unchanged (earlier 1e-9 worry was an error). Alternative: a one-handed medium couples compression to twist (chiral metamaterials), reusing the user twisted-bits choice."

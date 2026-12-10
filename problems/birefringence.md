@@ -99,3 +99,16 @@ Readings now on record: A (late wall, R = 1, beta = alpha/2 exactly), C (matter-
   Consequence: the fifth force is far too weak for BepiColombo; reading C's only near-term test is the rotation ratio R = 0.30.
 - CP: induced EDMs ~ 1e-56 e cm, about 30 orders below limits. PASS.
 - Order-of-magnitude estimates; a composition-specific calculation would sharpen the beta limit, not change the conclusion.
+
+## v212 (pre-registered, code/handedness_predeclared.md): the handedness puzzle - PASS (the puzzle was my error), plus a second route
+- H1 PASS: the 1e-9 matter excess is measured relative to PHOTONS. After matter and antimatter annihilated (~1 second after the start),
+  essentially no antimatter is left, so since recombination the net knot handedness IS the baryon density. A source proportional to
+  baryon number behaves like matter (Omega_b tracks Omega_m), so the drift and the ratio R = 0.30 are unchanged; the coupling per unit
+  matter just carries a factor Omega_b / Omega_m = 0.16 (or 1 if dark matter is also made of same-handed knots). The v211 limit applies
+  to baryon-number coupling at the same order (baryon number per mass differs by ~1e-3 between materials).
+  Correction: my last update said this source would be suppressed by 1e-9. That was wrong.
+- H2 PASS (alternative): in a medium with a built-in handedness, compression couples to twist (chiral mechanical metamaterials do this:
+  Frenzel, Kadic, Wegener, Science 358, 1072 (2017)). The user's 9 Dec choice "the bits are twisted one way" supplies that handedness,
+  so mass itself would push the twist, matter and antimatter alike. The medium's chirality must then be tiny (< ~1e-6, from v211).
+  Side prediction (very small): gravity would carry a trace of handedness (left/right gravitational waves slightly unequal).
+- Both routes keep reading C. H1 needs no new ingredient; H2 reuses the user's twisted-bits choice.
