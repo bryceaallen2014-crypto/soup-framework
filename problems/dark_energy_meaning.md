@@ -52,3 +52,5 @@ Pause and analyse.
   leptogenesis fails) come back). (3) a different budget rule - a new variant that must be justified before being tried.
 - Questions for the user: LH1 was your decision. Which do you prefer - (1), (2), or have me look for a justified (3)?
 - Decision pending the user. Until then: Lambda stays an input; branch H stands; the tension is recorded in CORE_MODEL V5.
+- DECIDED (user, 10 Dec 2026 17:28, option 1): keep branch H. CosMIn is not Lambda's mechanism in Gyre; Lambda is an input. The
+  ledger-capacity reading (~1e122 cells) stays an interpretation only. Lambda thread CLOSED (DE1, v251, v253-v255, v267).

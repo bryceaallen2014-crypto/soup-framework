@@ -82,4 +82,4 @@ consistent with GR kills H and revives branch L (causal links).
 
 ## v267: tension with CosMIn (see problems/dark_energy_meaning.md)
 Branch H's trit cell puts the CosMIn budget at mu = 1.27 (allowed <= 1.042): with Gyre's Dec 6 rule W1, H cannot fix Lambda through
-CosMIn. Either Lambda stays an input under H, or LH1 is revisited (bits fit). User decision pending.
+CosMIn. Either Lambda stays an input under H, or LH1 is revisited (bits fit). DECIDED (user, 10 Dec 17:28): keep H; Lambda an input.

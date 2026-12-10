@@ -1,4 +1,4 @@
-Results v245–v265 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 9 passed, 3 partial or fork, 9 failed, every failure recorded with a diagnosis.
+Results v245–v267 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 10 passed, 3 partial or fork, 10 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -28,6 +28,10 @@ Results v245–v265 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 
 **Branch H forecast (v265)**: branch H's horizon absorption lines are narrow (Hawking-lifetime width), so they absorb only 4–9% of a classical horizon's tidal heating. That is a suppression of at least 91%. LVK cannot tell this apart from GR (0.09 sigma). One loud high-spin Einstein Telescope / Cosmic Explorer binary would separate them at about 90 sigma, and one LISA EMRI at about 1e3 sigma.
 
+**Neutrinos (v266)**: v200's sign-flip Koide variant, recomputed with JUNO 2026 splittings, gives m1 = 0.36 meV and a sum of 0.05905 ± 0.00026 eV. That is 0.15 meV under DESI DR2's ΛCDM limit of 0.0592 eV. Normal ordering is favoured (JUNO + accelerators ≥ 2.1 sigma; DESI excludes inverted ordering at > 3 sigma). The result is not distinct from a massless lightest neutrino.
+
+**Λ and the ledger (v267, decision)**: Padmanabhan's CosMIn fixes Λ from the inflation scale if the information budget is fixed. Gyre's Dec 6 rule (budget = one ledger cell's surface) allows it for a bit-valued ledger. Branch H's three-state cells give mu = 1.27, above the allowed 1.042, which would need inflation at 9e21 GeV. This was never checked when H was adopted. Decision (user): keep branch H; Λ is an input; the Λ thread is closed.
+
 **Audit**: CORE_MODEL.md section V5 consolidates inputs, derivations and predictions; nine stale items were fixed (problems/AUDIT_2026-12-10.md).
 
 **Dark energy (v251–v255)**
@@ -37,7 +41,7 @@ Results v245–v265 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 - Interpretation recorded: Lambda is the 2D ledger's capacity (~1e122 cells, after Padmanabhan). Grain-scale corrections are suppressed by about 1e-122, so it adds no testable deviation (v255).
 
 **Failures recorded (with diagnoses)**
-v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
+v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264, v267. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
 
 **Six live predictions** (problems/predictions_0209.md):
 1. The rotation sits on the 0.2091° ladder.
@@ -47,4 +51,4 @@ v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v25
 5. Space is open (Omega_k > 0).
 6. Black-hole area steps of 4 ln 3: tidal heating suppressed by at least 91% in high-spin inspirals.
 
-**Records**: claims registry (140 entries); problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (142 entries); problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.

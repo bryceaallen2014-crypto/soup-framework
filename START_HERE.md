@@ -13,7 +13,7 @@ Update format: status, results, pause and analyse (on failure), to finish this t
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
 ## Current state at a glance (audit 10 Dec 2026; full list in CORE_MODEL.md section V5, audit log problems/AUDIT_2026-12-10.md)
-- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (1e-31 - 1e-19 m), Koide loop flux (0.6667 rad), Lambda, alpha_s at grain scale,
+- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (1e-31 - 1e-19 m), Koide loop flux (0.6667 rad), Lambda (CosMIn excluded under H, v267), alpha_s at grain scale,
   twist field scale (< 7e15 GeV) and slip rate. Five live predictions: problems/predictions_0209.md (current sheet).
 - Closed today: light and charge (toy level), alpha, Koide phase, snowglobe (waits on curvature data).
 - Lines below are the history; where they conflict with V5 (e.g. the 1e-20 m smoothing requirement, v243b's "log running"), V5 wins.
@@ -63,7 +63,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v264: Koide phase - with exact Q = 2/3, delta = 0.2222220471 (450 sigma from 2/9); no Gyre loop flux gives it. Phase is an input (thread closed).
   v265: branch H tidal-heating forecast - H suppresses tidal heating by >= 91%; LVK/O5 cannot decide, one 3G high-spin event (~90 sigma) or LISA EMRI decides.
   v266: neutrino sign-flip Koide with JUNO 2026: sum 0.05905 eV, under DESI DR2 0.0592 by 0.15 meV (pass, narrow); not distinct from m1 = 0.
-  v267: CosMIn (Dec 6 rule W1) vs branch H - H gives mu 1.27 > 1.042 (inflation 9e21 GeV): incompatible. User decision pending (keep H with Lambda an input, or revisit LH1).
+  v267: CosMIn (Dec 6 rule W1) vs branch H - H gives mu 1.27 > 1.042 (inflation 9e21 GeV): incompatible. DECIDED (user): keep H; Lambda an input; thread closed.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;
