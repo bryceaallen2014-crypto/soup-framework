@@ -275,3 +275,18 @@ connections:
       - "Barnett, Smolin, Fermion doubling in loop quantum gravity, arXiv:1507.01232"
       - "Johnston, Quantum fields on causal sets (PhD thesis), arXiv:1010.5514"
     caveats: "Literature map only; searches were run before any criteria were written, so this is not a pre-registered test. Kieu et al. (1994) report positive evidence that doubling may be absent on one random-lattice type for vector interactions in 2D; the chiral (weak-force) case is untested."
+  - id: C22
+    title: "The number three: three-state grains, Koide's 2/3, black-hole area steps of 4 ln 3"
+    theories: [Koide relation, Bekenstein-Mukhanov area quantization, Hod's quasinormal-mode argument, loop quantum gravity j = 1 counting (Dreyer), soup three-state grains]
+    link: "If horizon cells each hold one of 3 states and S = A/4, the area comes in steps of 4 ln 3 Planck areas (Bekenstein-Mukhanov with k = 3). Hod (1998) got the same 4 ln 3 from the real part of GR's highly damped Schwarzschild modes (T_H ln 3); Dreyer (2003) used it to pick j = 1 (three states) in loop quantum gravity. Independently, Koide's Q = 2/3 for charged leptons follows from a 3x3 circulant mass matrix."
+    grade: 3
+    soup_grade: 2
+    soup_link: "Soup branch H uses one structure for all three: three-state grains with the sqrt-SWAP gate give the circulant and Q = 2/3 (v199); the same grains on a honeycomb horizon give area steps of 4 ln 3 (v218). Bookkeeping fix (2026-12-09): LAYER_MODEL picked three states because the old grain size a = 2 l_P gives 1 nat per grain, close to ln 3 = 1.099; exact consistency with S = A/4 needs a = 2 sqrt(ln 3) l_P = 2.096 l_P (4.8% larger), and then one grain flip = one area step 4 ln 3 exactly. No earlier soup number depends on a at the 5% level (hierarchy, D1 and SG1 estimates are order-of-magnitude). Observation only: the honeycomb's coordination number is also 3."
+    soup_tests: [v199, v218]
+    sources:
+      - "Koide, Lett. Nuovo Cim. 34 (1982) 201"
+      - "Bekenstein, Mukhanov, Spectroscopy of the quantum black hole, Phys. Lett. B360 (1995) 7, arXiv:gr-qc/9505012"
+      - "Hod, Bohr's correspondence principle and the area spectrum of quantum black holes, Phys. Rev. Lett. 81 (1998) 4293, arXiv:gr-qc/9812002"
+      - "Dreyer, Quasinormal modes, the area spectrum, and black hole entropy, Phys. Rev. Lett. 90 (2003) 081301, arXiv:gr-qc/0211076"
+      - "Foit, Kleban, Testing quantum black holes with gravitational waves, arXiv:1611.07009 (lists 4 ln 2, 4 ln 3, 8 ln 2, 8 pi)"
+    caveats: "Not evidence: the Koide link was noticed before pre-registration (v199, weak) and fails for quarks and neutrinos; the ln 3 QNM argument is contested (Maggiore 2008 reads it as 8 pi; Kerr modes do not give ln 3; later loop-gravity counting moved away from j = 1). Lost entirely in branch L (no three-state grains). Kill routes: LISA/ET tidal heating or ringdown measuring an area step other than 4.39 (H dies) or none (H's layer dies); a derivation showing Koide's 2/3 needs something other than three equal-amplitude states."

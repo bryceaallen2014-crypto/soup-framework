@@ -12,6 +12,9 @@ Status labels as in CORE_MODEL.md. Choices marked DECIDE need the user before an
 ## Rules to decide
 1. **Grain states: three (spin 1).** DECIDED (user, 15:51). Reason: 1 nat of horizon entropy per grain is closer to ln 3 = 1.10
    than ln 2 = 0.69. FLAG: chosen after the disclosed glimpse; the layer's particles must still come out spin 1/2 (check).
+   Bookkeeping fix (2026-12-09, C22; branch H of fork LH1 only): with exactly ln 3 per grain and S = A / 4 l_P^2, the grain spacing
+   is a = 2 sqrt(ln 3) l_P = 2.096 l_P (not 2 l_P), and one grain flip changes a horizon by 4 ln 3 l_P^2 - the area step of v218.
+   No earlier result depends on a at the 5% level.
    Earlier wording: one qubit per grain (spin 1/2), or a fixed small number (e.g. two -> spin 1).
    It matters because stiffness grows roughly as spin squared.
 2. **Lattice: honeycomb.** DECIDED (user). Reason: bipartite (suits antiparallel neighbours) and graphene-like (massless

@@ -33,6 +33,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v217 FAILED: horizon-link noise off by 1e60; full link count = holographic DE: quiet early but wa = +0.44 vs DESI wa < 0.
   Variants used 3/3. Line CLOSED: Lambda is an input. v220 spent the last variant (ZAS everpresent Lambda: delta chi2 +849 vs LCDM). Data: code/fetch_data.sh.
 - Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos.
+  C22: the same three states give the 4 ln 3 area step (v218) in branch H; exact S = A/4 then needs grain spacing 2.096 l_P.
 
 ## Open
 Fork L vs H (waits on ringdown data, v218); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
