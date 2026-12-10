@@ -57,6 +57,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v252: black holes cannot be draining MASS (GW250114 area law; X-ray binary orbits shrink: drain < 1.6e-8 /yr); the drain is information-only.
   v253: black holes AS dark energy (coupled, mass ~ a^k): k = 3 beats Lambda by 2.4 (no extra parameter); best k 2.85 (-5.9). Inconclusive.
   v254 FAILED: stellar black holes reject k = 3 (LVK ~3.7 sigma; Gaia BH1/2; NGC 3201) - black holes as THE dark-energy source disfavoured.
+  Interpretation recorded (problems/dark_energy_meaning.md): expansion balances 2D ledger and 3D bulk; Lambda = ledger capacity.
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
 - Light rotation, reading A (v230: better as A', a global 2 pi slip of the twist at z_step; 'one' not derived; sign v232: rests on one assumption, same-sense release): one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).

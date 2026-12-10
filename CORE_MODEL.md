@@ -16,6 +16,9 @@
   geometry); no wrap-around. Prediction Omega_k > 0; kill: closed curvature (v248, problems/snowglobe.md).
   Layers: parent -> black hole (ledger overflow) -> child region in a separate part of the 2D sea -> our open bubble (v249 fork).
   The 2D boundary seen from inside is distributed: each observer's horizon (the glass) and every black hole horizon (the drains).
+- Dark energy (interpretation, 10 Dec; problems/dark_energy_meaning.md): expansion = space emerging to balance 2D ledger and 3D bulk
+  (Padmanabhan's holographic equipartition); Lambda = the capacity of our patch of the 2D sea (~1e122 cells). Not a derivation; Lambda
+  stays an input. Black holes as the source failed (v254).
 
 ## V3. Version 3 summary (supersedes conflicting lines in sections 0-7)
 Bookkeeping only: collects results v207-v220 already in the registry; no new principle.
