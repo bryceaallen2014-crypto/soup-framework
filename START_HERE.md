@@ -1,0 +1,33 @@
+# Soup framework: start here (handoff for a new chat, state at v215, 9 Dec 2026)
+
+Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
+Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
+Summary doc: "The Soup Framework: A Clean Summary" (claude.ai artifact 7dT4uXX6Esa4qYgVPM3k3Q)
+
+## Method (unchanged)
+Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> record in claims/build_registry.py (rebuild registry.yaml)
+-> update problems/*.md, code/README_HANDOFF.md -> run tests (pytest tests) -> commit and push.
+Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
+Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
+
+## Current model (CORE_MODEL.md v2)
+- Grains = random spacetime events (causal sets, C19, v207); no crystal (C13 demoted).
+- Baryons = Skyrme knots of a 4-component field; pions = ripples (C16, v190). Fermions via Finkelstein-Rubinstein (v189).
+- Hierarchy = QCD running; input alpha_s ~ 1/49 at grain scale (C17). Leptons = ordinary point particles (v188, v192).
+- Gravity = rulers + clocks + flow = GR's 3+1 form / river model (C20, v208). Consistent, not predictive.
+- 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork open: layer = causal links (L) vs honeycomb (H) (v209).
+- Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
+
+## Predictions on record
+- Light rotation, reading A: one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).
+- Light rotation, reading C: matter pushes the twist; reionization/CMB ratio R = 0.30 (v210-v214; EP, CP, handedness, DE-noise checks pass).
+- Dark energy = square-root noise of grains processed: 4.0e-122 vs 2.9e-122 Planck units (Sorkin; v213); fixed bit budget framing (v215).
+- Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos.
+
+## Open
+Fork L vs H; carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
+Pending user action: publish a GitHub release (session cannot create releases); notes in release_notes_v199.md (update to v215).
+
+## Key files
+problems/REVIEW_2026-12-09.md, problems/GAPS_2026-12-09.md, problems/birefringence.md, problems/generations.md,
+problems/translation_links.md, connections/registry.yaml (C01-C20), problems/open_problems.yaml.
