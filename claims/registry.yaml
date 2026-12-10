@@ -564,3 +564,9 @@ claims:
     preregistration: code/radioA_predeclared.md
     sha256: 00496da568bbefa397676efc9b26de30c46fdd0a0bf046605fb72f7cc871cb82
     summary: "Consistent: radio jets give 0.2 +- 1.0 deg (Battye-Jackson-Browne 2026, 2111 sources) and 0.4 +- 0.9 deg (redshift-binned reanalysis; constant angle fits, no step at z ~ 1 resolved); A's 0.209 within 0.2 sigma. Forecast (sigma ~ 1/sqrt N): ~4.3e5 X-band-quality sources beyond the wall to see 0.209 deg at 3 sigma, ~5.7e5 to separate A from C at z ~ 2 (C: 0.027 deg). Any O(1 deg) late rotation at z < 3 would kill A."
+  - id: v223
+    title: "Does soup H's honeycomb horizon layer leak lattice effects into the bulk? (paper + one number)"
+    result: passed
+    preregistration: code/leak_predeclared.md
+    sha256: 797cb42fe3dca8323e63ddbed4a334a4e1e22bec494a0aeb9b20b6f799bd0dc3
+    summary: "Under F3 (layer counts, particles are bulk fields) no channel gives first-order Lorentz violation: G1 no bulk dispersion relation contains layer quantities (cost: honeycomb Dirac route v189 S2 unavailable; spin 1/2 via FR); G2 discrete area spectrum is boost-compatible (Rovelli-Speziale 2002; dissent Amelino-Camelia 2002); G3 BM spectrum depends only on cell count, orientation residual 3e-40 for a 10 M_sun hole. v193's 1e4-1e6 requirement binds only if F1 (layer-made particles) reopens."
