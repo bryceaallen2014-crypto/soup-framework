@@ -1,0 +1,45 @@
+{
+ "N1": {
+  "m1": 0.0003587101335825704,
+  "m2": 0.008602829357829599,
+  "m3": 0.05009120354872635,
+  "sum": 0.05905274304013852,
+  "sum_sigma": 0.0002609891779063172,
+  "NO_floor": 0.05868526672425049,
+  "above_floor_meV": 0.36747631588802954
+ },
+ "N2": {
+  "sum": 0.05905274304013852,
+  "bounds": {
+   "0.0592 (BAO+LyaFS+CMB)": 1.0,
+   "0.0565 (BAO no LyaFS + ground CMB)": 0.0,
+   "0.0642 (BAO+Planck+ACT)": 1.0,
+   "0.0654 (+DES-Dovekie)": 1.0
+  },
+  "grade": "PASS",
+  "floor_vs_0592": 1.0,
+  "floor_vs_0565": 0.0
+ },
+ "N3": {
+  "needs": "NO",
+  "data": "NO favoured: JUNO+accelerators >=2.1 sigma (BF 10.2); DESI IO excluded >3 sigma",
+  "grade": "PASS"
+ },
+ "N4": {
+  "sum_minus_floor_meV": 0.36747631588802954,
+  "best_future_sigma_sum_eV": [
+   0.01,
+   0.02
+  ],
+  "separable": false,
+  "mbb_range_meV": [
+   1.2001745037852505,
+   3.9077599008973394
+  ],
+  "next_gen_0nubb_meV": [
+   10,
+   20
+  ],
+  "mbeta_meV": 8.8111388122498
+ }
+}

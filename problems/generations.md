@@ -77,3 +77,17 @@ Pause and analyse.
 - Questions for you: none.
 - Decision: close the Koide phase thread (v202, v264): the phase is an input, now with a sharp statement of what it is (a loop flux
   of 0.6667 rad) and of what it is not (exactly 2/9 together with exact Q = 2/3).
+
+
+## v266 (pre-registered, code/numass2_predeclared.md, SHA on file): v200's neutrino masses against 2026 data - PASS (narrow)
+(code/numass2.py, numass2.json; data disclosed: JUNO 2026, DESI DR2 Results IV; v200's rule rebuilt - its code was not saved)
+- With JUNO's 2026 splittings the sign-flip variant gives m1 = 0.36 meV, m2 = 8.60 meV, m3 = 50.09 meV, sum 0.05905 +- 0.00026 eV.
+- DESI DR2 (LambdaCDM, 95%): below the headline 0.0592 eV limit by 0.15 meV - PASS, barely. The stricter combination without
+  Lyman-alpha full shape (< 0.0565) excludes it, but that bound sits below the normal-ordering floor itself (0.0587), so it is a
+  tension between cosmology and oscillations, not with this model.
+- Normal ordering, which the variant needs, is now favoured (JUNO + accelerators >= 2.1 sigma, Bayes factor 10.2; DESI excludes
+  inverted ordering at > 3 sigma).
+- Not distinct: the sum is only 0.37 meV above "m1 = 0"; foreseeable cosmology reaches 10-20 meV. Neutrinoless double-beta decay
+  m_bb = 1.2-3.9 meV (next generation reaches 10-20 meV); m_beta = 8.8 meV.
+Meaning: the prediction survives, but its testable content is generic - normal ordering with a nearly massless lightest neutrino.
+The real risk is shared: if LambdaCDM cosmology settles below ~0.0587 eV, every normal-ordering model fails together.

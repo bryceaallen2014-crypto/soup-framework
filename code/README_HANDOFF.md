@@ -1463,3 +1463,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v263 curvfore: kill lines need sigma 3.3e-5 (floor only); open hint real -> Stage IV ~4 sigma, Stage V ~20 sigma; flat -> fork undecidable.
 - v264 koidephase: delta(Q exact) = 0.2222220471 +- 4e-10, not 2/9 (450 sigma); no Gyre flux mechanism; m_tau(Q=2/3) 1776.969. Thread closed.
 - v265 tidalfore: H absorbs 4-9% of GR tidal heating; LVK 0.09 sigma, 3G one event ~90 sigma, LISA EMRI ~1e3 sigma. Late 2030s.
+- v266 numass2: m1 0.36 meV, sum 0.05905+-0.00026 eV; DESI 0.0592 pass (0.15 meV margin); 0.0565 excludes all NO; generic content.
