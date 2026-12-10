@@ -88,3 +88,9 @@ m = H at the slip (z ~ 1.3, 3.1e-33 eV), the twist field's scale must be f <= 7.
 coupling 1.7e-19 /GeV, far below limits. The rotation itself (alpha/2) does not depend on f or m.
 New prediction: f < 7e15 GeV. Near that limit the wall's gravity would leave a large-angle CMB imprint of up to ~5e-6 - possibly tied
 to the known large-scale CMB anomalies (a test to pre-register).
+
+
+## v257 (pre-registered, code/radioB_predeclared.md): can radio sources tell one bubble (A'') from a global slip (A')? - not in practice
+A global slip with a well-chosen switch-on redshift matches the bubble pattern for all but ~0.7% of sources, so 3 sigma needs ~6e7
+sources (IQR 2e7-2e8) - 100-150 times more than detecting the step at all (v222: 4-6e5). Radio surveys can test step vs no step; the
+bubble's direction-dependent onset is too weak to see. The wall's large-angle CMB imprint (v256) is the better route to A''.

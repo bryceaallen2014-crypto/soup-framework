@@ -792,3 +792,9 @@ claims:
     preregistration: code/wall_predeclared.md
     sha256: 39f43c99d509606373e590b3989cc23f386c20bb97858ef082dc30b022511bc5
     summary: "PASSED W1-W3. Updated Zel'dovich-Kobzarev-Okun bound G sigma L0 <= 5.6e-6 gives sigma_max = 1.2e18 eV^3 = (1.06 MeV)^3. For an axion-like twist wall sigma = 8 m f^2 with m = H(z = 1.3) = 3.1e-33 eV (v246 median slip), the twist field's scale must satisfy f <= 7.0e15 GeV - natural (just below the GUT scale). The photon coupling there, g = alpha/(2 pi f) = 1.7e-19 / GeV, is 6 orders below current ultralight-axion limits (6.3e-13). The 0.209 deg rotation is independent of f and m. New prediction: f < 7e15 GeV; if f is near its maximum, the wall's gravity imprints a large-angle CMB anisotropy up to ~5e-6 - a possible link to the large-scale CMB anomalies, worth a pre-registered look."
+  - id: v257
+    title: "Forecast: how many radio sources to tell the one-bubble slip (A'') from a global time slip (A')? (code)"
+    result: partial
+    preregistration: code/radioB_predeclared.md
+    sha256: da072a9659e409ed59941e3f2bff6dd3759524148d4a2936cf87c826af8c0b46
+    summary: "FORECAST: practically out of reach. With 45.9 deg per-source scatter (v222) and the v246 bubble geometry (300 realisations x 400 directions), the best-matching global slip differs from the bubble pattern for only 0.7% of sources (median), so a 3 sigma distinction needs N_3 = 6.0e7 sources (IQR 2.1e7 - 1.8e8) - 100-150 times more than detecting the step at all (v222: 4-6e5); no realisation needs fewer than 1e6. Meaning: v246's direction-dependent onset is real but too weak to be a practical test; radio sources can test the step (A' or A'') against no step, not which. Distinguishing them needs another route (e.g. the wall's CMB imprint, v256)."
