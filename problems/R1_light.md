@@ -61,3 +61,13 @@ stnoise_analyse.py, stnoise.json):
   1.2e-20 m for 1 m radio waves - below the 1e-19 m kill line, so no kill. Post hoc (not graded): it rises as lambda^0.43, so
   kilometre radio waves would need ~2e-19 m, at the edge of what colliders exclude. This is a concrete pressure point: the model's
   light must be smoothed over a scale between ~1e-20 and ~1e-19 m - a NEW length scale far above the grain, and testable.
+
+
+## v259 (pre-registered, code/smooth_predeclared.md): the smoothing-length window - no Gyre scale fits; window tight
+- Window: v239's law with LOFAR's 30 m waves needs l_k >= 5e-20 m; colliders cap it near 1e-19 m. Allowed: 5e-20 to 1e-19 m (factor 2).
+  Kilometre waves received coherently from cosmological distances would close it (they would need 2.3e-19 m).
+- None of 10 pre-listed Gyre or physical scales lands inside (closest: (l_P^3 R_H)^(1/4) = 2.8e-20 m, just below).
+Pause and analyse. Diagnosis: the requirement is built on a per-event noise comparison and a power law extrapolated ~30 decades (whose
+region-size exponent was already mispredicted in v239). Possible fixes: measure the noise of the operator's output smoothed over many
+events (what a physical wave actually samples), and pin the noise exponents with larger runs. Decision: firm up the requirement first;
+do not hunt for a mechanism for a window that may be an artifact.

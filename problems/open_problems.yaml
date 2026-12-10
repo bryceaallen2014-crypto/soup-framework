@@ -61,7 +61,7 @@ problems:
   - id: R2
     title: "Charge and the electron: unit charge, spin-1/2, Coulomb law, g close to 2, and alpha (about 1/137)"
     status: partial
-    evidence: [v234, v235, v236, v237, v238, v238b, v238c, v238d, v239, v240, v241, v241b, v242, v243, v243b, v244]
+    evidence: [v234, v235, v236, v237, v238, v238b, v238c, v238d, v239, v259, v240, v241, v241b, v242, v243, v243b, v244]
     depends_on: [R1]
     kill_test: "Sharp target from K2 candidate 3: knot twist charge screened to 0.303 (= sqrt(4 pi alpha)) of the topological charge sqrt(hbar c eps0)."
     variants_used: 0

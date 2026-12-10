@@ -1456,3 +1456,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v256 wall: PASSED. ZKO sigma <= (1.06 MeV)^3; f <= 7.0e15 GeV for m = H(1.3); g = 1.7e-19/GeV. Possible CMB large-angle imprint near f_max.
 - v257 radioB: forecast. A'' vs A' needs N_3 ~ 6e7 (IQR 2e7-1.8e8), f_mis 0.7%; impractical. Radio tests step vs no step only.
 - v258 wallcmb: FAILED P1 (axial m=0 vs planar anomalies), P2 negative. 0.209 thread complete short of new data.
+- v259 smooth: no Gyre scale in window [5e-20, 1e-19] m (LOFAR 30 m vs colliders); closest (l_P^3 R_H)^(1/4) = 2.8e-20. Next: coarse-grained noise.
