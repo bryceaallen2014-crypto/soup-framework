@@ -142,3 +142,16 @@ the twist field is light and long-range, like gravity. A short-range (massive) t
 cosmologically, which reading C needs. So the lead fails for a structural reason, not a parameter choice.
 Consequence: anisotropic rotation cannot separate A from C. Both predict "no anisotropy at any planned sensitivity": a detected
 anisotropic rotation (A_CB well above 1e-10) would therefore count against BOTH readings - a new shared kill condition for O1.
+
+## v222 (pre-registered, code/radioA_predeclared.md, SHA 00496da5...): reading A's late wall vs radio-source polarization - PASS (consistency) + forecast
+User-chosen lead 1. Reading A: one wall at z of order 1; sources beyond it rotated 0.209 deg, nearer ones not. Reading C: 0.027 deg at z = 2.
+- R1 PASS: radio-jet polarization (Battye, Jackson & Browne, PRL 2026, arXiv:2607.02664): 0.2 +- 1.0 deg (X band, 2111 sources),
+  0.6 +- 0.6 (all bands); redshift-binned reanalysis (arXiv:2610.39449): 0.4 +- 0.9 deg, a constant angle fits, no step resolved
+  (dz = 0.5 bins, errors ~1 deg). 0.209 deg sits 0.0-0.2 sigma away. Old UV radio-galaxy limits (~1-2 deg) also pass.
+- R2 forecast (sigma ~ 1/sqrt N from 1.0 deg at N = 2111): sigma = 0.15 deg at 1e5 sources, 0.046 deg at 1e6. Seeing A's 0.209 deg at
+  3 sigma needs ~4.3e5 X-band-quality sources beyond the wall; separating A from C at z ~ 2 needs ~5.7e5. The authors' own estimate
+  (0.1 deg with ~1e5 sources) is a little more optimistic. Radio surveys can test the wall's STEP in redshift, which LiteBIRD cannot:
+  the two are complementary (LiteBIRD: reionization vs recombination; radio: z < 3 vs CMB).
+- R3: any detected late rotation of O(1 deg) at z < 3 kills A (its total is fixed at 0.209 deg); C allows at most ~0.03 deg there.
+Combined decision table for O1 (light rotation): A = 0 below the wall, 0.209 above, same at reionization and CMB, no anisotropy.
+C = smooth ln(1+z) growth (0.02 deg at z = 1), 0.30 ratio at reionization, no anisotropy. Plain LambdaCDM = 0 everywhere.
