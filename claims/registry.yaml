@@ -570,3 +570,9 @@ claims:
     preregistration: code/leak_predeclared.md
     sha256: 797cb42fe3dca8323e63ddbed4a334a4e1e22bec494a0aeb9b20b6f799bd0dc3
     summary: "Under F3 (layer counts, particles are bulk fields) no channel gives first-order Lorentz violation: G1 no bulk dispersion relation contains layer quantities (cost: honeycomb Dirac route v189 S2 unavailable; spin 1/2 via FR); G2 discrete area spectrum is boost-compatible (Rovelli-Speziale 2002; dissent Amelino-Camelia 2002); G3 BM spectrum depends only on cell count, orientation residual 3e-40 for a 10 M_sun hole. v193's 1e4-1e6 requirement binds only if F1 (layer-made particles) reopens."
+  - id: v224
+    title: "Chirality (R3) for soup H: what a discrete bulk demands of the fermion content (paper + literature)"
+    result: partial
+    preregistration: code/chiral_predeclared.md
+    sha256: e398f0650d2c1a2daefe993b21dac83b57b9e3058bcdf38927e6cbae24e138b2
+    summary: "A discrete, local bulk with exact gauge symmetry can carry one-handed fermions only if all anomalies cancel; mirror partners are then gapped by symmetric mass generation at the grain scale. With the Spin-Z4 symmetry X = 5(B-L) - 4Y exact, the mod-16 anomaly requires 16 Weyl fermions per generation: one right-handed neutrino per generation (or an extra topological sector). Consistent with all data; only weakly testable. Prior art: Garcia-Etxebarria-Montero 2019, Razamat-Tong 2020, Tong 2021, Wang-You 2022."

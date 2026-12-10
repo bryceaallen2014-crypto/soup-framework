@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v223, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v224, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -36,7 +36,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   C22: the same three states give the 4 ln 3 area step (v218) in branch H; exact S = A/4 then needs grain spacing 2.096 l_P.
 
 ## Open
-H's lattice kept out of the bulk: discharged under F3 (v223); chirality (R3) still owed; carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
+H's lattice kept out of the bulk: discharged under F3 (v223); chirality (R3): route found, not derived (v224: needs a right-handed neutrino per generation + grain-scale mirror sector); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
 Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v220.md (tag v220).
 
 ## Key files

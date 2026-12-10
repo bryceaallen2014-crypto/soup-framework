@@ -69,13 +69,13 @@ problems:
     next: "Wait for R1."
   - id: R3
     title: "Chirality: left- and right-handed particles treated differently (weak force)"
-    status: not_started
-    evidence: []
+    status: partial
+    evidence: [v224]
     depends_on: [R1, R2]
     kill_test: "Must get around the Nielsen-Ninomiya lattice theorem; first a literature check of known escapes."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "Literature map DONE 2026-12-09 (C21): honeycomb (soup H) is doubled by construction (two valleys); random lattices (closest to soup L) escape doubling only for free fields - gauge couplings revive doublers (Griffin-Kieu 1992). Neither branch gets chirality free; R3 does not split fork LH1. Next only if a concrete escape (domain wall on the horizon layer? Ginsparg-Wilson on causal sets?) gets a paper argument."
+    next: "v224 (problems/R3_chirality.md): for soup H the route is SMG in the discrete bulk; it requires all anomalies cancel - with exact Spin-Z4, 16 Weyl fermions per generation (a right-handed neutrino in each) - plus a grain-scale mirror sector. Allowed, not derived; weakly testable. Earlier: literature map DONE 2026-12-09 (C21): honeycomb (soup H) is doubled by construction (two valleys); random lattices (closest to soup L) escape doubling only for free fields - gauge couplings revive doublers (Griffin-Kieu 1992). Neither branch gets chirality free; R3 does not split fork LH1. Next only if a concrete escape (domain wall on the horizon layer? Ginsparg-Wilson on causal sets?) gets a paper argument."
   - id: R4
     title: "The full particle content: SU(3)xSU(2)xU(1), three generations, mass ratios; the size hierarchy L/a ~ 1/(e f a) (target corrected v188: proton ~1e19.4; leptons < 1e15.9 and not Compton-size) (root of gravity's weakness, particle masses and 3D knot stability)"
     status: partial
