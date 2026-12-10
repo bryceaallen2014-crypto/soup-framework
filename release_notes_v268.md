@@ -1,4 +1,4 @@
-Results v245–v267 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 10 passed, 3 partial or fork, 10 failed, every failure recorded with a diagnosis.
+Results v245–v268 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 10 passed, 3 partial or fork, 11 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -32,6 +32,8 @@ Results v245–v267 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 
 **Λ and the ledger (v267, decision)**: Padmanabhan's CosMIn fixes Λ from the inflation scale if the information budget is fixed. Gyre's Dec 6 rule (budget = one ledger cell's surface) allows it for a bit-valued ledger. Branch H's three-state cells give mu = 1.27, above the allowed 1.042, which would need inflation at 9e21 GeV. This was never checked when H was adopted. Decision (user): keep branch H; Λ is an input; the Λ thread is closed.
 
+**Chirality (v268, paper)**: averaged over random events, a Dirac operator has no lattice doublers. Gauge invariance brings them back (Griffin & Kieu, random lattices), and so does the anomaly argument for any finite region. The two known escapes do not fit Gyre: overlap fermions need Euclidean signature, which causal sets lack, and a domain wall on the horizon layer would give 2+1-dimensional modes. Chirality is allowed with v224's bill (three right-handed neutrinos, plus a grain-scale mirror sector gapped by symmetric mass generation) but not derived. Thread closed.
+
 **Audit**: CORE_MODEL.md section V5 consolidates inputs, derivations and predictions; nine stale items were fixed (problems/AUDIT_2026-12-10.md).
 
 **Dark energy (v251–v255)**
@@ -41,7 +43,7 @@ Results v245–v267 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 - Interpretation recorded: Lambda is the 2D ledger's capacity (~1e122 cells, after Padmanabhan). Grain-scale corrections are suppressed by about 1e-122, so it adds no testable deviation (v255).
 
 **Failures recorded (with diagnoses)**
-v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264, v267. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
+v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264, v267, v268. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
 
 **Six live predictions** (problems/predictions_0209.md):
 1. The rotation sits on the 0.2091° ladder.
@@ -51,4 +53,4 @@ v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v25
 5. Space is open (Omega_k > 0).
 6. Black-hole area steps of 4 ln 3: tidal heating suppressed by at least 91% in high-spin inspirals.
 
-**Records**: claims registry (142 entries); problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (143 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
