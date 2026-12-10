@@ -756,3 +756,9 @@ claims:
     preregistration: code/collide_predeclared.md
     sha256: de3e46ac222c197629ef7ade1b2fea8a73f6c988a18ad7b143b0beea294e4e2d
     summary: "PASSED C1 (not killed); C2, C3 recorded. Expected visible collisions N ~ gamma sqrt(Omega_k) (H_f/H_i)^2 (Freivogel et al.); WMAP7 search N_s < 1.6 (68%, Feeney et al. 2011). C1: with Omega_k = 0.0018 the picture needs gamma (H_f/H_i)^2 < 38 - allowed. C2: if the child region is Planck-density (H_f = 1.41e18 GeV) and inflation in our bubble is at the r < 0.036 limit (H_i <= 6.07e13 GeV), (H_f/H_i)^2 >= 5.4e8 and the nucleation rate must be gamma < 7e-8 - natural for tunnelling (exponentially small). C3 joint signature: open curvature at 3 sigma makes collisions likelier; closed curvature kills both; a collision disc without open curvature contradicts the picture. No number of collisions is predicted."
+  - id: v251
+    title: "Horizon (holographic, Li 2004) dark energy vs DESI DR2 + Planck + Pantheon+ (code)"
+    result: failed
+    preregistration: code/hde_predeclared.md
+    sha256: 9798445b04fdc01116c282be61267d4e40fb2ab2f683c521656290eda3b18018
+    summary: "EXCLUDED (H2). rho_DE = 3 c^2 M_P^2 / L^2 with L the future event horizon. Best c = 0.72 gives chi2 worse than LambdaCDM by +44 (BAO +17, CMB +21, SN +7); CPL by contrast gains 6.6. Profile over c = 0.5-4 confirms the minimum (+45 at 0.7; +54 at 0.8; +116 at 1.0); early dark energy is negligible (Omega_DE(z = 1090) ~ 7e-5), so the failure is the late-time history: w = -1.11 today rising to -0.79 at z = 1 (crosses -1 the wrong way for DESI, which prefers w > -1 now and < -1 earlier). Meaning: the smooth horizon-sets-dark-energy rule, like the noise versions (v216, v217, v220), fails the data; Lambda stays an input. The numerical coincidence rho_Lambda ~ M_P^2 H_0^2 remains unexplained."

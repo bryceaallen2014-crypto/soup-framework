@@ -56,3 +56,13 @@ holes (area steps of 4 ln 3, v218; merger energy budgets); open curvature (v248)
 N ~ gamma sqrt(Omega_k) (H_f/H_i)^2; WMAP N_s < 1.6 => gamma (H_f/H_i)^2 < 38 at Omega_k = 0.0018. With a Planck-density child region
 and inflation at the current tensor limit, gamma < 7e-8 (natural). Joint signature: collisions and open curvature rise and fall
 together; a collision disc with flat or closed space would contradict the picture.
+
+## v251 (pre-registered, code/hde_predeclared.md): does the horizon set dark energy? Smooth version - EXCLUDED
+Li's holographic dark energy (dark energy fixed by the size of our future event horizon - the snowglobe's glass). Best fit is worse
+than plain Lambda by delta chi2 = +44 (profile over c confirms; early dark energy negligible). It crosses w = -1 the wrong way for
+DESI: phantom today (-1.11), quintessence-like at z = 1 (-0.79); DESI prefers the reverse.
+Pause and analyse. Diagnosis: tying the dark-energy density to the FUTURE horizon makes it grow as the horizon settles, giving the wrong
+time history. Possible fixes: other horizon choices (Hubble radius - known to fail to accelerate; apparent horizon; Granda-Oliveros
+cutoffs) - each a new model with its own free numbers, i.e. fishing. Decision: record; the horizon-dark-energy line is now closed in
+noise form (v216, v217, v220) and smooth form (v251). The size coincidence rho_Lambda ~ M_P^2 H0^2 (1/Lambda ~ horizon information,
+~1e122) is real but unexplained; Lambda stays an input.

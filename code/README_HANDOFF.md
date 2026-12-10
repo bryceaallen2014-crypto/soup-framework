@@ -1448,3 +1448,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v248 snowglobe: PASSED (not killed; Omega_k = 0.0018 +- 0.0012, open side 1.5 sigma; agrees with DESI+CMB). Snowglobe adopted as working picture. See problems/snowglobe.md.
 - v249 bounce curvature: FORK. Torsion bounce (Poplawski) -> closed; snowglobe -> open. Data 0.0018 +- 0.0012 lean open; kill lines +-1e-4 at 3 sigma. See problems/snowglobe.md.
 - v250 collide: PASSED (not killed). gamma (H_f/H_i)^2 < 38; Planck-density child gives gamma < 7e-8. Collisions tied to open curvature.
+- v251 hde: FAILED/EXCLUDED. Li holographic DE: delta chi2 +44 vs LCDM (best c 0.72); profile confirms; wrong-way w crossing. Horizon-DE closed (noise and smooth).
