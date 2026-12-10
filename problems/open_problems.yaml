@@ -206,7 +206,7 @@ problems:
     next: "problems/snowglobe.md. Adopted as the working picture (10 Dec). v249: CONFLICT - Poplawski's torsion bounce gives a CLOSED universe; fork SG-open vs SG-closed, decided by Omega_k (data lean open, 1.5 sigma). Possible reconciliation: bounce then an open bubble nucleates inside. Recorded 10 Dec (user): three layers - parent -> black hole (ledger overflow) -> child region in a separate part of the 2D sea -> our open bubble; boundary is distributed (each observer's horizon = the glass; black holes = the drains). Tests: CMB bubble-collision discs, draining signs at black holes, open curvature."
   - id: DE2
     title: "Meaning of dark energy: space emerging to balance 2D ledger and 3D bulk (Lambda = ledger capacity)"
-    status: closed
+    status: partial
     evidence: [v227, v251, v253, v254, v255, v267]
     depends_on: [SNOW1]
     kill_test: "Interpretation only (equivalent to standard cosmology in flat space). Becomes testable only if a Gyre-specific counting rule changes the equipartition law."
