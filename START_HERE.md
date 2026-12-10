@@ -29,7 +29,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v216 FAILED the literal rule: the same noise is ~3x the total density in the early universe (rms 2.73 alpha); quiet early needs
   alpha <= 0.05, leaving today's DE ~10x short. Bridge no rescue. Variants left (budget 3): ZAS model, horizon-links noise, positive-only.
   v217 FAILED: horizon-link noise off by 1e60; full link count = holographic DE: quiet early but wa = +0.44 vs DESI wa < 0.
-  Variants used 2/3. Line CLOSED: Lambda is an input. v220 spent the last variant (ZAS everpresent Lambda: delta chi2 +849 vs LCDM). Data: code/fetch_data.sh.
+  Variants used 3/3. Line CLOSED: Lambda is an input. v220 spent the last variant (ZAS everpresent Lambda: delta chi2 +849 vs LCDM). Data: code/fetch_data.sh.
 - Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos.
 
 ## Open
