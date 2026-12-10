@@ -32,7 +32,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   gives massless light with one speed (isotropic to 1.6%). v238 FAILED as designed: causal-set light test
   dominated by the finite sprinkled region (no verdict on relativity). v238b/c failed as graded; v238d PASS: the averaged
   light operator on random events depends only on the Lorentz invariant (5e-7). v239 PARTIAL: one-universe noise demands a smoothing
-  length >= 1e-20 m (radio) - below collider bounds but close. Open: ice rule on events; U/K (alpha).
+  length >= 1e-20 m (radio) - below collider bounds but close. Open: ice rule on events (scoped:
+  problems/R2_events_scope.md - Gauss law must come from gauge invariance, not a per-event rule); U/K (alpha).
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
