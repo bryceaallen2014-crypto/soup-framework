@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v247, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v248, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -47,6 +47,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v246: the slip as ONE nucleated vacuum bubble containing us (wall = 2D layer, one 2 pi twist; cf. Kaloper DEDE): exactly one
   crossing for every CMB line, isotropic by geometry. Signature: radio onset redshift varies across the sky. Cost: rate ~8 H0^4.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
+
+- Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;
+  no wrap-around. v248: predicts open space (Omega_k > 0); own fit 0.0018 +- 0.0012; kill = closed Omega_k < -1e-4 at 3 sigma.
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
 - Light rotation, reading A (v230: better as A', a global 2 pi slip of the twist at z_step; 'one' not derived; sign v232: rests on one assumption, same-sense release): one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).

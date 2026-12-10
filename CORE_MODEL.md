@@ -12,6 +12,8 @@
   Light operator averaged: exactly frame independent (v238d).
 - Required new scale: smoothing length l_k >= ~1e-20 m for clean single-universe light (v239); charge action less demanding (v244).
 - Inputs remain: alpha (U/K or the triangle coupling); the smoothing scale; Lambda; Koide phase 2/9.
+- Big picture (10 Dec): the snowglobe - our universe is a bubble, finite from outside, infinite and OPEN inside (Coleman-De Luccia
+  geometry); no wrap-around. Prediction Omega_k > 0; kill: closed curvature (v248, problems/snowglobe.md).
 
 ## V3. Version 3 summary (supersedes conflicting lines in sections 0-7)
 Bookkeeping only: collects results v207-v220 already in the registry; no new principle.

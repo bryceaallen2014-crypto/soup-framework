@@ -738,3 +738,9 @@ claims:
     preregistration: code/destep_predeclared.md
     sha256: aea9f3133b6dc2a3f11ab0a03f147a9ea8e0a7da8791a738f9ea2ee907317153
     summary: "FAILED S1, S2; S3 bounds recorded. Light-cone step model (direction-averaged), profile over 30 step redshifts. S1: best improvement over LambdaCDM is 3.8 in chi2 (z_w = 0.8), short of 6.2 (CPL gives 6.6). S2: the preferred step has the WRONG sign (D = -0.15: lower vacuum energy outside/earlier), opposite to DEDE discharge. S3 (95% upper bounds on the DEDE-sign step D): 0.004 (z_w 0.8), 0.023 (1.0), 0.035 (1.3), 0.10 (1.6), 0.18 (2.0). Meaning: the data give no support to a vacuum step at the wall; if the bubble of v246 exists its vacuum-energy step must be at most a few per cent of Lambda for walls at z 0.8-1.3. Reading A'' is not killed (it needs only the twist slip; the vacuum step size is free), but the hoped-for link to evolving dark energy is not there. Limits: direction-averaged; sharp step; wall energy ignored."
+  - id: v248
+    title: "The snowglobe picture (finite bubble outside, infinite open space inside): is space open, as predicted? (literature + own fit)"
+    result: passed
+    preregistration: code/snowglobe_predeclared.md
+    sha256: 74bef51243b946dde90349a7ad676aee538bbdeee38e7c8b1ab970c6cd1fb2ab
+    summary: "PASSED G1, G3 (literature read first, disclosed). Picture: our universe is a Coleman-De Luccia-type bubble - finite from outside, infinite from inside because insiders' equal-time slices never reach the wall; no wrap-around needed (none seen). Prediction: open space, Omega_k > 0; kill: closed curvature Omega_k < -1e-4 at > 3 sigma (Kleban-Schillo 2012). Own fit (DESI DR2 BAO + compressed Planck + Pantheon+): Omega_k = 0.0018 +- 0.0012 (open side, 1.5 sigma); Omega_k = -1e-4 at delta chi2 2.5 (G1: not killed); agrees with DESI DR2 + CMB 2.1 +- 1.1 e-3 (pull -0.2, G3). The size of Omega_k is not predicted. Limits: compressed CMB; LambdaCDM + Omega_k only."
