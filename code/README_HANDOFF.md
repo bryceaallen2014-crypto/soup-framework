@@ -1458,3 +1458,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v258 wallcmb: FAILED P1 (axial m=0 vs planar anomalies), P2 negative. 0.209 thread complete short of new data.
 - v259 smooth: no Gyre scale in window [5e-20, 1e-19] m (LOFAR 30 m vs colliders); closest (l_P^3 R_H)^(1/4) = 2.8e-20. Next: coarse-grained noise.
 - v260 coarse: window-averaged noise ~ N^-0.470+-0.012 (G1-G4 pass); l_k >= ~1e-31 m; v259 tension was a per-event artifact. Next: what sets l_k (open), or alpha.
+- v261 alpha2: alpha = 12.5 eps^3/beta; natural beta -> l_k 1.5-2.2 grains vs allowed >= 1e-31 m: FAIL. Next: induced coupling (beta -> 0, stiffness from matter).
