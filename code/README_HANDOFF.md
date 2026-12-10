@@ -1431,3 +1431,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - R2 feasibility survey: EM on causal sets formulable (Sverdlov 2008); emergent light survives disorder (Savary-Balents); ice-rule on random events giving Lorentz-invariant compact U(1) = not built anywhere. Next: classical toy on a random Delaunay graph.
 
 - v235 randlight: PASS (after disclosed amendment: walled box -> periodic box, flat tets). Angle links on random 3D points: gauge modes free, light modes 12/24/16 at the right speeds, error 1.05% -> 0.33%, monopoles integer and conserved. Limits: spatial only, classical, no ice rule. See problems/R2_charge.md.
+- v236 icerule: PASS. Three-state ice flows on 8000 random points: two states impossible (49.7% odd-degree grains), Coulomb phase (L/T 1.6e-5, flat T), defects deconfined with Coulomb-law weight (R^2 0.95 vs 0.72 exponential). Classical only. See problems/R2_charge.md.

@@ -46,3 +46,17 @@ Amendment before judging: the first run put random points on the cube walls; 395
 Meaning: the compact-U(1) ingredient (angles on links of a random grain graph) works on random points: light emerges with one speed and
 two polarisations and magnetic charge is automatically quantized. Not yet tested: random SPACETIME events (Lorentz), discrete link states
 with an ice rule (electric charge as defects), quantum light. Code: code/randlight.py; results code/randlight_2000.json, randlight_8000.json.
+
+
+## v236 (pre-registered, code/icerule_predeclared.md, SHA on file): an ice rule on random points - PASS
+Three-state links (-1, 0, +1) on a periodic Delaunay graph of 8000 random points; every flow pattern with zero net flow into each
+grain counted equally; sampled with a worm Monte Carlo in C (code/icerule_graph.py, icerule_worm.c, icerule_analyse.py; icerule.json).
+- I1 PASS: 49.7% of grains have an odd number of links, so a two-state (+-1) ice rule is impossible there - half the grains would be
+  forced to carry charge. A random grain graph needs a zero link state: three states, the same count as the H ledger.
+- I2 PASS: Coulomb phase. The coarse-grained flow is divergence-free (longitudinal/transverse 1.6e-5) and its transverse spectrum
+  is flat (ratio 1.00), i.e. an entropic Maxwell stiffness - the classical precondition for emergent light in quantum spin ice.
+- I3 PASS: a rule violation pair (+1, -1) is free (weight at large separation 0.99 of short) and its log-weight follows the
+  periodic Coulomb Green function (R^2 0.95) far better than a confining exponential (R^2 0.72).
+Meaning: on random grains, charges can be defects of a local Gauss-law rule, with Coulomb's law emerging. Together with v235 the
+compact-U(1) ingredient behind 0.209 deg now has a working random-grain realisation - classically. Still open: quantum dynamics
+(ring exchange; photon speed and the value of the coupling), random spacetime events (Lorentz), and the coupling's size (alpha).

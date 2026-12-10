@@ -61,12 +61,12 @@ problems:
   - id: R2
     title: "Charge and the electron: unit charge, spin-1/2, Coulomb law, g close to 2, and alpha (about 1/137)"
     status: partial
-    evidence: [v234, v235]
+    evidence: [v234, v235, v236]
     depends_on: [R1]
     kill_test: "Sharp target from K2 candidate 3: knot twist charge screened to 0.303 (= sqrt(4 pi alpha)) of the topological charge sqrt(hbar c eps0)."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "v234 (problems/R2_charge.md): charge quantization needs a COMPACT U(1); quantum spin ice shows how (discrete states + local ice rule = Gauss law; charges are defects). Gyre would need bulk grains with internal states and an ice rule on random events, keeping Lorentz symmetry. This is the route that would make 0.209 deg derived. v235: compact angle links on a RANDOM 3D point set give correct light (1.05% -> 0.33% error) and exactly quantized, conserved monopoles - randomness does not break it. Next: an ice rule with discrete link states on random points, then on random spacetime events."
+    next: "v234 (problems/R2_charge.md): charge quantization needs a COMPACT U(1); quantum spin ice shows how (discrete states + local ice rule = Gauss law; charges are defects). Gyre would need bulk grains with internal states and an ice rule on random events, keeping Lorentz symmetry. This is the route that would make 0.209 deg derived. v235: compact angle links on a RANDOM 3D point set give correct light (1.05% -> 0.33% error) and exactly quantized, conserved monopoles - randomness does not break it. v236: three-state links on random points obey an ice rule with a Coulomb phase and free 1/r-type charges; two-state links fail (half the grains forced charged). Next: quantum ring-exchange dynamics (emergent photon speed), then random spacetime events."
   - id: R3
     title: "Chirality: left- and right-handed particles treated differently (weak force)"
     status: partial
