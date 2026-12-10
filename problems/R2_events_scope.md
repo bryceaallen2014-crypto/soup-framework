@@ -87,3 +87,16 @@ analytically (it is a sum of exponentials over powers - exponential-integral fun
 damping 100-1000x below the frequency; or subtract the known divergent pieces analytically before integrating.
 Suggestive, not graded: at w = 0.2 and 0.4 the response is -3.2 to -3.4, within ~5% of the Maxwell value -10/pi.
 Decision: rebuild the calculation with analytic boost integration before drawing any physics conclusion.
+
+
+## v243b (pre-registered, code/triwave2_predeclared.md): wave response by exact expansion - PASS
+Expanding in the frequency: S(w) = S0 + w^2 S2 + ...  (code/triwave2.py, triwave2_lib.py, triwave2_one.py, triwave2.json)
+- The triangle phase average is |T|^2 = 1 - (phi1^2 - phi1 phi2 + phi2^2)/18 + ... (checked to 1e-14 at 40 digits).
+- S0 = -10/pi (reproduces v241b). S2 with the derived weight diverges ONLY logarithmically: -13.48, -20.87, -28.27, -35.66 for
+  damping 1e-3 ... 1e-6, equal steps of -7.392 per decade (second differences 5e-5 of the step). The old weight diverges as delta^-6.
+- At finite frequency the frequency replaces the damping, so S(w) = -10/pi + w^2 (3.21 ln w + B) + ...: a massless photon with
+  Maxwell's strength, plus a mild log running - the same structure known for the scalar causal-set wave operator.
+- Disclosure: a first 30-digit pass lost the two smallest dampings to the 1e30-1e36 cancellation; rerun at 80 digits.
+Thread status: on random spacetime events, angle links + a derived, order-only triangle weight give, on average, Maxwell's
+action for constant fields (v241b), on integer counts on real sprinklings (v242), and for waves to second order (v243b).
+Remaining: single-sprinkling noise of the triangle action.
