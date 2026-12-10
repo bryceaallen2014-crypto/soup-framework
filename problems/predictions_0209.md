@@ -68,3 +68,15 @@ Gyre version: one bubble of new vacuum nucleates after recombination; its wall i
   Typical nucleation redshift 1.3 (0.8-2.0), so reionization-era light is rotated too: LiteBIRD ratio 1 (as A'-late).
 Possible bonus (not tested): in DEDE the vacuum energy steps down inside the bubble, so distant supernovae beyond the wall would sit
 in a different vacuum - an evolving-dark-energy-like signal at z ~ 1. Worth a pre-registered look against DESI.
+
+
+## v247 (pre-registered, code/destep_predeclared.md): a vacuum step at the bubble wall vs DESI + Planck + Pantheon+ - FAILED
+Light-cone step in dark energy at redshift z_w, amplitude D, profiled over z_w = 0.1-3 (code/destep.py, destep.json).
+- S1 FAIL: best gain over LambdaCDM is 3.8 in chi2 (needed 6.2; CPL gains 6.6).
+- S2 FAIL: the data lean to the opposite sign (D = -0.15 at z_w = 0.8: LOWER vacuum energy beyond the wall), not DEDE's discharge.
+- S3: a DEDE-sign step is limited (95%) to D < 0.004, 0.023, 0.035, 0.10, 0.18 for z_w = 0.8, 1.0, 1.3, 1.6, 2.0.
+Pause and analyse. Diagnosis: DESI's evolving-dark-energy preference is not a step up into the past; it prefers dark energy that was
+lower at z ~ 1 than today (or a bump near z ~ 0.5), the opposite of a discharge seen from inside. Possible fixes: none needed for
+0.209 deg - reading A'' requires only the twist slip at the wall, and the vacuum step may be tiny. A direction-dependent supernova test
+(the bubble is off-centre) could still look for a small step. Decision: record the bound; keep A'' with "vacuum step <~ few % of Lambda";
+drop the hoped-for link to DESI.
