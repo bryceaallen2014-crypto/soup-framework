@@ -198,9 +198,9 @@ problems:
   - id: SG1
     title: "The snowglobe: is our universe a bubble that is finite outside and infinite (open) inside?"
     status: partial
-    evidence: [v225, v248]
+    evidence: [v225, v248, v249]
     depends_on: []
     kill_test: "Closed spatial curvature Omega_k < -1e-4 at > 3 sigma kills it (Kleban-Schillo). Now: Omega_k = 0.0018 +- 0.0012 (own fit; DESI DR2 + CMB 2.1 +- 1.1 e-3)."
     variants_used: 0
     rank: {payoff: 2, odds: 2, cost: 1}
-    next: "problems/snowglobe.md. Adopted as the working picture (10 Dec). Open: does the bubble's size or curvature follow from the black-hole bounce; how the v246 slip bubble sits inside it."
+    next: "problems/snowglobe.md. Adopted as the working picture (10 Dec). v249: CONFLICT - Poplawski's torsion bounce gives a CLOSED universe; fork SG-open vs SG-closed, decided by Omega_k (data lean open, 1.5 sigma). Possible reconciliation: bounce then an open bubble nucleates inside."

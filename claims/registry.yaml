@@ -744,3 +744,9 @@ claims:
     preregistration: code/snowglobe_predeclared.md
     sha256: 74bef51243b946dde90349a7ad676aee538bbdeee38e7c8b1ab970c6cd1fb2ab
     summary: "PASSED G1, G3 (literature read first, disclosed). Picture: our universe is a Coleman-De Luccia-type bubble - finite from outside, infinite from inside because insiders' equal-time slices never reach the wall; no wrap-around needed (none seen). Prediction: open space, Omega_k > 0; kill: closed curvature Omega_k < -1e-4 at > 3 sigma (Kleban-Schillo 2012). Own fit (DESI DR2 BAO + compressed Planck + Pantheon+): Omega_k = 0.0018 +- 0.0012 (open side, 1.5 sigma); Omega_k = -1e-4 at delta chi2 2.5 (G1: not killed); agrees with DESI DR2 + CMB 2.1 +- 1.1 e-3 (pull -0.2, G3). The size of Omega_k is not predicted. Limits: compressed CMB; LambdaCDM + Omega_k only."
+  - id: v249
+    title: "Does Gyre's black-hole torsion-bounce origin give the open space the snowglobe needs? (literature + v248 data)"
+    result: partial
+    preregistration: code/bounce_curv_predeclared.md
+    sha256: 4330721faf3bd695264a947632cd52862263092a1f780c3014716dd98ec172a2
+    summary: "FORK RECORDED (K1 confirmed, K2 conflict, K3 data). K1: Poplawski's torsion bounce makes a CLOSED (k = +1), nearly flat universe on the far side of the horizon (arXiv:1410.3881; closed-universe condition in 1808.08327). K2: the snowglobe (v248) needs OPEN, infinite space - the two Gyre pieces predict opposite curvature signs; recorded as fork SG-fork (snowglobe/open vs bounce/closed). K3: data lean open (0.0018 +- 0.0012, 1.5 sigma); a closed value is 1.6 sigma away, an open detection beyond +1e-4 is 1.4 sigma away - neither branch is threatened yet. Kill lines: closed Omega_k < -1e-4 at 3 sigma kills the snowglobe; open Omega_k > +1e-4 at 3 sigma kills the closed bounce (as a source of OUR universe). A null result decides nothing (inflation can make |Omega_k| tiny)."

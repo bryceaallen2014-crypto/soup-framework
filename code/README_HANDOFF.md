@@ -1446,3 +1446,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v246 bubble: PASSED (B1 400k/400k lines cross exactly once; B3 onset-z anisotropy median 4). Cost: rate ~8 H0^4; nucleation z ~1.3. See problems/predictions_0209.md.
 - v247 destep: FAILED (S1 gain 3.8 < 6.2; S2 sign opposite). DEDE-sign step bounded: D < 0.004/0.023/0.035/0.10/0.18 at z_w 0.8/1.0/1.3/1.6/2.0. A'' kept (needs only twist slip).
 - v248 snowglobe: PASSED (not killed; Omega_k = 0.0018 +- 0.0012, open side 1.5 sigma; agrees with DESI+CMB). Snowglobe adopted as working picture. See problems/snowglobe.md.
+- v249 bounce curvature: FORK. Torsion bounce (Poplawski) -> closed; snowglobe -> open. Data 0.0018 +- 0.0012 lean open; kill lines +-1e-4 at 3 sigma. See problems/snowglobe.md.

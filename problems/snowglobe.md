@@ -17,3 +17,16 @@ Own fit (DESI DR2 BAO + compressed Planck + Pantheon+; code/snowglobe.py, snowgl
   Omega_k = 0.0018 +- 0.0012 - open side, 1.5 sigma from flat; Omega_k = -1e-4 disfavoured by delta chi2 = 2.5 (not a kill).
   Agrees with DESI DR2 + CMB (2.1 +- 1.1 e-3; pull -0.2).
 Next decider: surveys reaching sigma(Omega_k) ~ 1e-3 or better (DESI final, Euclid, 21 cm). A clear closed result kills the snowglobe.
+
+
+## v249 (pre-registered, code/bounce_curv_predeclared.md): conflict with the black-hole bounce origin - FORK
+Literature: Poplawski's torsion bounce (the Gyre origin, C10, v225) produces a CLOSED (k = +1), nearly flat universe beyond the horizon
+- finite volume, a 3-sphere. The snowglobe needs OPEN, infinite space. Two Gyre pieces now predict opposite signs of curvature.
+FORK SG (to be decided by data, not taste):
+- SG-open (snowglobe): infinite open interior; origin by bubble nucleation (Coleman-De Luccia) rather than a plain collapse bounce;
+  dies if Omega_k < -1e-4 at 3 sigma.
+- SG-closed (bounce): finite closed interior (a 3-sphere, "infinite-looking" only because it is far larger than our horizon); dies if
+  Omega_k > +1e-4 at 3 sigma.
+Data now: Omega_k = 0.0018 +- 0.0012 (v248) - leans open, 1.4-1.6 sigma from either kill line. Next surveys (sigma ~ 1e-3 and below)
+can decide. Until then both branches stay; the snowglobe remains the working picture by the user's choice (10 Dec).
+Possible reconciliation to test later: a black-hole interior that nucleates an open bubble (bounce first, then a CDL bubble inside).
