@@ -100,3 +100,13 @@ Expanding in the frequency: S(w) = S0 + w^2 S2 + ...  (code/triwave2.py, triwave
 Thread status: on random spacetime events, angle links + a derived, order-only triangle weight give, on average, Maxwell's
 action for constant fields (v241b), on integer counts on real sprinklings (v242), and for waves to second order (v243b).
 Remaining: single-sprinkling noise of the triangle action.
+
+
+## v244 (pre-registered, code/trinoise_predeclared.md): single-universe noise of the triangle action - PASS (no kill)
+Noise-to-signal ~ 1.8 eps^2.58 T^3.63 (code/trinoise.c, trinoise_analyse.py, trinoise.json). Wider smoothing helps (M1). Required
+smoothing for clean fields: >= 1.8e-25 m (visible) and >= 3.0e-23 m (1 m radio) - below the 1e-19 m kill line and below light's own
+requirement (v239), so light remains the binding constraint (~1e-20 m). The T-growth is steep because the test field is constant;
+real waves are tempered by their phase average, so this is conservative.
+THREAD COMPLETE (toy level): random spacetime events -> angle links -> derived order-only triangle weight -> on average exactly
+Maxwell (constant fields v241b, integer counts on sprinklings v242, waves v243b), Gauss's law from gauge invariance, quantized charge
+from compactness, light frame-independent (v238d), single-universe noise acceptable given a smoothing length ~1e-20 m (v239, v244).
