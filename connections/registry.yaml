@@ -122,9 +122,9 @@ connections:
     theories: [Einstein-Cartan torsion cosmology, black-hole cosmology, soup bubble]
     link: "With spin-torsion coupling, collapse inside a black hole can bounce into an expanding universe, and the bounce can replace inflation."
     grade: 2
-    soup_grade: 2
-    soup_link: "The soup used Poplawski's bounce equations directly: inflation ends at 4.2e18 GeV, about 1.6e5 times too hot for the knot scale the soup needs (v152, failed); inherited matter excess is diluted away (v153)."
-    soup_tests: [v152, v153]
+    soup_grade: 3
+    soup_link: "The soup used Poplawski's bounce equations directly: inflation ends at 4.2e18 GeV, about 1.6e5 times too hot for the knot scale the soup then needed (v152, failed); inherited matter excess is diluted away (v153). Rechecked under CORE_MODEL v3 (v225): v152's target is obsolete (hierarchy = QCD running), the bounce peaks at 0.81 T_Planck, and a published spectrum calculation reports viable n_s and r, so a black-hole origin of our bubble is CONSISTENT with the soup; the matter excess must still form after the bounce. Picture: the parent hole's horizon is a honeycomb layer whose area may set the bubble's bit budget (v215, untested)."
+    soup_tests: [v152, v153, v225]
     sources:
       - "Poplawski, Cosmology with torsion: an alternative to cosmic inflation, Phys. Lett. B 694 (2010) 181, arXiv:1007.0587"
     caveats: "Einstein-Cartan cosmology is a minority approach; its predictions are not yet distinguished from standard inflation by data."

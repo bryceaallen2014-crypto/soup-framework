@@ -9,6 +9,8 @@ Results v200–v224 (9 Dec 2026). Every test pre-registered with SHA-256 hashes 
 - Light rotation is testable at every redshift: reading A predicts a 0.209° step at a late wall (radio jets now 0.4 ± 0.9°; ~4–6×10⁵ sources needed, v222); neither reading predicts sky-varying rotation, so a detected anisotropy would kill both (v221).
 - Chirality route (v224): a discrete bulk can carry the one-handed weak force only if all anomalies cancel, which needs one right-handed neutrino per generation plus a Planck-mass mirror sector.
 
+- Black-hole origin of the bubble rechecked (v225): consistent with the current model (the old v152 objection is obsolete); the matter excess must form after the bounce.
+
 **Failures recorded**
 - Fine-structure constant from topology (v201), Koide phase from gates (v202), neutrino Koide (v200, plain form).
 - Grain-scale twist wall too heavy (v203); reading B quintessence twist gives too little rotation (v205); no mechanism fixes the twist field's stiffness and mass (v206).

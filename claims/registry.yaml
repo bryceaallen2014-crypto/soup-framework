@@ -576,3 +576,9 @@ claims:
     preregistration: code/chiral_predeclared.md
     sha256: e398f0650d2c1a2daefe993b21dac83b57b9e3058bcdf38927e6cbae24e138b2
     summary: "A discrete, local bulk with exact gauge symmetry can carry one-handed fermions only if all anomalies cancel; mirror partners are then gapped by symmetric mass generation at the grain scale. With the Spin-Z4 symmetry X = 5(B-L) - 4Y exact, the mod-16 anomaly requires 16 Weyl fermions per generation: one right-handed neutrino per generation (or an extra topological sector). Consistent with all data; only weakly testable. Prior art: Garcia-Etxebarria-Montero 2019, Razamat-Tong 2020, Tong 2021, Wang-You 2022."
+  - id: v225
+    title: "Black holes as the origin of 3D bubbles, rechecked under CORE_MODEL v3 (paper + literature)"
+    result: passed
+    preregistration: code/bhorigin_predeclared.md
+    sha256: 234ea3c17e9fd6af34643b80ad91931f20a22b4bd5e292995d6230699f624740
+    summary: "Consistent. B1 v152's failure (bounce too hot for a 1e13 GeV knot-setting scale) is obsolete: v3 sets the hierarchy by QCD running and needs no setting scale. B2 bounce peak 9.9e18 GeV = 0.81 T_Planck. B3 Desai-Poplawski 2016 report r ~10x below limits and n_s matching Planck (only ~20 e-folds before the end, some parameter range). B4 record: Gaztanaga et al.'s closed curvature (-0.07 +- 0.02 <= Omega_k < 0) vs DESI DR2+CMB 0.0023 +- 0.0011: even the edge is 2.1 sigma off. B5 matter excess must form after the bounce (v153)."
