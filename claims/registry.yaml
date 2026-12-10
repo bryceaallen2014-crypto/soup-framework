@@ -492,3 +492,9 @@ claims:
     preregistration: code/logdrift_predeclared.md
     sha256: 337a82055911d07bea17850440bbacb21390c40809372a815de564da2f4d4ca3
     summary: "New idea (reading C): matter sources the twist; matter-era drift 2 beta per e-fold. Predicts reionization/CMB rotation ratio R = 0.30 (reading A: 1). Fit needs f = 1.5 beta M_P < 1.25e16 GeV under Cassini. Owed: equivalence-principle and CP checks."
+  - id: v211
+    title: "Reading C: equivalence-principle and CP checks (paper)"
+    result: passed
+    preregistration: code/readingC_checks_predeclared.md
+    sha256: d9e28623f034eb1ed2620ee71ad6e0534358003536df33dce4174c27228eeca6
+    summary: "MICROSCOPE-level EP needs beta < 7e-7, so f < 2.6e12 GeV (still fine, no walls); induced EDMs ~1e-56 e cm. Reading C survives; its test is the reionization/CMB rotation ratio 0.30."

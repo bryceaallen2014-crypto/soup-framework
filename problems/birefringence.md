@@ -92,3 +92,10 @@ Conclusion: no soup mechanism fixes both numbers. Reading A's light-rotation ang
   limits are far tighter; (2) a field that couples to matter as a scalar AND to light's helicity as a pseudoscalar violates CP:
   check monopole-dipole force and electric-dipole-moment limits; (3) future: BepiColombo-level gamma tests reach beta ~ 1e-3.
 Readings now on record: A (late wall, R = 1, beta = alpha/2 exactly), C (matter-sourced drift, R ~ 0.30, beta fitted). B failed (v205).
+
+## v211 (pre-registered, code/readingC_checks_predeclared.md): reading C's equivalence-principle and CP checks - PASS (with a tighter coupling)
+- EP: materials differ by ~1e-3 in electromagnetic binding (or baryon number per mass), so eta ~ 2 beta^2 x 1e-3 < 1e-15 needs
+  beta < 7e-7 (much tighter than Cassini's 3.4e-3). Then f = 1.5 beta M_P < 2.6e12 GeV. Sub-Planckian; no walls, so no wall limit. PASS.
+  Consequence: the fifth force is far too weak for BepiColombo; reading C's only near-term test is the rotation ratio R = 0.30.
+- CP: induced EDMs ~ 1e-56 e cm, about 30 orders below limits. PASS.
+- Order-of-magnitude estimates; a composition-specific calculation would sharpen the beta limit, not change the conclusion.
