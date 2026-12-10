@@ -189,3 +189,13 @@ first (convention-based) chain gave beta < 0, so the sign is a CONSISTENCY RELAT
   matter (not antimatter) + same-sense release  =>  clockwise rotation.  CP mirror (antimatter universe) => anticlockwise.
 Corollary (testable in principle): the chain needs the primordial (hyper)magnetic helicity to be positive; intergalactic magnetic fields
 of negative helicity would break it (Kamada-Long also need positive). Literature check of measured intergalactic helicity sign: owed.
+
+### v232 follow-up (literature, 2026-12-09): intergalactic magnetic helicity sign - NO measurement; sign thread closed
+- Tashiro, Chen, Ferrer, Vachaspati (MNRAS Lett. 445, L41, 2014) reported a parity-odd signal in Fermi-LAT diffuse gamma rays,
+  interpreted as LEFT-handed (negative) helicity, ~1e-14 G on ~10 Mpc scales - opposite to what the v232 chain needs.
+- Re-analysis with >11 years of data (Kachelriess & Martinez, Phys. Rev. D 102, 083001, 2020): the 2.5-year hint was a statistical
+  fluctuation (look-elsewhere effect neglected). Current status: no detected helicity of either sign.
+- The field Kamada-Long need (B0 ~ 1e-17 G, coherence ~1e-3 pc) lies far below the coherence lengths the blazar-halo method probes
+  (~10 Mpc - 10 Gpc, Long & Vachaspati 2015). So L3/L4 are not testable this way soon.
+Verdict: the v232 chain stands untested and uncontradicted. Sign thread closed: beta > 0 is a consistency relation resting on one
+assumption (same-sense release), with no current external check.
