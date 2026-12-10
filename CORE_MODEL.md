@@ -10,7 +10,7 @@
   derived integer-count weight g(n') whose Poisson mean is e^{-xi} P*(xi), P* = 1 - (9/5) xi + (7/10) xi^2 - (1/15) xi^3, xi = eps V(x,z).
   Averaged: exactly Maxwell for steady fields (v241b), on real sprinklings (v242), for waves with mild log running (v243b).
   Light operator averaged: exactly frame independent (v238d).
-- Required new scale: smoothing length l_k >= ~1e-20 m for clean single-universe light (v239); charge action less demanding (v244).
+- Smoothing length l_k: per-event noise suggested >= ~1e-20 m (v239, v259), but noise averages down over a wavelength region as N^-0.47 (v260), so l_k >= ~1e-31 m suffices; allowed range ~1e-31 - 1e-19 m. Charge action less demanding (v244).
 - Inputs remain: alpha (U/K or the triangle coupling); the smoothing scale; Lambda; Koide phase 2/9.
 - Big picture (10 Dec): the snowglobe - our universe is a bubble, finite from outside, infinite and OPEN inside (Coleman-De Luccia
   geometry); no wrap-around. Prediction Omega_k > 0; kill: closed curvature (v248, problems/snowglobe.md).

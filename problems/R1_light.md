@@ -71,3 +71,20 @@ Pause and analyse. Diagnosis: the requirement is built on a per-event noise comp
 region-size exponent was already mispredicted in v239). Possible fixes: measure the noise of the operator's output smoothed over many
 events (what a physical wave actually samples), and pin the noise exponents with larger runs. Decision: firm up the requirement first;
 do not hunt for a mechanism for a window that may be an artifact.
+
+
+## v260 (pre-registered, code/coarse_predeclared.md, SHA on file): coarse-grained noise - PASSED; v259 tension resolved
+A real wave samples every event in a wavelength-sized region, so what matters is the operator's output averaged over that region.
+One sprinkling covers an 8^4 block of base events (cone depth 6), 24 sprinklings, same operator as v239 (code/coarse.c,
+coarse_analyse.py, coarse.json):
+- G1 PASS: the window-averaged noise falls as N^-0.470 +- 0.012 (N = events averaged), nearly independent events (1/2).
+- G2 PASS: boosted wave 0.486; wider smoothing (eps 0.1) 0.473 and 0.475.
+- Direct check: over a 4096-event block the noise (0.010) is already a quarter of the wave's own term (0.04).
+- G4 PASS: per-event noise 0.53 vs v239's 0.50.
+- G3 (consequence): averaging over the ~(lambda/l_P)^4 events in a wavelength region, the required smoothing length falls to
+  ~1e-31 m (8e-32 m for 30 m waves, 1.2e-31 m for 1 km) - a few thousand Planck lengths, 12 decades under the collider line.
+  The tension would only come back if the exponent fell below ~0.03-0.05 at large scales.
+Meaning: v259's tight window was an artifact of comparing one event's noise with one event's signal. The allowed range for l_k is
+now ~1e-31 to 1e-19 m. Gyre's light is safe from collider bounds, and the smoothing length is no longer forced to a special value;
+the open question becomes what sets it, not whether one exists. Post hoc (not graded): several v259 candidates now sit inside the
+range (132 TeV knots 1.5e-21 m; mixed Planck-horizon lengths for b = 1/8 to 1/4), so the window does not single any out.
