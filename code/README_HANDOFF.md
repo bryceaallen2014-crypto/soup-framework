@@ -1396,3 +1396,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v205 (fe7f6e7b) readingB.py: periodic quintessence twist gives beta <= 0.022 deg with c_gamma = 1 (FAIL); reading A stands.
 - v206 (9b8e4999) low-energy twist mode: no soup mechanism fixes f and m (FAIL); alpha/2 prediction unaffected.
 - v207 (r5) Lorentz: rest-frame grain medium fails (Collins et al.); grains = random spacetime events (causal sets, C19); C13 demoted; PPN check owed.
+- v208 (ppn) two-field gravity fails preferred-frame tests without flow; with flow = GR 3+1 / river model (C20).

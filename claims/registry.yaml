@@ -474,3 +474,9 @@ claims:
     preregistration: code/r5_predeclared.md
     sha256: bf075a7a9c45cfe6683407d61a8efe1a4995aa79bb46d1085533db1748840402
     summary: "Rest-frame medium (crystal etc.) fails: loop-induced Lorentz violation (Collins et al. 2004). Random spacetime events (causal sets, Bombelli-Henson-Sorkin theorem) pass and keep the counting results; crystal gravity C13 demoted to analogy; PPN preferred-frame check of v173 owed. New connection C19."
+  - id: v208
+    title: "Preferred-frame check of the two-field gravity rule (paper)"
+    result: failed
+    preregistration: code/ppn_predeclared.md
+    sha256: b88f10c5ddc495962941b3fcc131f5744163103f20b68b346f36203e4ed0118a
+    summary: "Rulers + clocks with no flow term: alpha1 = -8, alpha2 = -1 vs limits 4e-5, 1.8e-4 (stratified theory, ruled out). Adding grain flow as the shift gives GR 3+1 / river model (C20): consistent, not predictive; flow must be field, not streaming grains."

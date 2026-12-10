@@ -93,7 +93,7 @@ problems:
     kill_test: "Compare the soup grain size with existing limits on direction-dependent light speed."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v207: rest-frame medium fails (Collins et al.); grains re-read as random spacetime events (causal sets, C19), which keep Lorentz symmetry. Owed: preferred-frame (PPN alpha1, alpha2) check of the two-field gravity rule v173. Earlier: paper pass for light (quadratic scale ~1.7e19 GeV)."
+    next: "v207: rest-frame medium fails (Collins et al.); grains re-read as random spacetime events (causal sets, C19), which keep Lorentz symmetry. v208: rulers + clocks alone fail (alpha1 = -8, alpha2 = -1); with flow as the shift it is GR 3+1 / river model (C20). R5 done as far as paper allows. Earlier: paper pass for light (quadratic scale ~1.7e19 GeV)."
   - id: SG1
     title: "Strong gravity: horizon, merger ringdown and spin"
     status: partial

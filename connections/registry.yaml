@@ -246,3 +246,16 @@ connections:
       - "Collins, Perez, Sudarsky, Urrutia, Vucetich, Lorentz invariance and quantum gravity: an additional fine-tuning problem?, Phys. Rev. Lett. 93 (2004) 191301"
       - "Ahmed, Dodelson, Greene, Sorkin, Everpresent Lambda, Phys. Rev. D 69 (2004) 103523"
     caveats: "Causal sets lack a full dynamics; the Lambda estimate is order-of-magnitude."
+  - id: C20
+    title: "Rulers, clocks and flow: GR's 3+1 split and the river model of black holes"
+    theories: [ADM formalism, river model (Hamilton-Lisle), analogue gravity, soup two-field gravity]
+    link: "Any spacetime splits into a spatial metric (rulers), lapse (clock rate) and shift (flow of space); for black holes the flow is space falling in at the escape speed."
+    grade: 4
+    soup_grade: 2
+    soup_link: "v208 (problems/ppn_check.md): rulers + clocks alone fail preferred-frame tests (alpha1 = -8, alpha2 = -1); with the grains' flow as the shift it is GR's 3+1 form, matching the soup's 'black holes = flow in'."
+    soup_tests: [v173, v174, v208]
+    sources:
+      - "Arnowitt, Deser, Misner, The dynamics of general relativity (1962), arXiv:gr-qc/0405109"
+      - "Hamilton, Lisle, The river model of black holes, Am. J. Phys. 76 (2008) 519, arXiv:gr-qc/0411060"
+      - "Will, The confrontation between general relativity and experiment, Living Rev. Relativ. 17 (2014) 4"
+    caveats: "The 3+1 split is a rewriting of GR; flow is a coordinate choice, not a material current."
