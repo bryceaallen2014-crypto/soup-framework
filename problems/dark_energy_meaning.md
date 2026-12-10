@@ -33,3 +33,22 @@ to the future horizon (v251), black holes as the source (v253 inconclusive, v254
 - Information-only drain: would add a term, but no Gyre rule fixes its size.
 Conclusion: Planck-scale ledger structure cannot show up in today's expansion (suppressed by 1e-122). "Lambda = ledger capacity" stays an
 interpretation; only a macroscopic rule (for example, for how fast information drains into children) could turn it into a test.
+
+
+## v267 (pre-registered, code/cosminH_predeclared.md, SHA on file): CosMIn vs branch H - FAIL (tension between adopted pieces)
+(code/cosminH.py, cosminH.json; earlier work: code/gravity/cosmin.py, left.py, bits - Dec 6, before branch H)
+- The one existing route from the ledger to Lambda's VALUE is CosMIn (Padmanabhan & Padmanabhan): Lambda follows from the inflation
+  scale if the cosmic information budget is fixed. Gyre's Dec 6 rule W1 sets the budget to one ledger cell's surface (mu = r^2 / l_P^2,
+  mu = 1 = Padmanabhan's 4 pi). Allowed: 0.337 <= mu <= 1.042.
+- Branch H (decided Dec 9) stores one trit per 4 ln 3 Planck areas on a honeycomb: mu = 1.269. That needs an inflation scale of
+  9e21 GeV - 660,000 x above the B-mode limit, and above the Planck scale. Square or random packing of trits also fails (mu 1.10, 1.21).
+- This was never re-checked when H was adopted (C22). It is the same exclusion Dec 6's X1 found for random trits.
+
+Pause and analyse.
+- Diagnosis: three-state cells carry more information per cell than the CosMIn budget allows; with a fixed ledger density (A/4) the
+  cells are larger, the budget bigger, and the required inflation scale rises exponentially (V^1/4 ~ exp(6 pi^2 mu)).
+- Possible fixes: (1) keep H; CosMIn is not Lambda's mechanism; Lambda stays an input (no change elsewhere). (2) keep CosMIn; revisit
+  the LH1 fork toward bits / branch L (random/bit: mu 0.765, inflation ~1e9 GeV - but then X2 (plateau n_s fails) and X3 (thermal
+  leptogenesis fails) come back). (3) a different budget rule - a new variant that must be justified before being tried.
+- Questions for the user: LH1 was your decision. Which do you prefer - (1), (2), or have me look for a justified (3)?
+- Decision pending the user. Until then: Lambda stays an input; branch H stands; the tension is recorded in CORE_MODEL V5.

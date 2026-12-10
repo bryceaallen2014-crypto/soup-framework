@@ -21,6 +21,8 @@
 - Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
 - Lambda: interpretation only (ledger capacity ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
+- TENSION (v267, user decision pending): CosMIn, the one route from the ledger to Lambda's value, works with a bit-valued ledger
+  (Dec 6 rule W1) but not with branch H's trits (mu 1.27 > 1.042). Under H, Lambda stays an input.
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).
 **Live predictions (problems/predictions_0209.md current sheet)**
 1. CMB rotation on the 0.2091 deg ladder (v245). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step

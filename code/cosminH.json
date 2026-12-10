@@ -1,0 +1,27 @@
+{
+ "window": [
+  0.3367303735113609,
+  1.0423142755689792
+ ],
+ "hex (branch H)": {
+  "mu": 1.268568201195128,
+  "V14_GeV": 9.223616560992782e+21,
+  "allowed": false,
+  "factor_over_Bmode": 658829.7543566274
+ },
+ "square": {
+  "mu": 1.0986122886681098,
+  "V14_GeV": 3.9263955836949626e+17,
+  "allowed": false,
+  "factor_over_Bmode": 28.045682740678306
+ },
+ "random": {
+  "mu": 1.2127566610990954,
+  "V14_GeV": 3.3849034220539786e+20,
+  "allowed": false,
+  "factor_over_Bmode": 24177.881586099847
+ },
+ "phi_max_allowed_for_trits": 0.7451507016249354,
+ "H1": "FAIL",
+ "H2": "FAIL"
+}

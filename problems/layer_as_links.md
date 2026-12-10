@@ -78,3 +78,8 @@ gyre's horizon IS such a code.
   Hawking lifetime width (H must then say why).
 Meaning: branch H stands or falls with the first loud high-spin 3G event or the first LISA EMRI (late 2030s). A measured tidal heating
 consistent with GR kills H and revives branch L (causal links).
+
+
+## v267: tension with CosMIn (see problems/dark_energy_meaning.md)
+Branch H's trit cell puts the CosMIn budget at mu = 1.27 (allowed <= 1.042): with Gyre's Dec 6 rule W1, H cannot fix Lambda through
+CosMIn. Either Lambda stays an input under H, or LH1 is revisited (bits fit). User decision pending.
