@@ -1,5 +1,18 @@
 # Core 3D model of the gyre (version 3, 2026-12-09 night, state at v220; versions 2 and 1 kept below for the record)
 
+## V4. Charge and light from the grains (10 Dec 2026, v234-v244; adds to V3, supersedes nothing)
+- Light-rotation prediction 0.209 deg needs a compact U(1): quantized charge, periodic twist (v234).
+- On random points in space: angle-valued links -> light (one speed, two polarizations) and whole-number monopoles (v235); three-state
+  links + ice rule -> Coulomb phase, free Coulomb charges; two states fail on random graphs (v236); uniform ring exchange -> massless
+  isotropic photon, c = 0.557 sqrt(UK) per grain spacing (v237).
+- On random spacetime events (the model's grains): Gauss's law is not imposed per event (each event has infinitely many links); it
+  follows from gauge invariance of the action. Action = sum over causal triangles x < y < z of g(n') (1 - cos holonomy), with the
+  derived integer-count weight g(n') whose Poisson mean is e^{-xi} P*(xi), P* = 1 - (9/5) xi + (7/10) xi^2 - (1/15) xi^3, xi = eps V(x,z).
+  Averaged: exactly Maxwell for steady fields (v241b), on real sprinklings (v242), for waves with mild log running (v243b).
+  Light operator averaged: exactly frame independent (v238d).
+- Required new scale: smoothing length l_k >= ~1e-20 m for clean single-universe light (v239); charge action less demanding (v244).
+- Inputs remain: alpha (U/K or the triangle coupling); the smoothing scale; Lambda; Koide phase 2/9.
+
 ## V3. Version 3 summary (supersedes conflicting lines in sections 0-7)
 Bookkeeping only: collects results v207-v220 already in the registry; no new principle.
 - **Grains** = random spacetime events (causal set, Poisson density ~1 per Planck 4-volume), not a crystal or the layer's bits

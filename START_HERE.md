@@ -38,7 +38,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   gives exactly Maxwell on random events (E/B = -1 to 1e-10). v242 PASS: works on integer counts on real
   sprinklings; finite regions reach Maxwell as 1/T^2. v243 failed (precision); v243b PASS: waves give a massless
   photon with Maxwell strength plus mild log running (S = -10/pi + w^2(3.21 ln w + B)). v244: triangle-action noise is milder than light's;
-  light sets the smoothing scale (~1e-20 m). Charge-and-light thread COMPLETE at toy level (problems/R2_events_scope.md). Also open: U/K (alpha).
+  light sets the smoothing scale (~1e-20 m). Charge-and-light thread COMPLETE at toy level (problems/R2_events_scope.md;
+  CORE_MODEL section V4; release_notes_v244.md; summary doc section "Latest (v234-v244)"). Also open: U/K (alpha).
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
