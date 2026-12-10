@@ -504,3 +504,9 @@ claims:
     preregistration: code/handedness_predeclared.md
     sha256: da83f5c89accfab2649ec3f9c31dae3065a1a4b4a283a4cc3eb748ba784c19f5
     summary: "Puzzle dissolves: after annihilation the net knot handedness is the baryon density, so the source is matter-like and R = 0.30 is unchanged (earlier 1e-9 worry was an error). Alternative: a one-handed medium couples compression to twist (chiral metamaterials), reusing the user twisted-bits choice."
+  - id: v213
+    title: "2D-to-3D translation via links: horizon emission and dark energy as bit-count noise (paper + numerics)"
+    result: passed
+    preregistration: code/translation_predeclared.md
+    sha256: d9d841fb1edfe4a3dbd2ec516f42b6436226cbd8b6e74b0a41886b443f9643aa
+    summary: "Causal-past 4-volume 6.4e242 Planck units gives Lambda ~ V^-1/2 = 4.0e-122 vs observed 2.9e-122 (ratio 1.37): Sorkin prior art, reconnecting the user information-universe idea. Horizon emission seeds structure (standard). Lambda fluctuates ~ once per Hubble time."

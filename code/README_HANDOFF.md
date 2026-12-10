@@ -1401,3 +1401,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v210 (337a8205) logdrift.py: matter-sourced twist drift (reading C): R = 0.30 reion/CMB vs 1 for reading A; f < 1.25e16 GeV under Cassini.
 - v211 (d9e28623) reading C survives EP (beta < 7e-7, f < 2.6e12 GeV) and CP (EDM ~1e-56) checks.
 - v212 (handedness) puzzle dissolved (net handedness = baryons after annihilation); chiral-medium alternative recorded.
+- v213 (d9d841fb) translation via links: Lambda ~ V^-1/2 = 4.0e-122 vs 2.9e-122 (Sorkin prior art; reconnects information-universe idea).
