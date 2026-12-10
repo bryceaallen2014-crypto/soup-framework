@@ -1,0 +1,22 @@
+/home/claude/soup-framework/code/ever2.py:14: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  return cosmo.C*quad(f,1e-8,1/(1+zs),limit=300)[0]
+/home/claude/soup-framework/code/ever2.py:14: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  return cosmo.C*quad(f,1e-8,1/(1+zs),limit=300)[0]
+/home/claude/soup-framework/code/cosmo.py:107: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  rs = C * quad(f, 1e-8, 1 / (1 + zs), limit=200)[0]
+/home/claude/soup-framework/code/cosmo.py:107: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  rs = C * quad(f, 1e-8, 1 / (1 + zs), limit=200)[0]
+valid 906 raw pct [  9308.7  23152.2 875913.7]
+ chi2 2251.0 bao 400.9 cmb 0.2 sn 1849.8 h 0.551 [ 0.51  0.45  0.38  0.19 -0.19 -0.05  0.51  0.26]
+ chi2 2521.6 bao 460.0 cmb 62.6 sn 1999.0 h 0.591 [ 0.57  0.52  0.31 -0.01 -0.19  0.46 -0.75 -0.45]
+ chi2 3126.5 bao 166.1 cmb 1527.1 sn 1433.3 h 0.727 [ 0.73  0.55  0.35  0.09  0.1   0.42  0.22 -0.94]
+ chi2 3292.1 bao 221.9 cmb 1003.6 sn 2066.5 h 0.513 [ 0.46  0.43  0.18 -0.24 -0.08 -0.46  0.02  0.84]
+ chi2 3407.9 bao 1910.3 cmb 82.4 sn 1415.2 h 0.655 [ 0.66  0.35 -0.06 -0.44 -0.13 -0.74  0.59  0.1 ]

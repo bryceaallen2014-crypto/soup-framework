@@ -1,4 +1,4 @@
-Results v200–v219 (9 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release: v173–v199 (release_notes_v199.md).
+Results v200–v220 (9 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release: v173–v199 (release_notes_v199.md).
 
 **Predictions timestamped in this release**
 - Light rotation, reading A: one late twist wall, beta = alpha/2 = 0.209° for both the CMB and reionization-era light (v203).
@@ -9,7 +9,7 @@ Results v200–v219 (9 Dec 2026). Every test pre-registered with SHA-256 hashes 
 **Failures recorded**
 - Fine-structure constant from topology (v201), Koide phase from gates (v202), neutrino Koide (v200, plain form).
 - Grain-scale twist wall too heavy (v203); reading B quintessence twist gives too little rotation (v205); no mechanism fixes the twist field's stiffness and mass (v206).
-- Dark energy: the grain-noise rule (v213) swamps the early universe (v216); counting links on the horizon is quiet early but evolves opposite to DESI DR2 (v217). Line closed: Lambda is an input (one variant held for DESI's next release).
+- Dark energy: the grain-noise rule (v213) swamps the early universe (v216); counting links on the horizon is quiet early but evolves opposite to DESI DR2 (v217). The published Zwane–Afshordi–Sorkin everpresent-Lambda model also fails DESI DR2 + Planck + Pantheon+ (delta chi2 +849 vs LambdaCDM; v220). Line closed: Lambda is an input.
 
 **Model changes**
 - Grains are random spacetime events (causal sets), not a crystal (v207, C19). Gravity = GR's 3+1 "river" form (v208, C20).

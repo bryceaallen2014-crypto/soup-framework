@@ -546,3 +546,9 @@ claims:
     preregistration: code/readAC_predeclared.md
     sha256: fbd74041e8bf0bfa3e71898e2d32811ddfbb34c12890293d9db655d0a5ad0a88
     summary: "Reading A: reionization minus recombination rotation = 0; reading C: -0.70 beta_rec = -0.14 to -0.19 deg. LiteBIRD sigma ~0.05 deg (Sherwin-Namikawa 2021) separates them at 2.9-3.9 sigma (3.9 at the ACT+Planck 0.277). Newest ACT DR6 constant fit 0.204 +- 0.058 vs A's 0.209: 0.09 sigma (same data as 0.215). ACT mass scan allows m <~ 3e-29 eV; A's 1e-33 eV inside."
+  - id: v220
+    title: "Held dark-energy variant: Zwane-Afshordi-Sorkin everpresent Lambda (model 2) vs LambdaCDM (numerics)"
+    result: failed
+    preregistration: code/zas_predeclared.md
+    sha256: ef9af4d65e6ad0358e78fa75ab4206e9cf59f278b02009ac8d6bcd2b4d5f3a53
+    summary: "DESI DR2 BAO + Planck priors + Pantheon+: LambdaCDM chi2 1402.1 (BAO 11.7); CPL 1395.5 (w0 -0.86, wa -0.51, sane). ZAS model 2 (alpha 0.8824, mu 0.9804), best of 4000 histories refit: chi2 2251.0 (BAO 400.9, SN 1849.8), delta chi2 = +849 vs pass line +6. Reproduces the orphaned ever2 run exactly (906 valid, 2250.95). DE1 closed, all 3 variants spent."

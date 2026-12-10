@@ -75,3 +75,14 @@ Verdict: the soup has no dark-energy mechanism. Lambda is an INPUT; v213's 4.0e-
   to use it, pre-register a rerun with a LambdaCDM baseline on the same likelihood (needs the DESI DR2 BAO, Pantheon+ files restored).
 - ever.py (ADGS model 1) and ever_run.py: alpha 0.05-0.1 gave 0 valid histories, alpha 0.2 gave 4/... valid with chi2 ~2900 - consistent
   with v216's finding that untuned grain noise is far too loud.
+
+## v220 (pre-registered, code/zas_predeclared.md, SHA ef9af4d6...; code/zas.py, code/zas_par.py): ZAS everpresent Lambda - FAIL; DE1 fully closed
+Data restored with code/fetch_data.sh (DESI DR2 BAO, Pantheon+; Planck 2018 distance priors in cosmo.py).
+- Baselines (Z2, Z3): LambdaCDM chi2 = 1402.1 (BAO 11.7 for 13 numbers, CMB 1.7, SN 1388.7). CPL chi2 = 1395.5, w0 = -0.86, wa = -0.51
+  (close to DESI's DESI+CMB+Pantheon+ -0.838, -0.62: the likelihood is sane).
+- Z1 FAIL: ZAS model 2 (alpha 0.8824, mu 0.9804), 4000 histories (906 valid), best 10 refit in (wb, wc): best chi2 = 2251.0
+  (BAO 400.9, CMB 0.2, SN 1849.8, h = 0.55). Delta chi2 = +849 vs the +6 pass line.
+- The orphaned ever2_0.8824_0.9804_1.json is reproduced exactly (906 valid, 2250.95): that old run was sound; it just lacked a baseline.
+Pause and analyse: a random dark-energy history good enough for DESI DR2 BAO is rarer than 1 in 4000 at these settings; ZAS's
+2017 fit used older data and sampled realizations by MCMC, so a rare fitting history cannot be excluded outright - but the soup
+gains nothing from a mechanism that needs that luck. Dark energy line DE1: all three variants spent (v216, v217, v220). Lambda is an input.

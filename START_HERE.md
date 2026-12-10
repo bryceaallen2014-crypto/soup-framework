@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v219, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v220, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -29,12 +29,12 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v216 FAILED the literal rule: the same noise is ~3x the total density in the early universe (rms 2.73 alpha); quiet early needs
   alpha <= 0.05, leaving today's DE ~10x short. Bridge no rescue. Variants left (budget 3): ZAS model, horizon-links noise, positive-only.
   v217 FAILED: horizon-link noise off by 1e60; full link count = holographic DE: quiet early but wa = +0.44 vs DESI wa < 0.
-  Variants used 2/3. Line CLOSED after paper hunt: Lambda is an input (1 variant held for DESI DR3).
+  Variants used 2/3. Line CLOSED: Lambda is an input. v220 spent the last variant (ZAS everpresent Lambda: delta chi2 +849 vs LCDM). Data: code/fetch_data.sh.
 - Weak lead: three-state grains + half-swap gate give Koide Q = 2/3 for charged leptons (v199); fails for quarks and neutrinos.
 
 ## Open
 Fork L vs H (waits on ringdown data, v218); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
-Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v219.md (tag v219).
+Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v220.md (tag v220).
 
 ## Key files
 problems/REVIEW_2026-12-09.md, problems/GAPS_2026-12-09.md, problems/birefringence.md, problems/generations.md,
