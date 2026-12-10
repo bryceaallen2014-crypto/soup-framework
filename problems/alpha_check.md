@@ -35,3 +35,21 @@ Pause and analyse.
 - Questions for you: none needed now; fix (1) is the one live idea and is testable with known running.
 - Decision: record alpha as an input with the explicit relation alpha = 12.5 eps^3 / beta. Next in this thread: the induced-coupling
   check (1) - does Standard Model matter alone, with stiffness starting at zero at l_k, give 1/137 for any l_k in the allowed range?
+
+
+## v262 (pre-registered, code/induced_predeclared.md, SHA on file): induced coupling - FAIL; alpha thread CLOSED
+(code/induced.py, induced.json) No bare stiffness (beta -> 0): the photon's stiffness is induced by charged matter, 1/alpha(Lambda) = 0
+at Lambda = hbar c / l_k, one-loop Standard Model running below.
+- V1 (Gyre's U(1) = hypercharge): Lambda = 1.7e41 GeV, l_k = 1.1e-57 m - 23 orders below the grain. FAIL.
+- V2 (electromagnetism): Lambda = 1.5e97 GeV, l_k = 1.3e-113 m. FAIL.
+- R1 (not graded): to land at l_k = 1e-31 m, new charged matter would need Delta b_Y = 13.3 (about twice the whole SM's hypercharge
+  content); at 1e-19 m, 194. R2: Gyre does not make its 132 TeV knots charged, so they supply nothing.
+
+Pause and analyse.
+- Diagnosis: the Standard Model's charged matter is too sparse to build up 1/137 from zero within any allowed smoothing length; the
+  photon needs a bare stiffness, which v261 showed must be finely tuned against the smoothing length.
+- Possible fixes: a large hidden charged sector (Delta b ~ 13 at 2e15 GeV) - possible in principle, but nothing in Gyre predicts it,
+  and adding it only to rescue alpha would be curve-fitting.
+- Questions for you: none.
+- Decision: close the alpha thread. Three routes tested and failed: topological number (v201), natural bare coupling (v261), induced
+  coupling (v262). Alpha is an input of Gyre, as of the Standard Model, with the exact relation alpha = 12.5 eps^3 / beta.

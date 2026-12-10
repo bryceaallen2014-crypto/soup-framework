@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v261, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v262, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -52,6 +52,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v259: smoothing length window 5e-20 - 1e-19 m (tight); no Gyre scale in it; requirement itself needs firming up (coarse-grained noise).
   v260: coarse-grained noise falls as N^-0.47 (near independent); required smoothing drops to ~1e-31 m; v259 tension resolved, window now ~1e-31 - 1e-19 m.
   v261: alpha = 12.5 eps^3 / beta (exact, derived action). Natural beta needs l_k ~ 2 grains, clean light needs >= 1e-31 m: FAIL; alpha stays an input. Next: induced coupling.
+  v262: induced coupling (no bare stiffness) needs l_k ~ 1e-57 m with SM matter: FAIL. Alpha thread CLOSED - alpha is an input (v201, v261, v262).
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;
