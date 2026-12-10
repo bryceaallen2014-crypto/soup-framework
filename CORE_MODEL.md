@@ -11,7 +11,7 @@
   Averaged: exactly Maxwell for steady fields (v241b), on real sprinklings (v242), for waves with mild log running (v243b).
   Light operator averaged: exactly frame independent (v238d).
 - Smoothing length l_k: per-event noise suggested >= ~1e-20 m (v239, v259), but noise averages down over a wavelength region as N^-0.47 (v260), so l_k >= ~1e-31 m suffices; allowed range ~1e-31 - 1e-19 m. Charge action less demanding (v244).
-- Inputs remain: alpha (U/K or the triangle coupling; v261: alpha = 12.5 eps^3 / beta, a natural beta is incompatible with clean light, and SM matter cannot induce it (v262) - alpha is an input); the smoothing scale; Lambda; Koide phase 2/9.
+- Inputs remain: alpha (U/K or the triangle coupling; v261: alpha = 12.5 eps^3 / beta, a natural beta is incompatible with clean light, and SM matter cannot induce it (v262) - alpha is an input); the smoothing scale; Lambda; Koide phase (a loop flux of 0.6667 rad; ~2/9 but not exactly 2/9 if Q = 2/3 is exact, v264).
 - Big picture (10 Dec): the snowglobe - our universe is a bubble, finite from outside, infinite and OPEN inside (Coleman-De Luccia
   geometry); no wrap-around. Prediction Omega_k > 0; kill: closed curvature (v248, problems/snowglobe.md).
   Layers: parent -> black hole (ledger overflow) -> child region in a separate part of the 2D sea -> our open bubble (v249 fork).

@@ -52,3 +52,28 @@ User's long-shot question: can three-state grains say anything about quarks?
 Pause and analyse: quarks carry colour (a three-state label of their own) and get large mass corrections from the strong force, so an
 equal-amplitude generation gate need not show up in their masses at any single scale. That is a possible story, not a test.
 Verdict: the three-state Koide result is leptons-only; quark masses stay inputs.
+
+
+## v264 (pre-registered, code/koidephase_predeclared.md, SHA on file): is the phase exactly 2/9? - FAIL; phase stays an input
+(code/koidephase.py, koidephase.json, koidephase_posthoc.py)
+- Gauge-invariant form: in the circulant H = a + b S + b* S^-1 the phase delta = arg(b) is the flux through the three-state loop,
+  Phi = 3 delta. The observation "delta = 2/9" is "Phi = 2/3 rad", the same number as Q, which has no mechanism.
+- K1 FAIL: imposing Q = 2/3 exactly, the electron and muon masses alone fix delta = 0.2222220471 +- 0.0000000004, which is 1.75e-7
+  below 2/9 (450 sigma). Q = 2/3 and delta = 2/9 cannot both be exact.
+- K2: Q = 2/3 predicts m_tau = 1776.969 MeV (PDG +0.4 sigma, Belle II -0.9 sigma). delta = 2/9 with r = sqrt 2 misses m_e by 1e-5.
+- K3 FAIL: Gyre-structured phases - fractional-charge Aharonov-Bohm fluxes (0, 2.09, 4.19 rad), Berry phases of the Q = 2/3 cone
+  (0.92, 1.84 rad), a third of that cone (0.613 rad, closest, 8% off) - none gives 0.6667 rad.
+- Post hoc (not graded): if delta = 2/9 is exact and Q floats, m_tau = 1776.9665 MeV; if Q is exact, 1776.9690 MeV. Deciding which
+  is exact needs the tau mass to ~1 keV; today it is known to 90 keV.
+- Disclosed: the first run swapped the electron and muon labels (found the mirror root); fixed before grading.
+
+Pause and analyse.
+- Diagnosis: the three-state structure fixes the magnitude ratio (Q = 2/3) but nothing in Gyre produces a loop flux that is a
+  rational number of radians; the observed value is also not exactly 2/9 if Q is exact, so "2/9" is an approximation to explain,
+  not a target to hit exactly.
+- Possible fixes: (1) a dynamical phase (energy x time in grain units) - needs a Gyre time scale for the three-state cycle;
+  (2) radiative origin - a small correction (1.75e-7 / 0.222 = 8e-7 relative) on top of an exact 2/9, which would need its own
+  mechanism; (3) accept the phase as an input.
+- Questions for you: none.
+- Decision: close the Koide phase thread (v202, v264): the phase is an input, now with a sharp statement of what it is (a loop flux
+  of 0.6667 rad) and of what it is not (exactly 2/9 together with exact Q = 2/3).

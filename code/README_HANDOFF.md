@@ -1461,3 +1461,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v261 alpha2: alpha = 12.5 eps^3/beta; natural beta -> l_k 1.5-2.2 grains vs allowed >= 1e-31 m: FAIL. Next: induced coupling (beta -> 0, stiffness from matter).
 - v262 induced: 1/alpha(Lambda)=0 needs Lambda 1.7e41 GeV (hypercharge), l_k 1e-57 m: FAIL. Alpha thread closed; alpha is an input.
 - v263 curvfore: kill lines need sigma 3.3e-5 (floor only); open hint real -> Stage IV ~4 sigma, Stage V ~20 sigma; flat -> fork undecidable.
+- v264 koidephase: delta(Q exact) = 0.2222220471 +- 4e-10, not 2/9 (450 sigma); no Gyre flux mechanism; m_tau(Q=2/3) 1776.969. Thread closed.
