@@ -1432,3 +1432,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 
 - v235 randlight: PASS (after disclosed amendment: walled box -> periodic box, flat tets). Angle links on random 3D points: gauge modes free, light modes 12/24/16 at the right speeds, error 1.05% -> 0.33%, monopoles integer and conserved. Limits: spatial only, classical, no ice rule. See problems/R2_charge.md.
 - v236 icerule: PASS. Three-state ice flows on 8000 random points: two states impossible (49.7% odd-degree grains), Coulomb phase (L/T 1.6e-5, flat T), defects deconfined with Coulomb-law weight (R^2 0.95 vs 0.72 exponential). Classical only. See problems/R2_charge.md.
+- v237 ringex: PASS. Unweighted curl-curl on random Delaunay graphs (2000, 6000): shells 12/24/16 exact, ratios 1.406/1.709 vs 1.414/1.732, spread 2.5%->1.6%, c = 0.557 sqrt(UK) per spacing. Harmonic level; alpha free. See problems/R2_charge.md.

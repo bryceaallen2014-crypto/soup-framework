@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v236, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v237, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -28,7 +28,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Charge (R2, v234): 0.209 deg needs a periodic twist = quantized charge = compact U(1); spin-ice-type route (bulk grains with internal
   states + local ice rule; charges as defects) identified, not built. Next lead toward a functional model.
   v235 PASS: angle links on RANDOM points give light (0.33% at 8000 points) and exactly quantized monopoles. v236 PASS: three-state links obey an ice rule
-  on random points (Coulomb phase, free 1/r charges; two states fail). Next: quantum ring exchange, then spacetime events.
+  on random points (Coulomb phase, free 1/r charges; two states fail). v237 PASS: uniform ring exchange on random grains
+  gives massless light with one speed (isotropic to 1.6%). Next: what fixes U/K (alpha); random spacetime events.
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)

@@ -60,3 +60,16 @@ grain counted equally; sampled with a worm Monte Carlo in C (code/icerule_graph.
 Meaning: on random grains, charges can be defects of a local Gauss-law rule, with Coulomb's law emerging. Together with v235 the
 compact-U(1) ingredient behind 0.209 deg now has a working random-grain realisation - classically. Still open: quantum dynamics
 (ring exchange; photon speed and the value of the coupling), random spacetime events (Lorentz), and the coupling's size (alpha).
+
+
+## v237 (pre-registered, code/ringex_predeclared.md, SHA on file): quantum ring exchange on random grains - PASS (harmonic level)
+The grain graph knows no geometry, so its quantum dynamics is ring exchange with ONE strength on every triangle loop. In the Coulomb
+phase (v236) the light it carries comes from the unweighted curl-curl operator. Periodic random graphs, 2000 and 6000 points:
+- Q1 PASS: gradients cost nothing exactly; only the 3 uniform-field zero modes; every mode transverse.
+- Q2 PASS: the spectrum's biggest gaps sit exactly after 12, 36 and 52 modes - the 12/24/16 shells of light on a torus. Frequency
+  ratios 1.406 and 1.709 against sqrt2 = 1.414 and sqrt3 = 1.732: linear and massless. No disorder-trapped modes below the light.
+- Q3 PASS: directional spread of the lowest shell 2.5% -> 1.6% as the graph grows.
+- Speed is set by the graph alone: c = 0.557 x sqrt(U K) per mean grain spacing, the same at both sizes.
+Meaning: uniform local rules on random grains are enough for one light speed in every direction - geometry is not needed as an input.
+With v235-v236 the chain random grains -> three-state links -> ice rule -> Coulomb charges -> light is now realised in toy form.
+Open: U/K (which sets alpha), quantum effects beyond harmonic order, and the step to random spacetime events (Lorentz).
