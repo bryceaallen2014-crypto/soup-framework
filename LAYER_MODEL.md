@@ -1,4 +1,4 @@
-# The 2D layer's rules (version 1, 2026-12-09; decisions by the user) — needed to derive the bit coupling (R4)
+# The 2D layer's rules (version 1, 2026-12-09; decisions by the user; fork LH1 decided for the honeycomb, 21:08) — needed to derive the bit coupling (R4)
 
 Status labels as in CORE_MODEL.md. Choices marked DECIDE need the user before any derivation.
 

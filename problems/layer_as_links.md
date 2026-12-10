@@ -41,3 +41,12 @@ until such a probe is found.
   zero is allowed, so H survives and nothing separates H from L yet.
 - Decision: the fork is parked with two recorded kill routes for H: (1) sharp-line ringdown (contested: may wash out),
   (2) tidal heating in EMRIs / high-spin inspirals (LISA, Einstein Telescope). Meanwhile L vs H stays a design choice for the user.
+
+## DECISION (user, 2026-12-09 21:08): fork LH1 resolved on design grounds - soup H ADOPTED
+The horizon layer is a honeycomb of three-state grains (grain spacing 2 sqrt(ln 3) l_P = 2.096 l_P, C22).
+Kept: Koide Q = 2/3 for charged leptons (v199), black-hole area step 4 ln 3 (v218), the honeycomb Dirac route to spin 1/2 (v189).
+Owed by H: (1) the layer's lattice must not reach the bulk (first-order Lorentz violation suppressed by 1e4-1e6, v193/D1);
+(2) chirality needs an extra escape from doubling (C21, R3).
+Soup L (causal links) is ARCHIVED as the fallback, not deleted: it is revived automatically if LISA / Einstein Telescope tidal-heating
+or ringdown data exclude an area step of 4.39 Planck areas, or find decisively GR-like absorption (v218 F4, layer_as_links caveats).
+Bulk grains stay random spacetime events (v207, C19): the honeycomb is the horizon layer only, not the bulk.

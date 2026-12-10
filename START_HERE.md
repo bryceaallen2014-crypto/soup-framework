@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v222, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v222 + fork decided, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -15,7 +15,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Baryons = Skyrme knots of a 4-component field; pions = ripples (C16, v190). Fermions via Finkelstein-Rubinstein (v189).
 - Hierarchy = QCD running; input alpha_s ~ 1/49 at grain scale (C17). Leptons = ordinary point particles (v188, v192).
 - Gravity = rulers + clocks + flow = GR's 3+1 form / river model (C20, v208). Consistent, not predictive.
-- 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork open: layer = causal links (L) vs honeycomb (H) (v209);
+- 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork DECIDED (user, 9 Dec 21:08): layer = three-state honeycomb H (L archived as fallback) (v209);
   v218 makes it a data question: H predicts BH area steps alpha = 4 ln 3 = 4.39 (LIGO-Virgo now 15.6 +20.5 -13.3), L predicts none.
   Caveat: mergers may wash out the lines (Coates et al. 2022), so ringdown may not decide it; fork stays a judgement call for now.
   Fork thread PARKED: second kill route for H = tidal heating (vanishes with quantized area); LVK now -13 < H0 < 20, LISA/ET will decide.
@@ -36,7 +36,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   C22: the same three states give the 4 ln 3 area step (v218) in branch H; exact S = A/4 then needs grain spacing 2.096 l_P.
 
 ## Open
-Fork L vs H (waits on ringdown data, v218); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
+H's owed checks (lattice kept out of bulk, D1; chirality, R3); carrier of reading A's twist; particles directly from the layer; derive the Koide phase; A1, K1, P4 (older).
 Pending user action: publish a GitHub release (session cannot create releases); notes ready in release_notes_v220.md (tag v220).
 
 ## Key files

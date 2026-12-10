@@ -1415,3 +1415,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v221 (1e67f8ee) anisoC: FAIL. Reading C's sky-varying rotation tracks the potential, not density: A_CB ~ 3-4e-12 vs SPT-3G < 0.027. Shared kill condition for A and C: any detected anisotropic rotation.
 - v222 (00496da5) radioA: PASS (consistency). Radio jets 0.2 +- 1.0 / 0.4 +- 0.9 deg vs 0.209. Need ~4e5 sources beyond the wall (3 sigma) and ~6e5 to separate A from C at z ~ 2; complementary to LiteBIRD.
 - C22 (connection, no claim): the number three - three-state grains give Koide 2/3 (v199) and area step 4 ln 3 (v218) in branch H; Hod/Dreyer prior art (contested). Bookkeeping: branch H needs a = 2 sqrt(ln 3) l_P = 2.096 l_P for exact S = A/4 (LAYER_MODEL item 1).
+- DECISION (user, 2026-12-09 21:08): fork LH1 -> soup H (three-state honeycomb horizon layer). L archived as fallback, revived if LISA/ET exclude the 4 ln 3 step.

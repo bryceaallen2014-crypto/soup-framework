@@ -9,9 +9,10 @@ Bookkeeping only: collects results v207-v220 already in the registry; no new pri
   leptons = ordinary point fields; hierarchy = QCD running with alpha_s ~ 1/49 at the grain scale (C16, C17).
 - **Gravity** = GR in its 3+1 form: rulers (spatial metric), clocks (lapse) and the flow of space (shift; the river model). Rulers +
   clocks alone fail preferred-frame tests (v208); with flow it is GR. Consistent, not predictive (C20). Replaces section 5's first rule.
-- **2D layer** = horizon counting (area law, horizon physics), not particles (v193, D1). Open fork LH1 (v209, v218): links crossing
-  horizons (L) vs a three-state honeycomb (H). H predicts black-hole area steps of 4 ln 3 Planck areas; L none. Parked until LISA /
-  Einstein Telescope tidal-heating data. Neither branch escapes fermion doubling for free (C21), so chirality (R3) stays open.
+- **2D layer** = horizon counting (area law, horizon physics), not particles (v193, D1). Fork LH1 DECIDED (user, 2026-12-09): the
+  layer is a honeycomb of three-state grains (branch H), spacing 2 sqrt(ln 3) l_P = 2.096 l_P (C22). It predicts black-hole area steps
+  of 4 ln 3 Planck areas (v218); LISA / Einstein Telescope tidal-heating data can kill it, which would revive branch L (causal links).
+  The bulk grains stay random spacetime events. Neither branch escapes fermion doubling for free (C21), so chirality (R3) stays open.
 - **Dark energy = an INPUT** (DE1 closed, all 3 variants spent): grain-count noise swamps the early universe (v216); horizon-link
   counting is quiet early but evolves opposite to DESI (v217); the published everpresent-Lambda model fails DESI DR2 + Planck +
   Pantheon+ by delta chi2 = +849 (v220). v213's 4.0e-122 vs 2.9e-122 is an order-of-magnitude coincidence (Sorkin's), not a derivation.
