@@ -17,8 +17,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Gravity = rulers + clocks + flow = GR's 3+1 form / river model (C20, v208). Consistent, not predictive.
 - 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork DECIDED (user, 9 Dec 21:08): layer = three-state honeycomb H (L archived as fallback) (v209);
   v218 makes it a data question: H predicts BH area steps alpha = 4 ln 3 = 4.39 (LIGO-Virgo now 15.6 +20.5 -13.3), L predicts none.
-  Caveat: mergers may wash out the lines (Coates et al. 2022), so ringdown may not decide it; fork stays a judgement call for now.
-  Fork thread PARKED: second kill route for H = tidal heating (vanishes with quantized area); LVK now -13 < H0 < 20, LISA/ET will decide.
+  Caveat: mergers may wash out the lines (Coates et al. 2022), so ringdown may not decide it.
+  Kill route for H that survives mergers: tidal heating (vanishes with quantized area); LVK now -13 < H0 < 20, LISA/ET will decide.
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record
