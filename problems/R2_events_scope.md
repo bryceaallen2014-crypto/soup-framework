@@ -32,3 +32,18 @@ Lorentz invariant. Missing: the charge structure (compact links, ice rule, Gauss
 Exact Poisson average (v238d technique) of a BD-type triangle action for a constant field F: does it (T1) converge with
 damping -> 0, (T2) depend only on the invariants (same for a purely electric field and its boosted versions), and (T3) give the
 Maxwell sign and E^2 - B^2 structure (electric and magnetic fields with opposite sign, equal size)?
+
+
+## v240 (pre-registered, code/tri_predeclared.md): triangle action - FAILED (T2), T1 as predicted
+Exact Poisson average, constant fields (code/tri.py, tri.json; grid-converged to 1e-13).
+- T1 PASS: positive triangle weights diverge as the damping is removed, with electric and magnetic parts equal (ratio +1.003).
+  A sum of positive squares can never average to Maxwell's E^2 - B^2; sign-changing weights are required.
+- T2 FAIL: the scalar Benincasa-Dowker pattern (on the count between the triangle's ends) diverges too (x11, then x3.8 per halving),
+  again with E/B ratio +1.004 - an energy-like E^2 + B^2 divergence tied to the frame of the damping.
+Pause and analyse. Diagnosis: the divergence comes from whole triangles boosted toward the light cone, where the count between
+x and z stays small whatever the boost; the scalar polynomial cancels the single-point boost divergence but not this two-leg one.
+Possible fixes: (1) weights using all three counts n(x,y), n(y,z), n(x,z), e.g. a product of two BD kernels times a relative-boost
+suppression; (2) derive the cancellation conditions (the coefficient of the divergent E^2 + B^2 term must vanish at each order) and
+solve for a polynomial - a construction rather than a guess; (3) avoid an action for the gauge field entirely: sparse integer
+currents (charged worldlines as chains) carry conservation without summing over infinitely many links.
+Decision: (2) - derive, then test cold - rather than trying weights one by one.
