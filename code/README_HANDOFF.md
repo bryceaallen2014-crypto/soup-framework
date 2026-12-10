@@ -1408,3 +1408,5 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v217 (54679530) hlinks.py: FAIL. Sqrt-noise on horizon links off by 1e60; full count = holographic DE (c=1): early quiet PASS (1.2e-4 at z=1090) but w0=-0.91, wa=+0.44 vs DESI wa<0 (5.7 sigma vs DESY5); wa>0 for all c. Variants used 2/3.
 - Dark-energy line CLOSED after paper hunt (no soup mechanism quiet early AND wa<0; Lambda is an input; 1 variant held for DESI DR3). See problems/translation_links.md.
 - v218 (788930a0) forkbh.py: PARTIAL. Soup H predicts BH area step alpha = 4 ln 3 = 4.394 (= Hod's QNM number); LIGO-Virgo 15.6 +20.5 -13.3 consistent; soup L predicts no ladder. Fork now decided by future ringdown data (few-% alpha).
+  Caveat (lit. update): Coates-Volkel-Kokkotas 2022 say BM lines wash out in mergers; ringdown may not decide the fork.
+- v219 (fbd74041) readAC: LiteBIRD sigma(delta_beta) ~0.05 deg separates reading A (0) from C (-0.7 beta_rec) at 2.9-3.9 sigma. New ACT fit 0.204 +- 0.058 vs 0.209 (0.09 sigma).

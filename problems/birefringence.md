@@ -119,3 +119,12 @@ Readings now on record: A (late wall, R = 1, beta = alpha/2 exactly), C (matter-
   eps 0.01: 0.299-0.306; eps 0.03: 0.291-0.315 (PASS); eps 0.1: 0.27-0.35; eps 0.3: 0.19-0.46 (middle 95%).
 - Reading C's prediction is robust at the noise levels data allow; even large noise never brings R near reading A's value of 1.
 - So the soup's two information-thread results (bit-count dark energy, v213; matter-pushed twist, v210) fit together.
+
+## v219 (pre-registered, code/readAC_predeclared.md, SHA fbd74041...): A vs C is decidable by LiteBIRD - PASS (forecast)
+- Reading A: beta_reion - beta_rec = 0. Reading C (R = 0.30): -0.70 beta_rec = -0.143 / -0.146 / -0.194 deg for beta_rec = 0.204 / 0.209 / 0.277.
+- LiteBIRD sigma(delta_beta) ~ 0.05 deg (Sherwin & Namikawa 2021): separation 2.9 / 2.9 / 3.9 sigma. D1 PASS (>= 3 at 0.277).
+- D2: newest ACT DR6 constant-angle fit (axion-mass analysis, 2026) beta = 0.204 +- 0.058 deg; reading A's 0.209 is 0.09 sigma off.
+  Same ACT data as 0.215 +- 0.074 - not independent support.
+- D3: that analysis excludes several windows in log10(m/eV) = -28 to -26.5 and finds m <~ 3e-29 eV (frozen through recombination) fits
+  as well as a constant angle (~84% of posterior). Reading A's m ~ 1e-33 eV is inside; reading C unaffected at ell > 600.
+- Ground-based ACT/SPT/SO cannot test A vs C: reionization only affects ell <~ 20-30. LiteBIRD (or pSZ tomography) is the decider.

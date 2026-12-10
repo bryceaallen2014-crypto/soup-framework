@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v218, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v219, 9 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -17,11 +17,13 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Gravity = rulers + clocks + flow = GR's 3+1 form / river model (C20, v208). Consistent, not predictive.
 - 2D layer supplies counting and horizon physics, not particles (D1, v193). Fork open: layer = causal links (L) vs honeycomb (H) (v209);
   v218 makes it a data question: H predicts BH area steps alpha = 4 ln 3 = 4.39 (LIGO-Virgo now 15.6 +20.5 -13.3), L predicts none.
+  Caveat: mergers may wash out the lines (Coates et al. 2022), so ringdown may not decide it; fork stays a judgement call for now.
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record
 - Light rotation, reading A: one late twist wall, beta = alpha/2 = 0.209 deg for the CMB AND reionization-era light (v197-v198, v203).
 - Light rotation, reading C: matter pushes the twist; reionization/CMB ratio R = 0.30 (v210-v214; EP, CP, handedness, DE-noise checks pass).
+  v219: LiteBIRD (sigma ~0.05 deg on reion - rec) separates A from C at ~3-4 sigma. Newest ACT fit 0.204 +- 0.058 deg (A: 0.209).
 - Dark energy = square-root noise of grains processed: 4.0e-122 vs 2.9e-122 Planck units (Sorkin; v213); fixed bit budget framing (v215).
   v216 FAILED the literal rule: the same noise is ~3x the total density in the early universe (rms 2.73 alpha); quiet early needs
   alpha <= 0.05, leaving today's DE ~10x short. Bridge no rescue. Variants left (budget 3): ZAS model, horizon-links noise, positive-only.

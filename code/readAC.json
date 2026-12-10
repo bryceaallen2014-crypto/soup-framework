@@ -1,0 +1,16 @@
+{
+ "0.204": {
+  "deltaC": -0.1428,
+  "sep_sigma": 2.86
+ },
+ "0.209": {
+  "deltaC": -0.1463,
+  "sep_sigma": 2.93
+ },
+ "0.277": {
+  "deltaC": -0.1939,
+  "sep_sigma": 3.88
+ },
+ "D1_pass": true,
+ "D2_pull_A_vs_ACT": 0.086
+}

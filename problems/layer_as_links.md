@@ -25,3 +25,11 @@ Not decided here (a fork for the user).
 - F4 decision rule (fixed now): a future fit excluding 4.394 kills H's horizon layer; alpha = 4.39 +- few % kills L; decisive GR kills H.
   Laghi et al.: ~20 GW150914-like events at design sensitivity probe alpha at the few-% level (O4/O5 era).
 Reading: the fork no longer needs a judgement call; it waits on ringdown data. Note: binary horizon bits would give 4 ln 2, distinct.
+
+### v218 caveat (literature update, 2026-12-09)
+Coates, Volkel & Kokkotas (2022, arXiv:2201.03245) argue the Bekenstein-Mukhanov line spectrum is washed out during and after mergers,
+so area quantization need not give ringdown echoes; Abedi (2023) finds no Boltzmann-echo evidence in GWTC-1..3. If they are right, F4's
+ringdown route cannot decide the fork: a GR-like ringdown would NOT kill H. Downgrade F4: "GR ringdown kills H" holds only under the
+Foit-Kleban sharp-line assumption. Fork status: H keeps its sharp number (4 ln 3) but the cleanest test may be unobservable; look for a
+non-merger probe (e.g. tidal heating suppression, Agullo et al. 2021, or Hawking-spectrum lines - not accessible). Still a judgement call
+until such a probe is found.
