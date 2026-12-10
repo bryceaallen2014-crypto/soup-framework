@@ -34,3 +34,15 @@ Lorentz questions decide whether it can be.
 Verdict: not ruled out, not built. The soup's lead is an open research question with all its parts separately in the literature.
 Next concrete step: a classical toy - compact U(1) link angles (or an ice rule) on a 3D random Delaunay graph - checking (i) two transverse
 light modes with one speed on average, (ii) quantized defect charges, (iii) direction-averaged isotropy versus graph size.
+
+
+## v235 (pre-registered, code/randlight_predeclared.md + randlight_amendment.md, SHAs on file): light and quantized monopoles on RANDOM points - PASS
+Amendment before judging: the first run put random points on the cube walls; 3956 of 21707 tetrahedra came out flat, the mesh had holes
+(monopole total -8, errors to 19%). Not scored. Replaced by a periodic box; criteria translated to the same intent.
+- G1 PASS: pure gradients (gauge modes) cost zero energy to 9e-18.
+- G2 PASS: lowest modes cluster 12 / 24 / 16 - exactly two polarisations per direction, as in empty space; cluster-mean speed within 0.3% of exact.
+- G3 PASS: worst error of the 36 lowest modes 1.05% (2000 points) -> 0.33% (8000 points), shrinking like grain-spacing squared.
+- G4 PASS: random link ANGLES give a whole-number monopole in each tetrahedron (to 4e-16), total exactly 0 on the closed mesh.
+Meaning: the compact-U(1) ingredient (angles on links of a random grain graph) works on random points: light emerges with one speed and
+two polarisations and magnetic charge is automatically quantized. Not yet tested: random SPACETIME events (Lorentz), discrete link states
+with an ice rule (electric charge as defects), quantum light. Code: code/randlight.py; results code/randlight_2000.json, randlight_8000.json.

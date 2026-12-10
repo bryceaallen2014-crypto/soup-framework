@@ -1,4 +1,4 @@
-# Soup framework: start here (handoff for a new chat, state at v234, 9 Dec 2026)
+# Soup framework: start here (handoff for a new chat, state at v235, 10 Dec 2026)
 
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Soup framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
@@ -25,6 +25,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Light (R1, v231): a twist-only 3D medium carries exactly Maxwell light (two polarizations, one speed); grain dispersion 2.8e7 inside LHAASO.
 - Charge (R2, v234): 0.209 deg needs a periodic twist = quantized charge = compact U(1); spin-ice-type route (bulk grains with internal
   states + local ice rule; charges as defects) identified, not built. Next lead toward a functional model.
+  v235 PASS: angle links on RANDOM points give light (0.33% at 8000 points) and exactly quantized monopoles. Next: ice rule, then spacetime events.
 - Inputs: alpha (v201), Koide phase 2/9 (v202), twist-wall field's stiffness and mass (v206).
 
 ## Predictions on record (full 0.209 deg sheet: problems/predictions_0209.md, v233)
