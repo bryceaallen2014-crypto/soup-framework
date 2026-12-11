@@ -318,3 +318,13 @@ lambda_Q 32.66, C_L 0.0318, eps <= 1.
 Reading: this is the hierarchy problem in Gyre form - one coupling cannot serve light and gravity. The separate-couplings status of
 v301-v302 stands; the one-weight rule stays a shape-only option (no alpha-G link). Escape routes not tested: induced/renormalised G
 (Sakharov), light on the ledger rather than the bulk, different smoothing scales for pairs and triangles.
+
+## v304 (pre-registered, code/twoscale_predeclared.md, SHA on file; code/twoscale.py, twoscale.json): two smoothing scales - PASS as worded, no new number
+One coupling, one weight Q, but pairs (gravity) smoothed at l_g and triangles (light) at l_L: l^4 = A l_L^12 / l_g^6.
+- E PASS: allowed, but only if gravity is smoothed much COARSER than light (l_g >= 1e-18 m at l_L = 1.2e-22 m).
+- D2 PASS (conditional): with grains at the ledger spacing 2.096 l_P (C22; an assumption), l_g = (A l_L^12 / l^4)^(1/6), proportional to
+  l_L^2: l_g = 2.4e-10 m (l_L at 1.2e-22 m) to 52 micrometres (Eot-Wash edge, l_L = 5.6e-20 m). The light window narrows to
+  1.2e-22 - 5.6e-20 m.
+Reading: the alpha-G mismatch can be absorbed, but not explained: alpha is traded for the free scale l_L, and the hierarchy reappears
+as tiny kernel fractions (eps_L ~ 1e-51 - 1e-61, eps_g ~ 1e-100 - 1e-123). No number is predicted. Testable only in principle: gravity
+departs from Newton below l_g (an Angstrom to 52 micrometres), linked to light's smoothing by l_g ~ l_L^2 / l_P.

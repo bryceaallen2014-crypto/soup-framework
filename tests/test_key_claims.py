@@ -194,3 +194,8 @@ def test_v303_tiedq():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'tiedq.json')))
     assert d['T1'] and not d['T2'] and d['shortfall_orders'] > 10
+
+def test_v304_twoscale():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'twoscale.json')))
+    assert d['E'] and d['D2'] and abs(d['D2_narrowed_window_m'][1] - 5.57e-20) < 1e-21
