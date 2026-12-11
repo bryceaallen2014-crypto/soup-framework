@@ -134,3 +134,10 @@ def test_v293_honeycell():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'honeycell.json')))
     assert not d['K1']['excluded'] and d['K1']['N_conservative'] < 0.01
     assert 9 < d['K2']['lam0.24_ok0.0018']['HF_over_HI_max'] < 10
+
+def test_v294_sixring():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'sixring.json')))
+    assert d['S1']['Ok0.0018_delta0.1']['discs'] == 6 and d['S1']['Ok0.0018_delta0.2']['discs'] == 0
+    assert d['S3']['2']['frac_m0'] > 0.99 and d['S3']['6']['frac_m_pm6'] > 0.8
+    assert d['S2']['R3_Ok0.0018_delta0.1']['P_ge3_given_ge1'] < 0.02

@@ -1014,3 +1014,9 @@ claims:
     preregistration: code/honeycell_predeclared.md
     sha256: 2827d28166e703339bdf88b6554ac14e9f02298ae0e70ef06e52fadf63dd17fe
     summary: "PARTIAL - allowed, not predictive. Ledger reading (cells are information cells): no collisions, untestable. Geometric reading (near-percolation packing, lambda/H_F^4 0.01-0.24): conservative expected visible discs 0.002 (WMAP < 4.0 at 95%) - not excluded; H_F/H_I allowed up to ~10-65; with Omega_k 0.0018 and H_F/H_I 1-3, 0.002-0.4 discs. Literal tiling = Guth-Weinberg percolation, needs extra inside inflation that hides curvature and collisions. Regular six-neighbour sky pattern not computed (projection for far observers)."
+  - id: v294
+    title: "Six-contact sky pattern of a honeycomb-cell bubble (user image: rings touching six neighbours)"
+    result: partial
+    preregistration: code/sixring_predeclared.md
+    sha256: 17ab81e9d145335c70b7383d5df1c0f8aacac04687c67afcec28a40ff03db931
+    summary: "PARTIAL. Six grazing collisions in one plane -> six hyperbolic collision planes at distance delta. S1: central observer sees six discs on one great circle (60 deg apart) if delta < chi_ls = 0.134 (Omega_k 0.0018); radii 13-81 deg. S2: P(>=3 | >=1) = 0.11 / 0.04 / 0.01 for observers within 1 / 2 / 3 curvature radii -> 0 for typical observers: passes as worded only at R = 1, not distinctive. S3: six-fold pattern has no octopole and an axial quadrupole (6e-9 vs 0.03) - no planar-anomaly link (FAIL as worded: expected axial octopole; conclusion stronger); l = 6 82% in m = +-6. S4: six detectable discs exceed WMAP N < 4 for central observers."

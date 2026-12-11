@@ -1493,3 +1493,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v291 colourledger: N = 2/c (sigma cancels); c unfixed; T borrowed; cap 2.20 vs 0.99/2.38 nats (not counted). REJECTED.
 - v292 emergsu3: 1.58 vs 10.1 bits/link; Z3 N-ality + Y PASS, scale FAIL (first order); qutrit not a 3-parton singlet (C(D+2,3) != 3); chirality bill. NOT VIABLE.
 - v293 honeycell: N = (4pi lam/3)(HF/HI)^2 sqrt(Ok); conservative 0.0018 < 4.0 (not excluded); HF/HI max 9.7-65; literal tiling = percolation. PARTIAL.
+- v294 sixring: central observer six discs if delta < 0.134; P(>=3|>=1) 0.113/0.037/0.013 (R 1/2/3); octopole 0, quadrupole axial; l=6 m=+-6 82%. PARTIAL.

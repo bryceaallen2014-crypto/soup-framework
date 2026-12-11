@@ -143,3 +143,22 @@ neighbours at single points and cover pi/(2 sqrt 3) = 90.7% of the plane - 9.3% 
 "near-packed" case of v293). Candidate distinctive signature (NOT yet computed or registered): six grazing collisions in one plane,
 60 deg apart - for a central observer, six discs along one great circle; projection for off-centre observers and any link to the
 known planar CMB anomalies (v258) must be pre-registered before computing.
+
+## v294 (pre-registered, code/sixring_predeclared.md, SHA on file; code/sixring.py, sixring.json): six-contact sky pattern - PARTIAL
+Model: six grazing collisions in one plane leave six collision boundaries (hyperbolic planes at distance delta from our bubble's
+centre, 60 deg apart); an observer sees a disc where a boundary crosses their last-scattering sphere (radius 0.134 curvature radii
+for Omega_k 0.0018; 0.070 for 0.0005).
+- S1: a CENTRAL observer sees all six, centred on one great circle 60 deg apart, if delta < 0.134 - disc radii 13-81 deg (large).
+- S2: for observers spread through the interior, P(>= 3 discs | >= 1) = 0.11 within 1 curvature radius, 0.04 within 2, 0.01 within 3,
+  -> 0 for a typical observer in the infinite interior. Passes the bar as worded only at radius 1: NOT distinctive for typical observers.
+- S3: the six-fold pattern has NO octopole at all and a purely axial quadrupole (symmetry; numerically 6e-9 vs 0.03) - it cannot
+  produce the observed planar quadrupole/octopole alignment. (FAIL as worded - I expected an axial octopole and missed that the
+  mirror symmetry removes it; the conclusion is stronger.) Its own signature is a hexagonal l = 6 pattern (82% in m = +-6).
+- S4: six detectable discs exceed WMAP's N < 4 (95%): a central observer's discs must be faint.
+Pause and analyse.
+- Diagnosis: the ring of six is a real geometric consequence of the image, but in an infinite open interior almost every observer is
+  far from the centre and sees at most one collision; only near-central observers would see the hexagon.
+- Possible fixes: none principled - placing us near the centre is a fine-tuning (anti-Copernican).
+- Questions for you: none blocking.
+- Decision: recorded - the honeycomb image is allowed; its distinctive hexagon is visible only near the bubble centre; no CMB anomaly
+  link. Thread complete at paper level.
