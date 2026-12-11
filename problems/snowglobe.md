@@ -307,3 +307,14 @@ the Einstein-Hilbert action. With v301 (massless, healthy Maxwell light), ONE we
 light and Einstein gravity at toy level. The user's image ("infinite 2D possibilities converging at 3 points") is realised: light from
 triangles, gravity from pairs, one shared weight Q = 1 - 27 xi + 77.5 xi^2 - 62.83 xi^3 + 19 xi^4 - 2.27 xi^5 + 0.0889 xi^6.
 Status: viable, NOT adopted (moratorium - no new observable; couplings stay separate). Adopting it is a fork for the user.
+
+## v303 (pre-registered, code/tiedq_predeclared.md, SHA on file; code/tiedq.py, tiedq.json): one tied coupling on Q - FAIL (hierarchy)
+Tie light's and gravity's couplings: S = kappa [pair sum + triangle sum], both with Q. Then l_k = l_P sqrt(eps / (alpha lambda_Q C_L)),
+lambda_Q 32.66, C_L 0.0318, eps <= 1.
+- T1 PASS: both terms want kappa > 0 (conventions of BD and v301).
+- T2 FAIL: l_k <= 11.5 l_P = 1.9e-34 m, 11.8 orders below the allowed smoothing window (1.2e-22 - 1e-19 m), far outside the
+  x1000 slack. Read the other way: with l_k in the window, alpha would be 1.7e-26 (light 1e24 x too weak against gravity), or the
+  kernel would need eps = 4e23 (finer than the grains: meaningless).
+Reading: this is the hierarchy problem in Gyre form - one coupling cannot serve light and gravity. The separate-couplings status of
+v301-v302 stands; the one-weight rule stays a shape-only option (no alpha-G link). Escape routes not tested: induced/renormalised G
+(Sakharov), light on the ledger rather than the bulk, different smoothing scales for pairs and triangles.

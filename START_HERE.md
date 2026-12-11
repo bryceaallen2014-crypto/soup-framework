@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v302, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v303, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v302; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v303; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -66,6 +66,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   1.2e-22 m).
 - v302: Q also gives Einstein gravity (Box - R/2, generalized causal-set dAlembertian, Belenchia universality). ONE weight on the grains
   gives light (triangles) and gravity (pairs) at toy level - the user's "3 points" image. Viable, NOT adopted: fork for the user.
+- v303 FAIL: tying light's and gravity's couplings needs a smoothing length <= 11.5 l_P, 11.8 orders below the allowed window
+  (hierarchy problem in Gyre form). Couplings stay separate; the one-weight rule is shape-only (no alpha-G prediction).
 - Open threads: KN1 decision (accept borrowed Skyrme structure, or one-loop variant); summary doc + map update (v283-v288).
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

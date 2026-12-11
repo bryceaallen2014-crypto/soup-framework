@@ -1502,3 +1502,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v300 onerule: BD zero at s .5/1/1.5, P* at 2/2.5/3; cubic residual 0.37; degree-6 Q: G x 0.05, L x -10 (sign flip). FAIL as graded.
 - v301 qweight: S0_Q/S0_P* -9.999989; S2_Q +147.8/decade (log only, massless); noise x26 -> l_min 1.2e-22 m. Viable, not adopted. (80-digit run ~25 min, background.)
 - v302 qcurv: BD lambda 1.633 reproduced; Q cond_i < 1e-37, lambda 32.66 > 0, a -6.53 -> GCD member -> Box - R/2. PASS; one weight for light + gravity viable.
+- v303 tiedq: one kappa -> l_k = l_P sqrt(eps/(alpha lam C_L)) <= 1.9e-34 m vs window 1.2e-22 m: FAIL by 11.8 orders (T1 sign PASS).

@@ -189,3 +189,8 @@ def test_v302_qcurv():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'qcurv.json')))
     assert d['C0_BD_lambda_is_4_over_sqrt6'] and d['C1'] and d['C2']
     assert abs(d['Q']['lam'] / d['BD']['lam'] - 20) < 1e-9
+
+def test_v303_tiedq():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'tiedq.json')))
+    assert d['T1'] and not d['T2'] and d['shortfall_orders'] > 10
