@@ -224,3 +224,8 @@ def test_v309_makede():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'makede.json')))
     assert not d['P1'] and d['M1_killed_3sigma'] and not d['P2'] and d['M1']['delta_chi2'] > 9
+
+def test_v310_ratede():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'ratede.json')))
+    assert not d['Q1'] and not d['R1_killed'] and d['Q2'] and d['R2']['delta_chi2'] < -7

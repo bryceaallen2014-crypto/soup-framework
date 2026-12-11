@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v309, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v310, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v309; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v310; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -73,6 +73,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v305 FAIL: the ledger read as the horizon's membrane-paradigm conductor gives 1/alpha = 1.2 - 3.5 (needs 106 - 137). Alpha stays an input.
 - NEW THREAD EX1 (user, 11 Dec 14:21): does making particles drive the expansion? v309 FAIL: dark energy tracking cumulative star/
   black-hole particle-making gives delta chi2 +54 vs LambdaCDM; growing share <= ~25% at 2 sigma (problems/EX1_expansion_from_particle_making.md).
+  v310 PARTIAL: tension built at the particle-making RATE and relaxing (tau 12 Gyr) plus a constant floor fits as well as QCD dark
+  energy (-7.61 vs -7.89); predicts 0.65/0.60 of today at z 2.5/3 vs QCD 0.43/0.28. FORK DE4 pending.
 - NEW THREAD HB1 (user, 11 Dec 00:51): every bulk field read out from the 2D ledger (problems/HB1_fields_from_ledger.md).
   v306 PASS: rebuilt from the whole surface, the honeycomb leaks no direction (anisotropy ~ (ka)^2, scale 1.2e20 GeV). Next: trit amplitudes.
   v307 PARTIAL: one trit per cell gives noise 0.22 (E/5.8e18 GeV); worst case misses the foam bound by 1.35x, realistic passes.

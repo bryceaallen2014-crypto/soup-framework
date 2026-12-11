@@ -262,12 +262,12 @@ problems:
   - id: EX1
     title: "Does making particles (stars, black holes, Schwinger-level events) drive the expansion?"
     status: partial
-    evidence: [v309]
+    evidence: [v309, v310]
     depends_on: []
     kill_test: "v309: dark energy proportional to cumulative particle-making gives delta chi2 +54 vs LambdaCDM (excluded); growing share <= ~25% at 2 sigma."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "problems/EX1_expansion_from_particle_making.md. Pending user: close EX1, or test a variant where tension tracks the particle-making RATE (decays after) instead of the cumulative amount."
+    next: "problems/EX1_expansion_from_particle_making.md. v310: rate-and-relax version (floor 0.52 + rate share 0.48, tau 12 Gyr) fits as well as adopted QCD dark energy (-7.61 vs -7.89); differs at z 2-3 (0.65/0.60 vs 0.43/0.28). FORK DE4 for the user: keep QCD, adopt particle-making, or carry both as rival predictions."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial

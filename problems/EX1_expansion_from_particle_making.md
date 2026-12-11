@@ -14,3 +14,15 @@ F = 0.83 (z 0.5), 0.62 (z 1), 0.25 (z 2), 0.15 (z 2.5), 0.09 (z 3). Fit to DESI 
 - Energy budget (reported): the tension would have to be ~1.4e5 x all starlight ever emitted.
 Reading: the data want dark energy that was, if anything, LARGER in the past around z ~ 0.5 (v283), not one that grows as stars and
 black holes accumulate. Particle-making can be at most a minor (<~25%) part of dark energy.
+
+## v310 (pre-registered, code/ratede_predeclared.md, SHA on file; code/ratede.py, ratede.json): tension tracks the RATE and relaxes - PARTIAL (Q2 PASS)
+Dark-energy tension built at the star-formation (= black-hole growth) rate and relaxing with time constant tau.
+- Q1 FAIL, not killed: pure rate model (no constant part) is best at tau ~ 20 Gyr with delta chi2 +0.80 vs LambdaCDM (one parameter).
+  Short tau is hopeless (+150 to +1190: far too much dark energy near the star-formation peak).
+- Q2 PASS: constant floor + rate part: delta chi2 -7.61 vs LambdaCDM (floor 0.52, rate share 0.48, tau 12 Gyr) - tied with the adopted
+  QCD model (-7.89, also two parameters). Rate share > ~0.06 at 2 sigma (the script's 0.4 "max" was a grid bug; corrected in json).
+- Its shape: dark energy rises ~7% from today to z ~ 0.5 (the star-formation peak, delayed), then fades: 0.99 (z 1), 0.73 (z 2),
+  0.65 (z 2.5), 0.60 (z 3). The QCD model fades much further: 0.43 (z 2.5), 0.28 (z 3).
+Reading: the user's idea survives in its relaxing form and fits as well as QCD dark energy. The two make different high-redshift
+predictions, so data at z 2-3 (DESI Lyman-alpha, later surveys) can separate them. Costs: one relaxation time (~age of the universe)
+and the energy multiplier (~1e5 x starlight) - the tension per particle made is not derived.
