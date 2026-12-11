@@ -269,3 +269,8 @@ def test_v318_staticpol():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'staticpol.json')))
     assert not d['P1_narrows'] and not d['P2_future_sees_in_window'] and d['bound_over_mu_at_edge'] > 100
+
+def test_v319_hbhiggs():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbhiggs.json')))
+    assert not d['H1'] and not d['H2_any_p_passes'] and d['verdict'] == 'FAIL' and d['n_tries'] == 316

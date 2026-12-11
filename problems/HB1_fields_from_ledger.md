@@ -82,3 +82,14 @@ A left-handed Weyl spinor wave (6 directions) rebuilt from surface data. Weyl ke
   handedness lives in the readout rule (the kernel), not in the stored trits.
 Reading: the ledger can store fermion waves as well as scalars and light; handedness is a property of the readout, so chirality stays
 an input (as v224 found from the bulk side). Not tested: Fermi statistics (trits are not anticommuting numbers).
+
+## v319 (pre-registered, code/hbhiggs_predeclared.md, SHA on file; code/hbhiggs.py, hbhiggs.json): kill test 4, Higgs size - FAIL
+The ledger's only large number is the count of cells on our horizon (9.0e122 Planck areas; 2.0e122 trits). Tried v / M = N^(-p) for
+all simple fractions p = m/n (n <= 16), two Planck conventions, two counts: 316 tries.
+- H1 FAIL: no try within 5%. Nearest: p = 2/15, off by 2.0-2.5x. (Even a hit would carry a 6.5% chance per target of being luck.)
+- H2 FAIL for every p: any such rule ties the Higgs value to the horizon, which grows with time; since nucleosynthesis the Higgs value
+  would have changed by at least 300x (p = 1/16), against a BBN limit of ~10%.
+Reading: ledger counting cannot set the Higgs's size; and ANY rule tying a particle-physics constant to the horizon count would make
+it drift over cosmic time, which nucleosynthesis forbids. The Higgs value stays an input (as alpha, G and dark energy's value).
+HB1 summary: the ledger can STORE every field type (scalars v306-v308, light v316, fermion waves v317) quietly, with no lattice leak;
+it does not SET their properties (handedness lives in the readout, v317; sizes are inputs, v319). Fermi statistics untested.

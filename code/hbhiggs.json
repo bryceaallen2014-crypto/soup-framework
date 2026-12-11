@@ -1,0 +1,40 @@
+{
+ "counts": {
+  "N_A": 8.981762575374651e+122,
+  "N_3": 2.0438881550887232e+122
+ },
+ "n_tries": 316,
+ "hits": [],
+ "nearest": [
+  {
+   "target": "M_P",
+   "count": "N_A",
+   "p": "2/15",
+   "factor_off": 2.002512446053747
+  },
+  {
+   "target": "M_P",
+   "count": "N_3",
+   "p": "2/15",
+   "factor_off": 2.4394718810782563
+  },
+  {
+   "target": "M_Pred",
+   "count": "N_A",
+   "p": "2/15",
+   "factor_off": 2.5038361428889684
+  },
+  {
+   "target": "M_Pred",
+   "count": "N_3",
+   "p": "2/15",
+   "factor_off": 2.055347748791503
+  }
+ ],
+ "look_elsewhere_chance_per_target": 0.06461,
+ "H1": false,
+ "H2_any_p_passes": false,
+ "smallest_p": "1/16",
+ "drift_factor_smallest_p": 316.22776601683796,
+ "verdict": "FAIL"
+}

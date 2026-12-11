@@ -1164,3 +1164,9 @@ claims:
     preregistration: code/staticpol_predeclared.md
     sha256: d2128ad8d8a32f4f67b8e3b1409293a52a70ebdce0b13817caf82d3e64a53a6e
     summary: "FAIL to narrow (as expected). Angle kicks equal to v314's energy kicks depolarize by exp(-2 s^2); mu < 0.024 (Contaldi-Dowker-Philpott) allows l_k down to 2.6e-22 m, looser than the spectral edge 1.18e-21 m (mu there 1.6e-5, 1,500x under). Even a 1e-3 future limit reaches only 5.0e-22 m. The spectrum is the sharper meter; prediction 8 unchanged. Gyre's depolarization would be frequency-independent."
+  - id: v319
+    title: "HB1 kill test 4: can counting the horizon ledger give the Higgs's size (v / M_Planck) without tuning?"
+    result: failed
+    preregistration: code/hbhiggs_predeclared.md
+    sha256: d24ecc8efedff46ac8c7b8dc7e94060756229aa8c380a66a907a66bbce70be4d
+    summary: "FAIL. v/M = N^-p over all p = m/n (n <= 16), 2 Planck conventions x 2 counts (N = 9.0e122 Planck areas, 2.0e122 trits): 316 tries, no hit within 5% (nearest p = 2/15, 2.0-2.5x off; look-elsewhere 6.5% per target). H2: any horizon-count rule drifts with cosmic time - Higgs value would change >= 300x since BBN (limit ~10%). Higgs value stays an input. HB1: ledger stores all field types, does not set their properties."

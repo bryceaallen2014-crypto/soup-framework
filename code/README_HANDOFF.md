@@ -1520,3 +1520,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v316 hblight: Franz rebuild, signs (-1,-1); err 1.4e-4, longitudinal 1.1e-4; trits 0.155 (ka)^1.92: PASS (HB1 3a).
 - v317 hbfermion: Weyl kernel c = -i, err 2e-4, RH 9.7e-5; S-readout RH 1e-14 (F2 FAIL as worded); trits 0.181 (ka)^2.08.
 - v318 staticpol: mu = 2 s^2; bound 0.024 -> l >= 2.6e-22 m (looser than 1.18e-21); no narrowing.
+- v319 hbhiggs: N^-p, 316 tries, nearest 2/15 at 2.0x; BBN drift >= 300x for all p: FAIL. Higgs value an input.
