@@ -182,3 +182,15 @@ Identical data (DESI DR2 + compressed Planck + Pantheon+), delta AIC = delta chi
 Reading: if DESI's hint is real, it needs dark energy itself to change (or switch on), which conflicts with v313's exactly-constant
 tension; the simplest reconciliation (constant tension + drain) fails. Prediction 7 stands as worded: constant, with a rival needed
 for any confirmed drift.
+
+## v326 (pre-registered, code/frozen_predeclared.md, SHA on file; code/frozen.py, frozen.json): frozen relic field - R1 FAIL
+User's "vents and fish" (17:26): dark energy as the symptom of a relic field frozen in an in-between state since the flash, mass
+~1e-33 eV, now thawing. Scherrer-Sen thawing quintessence, one extra number (w0 >= -1, no phantom).
+- R1 FAIL: best w0 = -0.945, delta chi2 -2.09, delta AIC -0.09 vs LambdaCDM (needed <= -2). Profile: w0 -0.95 -2.08, -0.90 -0.68,
+  -0.85 +4.1, -0.80 +12.3: only a barely thawing field is allowed (w0 >~ -0.9).
+- R2: ranks with the constant tension + drain at the bottom (QCD -3.89, particle-making -3.61, 4 Dec model -2.92, drain -0.52,
+  frozen -0.09).
+- Why: a thawing field makes dark energy slightly LARGER in the past (1.08 x today's at z 3) and weakening only recently. The data reward
+  the opposite at high z - dark energy weaker before z ~ 1-2 (switch-on or bump) - which a frozen field that only thaws cannot do.
+Reading: a frozen relic that merely thaws is allowed (it is nearly Lambda) but does not explain DESI's hint. If the hint is real, the
+mechanism has to make dark energy SWITCH ON or grow from below, as QCD, particle-making and the 4 Dec model do.

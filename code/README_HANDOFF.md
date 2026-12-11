@@ -1527,3 +1527,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v323 epknot: one causal order -> one light cone for all fields: EP structural (PASS); eps < 1.6e-12 if violated.
 - v324 everpresent: Model 2 GP (alpha .8824, mu .9804), 500 draws: median +4.4e5, 0 within +9, best refit +274: EXCLUDED.
 - v325 h2h: AIC QCD -3.89, rate -3.61, dec4 c -2.92 (refit, DM -10.5%), IV drain -0.52 (xi -0.0066): H2 FAIL. Run takes ~5 min.
+- v326 frozen: Scherrer-Sen thawing, w0 -0.945, dchi2 -2.09, dAIC -0.09: R1 FAIL (DE 1.08x at z 3).

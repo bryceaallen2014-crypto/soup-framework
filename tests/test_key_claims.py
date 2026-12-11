@@ -304,3 +304,8 @@ def test_v325_h2h():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'h2h.json')))
     assert not d['H2'] and d['ranking_by_AIC'][-1] == 'E_const_tension_drain'
+
+def test_v326_frozen():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'frozen.json')))
+    assert not d['R1'] and d['rho_ratio']['3'] > 1
