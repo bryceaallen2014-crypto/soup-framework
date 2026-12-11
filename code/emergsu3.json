@@ -1,0 +1,33 @@
+{
+ "K1": {
+  "bits_gyre": 1.584962500721156,
+  "bits_min": 10.076815597050832,
+  "ratio": 6.3577627814323,
+  "grade": "FAIL"
+ },
+ "K2": {
+  "y_junction": true,
+  "n_ality_classes": 3,
+  "first_order": true,
+  "scale_ratio_v290": 2.6e+38,
+  "grade": "N-ality PASS, scale FAIL"
+ },
+ "K3": {
+  "site_dims": {
+   "1": 1,
+   "2": 4,
+   "3": 10,
+   "4": 20,
+   "5": 35,
+   "6": 56,
+   "7": 84,
+   "8": 120
+  },
+  "qutrit_possible": false,
+  "grade": "FAIL"
+ },
+ "K4": {
+  "grade": "FAIL without the v224 bill (v268)"
+ },
+ "verdict": "not viable at paper level; SU(3) stays borrowed"
+}

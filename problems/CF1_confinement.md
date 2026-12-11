@@ -38,3 +38,23 @@ Pause and analyse.
 - Possible fixes: a derivation of c (an entropy-per-area law for colour horizons) - none known; would be a research project.
 - Questions for you: none blocking.
 - Decision: idea rejected, not adopted. CF1 can close with C4 (colour horizon) as interpretation only.
+
+## Context (user question, 10 Dec 21:12): does any model derive quarks and the strong force?
+Recorded answer: the FORM of the strong force follows from local SU(3) symmetry, and lattice QCD derives the proton from it; anomaly
+cancellation fixes hypercharges (charges in thirds with three colours). Not derived anywhere: why SU(3), why three colours, why quarks,
+masses, generations, theta ~ 0. GUTs, strings, noncommutative geometry, preons try - none settled. Emergence (Wen-Levin) is closest to Gyre.
+
+## v292 (pre-registered paper scoping, code/emergsu3_predeclared.md, SHA on file; code/emergsu3.py): emergent SU(3) - NOT VIABLE
+- K1 FAIL: emulating SU(3) needs >= ~10.1 bits per link (1080-element crystal-like subgroup); a three-state link holds 1.58 bits (6.4x short).
+- K2 split: the Z3 route (exactly three states = SU(3)'s centre) gives N-ality and a genuine Y-junction (three units of Z3 flux fuse to
+  zero) - structural PASS, and the closest thing Gyre has to its quark-Y picture. But 4D Z3 has a first-order transition: no tunable
+  long correlation length, so the confining scale stays at the grain scale (v290: 2.6e38 x) - FAIL.
+- K3 FAIL: a qutrit cannot be a colour-singlet site of three fermionic partons (site dimensions 1, 4, 10, 20, ... never 3).
+- K4 FAIL without the v224 chirality bill (v268).
+Pause and analyse.
+- Diagnosis: three states per grain is enough for light (U(1), v236) and for colour's centre (Z3: N-ality, Y-junctions), but not for
+  SU(3) itself, its running, or its scale.
+- What a future principle would need: >= ~10 bits per link (or a continuous internal space), a tunable continuous transition (for
+  asymptotic freedom and a QCD-sized scale), and the chirality bill. None is in Gyre now.
+- Questions for you: none blocking.
+- Decision: SU(3) stays borrowed. Recorded as an interesting partial: Gyre's three states naturally give the Z3 centre and Y-junctions.

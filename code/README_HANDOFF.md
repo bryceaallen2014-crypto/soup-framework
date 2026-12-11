@@ -1491,3 +1491,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v289 glueknot: E2/E1 1.634 vs 0++*/0++ 1.720 (G1 weak pass); ordered match +14/+48/+66% (G2 FAIL); 2 vs 7 states below 2 gap (G3 FAIL).
 - v290 confine: alpha_c(compact U1) 0.079 between alpha_em and alpha_s but no N-ality; Z3 grain vortices 2.6e38x; twist strings 5.5e21x; Unruh T 176 vs 156.5 MeV (consistent, borrowed). FAIL.
 - v291 colourledger: N = 2/c (sigma cancels); c unfixed; T borrowed; cap 2.20 vs 0.99/2.38 nats (not counted). REJECTED.
+- v292 emergsu3: 1.58 vs 10.1 bits/link; Z3 N-ality + Y PASS, scale FAIL (first order); qutrit not a 3-parton singlet (C(D+2,3) != 3); chirality bill. NOT VIABLE.

@@ -122,3 +122,9 @@ def test_v291_colour_ledger():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'colourledger.json')))
     assert all(abs(v * float(k.split('_c')[1]) - 2) < 1e-9 for k, v in d['L1_N'].items())
     assert d['verdict'].startswith('REJECT')
+
+def test_v292_emergent_su3():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'emergsu3.json')))
+    assert d['K1']['grade'] == 'FAIL' and 6 < d['K1']['ratio'] < 7
+    assert d['K2']['y_junction'] and not d['K3']['qutrit_possible']

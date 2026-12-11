@@ -1002,3 +1002,9 @@ claims:
     preregistration: code/colourledger_predeclared.md
     sha256: a9d01ed0927d9c83c887ee91cba331f51af106b7493af82f140e3ee3d9fb5197
     summary: "REJECTED (moratorium). L1: cells per colour horizon N = 2/c (sigma cancels) but no rule fixes c (A1 FAIL). L2: temperature = borrowed CKS value (no content). L3: cap 2 ln 3 = 2.20 nats at c = 1 vs light flavour choice 0.99 nats, 2.38 with spin - near-coincidence, not counted (c chosen). L4: total entropy uncapped - no failable DIS statement. Colour horizon stays interpretation only."
+  - id: v292
+    title: "Can SU(3) colour emerge from Gyre's three-state grains (as light did)? (paper scoping)"
+    result: failed
+    preregistration: code/emergsu3_predeclared.md
+    sha256: 074f23730f711e2c6d4826a2c5536619bb7decd816609c9dc8780e161a31308c
+    summary: "NOT VIABLE. K1 FAIL: SU(3) emulation needs >= 10.1 bits/link (1080-element subgroup) vs 1.58 (6.4x short). K2: Z3 route gives N-ality and real Y-junctions (structural PASS) but 4D Z3 is first-order - confining scale stuck at grain scale (2.6e38x) FAIL. K3 FAIL: a qutrit cannot be a colour-singlet three-parton site (dims 1, 4, 10, 20...). K4 FAIL without the v224 chirality bill. SU(3) stays borrowed; Z3 centre + Y-junction noted as a partial."
