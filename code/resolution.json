@@ -1,0 +1,21 @@
+{
+ "T1": {
+  "n_max_LLR": 0.0016043165467625898,
+  "n_max_BBN": 0.001509107784910867,
+  "n_max": 0.001509107784910867,
+  "l_change_since": {
+   "BBN": 0.030454533953516938,
+   "recombination": 0.010624423188837051,
+   "z1": 0.0010465810904431994
+  }
+ },
+ "T2": {
+  "nm_max_ESPRESSO": 4.354635361318746e-07,
+  "nm_max_clocks": 7.434052757793764e-08,
+  "nm_max": 7.434052757793764e-08,
+  "ratio_change_since_z1": 5.1528928457500456e-08,
+  "ratio_change_since_recombination": 5.206117164036073e-07
+ },
+ "T3": "resolution frozen since BBN: grain spacing changed < 1.1% since recombination; grain/smoothing ratio < 5.2e-08 since z = 1",
+ "T4": "conditional: l drifts with l_k fixed -> dalpha/alpha = 6 dG/G"
+}

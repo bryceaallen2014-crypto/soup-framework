@@ -153,3 +153,9 @@ def test_v296_parent_spin():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'parentspin.json')))
     assert not d['A1_excluded_any']
     assert max(v['log10_sigmaH0'] for v in d.values() if isinstance(v, dict)) < -90
+
+def test_v297_resolution():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'resolution.json')))
+    assert d['T1']['n_max'] < 2e-3 and d['T1']['l_change_since']['recombination'] < 0.012
+    assert d['T2']['nm_max'] < 1e-7

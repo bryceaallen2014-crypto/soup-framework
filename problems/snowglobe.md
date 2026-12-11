@@ -210,3 +210,15 @@ could pick the twist-slip sense that fixes both the matter excess and the CMB ro
   infall helicity J.v can. So a parent could set the slip sense only through how matter fell in along its spin - and that sign is random
   from parent to parent: no prediction of the sign.
 Decision: recorded - inherited axis allowed but erased; the v287 sign rule stays tied to same-sense slips, not to a parent's spin.
+
+## v297 (pre-registered, code/resolution_predeclared.md, SHA on file; code/resolution.py, resolution.json): "resolution over time" - CONSISTENT, frozen since BBN
+Photon timing and image blurring do not constrain Gyre (its light operator is frame independent). But Gyre ties its "resolution" to
+two constants: grain spacing l sets G (G ~ l^2, branch H) and the smoothing length sets alpha (alpha ~ (l/l_k)^12).
+- T1: lunar laser ranging (Gdot/G = (7.1 +- 7.6)e-14 /yr) and BBN (G_BBN/G0 = 0.99 +0.06/-0.05) allow a power-law drift index
+  |n| < 1.5e-3: the grain spacing changed by < 3% since BBN, < 1.1% since recombination, < 0.1% since z = 1.
+- T2: ESPRESSO (dalpha/alpha = 1.3 +- 1.4 ppm at z = 1.15) and atomic clocks (alphadot/alpha = (-1.6 +- 2.3)e-17 /yr) allow
+  |n - m| < 7.4e-8: the grain/smoothing ratio changed by < 5e-8 since z = 1 and < 5e-7 since recombination (beta fixed).
+- T3: the image's "low resolution sharpening into the everyday world" is allowed only if it finished before BBN - i.e. during the
+  bubble's formation and inflation (v295), not in the universe we observe.
+- T4 (conditional, Gyre-specific): if the grain spacing drifts with the smoothing length fixed, alpha and G must drift together with
+  dalpha/alpha = 6 dG/G. Recorded only.

@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v296, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v297, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (10 Dec 2026, v296; full list in CORE_MODEL.md section V5)
+## Current state at a glance (10 Dec 2026, v297; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -54,6 +54,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   twist f > H_I/2pi) - consistent, no failable prediction (r_min ~2e-22). User's image details recorded in problems/snowglobe.md.
 - v296: an axis from a spinning parent black hole is erased by inflation (shear today ~1e-95 vs limit 4.7e-11) - allowed, untestable;
   spin alone cannot set the slip sense (needs infall helicity, random sign).
+- v297: Gyre's "resolution" is frozen since BBN - grain spacing (sets G) changed < 1.1% since recombination; grain/smoothing ratio
+  (sets alpha) < 5e-8 since z = 1. The image's sharpening belongs to bubble formation/inflation.
 - Open threads: KN1 decision (accept borrowed Skyrme structure, or one-loop variant); summary doc + map update (v283-v288).
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.
