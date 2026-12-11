@@ -1512,3 +1512,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v308 hbdither: sigma-delta trits, sigma 0.060 (ka)^1.97, 38x better; D1 FAIL as worded (quadratic vs linear bar), D2 PASS.
 - v309 makede: rho_DE ~ cumulative SFH: delta chi2 +54.0 (killed); floor+growth best f0 = 1, growing share <= ~25% (2 sigma).
 - v310 ratede: R1 best tau 20 Gyr +0.80; R2 floor 0.52 + rate, tau 12 Gyr: -7.61 (Q2 PASS); share-max field buggy, corrected in json.
+- v311 bunchsign: PS f(t), lag 0.1-20 Gyr: f_lag'' < 0 today always -> p > 0 for medium dragged in: FAIL (reversed sign: w0 -0.92, rho<0 by z~1).

@@ -48,3 +48,16 @@ This matches the user's "held very tightly, energetic in nature".
 ## Recorded limits
 Flat-space virial theorem applied to cosmological cells; medium energy and drag coefficient not derived (one amplitude A); collapse
 mass threshold is a choice; relativistic corrections not included.
+
+## v311 (pre-registered, code/bunchsign_predeclared.md, SHA on file; code/bunchsign.py, bunchsign.json): K1 sign test - FAIL
+Collapsed fraction (Press-Schechter, haloes > 1e8 Msun/h), lag tau 0.1 - 20 Gyr, pressure p = -A f_lag'' (virial theorem).
+- K1a FAIL: f_lag'' < 0 today for EVERY tau and every mass threshold tried (sigma0 3, 5.69, 8): with the medium dragged INTO clumps
+  (A > 0) the pressure today is positive - it slows the expansion. No lag rescues the sign: smoothing a curve that has been bending
+  over for ~10 Gyr cannot make it bend upward now.
+- K1b not reached. Dark energy built this way also changes sign within z <= 3 for every tau.
+- Reported, not graded: the REVERSED sign (A < 0: the medium pushed OUT of clumps into voids) does accelerate today, with
+  w0 = -0.92 (tau 5 Gyr) or -1.20 (tau 7 Gyr), but dark energy then turns negative beyond z ~ 0.8 - 1 (rho(z=1)/rho(0) = -0.95 at
+  tau 5). That is the user's first statement ("particles produce negative pressure when the medium moves out of the way"), not EX2.
+Reading: EX2 as written (bunching + lag) is dead. Its sign is set by how collapse is changing NOW, and collapse has been slowing for
+billions of years. The old flagship's collapsed-fraction rule worked as a spring driven by f itself, not by the virial pressure; it
+has no virial derivation.

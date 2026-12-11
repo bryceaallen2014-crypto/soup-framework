@@ -229,3 +229,8 @@ def test_v310_ratede():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'ratede.json')))
     assert not d['Q1'] and not d['R1_killed'] and d['Q2'] and d['R2']['delta_chi2'] < -7
+
+def test_v311_bunchsign():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'bunchsign.json')))
+    assert not d['K1a'] and not d['K1b'] and d['verdict'] == 'FAIL'

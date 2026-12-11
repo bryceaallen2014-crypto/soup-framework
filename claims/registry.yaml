@@ -1116,3 +1116,9 @@ claims:
     preregistration: code/ratede_predeclared.md
     sha256: e70468c0d229641c0da29008da426c21fed2675f6d5a40854aa35a272127494d
     summary: "PARTIAL. Q1 FAIL (not killed): pure rate model best at tau ~ 20 Gyr, delta chi2 +0.80 vs LambdaCDM. Q2 PASS: floor 0.52 + rate share 0.48, tau 12 Gyr: delta chi2 -7.61 vs LambdaCDM, tied with adopted QCD dark energy (-7.89, same parameter count). Shape: rises ~7% to z 0.5 then fades to 0.65 (z 2.5), 0.60 (z 3) vs QCD 0.43, 0.28 - separable at z 2-3. Costs: tau ~ age of universe, ~1e5 energy multiplier."
+  - id: v311
+    title: "EX2 kill test K1: can a lagging, bunched medium (virial pressure p = -A f_lag'') push the expansion faster today?"
+    result: failed
+    preregistration: code/bunchsign_predeclared.md
+    sha256: 522860fa660c518d55a02ef6e4020402bb83d60cf2145e60f7cbb89559cc3e48
+    summary: "FAIL. Press-Schechter collapsed fraction (>1e8 Msun/h; also sigma0 3 and 8), lag 0.1-20 Gyr: f_lag'' < 0 today for every tau, so a medium dragged into clumps gives positive pressure now (deceleration); dark energy also changes sign within z <= 3. Reversed sign (medium pushed out of clumps) accelerates today (w0 -0.92 at tau 5 Gyr) but gives negative dark energy beyond z ~ 1 (not graded). EX2 dead as written."
