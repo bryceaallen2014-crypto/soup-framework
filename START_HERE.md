@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v307, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v308, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v307; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v308; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -74,6 +74,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - NEW THREAD HB1 (user, 11 Dec 00:51): every bulk field read out from the 2D ledger (problems/HB1_fields_from_ledger.md).
   v306 PASS: rebuilt from the whole surface, the honeycomb leaks no direction (anisotropy ~ (ka)^2, scale 1.2e20 GeV). Next: trit amplitudes.
   v307 PARTIAL: one trit per cell gives noise 0.22 (E/5.8e18 GeV); worst case misses the foam bound by 1.35x, realistic passes.
+  v308: a dithered trit code makes the noise second order (0.06 (E/5.8e18 GeV)^2; 17 orders under the bound at 30 GeV); FAIL as worded
+  only (bar written for linear noise). Kill test 2 physically cleared with a dithered code (a choice, not derived).
 - KN1 (knot scale) and CF1 (confinement) CLOSED (user, 11 Dec 00:45): Skyrme knot and QCD borrowed; leads recorded (one-loop knot,
   colour horizon, Z3 Y-junction).
 - CORE_MODEL V5 re-audited 11 Dec 2026 (state v305): Lambda/DE3 contradiction fixed, smoothing window, hierarchy wording, inputs list.

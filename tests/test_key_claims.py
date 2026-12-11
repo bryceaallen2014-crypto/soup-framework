@@ -214,3 +214,8 @@ def test_v307_hbtrit():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbtrit.json')))
     assert d['T0'] and not d['T1'] and d['T2'] and d['verdict'] == 'PARTIAL'
+
+def test_v308_hbdither():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbdither.json')))
+    assert d['D0'] and not d['D1'] and d['D2'] and d['p'] > 1.8 and d['reduction_at_f64'] > 10

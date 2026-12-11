@@ -43,3 +43,15 @@ Real field rebuilt from one stochastic trit per sublattice cell (A: the field, B
 Reading: the trit ledger is noisy at the level of one part in (E / 5.8e18 GeV) per wavelength - invisible unless that noise is coherent
 along whole paths, where it sits at the edge of the best bound. A smarter trit code (error diffusion, as in image dithering) should cut
 it; untested.
+
+## v308 (pre-registered, code/hbdither_predeclared.md, SHA on file; code/hbdither.py, hbdither.json): dithered trit code - FAIL as worded
+Ternary error diffusion (sigma-delta) along a serpentine path over the cells, instead of random rounding.
+- D0 PASS: noise far lower at every grid: sigma = 0.060 (ka)^1.97 (0.029 at ka 0.70 -> 4.8e-4 at ka 0.088; 38x below v307 at the finest
+  grid). The noise became SECOND order: the dithering pushes it to short wavelengths and the smooth rebuild filters it.
+- D1 FAIL as worded: E_N = 5.83e18 / c^(1/p) = 2.4e19 GeV < 3.4e19. Wording flaw: with p ~ 2 this is a QUADRATIC scale (noise
+  (E/E_N)^2), and comparing it with a LINEAR foam bound is meaningless - the criterion was written assuming p = 1.
+- D2 PASS: worst-case speed noise at 30 GeV is 5.8e-36, 17 orders below the foam line (8.8e-19). (v307's fit also sat below the line at
+  30 GeV, 2.9e-19: its E_N wording assumed exact linearity.)
+Reading: graded FAIL as worded (the bar was misdesigned, as recorded). Physically, a dithered trit ledger stores a field with noise
+~0.06 (E / 5.8e18 GeV)^2 per wavelength - invisible even in the worst case. The dithered code is a choice the ledger would have to
+make, not derived from the three-state rule.
