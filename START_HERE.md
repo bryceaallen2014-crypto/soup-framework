@@ -12,11 +12,24 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (audit 10 Dec 2026; full list in CORE_MODEL.md section V5, audit log problems/AUDIT_2026-12-10.md)
-- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (1e-31 - 1e-19 m), Koide loop flux (0.6667 rad), Lambda (CosMIn excluded under H, v267), alpha_s at grain scale,
-  twist field scale (< 7e15 GeV) and slip rate. Five live predictions: problems/predictions_0209.md (current sheet).
-- Closed today: light and charge (toy level), alpha, Koide phase, Lambda (input, branch H kept), chirality (allowed with a bill), snowglobe (waits on curvature data).
-- Lines below are the history; where they conflict with V5 (e.g. the 1e-20 m smoothing requirement, v243b's "log running"), V5 wins.
+## Current state at a glance (end of 10 Dec 2026 session, v282; full list in CORE_MODEL.md section V5)
+- Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
+  (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
+  our universe = open snowglobe bubble.
+- Forks decided by the user: LH1 = branch H (kept after v267); NU1 = Majorana neutrinos (10 Dec, 18:49).
+- Derived (toy level): Maxwell light + quantized charge (v235-v244, v260); 0.209 deg = alpha/2 ladder (v197, v245); Koide Q = 2/3 for charged
+  leptons and (via the reflection seesaw, v278) Majorana neutrinos; exact neutrality of matter (v276 + NU1); lepton masses carry an exact
+  generalized CP symmetry H* = P H P (v280).
+- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (1e-31 - 1e-19 m), lepton circulant phases (charged 0.2222, not exactly 2/9; v264),
+  Lambda (v267), quark masses (v226, v273, v274), alpha_s at grain scale, twist field scale (< 7e15 GeV) and slip rate, seesaw scale
+  (~6e14 GeV at Yukawa 1), lepton mixing + leptonic CP + leptogenesis CP source (v281, v282), chirality bill (v224, v268).
+- Six live predictions (problems/predictions_0209.md): 0.2091 deg ladder; LiteBIRD ratio 1; radio step; f < 7e15 GeV; open curvature
+  (v263); black-hole area steps 4 ln 3 - tidal heating suppressed for spins < ~0.9 (v265, v270, v271). Also: neutrinoless double-beta
+  decay must exist (m_bb 1.7-3.9 meV, v278); neutrino sum 0.0591 eV.
+- Open threads worth taking up next: matter excess from knot handedness (B2, Dec 6); quark Y-junction string tension / proton radius
+  from the knot stiffness; Zhitnitsky's refined QCD dark-energy model (v275 follow-up).
+- Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
+- Lines below are the history; where they conflict with V5, V5 wins.
 
 ## Current model (CORE_MODEL.md, sections V5 then V3)
 - Grains = random spacetime events (causal sets, C19, v207); no crystal (C13 demoted).
