@@ -171,3 +171,11 @@ c/H, fixed bit count) - the future of the adopted QCD dark energy (Hbar ~ 58 km/
 converging as 1/T^2), cf. Causal Dynamical Triangulations. Candidate test (not registered): if the grain density / smoothing length
 changed with cosmic time ("resolution improves"), high-redshift image sharpness and photon timing bound the rate (spacetime-foam
 image-blurring tests already excluded the old soup's holographic foam, C15).
+Image detail added by the user (10 Dec, 22:29): from the moment an observer enters the bubble, events inside run in fast forward
+until objects and people reach full resolution, then time slows to normal speed; during resolution the outlines of things are
+fluctuating wavelike patterns of many colours.
+Reading (framing): the expansion rate inside a new bubble starts huge and falls (curvature -> inflation -> radiation -> matter ->
+today's slow H0) - "fast forward then normal"; inflation's quantum fluctuations at all wavelengths ("many colours") freeze into
+classical ripples on leaving the horizon ("resolution"), later grown by gravity into structure. Consistent, no new number.
+Gap it points at: V5 has no inflation sector, yet the snowglobe (open curvature near observable -> near-minimal e-folds), B2 route B
+(reheating > ~1e10 GeV) and the twist scale (f < 7e15 GeV) all constrain one. A joint consistency test is owed.
