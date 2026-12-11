@@ -18,6 +18,10 @@
   It fixes the SHAPE of both forces, not their strengths: one tied coupling misses by 11.8 orders (v303, hierarchy problem), two smoothing
   scales absorb it but predict nothing (v304), the ledger as a horizon conductor gives 1/alpha 1.2-3.5 (v305). Alpha and G stay inputs.
 - 2D layer = horizon counting on a three-state honeycomb (branch H, C22); bulk runs on its own laws (F3).
+  HB1 (v306-v321, CLOSED 11 Dec): every field type can be read out from the ledger by whole-surface projection (scalars, light,
+  fermion waves; fermion statistics by encoding with one frozen state per cell), with no lattice leak and dithered-trit noise far
+  below all bounds. The ledger sets none of their properties: handedness lives in the readout rule, sizes (e.g. the Higgs value)
+  are inputs (any horizon-count rule would drift since BBN), its native excitations are Z3 parafermions (unobservable on horizons).
 - Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a
   separate region of the 2D sea; the 2D boundary appears everywhere (horizons) (v248, problems/snowglobe.md). FORK with the torsion
   bounce origin, which gives a closed universe (v249); only a clear closed curvature measurement decides it (v263).
@@ -30,6 +34,9 @@
   everywhere (v246). Mass hierarchy (proton << Planck) = QCD running (C17). Not to be confused with v303's coupling hierarchy (why
   gravity's coupling cannot share light's), which is unexplained: G and alpha are inputs.
 **Inputs (not derived; each with the tests that closed the attempt)**
+- Dark matter: an INPUT (borrowed cold dark matter). Gyre's grain-scale mirror sector (needed for chirality) is never produced
+  after inflation (Omega h^2 <~ 1e-135, v315) - DM1 closed 11 Dec.
+- Higgs value: an INPUT; ledger counting fails (316 tries) and any horizon-count rule drifts >= 300x since BBN (v319).
 - alpha: alpha = 12.5 eps^3 / beta exactly (v261); topological number (v201), natural coupling (v261), induced coupling (v262), a coupling
   shared with gravity (v303, v304) and the horizon ledger as a conductor (v305) all fail or predict nothing. G is likewise an input.
 - Smoothing length l_k: nothing in Gyre sets it (v259). History: ~1e-31 - 1e-19 m (v260), then:
@@ -97,7 +104,7 @@ Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw 
 - 'Hierarchy = QCD running' clarified as the MASS hierarchy; the coupling hierarchy of v303 is unexplained (alpha, G inputs).
 - B2's M1 range (v286) marked superseded by v287. Prediction 6's duplicate 'Also carried' line merged into one detail line.
 - Snowglobe results v293-v299 added (no failable prediction). One-weight rule recorded as shape-only (v300-v305).
-- Inputs now: alpha, G, smoothing length, Koide phase, lepton mixing/CP, seesaw scale M, z_q and dz_q, alpha_s ~ 1/49 at the grain scale,
+- Inputs now (after v321: add Higgs value, dark matter): alpha, G, smoothing length, Koide phase, lepton mixing/CP, seesaw scale M, z_q and dz_q, alpha_s ~ 1/49 at the grain scale,
   twist field scale f, slip nucleation rate; borrowed: QCD (strong force, confinement, baryon stiffness), inflation.
 - KN1 and CF1 closed by the user after this audit (11 Dec 2026 00:45): borrowed, leads recorded.
 

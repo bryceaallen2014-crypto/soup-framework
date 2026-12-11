@@ -76,6 +76,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   black-hole particle-making gives delta chi2 +54 vs LambdaCDM; growing share <= ~25% at 2 sigma (problems/EX1_expansion_from_particle_making.md).
   v310 PARTIAL: tension built at the particle-making RATE and relaxing (tau 12 Gyr) plus a constant floor fits as well as QCD dark
   energy (-7.61 vs -7.89); predicts 0.65/0.60 of today at z 2.5/3 vs QCD 0.43/0.28. FORK DE4 pending.
+- HOUSEKEEPING 11 Dec 16:30 (user): HB1, DM1 CLOSED; P4 (dup of B2), D1 (superseded by HB1), LH1 (decided) closed; R1 solved_in_toy.
+  Inputs now include the Higgs value and dark matter.
 - v321 (parafermionic horizons): unobservable on every count (entropy shift 1e-79, e^-S suppression); lead closed.
 - v320 PASS (HB1, Fermi statistics): possible but not native - three-state cells natively give Z3 parafermions; real fermions need
   one state frozen and 1.5 cells per mode (Bravyi-Kitaev encoding, exact on 1-2 hexagons).

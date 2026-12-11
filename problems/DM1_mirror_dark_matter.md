@@ -33,3 +33,6 @@ particle much heavier than the plasma temperature is made only with a Boltzmann 
   at the smoothing scale is the only opening, and Gyre has no rule that makes one.
 Reading: the mirror sector Gyre needs for chirality sits ~1e3 above anything the early universe could make, so it is invisible and
 harmless, but it is not the dark matter. Dark matter stays an input (borrowed cold dark matter).
+
+## CLOSED (user, 11 Dec 2026 16:30)
+Dark matter is an input (borrowed cold dark matter); the mirror sector stays chirality-only.

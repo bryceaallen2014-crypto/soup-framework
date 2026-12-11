@@ -114,3 +114,6 @@ If horizon cells form a Z3 topological phase (v320's native parafermions):
 - O4: statistics matter at order one only for black holes of ~2e-8 kg (entropy ~10) - none observed.
 Reading: the parafermion lead is closed: whatever statistics the horizon cells have, only their COUNT (4 ln 3 area steps) can show.
 HB1 COMPLETE (v306-v321): the ledger stores every field type quietly; it sets none of their properties.
+
+## CLOSED (user, 11 Dec 2026 16:30)
+Consistent reading recorded in CORE_MODEL: the ledger stores every field type; it sets none of their properties.
