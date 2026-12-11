@@ -9,6 +9,8 @@
   v288: with the PHYSICAL stiffness (f_pi = 92.1 MeV) the classical knot is too heavy (1.70 GeV) and too small (r_p 0.688 fm); the
   Skyrme description works only with a lowered effective F_pi. Proton radius and string tension are not derived; the Y-junction
   (quarks as crease ends) has no field support (pi_1(S^3) = 0) - interpretation only.
+  v290: the strong force is borrowed QCD - the twist medium cannot confine (no N-ality in its abelian sector; its strings are
+  1e21-1e38 x too stiff). String breaking pictured as Unruh tunnelling through a colour horizon (Castorina-Kharzeev-Satz): interpretation.
 - Gravity = GR in 3+1 form (rulers, clocks, flow; C20). Consistent, not predictive.
 - 2D layer = horizon counting on a three-state honeycomb (branch H, C22); bulk runs on its own laws (F3).
 - Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a

@@ -1,0 +1,34 @@
+{
+ "K1": {
+  "alpha_c": 0.07870385871421982,
+  "alpha_em": 0.0072973525205055605,
+  "alpha_s_1GeV": 0.5,
+  "ordering": true,
+  "n_ality": false,
+  "grade": "FAIL (structural: no N-ality)"
+ },
+ "K2": {
+  "sigma_grain_GeV2": 5.089343633798109e+37,
+  "ratio": 2.628793199275883e+38,
+  "grade": "FAIL"
+ },
+ "K3": {
+  "f_min_GeV": 1843507500.194542,
+  "f_max_GeV": 7000000000000000.0,
+  "sigma_min_GeV2": 1.0676765161202814e+21,
+  "ratio": 5.514858037811371e+21,
+  "grade": "FAIL"
+ },
+ "K4": {
+  "T_unruh_MeV": 175.53460337663037,
+  "T_crossover_MeV": 156.5,
+  "dev": 0.12162685863661582,
+  "grade": "PASS (consistent, borrowed)"
+ },
+ "K4b": {
+  "horizon_radius_fm": 1.12399490587431,
+  "area_planck_cells": 1.3833529756709024e+40,
+  "grade": "no Gyre prediction"
+ },
+ "verdict": "twist medium does not confine on its own; confinement = borrowed QCD; C4 = interpretation"
+}

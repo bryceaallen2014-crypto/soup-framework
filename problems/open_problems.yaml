@@ -241,3 +241,13 @@ problems:
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 2}
     next: "problems/knot_scale.md. FAILED at classical level. Pending user: accept the Skyrme knot as borrowed effective structure (consistent, not predictive), or spend a variant on one-loop/Casimir corrections. v289 (mass-gap follow-up): knots as glueballs - G1 weak pass (E2/E1 1.634 vs 0++*/0++ 1.720; generic Q^(3/4)), G2 and G3 fail (knots too sparse). No mass-gap content."
+  - id: CF1
+    title: "Strong force in Gyre: can the twist medium confine colour?"
+    status: partial
+    evidence: [v226, v288, v290]
+    depends_on: [KN1]
+    kill_test: "v290: compact abelian confinement lacks N-ality; grain-scale Z3 vortices 2.6e38 x and twist strings 5.5e21 x the lattice tension; colour-horizon Unruh temperature 176 vs 156.5 MeV consistent but borrowed."
+    variants_used: 0
+    rank: {payoff: 2, odds: 1, cost: 1}
+    next: "problems/CF1_confinement.md. Confinement = borrowed QCD. Pending user: record the colour-horizon picture (C4) as interpretation, or pursue a colour-horizon ledger with ~1/sigma cells (new principle; needs a failable prediction first)."
+

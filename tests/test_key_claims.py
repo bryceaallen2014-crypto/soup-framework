@@ -110,3 +110,9 @@ def test_v289_glueknot():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'glueknot.json')))
     assert d['G1']['grade'].startswith('PASS') and abs(d['G1']['dev'] + 0.0499) < 1e-3
     assert d['G2']['grade'] == 'FAIL' and d['G3']['grade'] == 'FAIL'
+
+def test_v290_confine():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'confine.json')))
+    assert d['K1']['ordering'] and d['K2']['ratio'] > 1e37 and d['K3']['ratio'] > 1e20
+    assert d['K4']['grade'].startswith('PASS') and 170 < d['K4']['T_unruh_MeV'] < 180
