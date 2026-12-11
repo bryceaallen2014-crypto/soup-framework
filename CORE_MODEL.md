@@ -1,6 +1,6 @@
-# Core 3D model of the gyre (version 5, audit of 10 Dec 2026, state at v264; versions 4, 3, 2, 1 kept below for the record)
+# Core 3D model of the gyre (version 5, audits of 10 Dec 2026 (v264) and 11 Dec 2026 (v305); versions 4, 3, 2, 1 kept below for the record)
 
-## V5. Audit of 10 Dec 2026 (state at v264): what Gyre is, derives, assumes and predicts. Supersedes conflicting lines below.
+## V5. Audit of 10 Dec 2026 (state at v264), re-audited 11 Dec 2026 (state at v305): what Gyre is, derives, assumes and predicts. Supersedes conflicting lines below.
 **Structure (adopted)**
 - Grains = random spacetime events (causal set, density ~1 per Planck 4-volume; v207, C19). Light = the medium's twist; on events,
   compact angle links with a derived triangle weight give exactly Maxwell's action on average, frame independent (v238d, v241b-v243b).
@@ -20,19 +20,25 @@
 - Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a
   separate region of the 2D sea; the 2D boundary appears everywhere (horizons) (v248, problems/snowglobe.md). FORK with the torsion
   bounce origin, which gives a closed universe (v249); only a clear closed curvature measurement decides it (v263).
+  Snowglobe checks v293-v299 (the user's image record): a honeycomb outside view is allowed and its hexagon is visible only to central
+  observers (v293, v294); the parent's spin axis is erased (sigma/H ~1e-95, v296); the grain 'resolution' is frozen since BBN (v297);
+  'one continuous field' fails (v298); swerves narrow the smoothing window (v299). None adds a failable prediction.
 **Derived or explained (toy level unless stated)**
 - Maxwell light and quantized charge from grains (above). Koide Q = 2/3 for charged leptons from the three-state circulant (v199, weak).
 - 0.209 deg = alpha/2 from one full twist slip with quantized charge (v197, v245 ladder); one light-speed bubble wall gives one slip
-  everywhere (v246). Hierarchy = QCD running (C17).
+  everywhere (v246). Mass hierarchy (proton << Planck) = QCD running (C17). Not to be confused with v303's coupling hierarchy (why
+  gravity's coupling cannot share light's), which is unexplained: G and alpha are inputs.
 **Inputs (not derived; each with the tests that closed the attempt)**
 - alpha: alpha = 12.5 eps^3 / beta exactly (v261); topological number (v201), natural coupling (v261), induced coupling (v262), a coupling
   shared with gravity (v303, v304) and the horizon ledger as a conductor (v305) all fail or predict nothing. G is likewise an input.
-- Smoothing length l_k: anywhere in ~1e-31 - 1e-19 m (v260); nothing in Gyre sets it (v259).
+- Smoothing length l_k: nothing in Gyre sets it (v259). History: ~1e-31 - 1e-19 m (v260), then:
   v299: relic-neutrino swerve bound (k < 1e-61 GeV^3) narrows it to ~5e-23 - 1e-19 m (kicks averaged as N^-0.47).
   With the shared weight Q (v301) the lower edge is 1.2e-22 m; if one coupling with grains at the ledger spacing (v304, assumption),
   the upper edge is 5.6e-20 m. Current window: 1.2e-22 - 1e-19 m (5.6e-20 m under v304's assumption).
 - Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
-- Lambda: interpretation only (ledger capacity ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
+- Dark energy (supersedes 'Lambda is an input' below): ADOPTED as QCD's topological vacuum term (borrowed, DE3, v283); a constant Lambda is
+  no longer used; the inputs are z_q and dz_q (and Hbar's natural QCD size). History: Lambda as interpretation only (ledger capacity
+  ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
   v283: a borrowed literature route fits - Zhitnitsky et al.'s refined QCD dark energy (rho = 3 Hbar H beta(z)/8 pi G; Hbar ~ Lambda_QCD^3/M_pl^2,
   natural size) gives delta chi2 -7.89 vs LambdaCDM; its switch beta(z) is two fitted numbers. FORK DE3 DECIDED (user, 10 Dec 19:47): ADOPTED -
@@ -40,7 +46,8 @@
   rho_DE(3)/rho_DE(0) = 0.28 (0.21-0.44), w crosses -1 at z 0.59-0.67; kill lines K1-K3 (problems/predictions_0209.md).
   v285: the switch epoch is not derived (adiabatic-condition switches fail: S1 unstable, S2 too abrupt); z_q, dz_q stay inputs. Thread CLOSED (user, 20:06).
 - DECIDED (user, 10 Dec, after v267): branch H kept. CosMIn, the one route from the ledger to Lambda's value, works only with a
-  bit-valued ledger (Dec 6 rule W1; trits give mu 1.27 > 1.042), so it is not Gyre's mechanism. Lambda is an input; thread closed.
+  bit-valued ledger (Dec 6 rule W1; trits give mu 1.27 > 1.042), so it is not Gyre's mechanism. Lambda was then an input (thread closed);
+  superseded later the same day by DE3 (above).
 - FORK NU1 DECIDED (user, 10 Dec): neutrinos are MAJORANA. Then charge equality is exact (q_p = -q_e, q_n = 0; v276), neutrino lightness
   comes from the seesaw, and leptogenesis is reopened. The three-state rule keeps working (v278): heavy-neutrino matrix = M x a reflection of the
   triangle (Majorana pairs winding k with -k); light masses = v269's lambda^2 exactly; seesaw scale M (~6e14 GeV at Yukawa 1) is the only
@@ -53,6 +60,7 @@
   ingredient fails (chi2 2010) - lepton mixing, leptonic CP and the leptogenesis CP source are INPUTS (thread closed).
   v286 (B2): Gyre's own CP source is the sense of a twist slip; one EARLY slip at the Majorana nu_R washout freeze-out (M1 ~ 2-5e10 GeV)
   can make the matter excess (wash-in type) - costs: early slip, SU(2)_W coupling, timing coincidence. Accommodated, not predicted.
+  (M1 range superseded by v287: 5e10 - 3e11 GeV.)
   v287: sign check CONSISTENT - with candidate principle P-light (twist couples to light only) and same-sense slips, matter goes with
   beta > 0 (robust transport sign; M1 ~ 5e10-3e11 GeV). DECIDED (user, 20:32): P-light ADOPTED, early slip accepted - route B is
   Gyre's matter-excess mechanism (size accommodated, sign predicted: beta > 0). B2 closed.
@@ -66,8 +74,8 @@
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3
 (branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270). 7. Fading dark energy:
 0.43 of today at z = 2.5, 0.28 at z = 3; phantom crossing z 0.59-0.67 (fork DE3, v284).
-Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed (>= 94% at low spin, 72% at 0.8, none above ~0.93;
-v218, v265, v270); decided by one moderate-spin Einstein Telescope / Cosmic Explorer binary or one LISA EMRI with a <~ 0.9. No first-order Lorentz violation from the grains.
+Detail for 6: >= 94% suppression at low spin, 72% at 0.8, none above ~0.93; decided by one moderate-spin Einstein Telescope / Cosmic
+Explorer binary or one LISA EMRI with a <~ 0.9. Also carried (not counted in the seven): no first-order Lorentz violation from the grains.
 Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw (v278); normal ordering, sum 0.0591 eV, m_bb 1.7-3.9 meV.
 **Corrections made by this audit**
 - v243b's "mild log running" is a higher-derivative correction ~(l_k/lambda)^2 ln, not charge running (found in v261).
@@ -75,6 +83,16 @@ Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw 
 - Section 6 item 2 (target: twist charge screened to 0.303) is closed: alpha is an input.
 - V3's light-rotation line (f < 1e16 GeV) is sharpened to f < 7e15 GeV (v256); V3's origin line is now the v249 fork.
 - V4's duplicated dark-energy bullet removed; open-problem id clash SG1 fixed (snowglobe = SNOW1).
+**Corrections made by the 11 Dec 2026 re-audit (v265-v305)**
+- Every v-number cited in V5 exists in claims/registry.yaml (checked by script; 180 entries).
+- Dark energy: 'Lambda: interpretation only' and 'Lambda is an input' contradicted the DE3 adoption (v283); reworded, DE3 governs.
+- Smoothing length: the stale '1e-31 - 1e-19 m' headline replaced by its history; current window 1.2e-22 - 1e-19 m.
+- 'Hierarchy = QCD running' clarified as the MASS hierarchy; the coupling hierarchy of v303 is unexplained (alpha, G inputs).
+- B2's M1 range (v286) marked superseded by v287. Prediction 6's duplicate 'Also carried' line merged into one detail line.
+- Snowglobe results v293-v299 added (no failable prediction). One-weight rule recorded as shape-only (v300-v305).
+- Inputs now: alpha, G, smoothing length, Koide phase, lepton mixing/CP, seesaw scale M, z_q and dz_q, alpha_s ~ 1/49 at the grain scale,
+  twist field scale f, slip nucleation rate; borrowed: QCD (strong force, confinement, baryon stiffness), inflation.
+- Still open for the user: close KN1 (knot scale) and CF1 (confinement) as borrowed QCD.
 
 
 ## V4. Charge and light from the grains (10 Dec 2026, v234-v244; adds to V3, supersedes nothing)
