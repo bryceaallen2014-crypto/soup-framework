@@ -249,3 +249,11 @@ appears only in the sum. A field strength needs a loop, and the smallest loop ha
 lattice plaquettes. Candidate direction (not registered): "one triangle rule for everything" - can one weight on the same grains give
 both Maxwell light and Einstein gravity? Prior art: the Benincasa-Dowker causal-set gravity action (interval counts with a cubic-times-
 e^-xi kernel); warning: v240 found the BD weight diverges for light.
+User idea (10 Dec, 23:08): everything is fed from the same 2D information running infinite possibilities at once; things move freely
+because one possibility is chosen, but since everything connects back to the 2D information, an action ripples to everything else -
+perhaps explaining action and reaction. Reading (framing): action-reaction = momentum conservation = Noether's theorem from a UNIFORM
+substrate (Gyre's grains are statistically homogeneous and frame independent, v238d); the "ripple" is the field carrying momentum at
+<= c (fixes apparent third-law failures between moving charges); "one possibility chosen" = stationary-phase classical path in the sum
+over histories (inertia). Cautions: butterfly effect = sensitivity, not balance; no signalling faster than light; the ledger keeps
+entanglement bookkeeping (v229), it pushes nothing. Candidate test (not registered): random grains conserve momentum only on average ->
+causal-set "swerves" (Lorentz-invariant momentum diffusion); bound Gyre's rate at ~1 grain per Planck 4-volume against existing limits.
