@@ -1,0 +1,17 @@
+{
+ "K1": {
+  "range_fm": 0.7067585257879656,
+  "effective_photon_mass_eV": 279200000.0,
+  "limit_eV": 1e-18,
+  "ratio": 2.7919999999999996e+26,
+  "grade": "FAIL"
+ },
+ "K2": {
+  "profile_tail_exponent": -1.837981172965452,
+  "field_falloff_exponent": -5.880531424208528,
+  "coulomb": -2.0,
+  "grade": "FAIL"
+ },
+ "K3": "FAIL (structural): F quadratic in n -> light waves do not superpose linearly",
+ "verdict": "V2's one-field light excluded; 'one shimmering field' = one substrate of grains (V5), not one continuum field"
+}

@@ -1497,3 +1497,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v295 inflsector: dN 3.16 (Ok 0.0018); H_I min 3.5e3 GeV (r_min 2e-22) vs max 4.7e13; f > H_I/2pi binding (7.5e12 at r ceiling). CONSISTENT, no failable prediction.
 - v296 parentspin: N 53-65; (sigma/H)_0 1e-95..1e-115 vs 4.7e-11; not excluded, undetectable; J alone no pseudoscalar, J.v random sign. PARTIAL.
 - v297 resolution: |n| < 1.5e-3 (BBN/LLR via G ~ l^2), |n-m| < 7.4e-8 (clocks/ESPRESSO via alpha ~ (l/l_k)^12); frozen since BBN. CONSISTENT.
+- v298 onefield: screening 0.71 fm (m_eff 279 MeV, 2.8e26 x limit); chiral-limit field falloff r^-5.88; no superposition. FAIL.

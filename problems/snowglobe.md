@@ -229,3 +229,16 @@ regions carrying energy and labels ("assigned colour") - and the original soup /
 field whose knots are baryons). V5 has split this (light from grain links, baryons from a Skyrme field, leptons and QCD separate),
 each split forced by data (v188, v190, v193). Candidate quick kill test (not registered): light built from the baryon field would be
 screened at the pion scale (~1.4 fm), i.e. a massive photon - unless something protects it.
+
+## v298 (pre-registered, code/onefield_predeclared.md, SHA on file; code/onefield.py, onefield.json): one field for light and baryons - FAILED
+V2's unification (light = Ranada field of the Hopf projection of the baryon/Skyrme field) checked against data:
+- K1 FAIL: the field's ripples are pions, so light built from them is screened within ~0.7 fm - an effective photon mass ~280 MeV
+  vs the limit 1e-18 eV (2.8e26 x).
+- K2 FAIL: even with massless pions, a knot's light field falls as r^-5.9 (computed; expected r^-6), not Coulomb's r^-2.
+- K3 FAIL: light built quadratically from another field cannot superpose linearly.
+Pause and analyse.
+- Diagnosis: a field whose quanta are massive pions, or whose light is a composite of its ripples, cannot be Maxwell's light. This is
+  why V3-V5 build light separately, from angle links on the grains (massless, linear, Coulombic - v235-v243).
+- What survives of the image: "one shimmering field" = ONE SUBSTRATE (the grains), whose different collective modes are light
+  (angle links) and matter (knots / borrowed fields) - not one continuum field. Objects as "coloured" regions = modes carrying labels.
+- Decision: V2's one-field light excluded; no principle adopted.

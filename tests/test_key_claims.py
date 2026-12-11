@@ -159,3 +159,9 @@ def test_v297_resolution():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'resolution.json')))
     assert d['T1']['n_max'] < 2e-3 and d['T1']['l_change_since']['recombination'] < 0.012
     assert d['T2']['nm_max'] < 1e-7
+
+def test_v298_onefield():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'onefield.json')))
+    assert d['K1']['grade'] == 'FAIL' and d['K1']['ratio'] > 1e26
+    assert d['K2']['grade'] == 'FAIL' and -6.5 < d['K2']['field_falloff_exponent'] < -5.5

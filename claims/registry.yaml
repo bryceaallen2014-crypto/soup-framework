@@ -1038,3 +1038,9 @@ claims:
     preregistration: code/resolution_predeclared.md
     sha256: 233247bf6e2f6cb64f5f263598535284e55273abe727c6c5485f79f87779e222
     summary: "CONSISTENT - resolution frozen since BBN. Timing/blurring tests do not apply (frame-independent light). Grain spacing sets G (G ~ l^2): LLR and BBN give |n| < 1.5e-3 -> l changed < 3% since BBN, < 1.1% since recombination. Smoothing sets alpha (alpha ~ (l/l_k)^12): ESPRESSO and atomic clocks give |n - m| < 7.4e-8 -> ratio changed < 5e-8 since z = 1. The image's sharpening must be over before BBN (bubble formation/inflation). Conditional: l drifting with l_k fixed -> dalpha/alpha = 6 dG/G."
+  - id: v298
+    title: "Can light be a pattern in the same field that makes baryons (V2's one-field idea; user image)?"
+    result: failed
+    preregistration: code/onefield_predeclared.md
+    sha256: 8881937f04363e8300684de6f5eeeae0bd34a83c8dbbf0b404f251dc6b15996c
+    summary: "FAILED. K1: pion ripples screen it within 0.7 fm - effective photon mass ~280 MeV vs limit 1e-18 eV (2.8e26 x). K2: even with massless pions a knot's light field falls as r^-5.9 (computed), not r^-2. K3: quadratic light cannot superpose. Survives only as one SUBSTRATE: light (angle links on grains) and matter are different collective modes of the same grains."
