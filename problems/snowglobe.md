@@ -337,3 +337,8 @@ a quantum conductor with n Landauer channels per link: alpha_pred = c_net/(2n).
   92 - 119 channels per link; no ledger number comes close (largest natural one, 4 pi = 12.6).
 Reading: the same miss as v201 (natural numbers give 1/alpha ~ 1 - 12). The ledger does not set light's strength. With routes (b) and
 (c) done (v304, v305) and induced alpha already failed (v262), alpha stays an input and the one-weight rule stays shape-only.
+
+## One-triangle-rule / alpha-G thread CLOSED (user, 11 Dec 2026 00:27)
+Recorded: the one-weight rule (Q) is SHAPE-ONLY - it gives the form of Maxwell light and Einstein gravity, not their strengths (v300-v302).
+Alpha and G are inputs (v303 tied coupling fails by 11.8 orders; v304 two scales predict nothing; v305 ledger conductor fails 30-120x).
+Smoothing window: 1.2e-22 - 1e-19 m (5.6e-20 m upper edge under v304's ledger-spacing assumption). CORE_MODEL updated.

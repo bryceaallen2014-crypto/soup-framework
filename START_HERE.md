@@ -22,7 +22,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Derived (toy level): Maxwell light + quantized charge (v235-v244, v260); 0.209 deg = alpha/2 ladder (v197, v245); Koide Q = 2/3 for charged
   leptons and (via the reflection seesaw, v278) Majorana neutrinos; exact neutrality of matter (v276 + NU1); lepton masses carry an exact
   generalized CP symmetry H* = P H P (v280).
-- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (~5e-23 - 1e-19 m after v299), lepton circulant phases (charged 0.2222, not exactly 2/9; v264),
+- Inputs: alpha (= 12.5 eps^3/beta) and G (the alpha-G thread is closed: v303-v305), smoothing length (1.2e-22 - 1e-19 m; 5e-23 m without Q), lepton circulant phases (charged 0.2222, not exactly 2/9; v264),
   quark masses (v226, v273, v274), alpha_s at grain scale, QCD dark-energy switch z_q, dz_q (Lambda now Hbar, v284), twist field scale (< 7e15 GeV) and slip rate, seesaw scale
   (~6e14 GeV at Yukawa 1), lepton mixing + leptonic CP + leptogenesis CP source (v281, v282), chirality bill (v224, v268).
 - Seven live predictions (problems/predictions_0209.md; 7 = fading dark energy, v284): 0.2091 deg ladder; LiteBIRD ratio 1; radio step; f < 7e15 GeV; open curvature
@@ -71,6 +71,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v304: one coupling survives with two smoothing scales - gravity coarser than light, l_g ~ l_L^2/l_P (2.4e-10 m - 52 um if grains sit
   at the ledger spacing); light window 1.2e-22 - 5.6e-20 m. Hierarchy relocated into tiny kernel fractions; no number predicted.
 - v305 FAIL: the ledger read as the horizon's membrane-paradigm conductor gives 1/alpha = 1.2 - 3.5 (needs 106 - 137). Alpha stays an input.
+- ONE-TRIANGLE-RULE / ALPHA-G THREAD CLOSED (11 Dec 2026, user option 1): the one-weight rule is recorded as SHAPE-ONLY (CORE_MODEL);
+  alpha and G are inputs; smoothing window 1.2e-22 - 1e-19 m.
 - Open threads: KN1 decision (accept borrowed Skyrme structure, or one-loop variant); summary doc + map update (v283-v288).
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

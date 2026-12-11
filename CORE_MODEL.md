@@ -12,8 +12,10 @@
   v290: the strong force is borrowed QCD - the twist medium cannot confine (no N-ality in its abelian sector; its strings are
   1e21-1e38 x too stiff). String breaking pictured as Unruh tunnelling through a colour horizon (Castorina-Kharzeev-Satz): interpretation.
 - Gravity = GR in 3+1 form (rulers, clocks, flow; C20). Consistent, not predictive.
-  v300-v302 (option, not adopted): one shared weight Q on the grains gives both Maxwell light (triangle sums, v301) and Einstein gravity
-  (Box - R/2 via the generalized causal-set dAlembertian, v302) at toy level.
+  One-weight rule (v300-v305, thread CLOSED 11 Dec 2026, SHAPE-ONLY, not adopted as a law): one shared weight Q on the grains gives both
+  Maxwell light (triangle sums, v301) and Einstein gravity (Box - R/2 via the generalized causal-set dAlembertian, v302) at toy level.
+  It fixes the SHAPE of both forces, not their strengths: one tied coupling misses by 11.8 orders (v303, hierarchy problem), two smoothing
+  scales absorb it but predict nothing (v304), the ledger as a horizon conductor gives 1/alpha 1.2-3.5 (v305). Alpha and G stay inputs.
 - 2D layer = horizon counting on a three-state honeycomb (branch H, C22); bulk runs on its own laws (F3).
 - Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a
   separate region of the 2D sea; the 2D boundary appears everywhere (horizons) (v248, problems/snowglobe.md). FORK with the torsion
@@ -23,9 +25,12 @@
 - 0.209 deg = alpha/2 from one full twist slip with quantized charge (v197, v245 ladder); one light-speed bubble wall gives one slip
   everywhere (v246). Hierarchy = QCD running (C17).
 **Inputs (not derived; each with the tests that closed the attempt)**
-- alpha: alpha = 12.5 eps^3 / beta exactly (v261); topological number (v201), natural coupling (v261), induced coupling (v262) all fail.
+- alpha: alpha = 12.5 eps^3 / beta exactly (v261); topological number (v201), natural coupling (v261), induced coupling (v262), a coupling
+  shared with gravity (v303, v304) and the horizon ledger as a conductor (v305) all fail or predict nothing. G is likewise an input.
 - Smoothing length l_k: anywhere in ~1e-31 - 1e-19 m (v260); nothing in Gyre sets it (v259).
   v299: relic-neutrino swerve bound (k < 1e-61 GeV^3) narrows it to ~5e-23 - 1e-19 m (kicks averaged as N^-0.47).
+  With the shared weight Q (v301) the lower edge is 1.2e-22 m; if one coupling with grains at the ledger spacing (v304, assumption),
+  the upper edge is 5.6e-20 m. Current window: 1.2e-22 - 1e-19 m (5.6e-20 m under v304's assumption).
 - Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
 - Lambda: interpretation only (ledger capacity ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
@@ -82,7 +87,7 @@ Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw 
   derived integer-count weight g(n') whose Poisson mean is e^{-xi} P*(xi), P* = 1 - (9/5) xi + (7/10) xi^2 - (1/15) xi^3, xi = eps V(x,z).
   Averaged: exactly Maxwell for steady fields (v241b), on real sprinklings (v242), for waves (v243b; its log term is a higher-derivative correction, not charge running - v261).
   Light operator averaged: exactly frame independent (v238d).
-- Smoothing length l_k: per-event noise suggested >= ~1e-20 m (v239, v259), but noise averages down over a wavelength region as N^-0.47 (v260), so l_k >= ~1e-31 m suffices; allowed range ~1e-31 - 1e-19 m. Charge action less demanding (v244).
+- Smoothing length l_k: per-event noise suggested >= ~1e-20 m (v239, v259), but noise averages down over a wavelength region as N^-0.47 (v260), so l_k >= ~1e-31 m suffices; allowed range ~1e-31 - 1e-19 m (superseded: 5e-23 - 1e-19 m after v299, 1.2e-22 - 1e-19 m with Q; see Inputs). Charge action less demanding (v244).
 - Inputs remain: alpha (U/K or the triangle coupling; v261: alpha = 12.5 eps^3 / beta, a natural beta is incompatible with clean light, and SM matter cannot induce it (v262) - alpha is an input); the smoothing scale; Lambda; Koide phase (a loop flux of 0.6667 rad; ~2/9 but not exactly 2/9 if Q = 2/3 is exact, v264).
 - Big picture (10 Dec): the snowglobe - our universe is a bubble, finite from outside, infinite and OPEN inside (Coleman-De Luccia
   geometry); no wrap-around. Prediction Omega_k > 0; kill: closed curvature (v248, problems/snowglobe.md).
