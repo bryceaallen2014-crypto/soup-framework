@@ -1,0 +1,26 @@
+{
+ "H_I_max": 47000000000000.0,
+ "T_rh_max": 5986443017351790.0,
+ "rows": {
+  "1.00e+18": {
+   "log10_Omegah2_freezein_bound": -135.14489354538185,
+   "log10_Omegah2_inflation_bound": -58049.48906734295
+  },
+  "3.00e+18": {
+   "log10_Omegah2_freezein_bound": -425.3302210558538,
+   "log10_Omegah2_inflation_bound": -174166.62556452095
+  },
+  "1.22e+19": {
+   "log10_Omegah2_freezein_bound": -1760.1827276040246,
+   "log10_Omegah2_inflation_bound": -708305.4534515396
+  }
+ },
+ "best_log10_bound": -135.14489354538185,
+ "M1": false,
+ "M3_max_mass_GeV": 7.490791527641443e+16,
+ "M3_smoothing_scale_GeV": [
+  1973.27,
+  164439.16666666666
+ ],
+ "verdict": "FAIL: grain-scale mirror sector cannot be the dark matter"
+}

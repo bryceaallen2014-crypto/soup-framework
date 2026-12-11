@@ -22,3 +22,14 @@ particle much heavier than the plasma temperature is made only with a Boltzmann 
   1e-19 m, i.e. ~2 - 160 TeV - inside the PIDM range, but charged mirror fermions at TeV - 100 TeV with Standard Model charges would
   have been produced at colliders or in the early universe and are excluded unless neutral.
 ## Pre-registered test: v315 (code/mirrordm.py, code/mirrordm_predeclared.md)
+
+## v315 result (code/mirrordm.py, mirrordm.json): FAIL - the grain-scale mirror sector cannot be the dark matter
+- M1 FAIL: hottest allowed reheating T_rh <= 6.0e15 GeV (H_I <= 4.7e13 GeV; the pre-registration's ~2.7e15 used the reduced Planck
+  mass - the larger value is used, which is more generous). Even with a prefactor 1e10 x too generous, mirror states at 1e18 GeV reach
+  at most Omega h^2 ~ 1e-135 (freeze-in) and 1e-58049 (during inflation); at the Planck mass, 1e-1760. Never made.
+- M2 (reported): mirror partners carry Standard Model charges; even if made, only neutral bound states could serve.
+- M3 (reported): heaviest mirror mass that could be made in the right amount: ~7e16 GeV (generous). Gyre's smoothing scale
+  corresponds to ~2 - 160 TeV (inside the PIDM range) - but charged mirror fermions there are excluded; a NEUTRAL mirror state gapped
+  at the smoothing scale is the only opening, and Gyre has no rule that makes one.
+Reading: the mirror sector Gyre needs for chirality sits ~1e3 above anything the early universe could make, so it is invisible and
+harmless, but it is not the dark matter. Dark matter stays an input (borrowed cold dark matter).

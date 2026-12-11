@@ -1516,3 +1516,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v312 pushout: pure pushed-out best +618 (killed); floor + 7.6% ripple -7.31 (B2 FAIL as worded, share < 0.1).
 - v313 everyw: R-B Li HDE at fixed c = 0.6746 (trit equipartition): +47.3 killed; R-A local -> w = -1 exactly (analytic).
 - v314 staticcmb: log-normal smear of Planck spectrum; FIRAS s <= 0.0029 -> l_k >= 1.18e-21 m; PIXIE band 1.2e-21 - 5.0e-21 m.
+- v315 mirrordm: T_rh <= 6e15 GeV; mirror at 1e18 GeV Omega h^2 <~ 1e-135 (generous): FAIL; DM stays input.

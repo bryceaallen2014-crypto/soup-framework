@@ -249,3 +249,8 @@ def test_v314_staticcmb():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'staticcmb.json')))
     assert d['C1'] and 1e-21 < d['l_CMB_m'] < 1.5e-21 and d['l_PIXIE_m'] > d['l_CMB_m']
+
+def test_v315_mirrordm():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'mirrordm.json')))
+    assert not d['M1'] and d['best_log10_bound'] < -100

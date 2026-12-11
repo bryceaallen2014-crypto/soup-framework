@@ -1140,3 +1140,9 @@ claims:
     preregistration: code/staticcmb_predeclared.md
     sha256: e7c1055b55631dd40da966653bf7793e13d699c467a84dfae785730d84d5a04c
     summary: "PASS, window narrowed, new prediction. Fractional energy kicks N^-0.47 per smoothing time smear the CMB; FIRAS (5e-5 of peak) allows s <= 0.0029 -> smoothing length >= 1.18e-21 m (was 1.2e-22; at the old edge the smear is 66%). PIXIE-class (1000x) would see the static for l_k 1.2e-21 - 5.0e-21 m (one third of the log window). Equivalent k1 1.0e-45 vs DPS bound 3e-44 (30x stricter)."
+  - id: v315
+    title: "DM1: can Gyre's grain-scale mirror sector (v224, needed for chirality) be the dark matter?"
+    result: failed
+    preregistration: code/mirrordm_predeclared.md
+    sha256: ccb4a84d886b2e8a08f51758c3787576cfb1741dbc30960b506071c44adf108c
+    summary: "FAIL. Hottest allowed reheating T_rh <= 6e15 GeV (r < 0.036); with a 1e10-generous prefactor, mirror states at 1e18 GeV reach Omega h^2 ~ 1e-135 (freeze-in), at the Planck mass 1e-1760; inflationary production 1e-58049. Never made. Mirror partners carry SM charges (only neutral bound states could serve). Heaviest makeable mass ~7e16 GeV; Gyre's smoothing scale (~2-160 TeV) is in the PIDM range but charged mirror fermions there are excluded. Dark matter stays an input."

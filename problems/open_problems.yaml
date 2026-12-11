@@ -277,6 +277,15 @@ problems:
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
     next: "v311 FAIL (dragged in: wrong sign today); v312 FAIL (pushed out: pure version +618, only a ~5-8% ripple on a constant fits, -7.31). Pending user: close EX2. Note: QCD (-7.89), particle-making rate (-7.61) and a small ripple (-7.31) fit the same low-z feature equally - data do not pick a mechanism. CLOSED (user, 11 Dec 2026 15:53): dark energy recorded as the uniform boundary tension (constant, w = -1, input); particle-making and medium-bunching kept only as rivals/ripples."
+  - id: DM1
+    title: "Is Gyre's mirror sector (needed for chirality, v224) the dark matter?"
+    status: partial
+    evidence: [v315]
+    depends_on: []
+    kill_test: "v315: grain-scale mirror states are never made after inflation (Omega h^2 <~ 1e-135 even with generous prefactors); SM-charged mirrors excluded as relics."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 1}
+    next: "problems/DM1_mirror_dark_matter.md. Only opening: a NEUTRAL mirror state gapped at the smoothing scale (~2-160 TeV); Gyre has no rule that makes one. Pending user: close DM1 (dark matter = input) or design that variant."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial
