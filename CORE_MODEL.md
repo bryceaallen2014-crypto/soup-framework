@@ -23,8 +23,8 @@
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
 - DECIDED (user, 10 Dec, after v267): branch H kept. CosMIn, the one route from the ledger to Lambda's value, works only with a
   bit-valued ledger (Dec 6 rule W1; trits give mu 1.27 > 1.042), so it is not Gyre's mechanism. Lambda is an input; thread closed.
-- Charge equality (v276): q_p = -q_e and q_n = 0 exactly if neutrinos are Majorana (allowed, not forced); compact U(1) alone gives
-  rational charge ratios.
+- Charge equality (v276, v277): exact if neutrinos are Majorana, but Gyre's neutrino circulant points to Dirac (Majorana readings give a
+  degenerate pair) - so exact neutrality of matter (< 1e-21 e) is OPEN in Gyre. Compact U(1) alone gives rational charge ratios.
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).

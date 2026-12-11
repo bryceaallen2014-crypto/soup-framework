@@ -1,0 +1,45 @@
+{
+ "sanity_max_dev": 8.326672684688674e-17,
+ "asymmetry": 0.6500001581401985,
+ "M1_sym_part_singular_values": [
+  0.22381064217039892,
+  0.03690589704045335,
+  0.036905897040453335
+ ],
+ "M1": {
+  "min_ratio": 1.8444654531287833e-33,
+  "ratio_values_seen": [
+   0.0,
+   0.25,
+   0.285714,
+   0.333333,
+   0.4
+  ],
+  "target_ratio": 0.029445994420087676,
+  "grade": "FAIL"
+ },
+ "M2": {
+  "singular_values": [
+   0.001756679272969892,
+   0.0017566792729698936,
+   0.050091203548726336
+  ],
+  "ratio": 2.1969753529518105e-18,
+  "target": 0.029445994420087676,
+  "grade": "FAIL"
+ },
+ "M3": {
+  "best_params": [
+   2.090933274838011,
+   0.7127344743043484,
+   0.05361322608265129
+  ],
+  "cost": 0.006771823075081955,
+  "fits": false,
+  "new_real_parameters": 3,
+  "note": "symmetric circulant M_R (Majorana requires symmetric); fits only by adding parameters - no prediction",
+  "grade": "FAIL (no prediction; extra parameters)"
+ },
+ "M4": "PASS (v269): lambda^2 fit to 1.4e-11; signs unobservable for Dirac",
+ "verdict": "circulant points to Dirac"
+}

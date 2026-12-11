@@ -150,3 +150,23 @@ Pause and analyse.
 - Questions for you: none.
 - Decision: record "charge equality <=> Majorana neutrinos" as Gyre's statement. Test: neutrinoless double-beta decay (out of reach for
   v266's tiny m_bb) or any nonzero neutron charge (would refute the Majorana option).
+
+
+## v277 (pre-registered, code/majorana_predeclared.md, SHA on file): does the circulant require Majorana neutrinos? - FAIL (points to Dirac)
+User strongly expects Majorana neutrinos and asked for a thorough test. (code/majorana.py, majorana.json)
+- Gyre's fitted neutrino circulant has a complex phase, so it is Hermitian but not symmetric. A Majorana mass term keeps only the
+  symmetric part of a mass matrix.
+- M1: the circulant as the Majorana mass - its symmetric part always has two equal eigenvalues, so two neutrinos would have exactly the
+  same mass (measured splittings differ): FAIL.
+- M2: simplest seesaw (heavy Majorana mass the same for all three) - masses lambda_0^2 and lambda_1 lambda_2 twice: degenerate again, FAIL.
+- M3: seesaw with a three-state heavy Majorana matrix (3 extra parameters): still no fit, and it would predict nothing: FAIL.
+- M4: the Dirac reading (v269) fits exactly, with unobservable signs.
+Pause and analyse.
+- Diagnosis: the three-state rule needs a complex phase to split all three masses; Majorana symmetry erases that phase's effect.
+  So, within Gyre, Majorana neutrinos would need structure outside the three-state rule.
+- Consequence for v276: exact charge equality was derived only for Majorana neutrinos. Gyre's own neutrino structure points to Dirac, so
+  the exact neutrality of matter (< 1e-21 e) is now an OPEN problem for Gyre.
+- Not a verdict on nature: neutrinoless double-beta decay decides. If it is seen, Gyre's neutrino circulant needs revision.
+- Questions for the user: (a) accept the Dirac reading and treat neutrality as open; (b) keep Majorana as a stated belief and mark the
+  neutrino circulant as incomplete; (c) look for a different Majorana structure (a new variant - must be justified first).
+- Decision pending the user. Until then the record says: the circulant points to Dirac; neutrality unexplained.

@@ -1,4 +1,4 @@
-Results v245–v276 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 13 passed, 5 partial or fork, 14 failed, every failure recorded with a diagnosis.
+Results v245–v277 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 13 passed, 5 partial or fork, 15 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -42,7 +42,7 @@ Results v245–v276 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 
 **Quarks and dark energy (v275)**: the user proposed that quarks, as throats whose charges come from the vacuum angle, tie to dark energy through the horizons. The published version is Urban & Zhitnitsky's QCD theta-vacuum dark energy, rho ~ H Lambda_QCD^3. It gets the size right (coefficient ~0.1), but dark energy proportional to H is excluded by DESI DR2 + Planck + Pantheon+ (delta chi2 = +264), and adding an H^2 term does not help. Zhitnitsky's refined 2025/26 model is untested.
 
-**Charge equality (v276)**: Gyre's compact twist field makes charges whole multiples of one unit. Together with the anomaly cancellation its chirality route requires, the proton's charge is exactly minus the electron's, and the neutron is exactly neutral, if neutrinos are Majorana. Gyre allows that but does not force it.
+**Charge equality (v276)**: Gyre's compact twist field makes charges whole multiples of one unit. Together with the anomaly cancellation its chirality route requires, the proton's charge is exactly minus the electron's, and the neutron is exactly neutral, if neutrinos are Majorana. Gyre allows that but does not force it. A thorough check (v277) found that Gyre's own neutrino structure points the other way. Every Majorana reading of the three-state circulant forces two neutrinos to have equal masses, so only the Dirac reading fits. That leaves the exact neutrality of matter open in Gyre; neutrinoless double-beta decay decides.
 
 **Λ and the ledger (v267, decision)**: Padmanabhan's CosMIn fixes Λ from the inflation scale if the information budget is fixed. Gyre's Dec 6 rule (budget = one ledger cell's surface) allows it for a bit-valued ledger. Branch H's three-state cells give mu = 1.27, above the allowed 1.042, which would need inflation at 9e21 GeV. This was never checked when H was adopted. Decision (user): keep branch H; Λ is an input; the Λ thread is closed.
 
@@ -57,7 +57,7 @@ Results v245–v276 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 - Interpretation recorded: Lambda is the 2D ledger's capacity (~1e122 cells, after Padmanabhan). Grain-scale corrections are suppressed by about 1e-122, so it adds no testable deviation (v255).
 
 **Failures recorded (with diagnoses)**
-v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264, v267, v268, v273, v274, v275. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
+v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v259 (the window was later shown to be an artifact), v261, v262, v264, v267, v268, v273, v274, v275, v277. Also disclosed: v264's first run swapped the electron and muon labels; this was fixed before grading. Also disclosed: the hash for v260 was first appended to a stray file and moved to the real log. Two open-problem entries shared the id SG1; the snowglobe entry is now SNOW1.
 
 **Six live predictions** (problems/predictions_0209.md):
 1. The rotation sits on the 0.2091° ladder.
@@ -67,4 +67,4 @@ v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v25
 5. Space is open (Omega_k > 0).
 6. Black-hole area steps of 4 ln 3: tidal heating suppressed for holes spinning below about 0.9 (94% at low spin), not above about 0.93.
 
-**Records**: claims registry (151 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (152 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
