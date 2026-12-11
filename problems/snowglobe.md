@@ -136,3 +136,10 @@ Pause and analyse.
 - Possible next: compute the sky pattern of a regular neighbour lattice for a typical (boosted) observer - a six-/twelve-fold
   arrangement of discs would be a genuinely distinctive prediction if it survives projection.
 - Decision: recorded as allowed framing; snowglobe's testable content stays open curvature (Omega_k > 0) plus possible discs.
+Image detail added by the user (10 Dec, 22:10): the circles are rings - white inside and outside, drawn with a fairly heavy line, like
+circular bullet points. Reading (framing): the structure lives on the boundary (holographic; inside and outside look alike from the
+sheet); the heavy line = a wall/horizon of finite thickness that can carry ledger cells. Equal rings in honeycomb packing touch six
+neighbours at single points and cover pi/(2 sqrt 3) = 90.7% of the plane - 9.3% left as gaps (no percolation: the testable
+"near-packed" case of v293). Candidate distinctive signature (NOT yet computed or registered): six grazing collisions in one plane,
+60 deg apart - for a central observer, six discs along one great circle; projection for off-centre observers and any link to the
+known planar CMB anomalies (v258) must be pre-registered before computing.
