@@ -38,6 +38,8 @@
   v281: mixing cannot come from symmetry-keeping mismatches (one angle; theta12, theta23 ~0). Mixing, delta_CP and leptogenesis likely
   share one missing ingredient that breaks the generalized CP between the two lepton sectors. v282: one minimal
   ingredient fails (chi2 2010) - lepton mixing, leptonic CP and the leptogenesis CP source are INPUTS (thread closed).
+  v286 (B2): Gyre's own CP source is the sense of a twist slip; one EARLY slip at the Majorana nu_R washout freeze-out (M1 ~ 2-5e10 GeV)
+  can make the matter excess (wash-in type) - costs: early slip, SU(2)_W coupling, timing coincidence. Accommodated, not predicted.
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).

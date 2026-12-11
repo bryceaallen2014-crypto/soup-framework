@@ -1,0 +1,41 @@
+{
+ "S1": {
+  "thetadot_req_keV": 5.295996822943213,
+  "H_GeV": 2.3741174380283187e-14,
+  "window_GeV_inv": 631813732536.22,
+  "angle_req": 3346083.520203714,
+  "k_req": 532545.7322387509,
+  "grade": "FAIL"
+ },
+ "S2": {
+  "Y_per_GeV": 1.8849952090050915e-20,
+  "Tf_req_GeV": 4615396346.069175,
+  "M1_req_GeV": {
+   "5": 23076981730.345875,
+   "10": 46153963460.69175
+  },
+  "sphaleron_ok": true,
+  "seesaw_ok": true,
+  "lower_ok": true,
+  "grade": "PASS (conditional)",
+  "yukawa_for_M1": {
+   "5": 0.006173411931852917,
+   "10": 0.008730522880142285
+  }
+ },
+ "context_DL2_decouple_GeV": 5167104656318.862,
+ "S3": {
+  "thetadot_req_over_T": 62831853.07179586,
+  "slip_duration_times_T": 1.0000000000000001e-07,
+  "grade": "FAIL"
+ },
+ "S0": {
+  "native_CPT_odd": [
+   "sense of a twist slip (thetadot sign)"
+  ],
+  "rejected": [
+   "static one-way twist: P-odd, not CPT-odd"
+  ],
+  "grade": "PASS"
+ }
+}

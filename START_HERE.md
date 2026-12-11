@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v285, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v286, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -12,7 +12,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (10 Dec 2026, v285; full list in CORE_MODEL.md section V5)
+## Current state at a glance (10 Dec 2026, v286; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -32,7 +32,10 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   Prediction 7: dark energy fades into the past - 0.43 of today at z = 2.5, 0.28 at z = 3; w crosses -1 at z 0.59-0.67; kill lines K1-K3.
   v285: the switch epoch is NOT derived - switches tied to -Hdot/H^2 are either frozen and unstable (S1) or runaway (S2); z_q, dz_q stay inputs.
 - DE3 thread CLOSED (user, 20:06): switch z_q, dz_q are inputs; last variant reserved. Rerun code/qcdde2.py on DESI DR3 (K2).
-- Open threads worth taking up next: matter excess from knot handedness (B2, Dec 6); quark Y-junction string
+- v286 (B2, paper): Gyre's only native CP source is the sense of a twist slip. Electroweak axiogenesis (~5e5 slips) and the Dec 6
+  helicity route fail; one EARLY slip at Majorana nu_R washout freeze-out works (M1 ~ 2-5e10 GeV) with four costs. Accommodated, not
+  predicted (problems/B2_matter_excess.md).
+- Open threads worth taking up next: B2 sign (transport coefficient -> "matter iff positive CMB rotation"?); quark Y-junction string
   tension / proton radius from the knot stiffness.
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

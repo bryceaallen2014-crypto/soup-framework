@@ -83,3 +83,10 @@ def test_v285_switch_not_derived():
     assert d['S1']['grade'] == 'INCONCLUSIVE' and d['S2']['grade'] == 'INCONCLUSIVE'
     assert d['S1']['ratio']['3'] > 0.9 and not d['S1']['K1_ok'] and d['S1']['forward_growth_log10'] > 1e6
     assert d['S2']['ratio']['3'] < 0.1 and d['S2']['delta_chi2'] > 0 and 3.5 < d['S2']['z_switch_on'] < 4.5
+
+def test_v286_b2_slip_routes():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'b2slip.json')))
+    assert d['S1']['grade'] == 'FAIL' and d['S1']['k_req'] > 1e5
+    assert d['S2']['grade'].startswith('PASS') and 1e10 < d['S2']['M1_req_GeV']['5'] < d['S2']['M1_req_GeV']['10'] < 1e11
+    assert d['S3']['grade'] == 'FAIL'
