@@ -242,3 +242,10 @@ Pause and analyse.
 - What survives of the image: "one shimmering field" = ONE SUBSTRATE (the grains), whose different collective modes are light
   (angle links) and matter (knots / borrowed fields) - not one continuum field. Objects as "coloured" regions = modes carrying labels.
 - Decision: V2's one-field light excluded; no principle adopted.
+Image detail added by the user (10 Dec, 23:03): "maybe not a single field - more like infinite 2D possibilities converging at 3 points
+constantly". Reading (framing): this is Gyre's light action (v240-v243) - a sum over causal triangles x < y < z of 2D holonomy loops,
+weighted by P* = 1 - (9/5)xi + (7/10)xi^2 - (1/15)xi^3; every event sits in infinitely many triangles (v238), and smooth Maxwell light
+appears only in the sum. A field strength needs a loop, and the smallest loop has three points. Echoes: Feynman's sum over histories;
+lattice plaquettes. Candidate direction (not registered): "one triangle rule for everything" - can one weight on the same grains give
+both Maxwell light and Einstein gravity? Prior art: the Benincasa-Dowker causal-set gravity action (interval counts with a cubic-times-
+e^-xi kernel); warning: v240 found the BD weight diverges for light.
