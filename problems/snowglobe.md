@@ -192,3 +192,11 @@ One inflation phase inside our bubble, checked against Gyre's demands:
   (1.2e12 GeV at r = 1e-3; 3.9e12 at 0.01; 7.5e12 at 0.036).
 Decision: inflation sector allowed and unconstrained by Gyre beyond that conditional; V5 still has no inflaton of its own (borrowed,
 open-inflation class: barrier tunnelling then slow roll).
+Image detail added by the user (10 Dec, 22:39): during the resolution phase there seem to be bright circular lights in the northern
+and possibly southern hemispheres, on the diameter along a central axis; they fade once things reach full resolution.
+Reading (framing): an AXIAL (m = 0) pattern - two polar discs - present early and decaying. Candidates: (1) the slip wall's axial CMB
+imprint (v258; does not explain the planar anomalies); (2) an axis inherited from a SPINNING parent black hole (snowglobe origin;
+Poplawski-type rotating-black-hole universes; contested galaxy-spin-asymmetry claims). An inherited axis means anisotropic expansion
+(shear/vorticity), which decays as the universe expands - strong early, fading later, as in the image. Kill test available: CMB
+isotropy limits on shear and vorticity (Saadeh et al. 2016) are very tight. Hypothesis only (not adopted): the parent's spin sense
+could pick the twist-slip sense that fixes both the matter excess and the CMB rotation sign (v287) - only if the axis survives isotropy.
