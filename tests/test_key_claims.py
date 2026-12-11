@@ -76,3 +76,10 @@ def test_v284_fading_forecast():
     assert abs(d['K1_line']['rho_ratio_z25_max'] - 0.595) < 0.01
     assert 0.55 < d['K3_line']['z_cross_range'][0] < d['K3_line']['z_cross_range'][1] < 0.7
     assert abs(d['F3']['DH_pct'] - 1.12) < 0.05 and d['F3_expectation_met'] is False
+
+def test_v285_switch_not_derived():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'qcdswitch.json')))
+    assert d['S1']['grade'] == 'INCONCLUSIVE' and d['S2']['grade'] == 'INCONCLUSIVE'
+    assert d['S1']['ratio']['3'] > 0.9 and not d['S1']['K1_ok'] and d['S1']['forward_growth_log10'] > 1e6
+    assert d['S2']['ratio']['3'] < 0.1 and d['S2']['delta_chi2'] > 0 and 3.5 < d['S2']['z_switch_on'] < 4.5

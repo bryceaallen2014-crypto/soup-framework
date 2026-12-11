@@ -115,3 +115,25 @@ Pause and analyse.
 - Decision: forecast filed as Gyre prediction 7 (problems/predictions_0209.md). Lyman-alpha alone needs ~3x DR2 precision.
 Kill lines: K1 rho_DE(2.5)/rho_DE(0) > 0.59 at > 3 sigma; K2 rerun of qcdde2.py on newer data with delta chi2 >= +9 vs LambdaCDM
 (>= 0 returns Lambda to an input); K3 w > -1 for all z < 1.5, or w0 < -1, at > 3 sigma.
+
+## v285 (pre-registered, code/qcdswitch_predeclared.md, SHA on file before computing): why the switch at z ~ 0.7? - FAILED
+(code/qcdswitch.py, qcdswitch.json)
+Paper stage: neither QCD paper fixes z_q. arXiv 2606.20036 calls beta an uncomputed suppression factor; arXiv 2506.14182 ties it to the
+adiabatic condition |Hdot|/H << Hbar and gives one explicit factor, from the 2D Schwinger model, 1/(1 + |Hdot|/(H Hbar)).
+Two switches built from that physics (budget: DE3 variants 2 of 3 used):
+- S1 (Schwinger factor, beta = 1/(1 + eps H/Hbar)): delta chi2 -2.55 vs LambdaCDM (delta AIC -0.55): INCONCLUSIVE. Dark energy does
+  not fade (rho(3)/rho(0) = 1.04 - would break prediction 7's K1). Worse: the self-consistent dynamics is violently unstable forward
+  in time - a perturbation grows by 10^(2.4e8) between z = 1100 and today, so S1 needs absurd fine tuning. Not viable.
+- S2 (de Sitter-ness, beta = max(0, 1 - 2 eps/3)): delta chi2 +0.56 (delta AIC +2.56): INCONCLUSIVE, no better than LambdaCDM. Dark
+  energy is exactly zero until z = 4.1, then switches on explosively; fades much too fast (rho(3)/rho(0) = 0.06); 8.4 worse than the logistic.
+- Deviation from the pre-registration (recorded in the code header): the planned fixed-point solver was numerically unstable; the exact
+  ODE in rho_DE showed Hbar is not fixed by flatness, so each switch has ONE free parameter, not zero. Grading bars unchanged.
+- Context only (not counted): acceleration starts at z_acc = 0.66 (LambdaCDM) / 0.70 (logistic fit), inside the z_q band 0.45-0.93.
+Pause and analyse.
+- Diagnosis: the data want a switch between the two - dark energy about a quarter of today's at z = 3 (logistic), not ~1 (S1) and not
+  ~0 (S2). Tying beta to eps = -Hdot/H^2 self-consistently makes the dynamics either frozen (S1) or runaway (S2): rho feeds back on
+  Hdot, which feeds back on beta. A switch tied to the background (not to itself) avoids this, but the QCD papers give no such clock.
+- Possible fixes: the last DE3 variant - e.g. beta a function of the matter fraction Omega_m(z) (external clock, no feedback) or of
+  eps computed from matter alone. Each adds a shape choice; with z_acc ~ z_q this risks a post-hoc fit.
+- Questions for you: spend the last DE3 variant, or accept z_q, dz_q as inputs (recommended)?
+- Decision (pending the user): the switch epoch is not derived; z_q, dz_q remain inputs; prediction 7 stands unchanged.
