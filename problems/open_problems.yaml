@@ -57,7 +57,7 @@ problems:
     kill_test: "Known physics says possible (C06); emergent light needs 3 or more dimensions. Check gyre lattice size vs compute before building."
     variants_used: 0
     rank: {payoff: 3, odds: 2, cost: 1}
-    next: "v231: a twist-only (MacCullagh) medium carries exactly two transverse modes at one speed in every direction; grain-scale dispersion is 2.8e7 inside the LHAASO quadratic bound. Open: why the medium has no compression stiffness (and stays stable), light from the gyre n-field itself (Ranada) rather than a displacement field, and charges (R2) Housekeeping 11 Dec 2026: done at toy level - exact Maxwell action on random events, two polarisations, one speed, frame independent (v235-v244, v260); light also readable from the ledger (v316). Remaining items are interpretive.""
+    next: "v231: a twist-only (MacCullagh) medium carries exactly two transverse modes at one speed in every direction; grain-scale dispersion is 2.8e7 inside the LHAASO quadratic bound. Open: why the medium has no compression stiffness (and stays stable), light from the gyre n-field itself (Ranada) rather than a displacement field, and charges (R2). Housekeeping 11 Dec 2026: done at toy level - exact Maxwell action on random events, two polarisations, one speed, frame independent (v235-v244, v260); light also readable from the ledger (v316)."
   - id: R2
     title: "Charge and the electron: unit charge, spin-1/2, Coulomb law, g close to 2, and alpha (about 1/137)"
     status: partial
@@ -176,7 +176,7 @@ problems:
     kill_test: "Any stated map must turn the honeycomb's 2+1D two-component Dirac modes into 3+1D four-component spinors with exact Lorentz symmetry, or the layer cannot be the origin of fermions."
     variants_used: 1
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v193 PARTIAL (problems/D1_layer_to_bulk.md): AdS4/CFT3 does the spinor count but no de Sitter dictionary; domain-wall reverse fails; any map must suppress first-order lattice Lorentz violation by 1e4-1e6. Adopted F3: layer = counting, particles = ordinary bulk physics. Reopen if a dS static-patch fermion dictionary appears. Found by v192 (electron candidate C). Affects every 'from the layer' claim (v143, v145, v146). Literature to check: holographic fermions (AdS/CFT bulk-boundary spinor map), dS holography status, domain-wall fermions (a 4D chiral fermion bound to a 3D wall, run in reverse) CLOSED (11 Dec 2026 housekeeping): superseded by HB1 - whole-surface readout removes the lattice leak (v306) and stores every field type (v306-v321); properties stay inputs.""
+    next: "v193 PARTIAL (problems/D1_layer_to_bulk.md): AdS4/CFT3 does the spinor count but no de Sitter dictionary; domain-wall reverse fails; any map must suppress first-order lattice Lorentz violation by 1e4-1e6. Adopted F3: layer = counting, particles = ordinary bulk physics. Reopen if a dS static-patch fermion dictionary appears. Found by v192 (electron candidate C). Affects every 'from the layer' claim (v143, v145, v146). Literature to check: holographic fermions (AdS/CFT bulk-boundary spinor map), dS holography status, domain-wall fermions (a 4D chiral fermion bound to a 3D wall, run in reverse). CLOSED (11 Dec 2026 housekeeping): superseded by HB1 - whole-surface readout removes the lattice leak (v306) and stores every field type (v306-v321); properties stay inputs."
   - id: DE1
     title: "Dark energy from the gyre (bit-count noise, horizon links)"
     status: open
@@ -194,7 +194,7 @@ problems:
     kill_test: "H predicts black-hole area steps 4 ln 3 = 4.39 Planck areas; L predicts none. LVK ringdown alpha = 15.6 +20.5 -13.3 (consistent); lines may wash out in mergers (Coates et al. 2022). Tidal heating vanishes for quantized high-spin holes (Datta-Phukon 2021); LVK -13 < H0 < 20 allows both."
     variants_used: 0
     rank: {payoff: 2, odds: 2, cost: 3}
-    next: "DECIDED 2026-12-09 21:08 (user): H adopted on design grounds (three-state honeycomb horizon, a = 2.096 l_P, C22); L archived as fallback. H's kill routes stay live: LISA / Einstein Telescope tidal heating or ringdown excluding a 4.39 area step, or decisively GR-like absorption, revives L. Owed by H: keep lattice effects out of the bulk - discharged under F3 (v223); chirality escape (R3) still owed CLOSED as a fork (decided 9 Dec, H); kill routes remain live in prediction 6.""
+    next: "DECIDED 2026-12-09 21:08 (user): H adopted on design grounds (three-state honeycomb horizon, a = 2.096 l_P, C22); L archived as fallback. H's kill routes stay live: LISA / Einstein Telescope tidal heating or ringdown excluding a 4.39 area step, or decisively GR-like absorption, revives L. Owed by H: keep lattice effects out of the bulk - discharged under F3 (v223); chirality escape (R3) still owed. CLOSED as a fork (decided 9 Dec, H); kill routes remain live in prediction 6."
   - id: SNOW1
     title: "The snowglobe: is our universe a bubble that is finite outside and infinite (open) inside?"
     status: partial
@@ -258,7 +258,7 @@ problems:
     kill_test: "Kill tests in problems/HB1_fields_from_ledger.md: 1 lattice leak (v306 PASS, leak scale 1.2e20 GeV); 2 three-state amplitudes (noise of one trit per cell); 3 spin (vectors, spinors); 4 dynamics (what sets the Higgs potential and size); 5 de Sitter holography unsolved."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v320: Fermi statistics possible but not native (native excitations Z3 parafermions; fermions need one state frozen, 1.5 cells per mode). HB1 complete: the ledger STORES every field type (incl. fermion statistics by encoding) but SETS none of their properties. Pending user: close HB1 as a consistent reading. v321: parafermionic horizons unobservable (only the 4 ln 3 cell count can show) CLOSED (user, 11 Dec 2026 16:30): consistent reading - fields of every type are storable on the ledger; their properties (handedness, sizes, fermion-ness) are inputs or encoding choices.""
+    next: "v320: Fermi statistics possible but not native (native excitations Z3 parafermions; fermions need one state frozen, 1.5 cells per mode). HB1 complete: the ledger STORES every field type (incl. fermion statistics by encoding) but SETS none of their properties. Pending user: close HB1 as a consistent reading. v321: parafermionic horizons unobservable (only the 4 ln 3 cell count can show). CLOSED (user, 11 Dec 2026 16:30): consistent reading - fields of every type are storable on the ledger; their properties (handedness, sizes, fermion-ness) are inputs or encoding choices."
   - id: EX1
     title: "Does making particles (stars, black holes, Schwinger-level events) drive the expansion?"
     status: partial
@@ -285,7 +285,7 @@ problems:
     kill_test: "v315: grain-scale mirror states are never made after inflation (Omega h^2 <~ 1e-135 even with generous prefactors); SM-charged mirrors excluded as relics."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "problems/DM1_mirror_dark_matter.md. Only opening: a NEUTRAL mirror state gapped at the smoothing scale (~2-160 TeV); Gyre has no rule that makes one. Pending user: close DM1 (dark matter = input) or design that variant CLOSED (user, 11 Dec 2026 16:30): dark matter is an input (borrowed cold dark matter); the mirror sector is chirality-only.""
+    next: "problems/DM1_mirror_dark_matter.md. Only opening: a NEUTRAL mirror state gapped at the smoothing scale (~2-160 TeV); Gyre has no rule that makes one. Pending user: close DM1 (dark matter = input) or design that variant. CLOSED (user, 11 Dec 2026 16:30): dark matter is an input (borrowed cold dark matter); the mirror sector is chirality-only."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial
