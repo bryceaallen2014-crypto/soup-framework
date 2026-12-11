@@ -216,9 +216,9 @@ problems:
   - id: NU1
     title: "Neutrino mass structure under the adopted Majorana fork (restore the three-state rule; heavy-neutrino matrix; leptogenesis)"
     status: partial
-    evidence: [v200, v266, v269, v276, v277, v278, v279, v280]
+    evidence: [v200, v266, v269, v276, v277, v278, v279, v280, v281]
     depends_on: [R3]
     kill_test: "Neutrinoless double-beta decay must exist (Majorana fork); a measured nonzero neutron charge would kill the fork's neutrality derivation."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 2}
-    next: "Fork decided by the user 10 Dec (Majorana). v278 PASS: heavy-neutrino matrix = M x reflection of the triangle restores the three-state rule (light masses lambda^2, Q = 2/3). Open: lepton mixing (PMNS). v279: leptogenesis works only if the reflection is broken by >= ~0.6% (exact reflection conserves CP) - accommodated with one new small parameter, not predicted. v280: the lepton circulant has an exact generalized CP symmetry (H* = P H P); radiative corrections cannot break it - leptogenesis needs an explicit outside input."
+    next: "Fork decided by the user 10 Dec (Majorana). v278 PASS: heavy-neutrino matrix = M x reflection of the triangle restores the three-state rule (light masses lambda^2, Q = 2/3). Open: lepton mixing (PMNS). v279: leptogenesis works only if the reflection is broken by >= ~0.6% (exact reflection conserves CP) - accommodated with one new small parameter, not predicted. v280: the lepton circulant has an exact generalized CP symmetry (H* = P H P); radiative corrections cannot break it - leptogenesis needs an explicit outside input. v281: symmetric mismatches give J = 0 but cannot make the large mixing - mixing, delta_CP and leptogenesis likely share ONE missing ingredient that breaks the generalized CP between the lepton sectors."

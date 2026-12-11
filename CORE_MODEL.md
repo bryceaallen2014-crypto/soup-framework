@@ -30,6 +30,8 @@
   conserves CP; the matter excess needs the reflection broken by >= ~0.6% - accommodated, not predicted.
   v280: the lepton sector has an exact generalized CP symmetry (H* = P H P; CP x reflection) that quantum corrections keep - the CP
   violation must come from outside the three-state lepton sector.
+  v281: mixing cannot come from symmetry-keeping mismatches (one angle; theta12, theta23 ~0). Mixing, delta_CP and leptogenesis likely
+  share one missing ingredient that breaks the generalized CP between the two lepton sectors.
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).

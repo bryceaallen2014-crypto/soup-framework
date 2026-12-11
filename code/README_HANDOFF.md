@@ -1478,3 +1478,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v278 reflect: M_R = M P_j (triangle reflection) -> m_nu = H^2 P / M, masses lambda^2 to 2e-14; Q 2/3; M 6.1e14 GeV (y=1); m_bb 1.7-3.9 meV; PMNS still unexplained.
 - v279 lepto: P-preserving splittings CP-free (<1e-15); CP ~0.5 x breaking; eta_B needs breaking >= 0.56%; max eta 7.6e-5. Partial.
 - v280 radbreak: breaking 0.025-1.7% (y 0.1-1) but CP ~1e-28; H* = P H P exact (generalized CP); eta < 1e-30. FAIL; outside CP input needed.
+- v281 gcpmix: J = 0 (1e-15) for the P-preserving rotation family; best fit s12^2 1e-4 (-47 sigma), s23^2 0.023 (-26 sigma). Partial.

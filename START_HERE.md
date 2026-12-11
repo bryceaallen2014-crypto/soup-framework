@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v280, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v281, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -77,6 +77,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v278: Majorana neutrinos keep the three-state rule - heavy-neutrino matrix = M x reflection of the triangle gives light masses lambda^2 exactly (Q = 2/3, sum 0.05905 eV); m_bb 1.7-3.9 meV.
   v279: leptogenesis - exact reflection conserves CP; matter excess needs reflection broken by >= ~0.6% (one new small parameter). Partial.
   v280: quantum corrections break the reflection but not CP - lepton circulant has exact generalized CP (H* = P H P); leptogenesis needs outside CP input.
+  v281: symmetric mismatch gives J = 0 (delta_CP 0/180) but cannot produce the large mixing; mixing, CP and leptogenesis likely share one missing ingredient.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;

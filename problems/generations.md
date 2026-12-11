@@ -229,3 +229,21 @@ Pause and analyse.
 - Observation only (not claimed): in the literature, a generalized CP of this kind (the "mu-tau reflection") predicts maximal theta23 and
   delta_CP = +-90 deg. In Gyre the reflected pair would be e and mu in the charged-lepton basis, and lepton mixing is not yet produced,
   so nothing is predicted - but it is the natural place to look for mixing.
+
+
+## v281 (pre-registered, code/gcpmix_predeclared.md, SHA on file): lepton mixing from the generalized CP - PARTIAL
+(code/gcpmix.py, gcpmix.json)
+- On paper: Gyre's generalized CP (H* = P H P) maps every mass eigenstate to itself in both the charged-lepton and the neutrino sector.
+  If both sectors share it, every CP phase vanishes, and the only basis mismatch that keeps it is a single real rotation angle.
+- G1 PASS: the CP-odd Jarlskog invariant is zero for every angle -> delta_CP would be 0 or 180 deg (180 deg sits 0.8 sigma from today's
+  fit, 212 deg; 0 deg is 5.7 sigma off).
+- G2 FAIL: that one angle cannot make the observed mixing. It gets theta13 right but leaves theta12 and theta23 almost zero (-47 and
+  -26 sigma).
+Pause and analyse.
+- Diagnosis: large lepton mixing needs a mismatch between the charged-lepton and neutrino bases that BREAKS the shared generalized CP.
+  The same breaking would generally make delta_CP different from 0/180 and supply the CP violation leptogenesis needs (v280).
+- Possible fixes: one outside ingredient that breaks the generalized CP between the two lepton sectors - tested next by asking whether
+  a single such breaking can fit the three angles AND the matter excess together (that would be a genuine joint test).
+- Questions for you: none.
+- Decision: no reliable delta_CP prediction yet (the 0/180 result needs a symmetric origin of mixing, which is excluded). Recorded under
+  NU1: mixing, CP phase and leptogenesis likely share one missing ingredient.
