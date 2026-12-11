@@ -126,3 +126,11 @@ Pause and analyse.
   (scheme-dependent, untested here).
 - Questions for you: none.
 - Decision: close the quark thread. The three-state Koide rule, with phase windows, covers leptons only (v226, v273).
+
+
+## v274 (pre-registered, code/quarkrun_predeclared.md, SHA on file): quark masses run to the grain scale - FAIL
+(code/quarkrun.py, quarkrun.json) The strong force scales every quark mass in a family by the same factor, so it cancels in Q; only
+the top-quark Yukawa coupling changes ratios. From M_Z to 1.2e19 GeV: m_t/m_c x1.14, m_b/m_s x0.875. At the grain scale (the one
+scale graded, fixed in advance): Q_u = 0.894, Q_d = 0.736 - nearest 0.069 from 2/3. Running moves the down family toward 2/3 by only
+0.012 and the up family away.
+Decision: the strong-force / running route is closed. Quark masses stay inputs (v226, v273, v274).
