@@ -250,4 +250,13 @@ problems:
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
     next: "problems/CF1_confinement.md. Confinement = borrowed QCD. Pending user: record the colour-horizon picture (C4) as interpretation, or pursue a colour-horizon ledger with ~1/sigma cells. v291: colour-horizon ledger REJECTED (N = 2/c with c unfixed; no failable prediction). v292: emergent SU(3) from three-state grains not viable (needs >= 10 bits/link; Z3 gives N-ality + Y-junctions but first-order, grain-scale; qutrit cannot be a three-parton singlet; chirality bill). Pending user: close CF1 (and KN1)."
+  - id: INF1
+    title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
+    status: partial
+    evidence: [v248, v263, v286, v295]
+    depends_on: [SNOW1, B2]
+    kill_test: "v295: consistent - curvature needs ~3.2 extra e-folds; route-B reheating needs H_I >= 3.5e3 GeV (r_min ~2e-22); twist needs f > H_I/2pi. No detectable r contradicts Gyre."
+    variants_used: 0
+    rank: {payoff: 1, odds: 1, cost: 1}
+    next: "problems/snowglobe.md (v295). Inflaton borrowed (open-inflation class). Only conditional: a detected r implies twist scale f > H_I/2pi."
 

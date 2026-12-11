@@ -141,3 +141,9 @@ def test_v294_sixring():
     assert d['S1']['Ok0.0018_delta0.1']['discs'] == 6 and d['S1']['Ok0.0018_delta0.2']['discs'] == 0
     assert d['S3']['2']['frac_m0'] > 0.99 and d['S3']['6']['frac_m_pm6'] > 0.8
     assert d['S2']['R3_Ok0.0018_delta0.1']['P_ge3_given_ge1'] < 0.02
+
+def test_v295_inflation_sector():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'inflsector.json')))
+    assert d['J2']['grade'] == 'PASS' and d['J3']['grade'] == 'PASS' and d['J3']['binding'] == 'no-wrap'
+    assert not d['J4']['failable'] and abs(d['J1']['0.0018'] - 3.16) < 0.01

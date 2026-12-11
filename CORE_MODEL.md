@@ -51,6 +51,8 @@
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).
+- Inflation inside our bubble: borrowed (open-inflation class); v295 consistent with the curvature hint (~3.2 extra e-folds), route-B
+  reheating (H_I >= 3.5e3 GeV) and the twist field (f > H_I/2pi); no failable prediction.
 **Live predictions (problems/predictions_0209.md current sheet)**
 1. CMB rotation on the 0.2091 deg ladder (v245), positive in sign (v287, P-light). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3

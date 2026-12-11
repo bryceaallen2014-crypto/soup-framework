@@ -179,3 +179,16 @@ today's slow H0) - "fast forward then normal"; inflation's quantum fluctuations 
 classical ripples on leaving the horizon ("resolution"), later grown by gravity into structure. Consistent, no new number.
 Gap it points at: V5 has no inflation sector, yet the snowglobe (open curvature near observable -> near-minimal e-folds), B2 route B
 (reheating > ~1e10 GeV) and the twist scale (f < 7e15 GeV) all constrain one. A joint consistency test is owed.
+
+## v295 (pre-registered, code/inflsector_predeclared.md, SHA on file; code/inflsector.py, inflsector.json): inflation sector - CONSISTENT
+One inflation phase inside our bubble, checked against Gyre's demands:
+- J1: open curvature at the hint (Omega_k 0.0018) needs inflation to last only 3.2 e-folds beyond the minimum (4.6 at the 1e-4
+  detection floor) - the snowglobe's tuning, recorded.
+- J2 PASS: route B's reheating (>= 5e10 GeV) needs H_I >= 3.5e3 GeV (instant reheating), far below the data ceiling 4.7e13 GeV (r < 0.036).
+  Implied minimum r ~ 2e-22: no failable lower bound on primordial gravitational waves.
+- J3 PASS: the twist field survives inflation if f > H_I/(2 pi) (no wrapping; binding) - the SPT-3G anisotropic-rotation limit
+  (A_CB < 0.027) is weaker (alpha/4pi suppression). At the r ceiling f must exceed 7.5e12 GeV; the allowed window up to 7e15 stays open.
+- J4: no detectable r contradicts Gyre. Conditional only: if LiteBIRD/CMB-S4 detect r, the twist scale must exceed H_I/(2 pi)
+  (1.2e12 GeV at r = 1e-3; 3.9e12 at 0.01; 7.5e12 at 0.036).
+Decision: inflation sector allowed and unconstrained by Gyre beyond that conditional; V5 still has no inflaton of its own (borrowed,
+open-inflation class: barrier tunnelling then slow roll).

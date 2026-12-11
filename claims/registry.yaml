@@ -1020,3 +1020,9 @@ claims:
     preregistration: code/sixring_predeclared.md
     sha256: 17ab81e9d145335c70b7383d5df1c0f8aacac04687c67afcec28a40ff03db931
     summary: "PARTIAL. Six grazing collisions in one plane -> six hyperbolic collision planes at distance delta. S1: central observer sees six discs on one great circle (60 deg apart) if delta < chi_ls = 0.134 (Omega_k 0.0018); radii 13-81 deg. S2: P(>=3 | >=1) = 0.11 / 0.04 / 0.01 for observers within 1 / 2 / 3 curvature radii -> 0 for typical observers: passes as worded only at R = 1, not distinctive. S3: six-fold pattern has no octopole and an axial quadrupole (6e-9 vs 0.03) - no planar-anomaly link (FAIL as worded: expected axial octopole; conclusion stronger); l = 6 82% in m = +-6. S4: six detectable discs exceed WMAP N < 4 for central observers."
+  - id: v295
+    title: "Can one inflation phase inside our bubble meet Gyre's demands (open curvature, route-B reheating, twist field)? (consistency)"
+    result: passed
+    preregistration: code/inflsector_predeclared.md
+    sha256: 70a583103f8f5ceb68cefae0dbd7e4738da8da24b4174fdbda9578c17ca2e3f3
+    summary: "CONSISTENT, no failable prediction. J1: open curvature at 0.0018 needs 3.2 e-folds beyond minimum (4.6 at 1e-4 floor) - tuning recorded. J2 PASS: reheating >= 5e10 GeV needs H_I >= 3.5e3 GeV vs ceiling 4.7e13 (r < 0.036); r_min ~ 2e-22. J3 PASS: twist survives if f > H_I/2pi (no wrap, binding; SPT-3G A_CB < 0.027 weaker by alpha/4pi); at the r ceiling f > 7.5e12 GeV. J4: no detectable r contradicts Gyre; conditional f > H_I/2pi (1.2e12 GeV at r = 1e-3). V5 inflaton borrowed (open-inflation class)."
