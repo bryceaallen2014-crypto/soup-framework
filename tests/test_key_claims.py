@@ -147,3 +147,9 @@ def test_v295_inflation_sector():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'inflsector.json')))
     assert d['J2']['grade'] == 'PASS' and d['J3']['grade'] == 'PASS' and d['J3']['binding'] == 'no-wrap'
     assert not d['J4']['failable'] and abs(d['J1']['0.0018'] - 3.16) < 0.01
+
+def test_v296_parent_spin():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'parentspin.json')))
+    assert not d['A1_excluded_any']
+    assert max(v['log10_sigmaH0'] for v in d.values() if isinstance(v, dict)) < -90

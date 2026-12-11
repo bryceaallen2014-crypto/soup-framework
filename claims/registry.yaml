@@ -1026,3 +1026,9 @@ claims:
     preregistration: code/inflsector_predeclared.md
     sha256: 70a583103f8f5ceb68cefae0dbd7e4738da8da24b4174fdbda9578c17ca2e3f3
     summary: "CONSISTENT, no failable prediction. J1: open curvature at 0.0018 needs 3.2 e-folds beyond minimum (4.6 at 1e-4 floor) - tuning recorded. J2 PASS: reheating >= 5e10 GeV needs H_I >= 3.5e3 GeV vs ceiling 4.7e13 (r < 0.036); r_min ~ 2e-22. J3 PASS: twist survives if f > H_I/2pi (no wrap, binding; SPT-3G A_CB < 0.027 weaker by alpha/4pi); at the r ceiling f > 7.5e12 GeV. J4: no detectable r contradicts Gyre; conditional f > H_I/2pi (1.2e12 GeV at r = 1e-3). V5 inflaton borrowed (open-inflation class)."
+  - id: v296
+    title: "Axis inherited from a spinning parent black hole (user image: polar discs fading after resolution)"
+    result: partial
+    preregistration: code/parentspin_predeclared.md
+    sha256: 324d0f940440ca0f2f3d46c8f58a9774981547501b7b20f3420dc9ee8dae3929
+    summary: "ALLOWED, UNTESTABLE. A1: initial shear a* = 0.1-1 diluted by 53-65 e-folds (e^{-3N}) and later expansion: (sigma/H)_0 ~ 1e-95 to 1e-115 vs Planck 4.7e-11 (Saadeh 2016) - not excluded, undetectable by 80+ orders (inflation no-hair = the image's fading). A2 symmetry: slip sense (P-odd, T-even pseudoscalar) cannot come from spin J alone; infall helicity J.v can, but its sign is random across parents - no sign prediction."

@@ -200,3 +200,13 @@ Poplawski-type rotating-black-hole universes; contested galaxy-spin-asymmetry cl
 (shear/vorticity), which decays as the universe expands - strong early, fading later, as in the image. Kill test available: CMB
 isotropy limits on shear and vorticity (Saadeh et al. 2016) are very tight. Hypothesis only (not adopted): the parent's spin sense
 could pick the twist-slip sense that fixes both the matter excess and the CMB rotation sign (v287) - only if the axis survives isotropy.
+
+## v296 (pre-registered, code/parentspin_predeclared.md, SHA on file; code/parentspin.py, parentspin.json): spinning-parent axis - ALLOWED, UNTESTABLE
+- A1: an axis inherited at full strength ((sigma/H) = parent spin a* = 0.1-1 when our bubble starts) is diluted by the ~53-65 e-folds of
+  inflation (e^{-3N}) and by later expansion: today's shear (sigma/H)_0 ~ 1e-95 to 1e-115 vs the Planck limit 4.7e-11 (Saadeh et al.
+  2016). Not excluded - and undetectable by 80+ orders of magnitude. The image's polar lights "fading at full resolution" is exactly
+  inflation's no-hair erasure; it leaves nothing to observe.
+- A2 (symmetry): the slip sense (sign of thetadot) is parity-odd and time-even. A spin J alone cannot make such a quantity; the
+  infall helicity J.v can. So a parent could set the slip sense only through how matter fell in along its spin - and that sign is random
+  from parent to parent: no prediction of the sign.
+Decision: recorded - inherited axis allowed but erased; the v287 sign rule stays tied to same-sense slips, not to a parent's spin.
