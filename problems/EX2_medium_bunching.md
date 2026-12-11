@@ -71,3 +71,7 @@ has no virial derivation.
 Reading: the medium-moves-out picture can only be a ~5-8% ripple on a constant. That ripple is the same feature the data reward in
 every model here (dark energy slightly larger around z ~ 0.5); three different mechanisms fit it equally (QCD, particle-making rate,
 small pushed-out ripple), so the data do not single out a mechanism. EX2 closed in both directions pending the user.
+
+## CLOSED (user, 11 Dec 2026 15:53)
+Bunched medium excluded in both directions (v311 wrong sign today; v312 pure version +618, only a ~5-8% ripple). Dark energy recorded as
+the uniform boundary tension (constant, w = -1, input; v313).

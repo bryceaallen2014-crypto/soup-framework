@@ -267,7 +267,7 @@ problems:
     kill_test: "v309: dark energy proportional to cumulative particle-making gives delta chi2 +54 vs LambdaCDM (excluded); growing share <= ~25% at 2 sigma."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "problems/EX1_expansion_from_particle_making.md. v310: rate-and-relax version (floor 0.52 + rate share 0.48, tau 12 Gyr) fits as well as adopted QCD dark energy (-7.61 vs -7.89); differs at z 2-3 (0.65/0.60 vs 0.43/0.28). FORK DE4 for the user: keep QCD, adopt particle-making, or carry both as rival predictions."
+    next: "problems/EX1_expansion_from_particle_making.md. v310: rate-and-relax version (floor 0.52 + rate share 0.48, tau 12 Gyr) fits as well as adopted QCD dark energy (-7.61 vs -7.89); differs at z 2-3 (0.65/0.60 vs 0.43/0.28). FORK DE4 for the user: keep QCD, adopt particle-making, or carry both as rival predictions. CLOSED (user, 11 Dec 2026 15:53): dark energy recorded as the uniform boundary tension (constant, w = -1, input); particle-making and medium-bunching kept only as rivals/ripples."
   - id: EX2
     title: "Dark energy as the lag of a bunched, nearly incompressible medium (clumps squeezed, voids stretched)"
     status: partial
@@ -276,7 +276,7 @@ problems:
     kill_test: "Design note problems/EX2_medium_bunching.md: static bunching averages to zero (von Laue / virial), so net pressure p = (1/6V) d2I/dt2 exists only during lag; K1 sign today with lag tau; K2 fit vs QCD and particle-making; K3 voids; K4 growth."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v311 FAIL (dragged in: wrong sign today); v312 FAIL (pushed out: pure version +618, only a ~5-8% ripple on a constant fits, -7.31). Pending user: close EX2. Note: QCD (-7.89), particle-making rate (-7.61) and a small ripple (-7.31) fit the same low-z feature equally - data do not pick a mechanism."
+    next: "v311 FAIL (dragged in: wrong sign today); v312 FAIL (pushed out: pure version +618, only a ~5-8% ripple on a constant fits, -7.31). Pending user: close EX2. Note: QCD (-7.89), particle-making rate (-7.61) and a small ripple (-7.31) fit the same low-z feature equally - data do not pick a mechanism. CLOSED (user, 11 Dec 2026 15:53): dark energy recorded as the uniform boundary tension (constant, w = -1, input); particle-making and medium-bunching kept only as rivals/ripples."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial

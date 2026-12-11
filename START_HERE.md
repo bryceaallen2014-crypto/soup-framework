@@ -25,7 +25,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Inputs: alpha (= 12.5 eps^3/beta) and G (the alpha-G thread is closed: v303-v305), smoothing length (1.2e-22 - 1e-19 m; 5e-23 m without Q), lepton circulant phases (charged 0.2222, not exactly 2/9; v264),
   quark masses (v226, v273, v274), alpha_s at grain scale, QCD dark-energy switch z_q, dz_q (Lambda now Hbar, v284), twist field scale (< 7e15 GeV) and slip rate, seesaw scale
   (~6e14 GeV at Yukawa 1), lepton mixing + leptonic CP + leptogenesis CP source (v281, v282), chirality bill (v224, v268).
-- Seven live predictions (problems/predictions_0209.md; 7 = fading dark energy, v284): 0.2091 deg ladder; LiteBIRD ratio 1; radio step; f < 7e15 GeV; open curvature
+- Eight live predictions (problems/predictions_0209.md; 7 = dark energy constant, w = -1 (v313), rivals for any drift; 8 = spacetime
+  static seen as a CMB smear by PIXIE-class if l_k 1.2e-21 - 5.0e-21 m (v314)): 0.2091 deg ladder; LiteBIRD ratio 1; radio step; f < 7e15 GeV; open curvature
   (v263); black-hole area steps 4 ln 3 - tidal heating suppressed for spins < ~0.9 (v265, v270, v271). Also: neutrinoless double-beta
   decay must exist (m_bb 1.7-3.9 meV, v278); neutrino sum 0.0591 eV.
 - v283-v284 (latest): Zhitnitsky's refined QCD dark energy (rho_DE = 3 Hbar H beta(z)/8 pi G) passes (delta chi2 -7.89 vs LambdaCDM,
@@ -78,8 +79,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v314 PASS (spacetime static, user 15:48): photon energy swerves vs the CMB blackbody raise the smoothing window's lower edge to
   1.18e-21 m (window 1.18e-21 - 1e-19 m); a PIXIE-class spectrometer would see the static for 1.2e-21 - 5.0e-21 m (new target).
 - v313 (dark energy as the boundary running through all space): local reading gives w = -1 EXACTLY (a true cosmological constant,
-  value an input); the own-cosmic-horizon reading (c^2 = 1/(2 ln 3), no free number) is killed (+47.3). DECISION PENDING: record
-  dark energy as uniform boundary tension (Lambda, input) with rivals for any drift; close EX1, EX2.
+  value an input); the own-cosmic-horizon reading (c^2 = 1/(2 ln 3), no free number) is killed (+47.3). DECIDED (user, 15:53): dark
+  energy = uniform boundary tension (Lambda, input), rivals carried for any drift; EX1, EX2 closed.
 - NEW THREAD EX2 (user, 11 Dec 14:36): dark energy as the lag of a bunched, nearly incompressible medium. Design note
   problems/EX2_medium_bunching.md: static bunching averages to ZERO (von Laue/virial); only the lag gives pressure, p = (1/6V) d2I/dt2;
   sign is negative only while inflow to clumps speeds up. v311 K1 FAIL: collapse has been slowing for ~10 Gyr, so the pressure is

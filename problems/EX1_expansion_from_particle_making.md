@@ -26,3 +26,7 @@ Dark-energy tension built at the star-formation (= black-hole growth) rate and r
 Reading: the user's idea survives in its relaxing form and fits as well as QCD dark energy. The two make different high-redshift
 predictions, so data at z 2-3 (DESI Lyman-alpha, later surveys) can separate them. Costs: one relaxation time (~age of the universe)
 and the energy multiplier (~1e5 x starlight) - the tension per particle made is not derived.
+
+## CLOSED (user, 11 Dec 2026 15:53)
+Dark energy recorded as the uniform tension of the 2D-3D boundary through all space (constant, w = -1, value an input; v313).
+Particle-making (rate-and-relax, v310) is carried as a rival explanation for any confirmed drift; the cumulative version is excluded (v309).

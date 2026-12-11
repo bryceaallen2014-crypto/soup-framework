@@ -23,6 +23,15 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
    Lyman-alpha BAO: DH/rd at z = 2.33 is 1.1% above LambdaCDM (0.95 DR2 sigma); a 3-sigma split needs 0.37% errors.
    Killed by: rho_DE(2.5)/rho_DE(0) > 0.59 at > 3 sigma (K1); the v283 fit on newer data giving delta chi2 >= +9 vs LambdaCDM (K2;
    >= 0 returns Lambda to an input); w > -1 at all z < 1.5, or w0 < -1, at > 3 sigma (K3).
+   SUPERSEDED 11 Dec 2026 (user decision after v309-v313): Gyre's dark energy is the uniform tension of the 2D-3D boundary through all of
+   space - a true constant, w = -1 exactly (v313), value an input. Prediction 7 now reads: 7'. DARK ENERGY IS CONSTANT (w = -1 exactly).
+   Any drift that is confirmed must come from a recorded rival on top: QCD switch (above; 0.43 at z 2.5, 0.28 at z 3), particle-making
+   rate (v310; 0.65, 0.60), or the 4 Dec dark-matter drain (~0.45 at z 2). Killed (as Gyre's whole account) only if a drift is confirmed
+   at >= 5 sigma AND every rival fails it.
+8. SPACETIME STATIC (v314): the random grains smear the CMB's blackbody by a tiny energy jitter. Allowed now (FIRAS) only for smoothing
+   lengths >= 1.18e-21 m; a PIXIE-class spectrometer (1000x FIRAS) would SEE the smear if the smoothing length is 1.2e-21 - 5.0e-21 m.
+   Killed (for that band) by a PIXIE-class null result; the whole static by any distortion shape that differs from log-normal smearing
+   attributed to it.
 Explained: size (light = medium's twist, v231), one rung (quantized charge, v245), one slip everywhere (one bubble, v246), wall allowed
 (v256), sign as a consistency relation (v232). Assumed: why a slip (bubble rate ~8 H0^4). Untestable in practice: one bubble vs a
 global time slip (v257, v258). Dead ends: vacuum step at the wall (v247), wall explaining CMB anomalies (v258).

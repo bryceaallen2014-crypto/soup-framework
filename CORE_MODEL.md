@@ -38,7 +38,11 @@
   the upper edge is 5.6e-20 m. v314: the CMB blackbody (FIRAS) raises the lower edge to 1.18e-21 m (photon energy swerves).
   Current window: 1.18e-21 - 1e-19 m (5.6e-20 m under v304's assumption). A PIXIE-class spectrometer tests 1.2e-21 - 5.0e-21 m.
 - Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
-- Dark energy (supersedes 'Lambda is an input' below): ADOPTED as QCD's topological vacuum term (borrowed, DE3, v283); a constant Lambda is
+- Dark energy - DECIDED (user, 11 Dec 2026 15:53; supersedes DE3 below): the uniform tension of the 2D-3D boundary running through all of
+  space (local horizons at every point, v313): a true cosmological constant, w = -1 exactly, value an INPUT. Rivals carried for any
+  confirmed drift: QCD switch (v283), particle-making rate (v310), 4 Dec dark-matter drain. Excluded: dark energy from cumulative
+  particle-making (v309), bunched medium (v311), pushed-out medium (v312), each point's own cosmic horizon (v313 R-B). EX1, EX2 closed.
+- Dark energy, previous stance (DE3, 10 Dec, now a rival): QCD's topological vacuum term (borrowed, v283); a constant Lambda is
   no longer used; the inputs are z_q and dz_q (and Hbar's natural QCD size). History: Lambda as interpretation only (ledger capacity
   ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
@@ -74,10 +78,11 @@
 **Live predictions (problems/predictions_0209.md current sheet)**
 1. CMB rotation on the 0.2091 deg ladder (v245), positive in sign (v287, P-light). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3
-(branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270). 7. Fading dark energy:
-0.43 of today at z = 2.5, 0.28 at z = 3; phantom crossing z 0.59-0.67 (fork DE3, v284).
+(branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270). 7. Dark energy constant,
+w = -1 exactly (v313); any confirmed drift needs a recorded rival (QCD: 0.28 of today at z 3; particle-making: 0.60). 8. Spacetime
+static: CMB blackbody smear, seen by a PIXIE-class spectrometer if the smoothing length is 1.2e-21 - 5.0e-21 m (v314).
 Detail for 6: >= 94% suppression at low spin, 72% at 0.8, none above ~0.93; decided by one moderate-spin Einstein Telescope / Cosmic
-Explorer binary or one LISA EMRI with a <~ 0.9. Also carried (not counted in the seven): no first-order Lorentz violation from the grains.
+Explorer binary or one LISA EMRI with a <~ 0.9. Also carried (not counted in the eight): no first-order Lorentz violation from the grains.
 Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw (v278); normal ordering, sum 0.0591 eV, m_bb 1.7-3.9 meV.
 **Corrections made by this audit**
 - v243b's "mild log running" is a higher-derivative correction ~(l_k/lambda)^2 ln, not charge running (found in v261).
