@@ -342,3 +342,17 @@ Reading: the same miss as v201 (natural numbers give 1/alpha ~ 1 - 12). The ledg
 Recorded: the one-weight rule (Q) is SHAPE-ONLY - it gives the form of Maxwell light and Einstein gravity, not their strengths (v300-v302).
 Alpha and G are inputs (v303 tied coupling fails by 11.8 orders; v304 two scales predict nothing; v305 ledger conductor fails 30-120x).
 Smoothing window: 1.2e-22 - 1e-19 m (5.6e-20 m upper edge under v304's ledger-spacing assumption). CORE_MODEL updated.
+
+## v314 (pre-registered, code/staticcmb_predeclared.md, SHA on file; code/staticcmb.py, staticcmb.json): how loud is the static? - PASS, window narrowed, new target
+Picture (user, 11 Dec 15:48): Gyre's grains are 4D "spacetime static" - a random speckle of events with no grid. Test: photons crossing
+the universe get tiny random energy kicks from the static (fractional kick N^-0.47 per smoothing time, as v299), smearing the CMB's
+blackbody (COBE/FIRAS: deviations < 5e-5 of peak).
+- C1 PASS: the static is allowed if the smoothing length is >= 1.18e-21 m (FIRAS allows a log-normal energy smear s <= 0.0029). The
+  window narrows ~10x at the bottom: 1.2e-22 -> 1.18e-21 m (to 1e-19 m). At the old edge the CMB would be smeared by 66% - excluded.
+  (With a pure 1/sqrt N fall-off: 2.6e-22 m.)
+- C2 PREDICTION: a PIXIE-class spectrometer (1000x FIRAS) would see the static as a CMB spectral smear if the smoothing length is
+  1.2e-21 - 5.0e-21 m: one third of the remaining window (in log) becomes testable.
+- C3 cross-check: Gyre's equivalent energy-diffusion constant at the edge, 1.0e-45 kg m^2 s^-3, is 30x below Dowker-Philpott-Sorkin's
+  CMB bound (3e-44); same physics, stricter shape criterion here.
+Reading: the CMB is a more sensitive "static meter" than relic neutrinos. Gyre's static is not seen yet, and a future CMB spectrometer
+could see it in a third of the allowed range. Smoothing window now 1.18e-21 - 1e-19 m.

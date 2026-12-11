@@ -1134,3 +1134,9 @@ claims:
     preregistration: code/everyw_predeclared.md
     sha256: ce2782ba1fe6c47e12287ab540593b86ca466e1190fe6153b7c9dd893e0d3a84
     summary: "PARTIAL. R-A (local horizons through every point): w = -1 exactly by symmetry, drift <~ 1e-122 (v255) - a true cosmological constant, value an input. R-B (each point's own cosmic horizon, trit equipartition, c^2 = 1/(2 ln 3) fixed): delta chi2 +47.3 vs LambdaCDM, w -1.16 today, -0.81 at z 1 - killed. Boundary-everywhere dark energy = Lambda; cannot produce DESI's drift."
+  - id: v314
+    title: "How loud is Gyre's spacetime static? Photon energy swerves vs the CMB blackbody (COBE/FIRAS)"
+    result: passed
+    preregistration: code/staticcmb_predeclared.md
+    sha256: e7c1055b55631dd40da966653bf7793e13d699c467a84dfae785730d84d5a04c
+    summary: "PASS, window narrowed, new prediction. Fractional energy kicks N^-0.47 per smoothing time smear the CMB; FIRAS (5e-5 of peak) allows s <= 0.0029 -> smoothing length >= 1.18e-21 m (was 1.2e-22; at the old edge the smear is 66%). PIXIE-class (1000x) would see the static for l_k 1.2e-21 - 5.0e-21 m (one third of the log window). Equivalent k1 1.0e-45 vs DPS bound 3e-44 (30x stricter)."

@@ -244,3 +244,8 @@ def test_v313_everyw():
     import json, os, math
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'everyw.json')))
     assert d['E1_killed'] and abs(d['c2'] - 1 / (2 * math.log(3))) < 1e-12 and d['delta_chi2'] > 9
+
+def test_v314_staticcmb():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'staticcmb.json')))
+    assert d['C1'] and 1e-21 < d['l_CMB_m'] < 1.5e-21 and d['l_PIXIE_m'] > d['l_CMB_m']

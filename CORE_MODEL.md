@@ -35,7 +35,8 @@
 - Smoothing length l_k: nothing in Gyre sets it (v259). History: ~1e-31 - 1e-19 m (v260), then:
   v299: relic-neutrino swerve bound (k < 1e-61 GeV^3) narrows it to ~5e-23 - 1e-19 m (kicks averaged as N^-0.47).
   With the shared weight Q (v301) the lower edge is 1.2e-22 m; if one coupling with grains at the ledger spacing (v304, assumption),
-  the upper edge is 5.6e-20 m. Current window: 1.2e-22 - 1e-19 m (5.6e-20 m under v304's assumption).
+  the upper edge is 5.6e-20 m. v314: the CMB blackbody (FIRAS) raises the lower edge to 1.18e-21 m (photon energy swerves).
+  Current window: 1.18e-21 - 1e-19 m (5.6e-20 m under v304's assumption). A PIXIE-class spectrometer tests 1.2e-21 - 5.0e-21 m.
 - Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
 - Dark energy (supersedes 'Lambda is an input' below): ADOPTED as QCD's topological vacuum term (borrowed, DE3, v283); a constant Lambda is
   no longer used; the inputs are z_q and dz_q (and Hbar's natural QCD size). History: Lambda as interpretation only (ledger capacity

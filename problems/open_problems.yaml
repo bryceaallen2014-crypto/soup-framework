@@ -198,7 +198,7 @@ problems:
   - id: SNOW1
     title: "The snowglobe: is our universe a bubble that is finite outside and infinite (open) inside?"
     status: partial
-    evidence: [v225, v248, v249, v250, v251, v252, v253, v254, v263, v293, v294, v296, v297, v298, v299, v300, v301, v302, v303, v304, v305]
+    evidence: [v225, v248, v249, v250, v251, v252, v253, v254, v263, v293, v294, v296, v297, v298, v299, v300, v301, v302, v303, v304, v305, v314]
     depends_on: []
     kill_test: "Closed spatial curvature Omega_k < -1e-4 at > 3 sigma kills it (Kleban-Schillo). Now: Omega_k = 0.0018 +- 0.0012 (own fit; DESI DR2 + CMB 2.1 +- 1.1 e-3)."
     variants_used: 0
