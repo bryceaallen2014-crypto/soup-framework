@@ -104,3 +104,9 @@ def test_v288_knot_probe():
     assert abs(d['fit']['split'] - 0.2931) < 1e-6 and 4.2 < d['fit']['e'] < 4.3
     assert d['P1']['grade'] == 'FAIL' and 0.68 < d['P1']['r_p'] < 0.70
     assert d['P3']['grade'] == 'FAIL' and d['P4']['grade'] == 'FAIL' and 0.3 < d['P4']['ratio'] < 0.5
+
+def test_v289_glueknot():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'glueknot.json')))
+    assert d['G1']['grade'].startswith('PASS') and abs(d['G1']['dev'] + 0.0499) < 1e-3
+    assert d['G2']['grade'] == 'FAIL' and d['G3']['grade'] == 'FAIL'

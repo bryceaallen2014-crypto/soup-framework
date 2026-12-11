@@ -1488,3 +1488,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v287 b2sign: solver T1 72/79 and 28/79 exact; route B sigma = +1 in 4 regimes; c_eff 0.014-0.046 (M1 5e10-3e11); with P-light (c_W/c_Y = tan^2 theta_W) + same-sense: matter iff beta > 0, CONSISTENT. P-light pending user.
 - DECIDED (user, 10 Dec 2026 20:32, option 1): principle P-light ADOPTED (the twist couples to light only - no Z-photon coupling, c_W/c_Y = tan^2 theta_W) and a second, EARLY slip (T ~ 1e10 GeV, before recombination) accepted in the snowglobe picture. Route B is Gyre's matter-excess mechanism. B2 CLOSED.
 - v288 knotprobe: f_pi 92.1, e 4.26 (Delta-N): r_p 0.688 (-18%), r_n^2 -0.238, M_N 1.70 GeV, crease tube sigma 0.075 GeV^2 (0.39x). FAIL; T0 massless validation 0.5-1.1% (tail-sensitive).
+- v289 glueknot: E2/E1 1.634 vs 0++*/0++ 1.720 (G1 weak pass); ordered match +14/+48/+66% (G2 FAIL); 2 vs 7 states below 2 gap (G3 FAIL).

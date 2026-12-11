@@ -20,3 +20,20 @@ Pause and analyse.
   or spend a variant on (a)?
 - Decision (pending the user): proton radius and string tension are NOT derived from the knot stiffness; the Y-junction stays an
   interpretation with no dynamical support.
+
+## v289 (pre-registered, code/glueknot_predeclared.md, SHA on file; code/glueknot.py, glueknot.json): glueballs as knots - PARTIAL
+Context (user question, 10 Dec): can Gyre help with the Yang-Mills mass gap? Answer recorded: no - the Clay problem asks for a rigorous
+construction of continuum Yang-Mills plus a proof of the gap; Gyre has no non-abelian gauge theory of its own (QCD is borrowed), its
+causal-set action is Lorentzian (no reflection positivity), and its abelian light is gapless by design. The knot picture
+(Faddeev-Niemi: glueballs = knotted solitons) was tested instead as physics.
+- G1 PASS, weak: the Q=2 / Q=1 knot energy ratio 1.634 matches the first excited scalar glueball ratio 1.720 to 5% - but the generic
+  E ~ Q^(3/4) scaling gives 1.68, so this is not evidence for knots specifically.
+- G2 FAIL: matched in plain energy order, knots run away from the spectrum (+14%, +48%, +66% for Q = 2, 3, 4).
+- G3 FAIL: 2 ground knots below twice the gap vs 7 lattice glueballs.
+Pause and analyse.
+- Diagnosis: one classical knot per Hopf sector is too sparse; the glueball spectrum is dense (many J^PC at 1.4-2 x the gap). Knots
+  could only compete with quantized excitations (spin and vibration bands), which would add parameters and choices.
+- Possible fixes: quantize the Q=1 hopfion's rotational band (literature exists: Krusch & Speight) - a variant, with J^PC assignment
+  rules to fix in advance.
+- Questions for you: pursue the rotational band, or record "knots give the gap's scale order only" and stop?
+- Decision (pending): no mass-gap or glueball-spectrum result from Gyre's knots.

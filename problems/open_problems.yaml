@@ -235,9 +235,9 @@ problems:
   - id: KN1
     title: "Proton radius and Y-junction string tension from the knot stiffness"
     status: partial
-    evidence: [v288]
+    evidence: [v288, v289]
     depends_on: []
     kill_test: "v288: with Gyre's stiffness = physical f_pi and e from the Delta-N splitting, r_p 0.688 fm (-18%), r_n^2 2x, M_N 1.70 GeV (+81%), crease-tube string 0.39x lattice; pi_1(S^3) = 0 (no topological crease strings)."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 2}
-    next: "problems/knot_scale.md. FAILED at classical level. Pending user: accept the Skyrme knot as borrowed effective structure (consistent, not predictive), or spend a variant on one-loop/Casimir corrections."
+    next: "problems/knot_scale.md. FAILED at classical level. Pending user: accept the Skyrme knot as borrowed effective structure (consistent, not predictive), or spend a variant on one-loop/Casimir corrections. v289 (mass-gap follow-up): knots as glueballs - G1 weak pass (E2/E1 1.634 vs 0++*/0++ 1.720; generic Q^(3/4)), G2 and G3 fail (knots too sparse). No mass-gap content."
