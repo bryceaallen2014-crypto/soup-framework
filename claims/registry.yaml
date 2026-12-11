@@ -900,3 +900,9 @@ claims:
     preregistration: code/quarkrun_predeclared.md
     sha256: b06b69fa388bf54a9a3d39508bc5a2347dfc9b2ade5de33daa12c1aff0b93694
     summary: "FAILED (as predicted); strong-force/running route closed. QCD and universal Yukawa running cancel in Q; only the top Yukawa changes ratios. One loop from M_Z (y_t 0.97 -> 0.40 at 1.2e19 GeV): m_t/m_c grows x1.14, m_b/m_s falls x0.875. Graded at the grain scale only (fixed in advance): Q_u 0.894 (positive roots; signed 0.90-1.13), Q_d 0.736 (signed 0.82-1.52); nearest 0.069 from 2/3 (needed < 0.01). Running moves Q_d toward 2/3 by only 0.012 over the whole range and Q_u away. Limits: one loop, CKM and light Yukawas neglected, no new physics below the grain scale."
+  - id: v275
+    title: "Are quarks tied to dark energy through the horizons? QCD theta-vacuum (Veneziano ghost) dark energy vs data"
+    result: failed
+    preregistration: code/qcdde_predeclared.md
+    sha256: 1c588b07286db6e7cfe655a305c9b8d46607938c55a9701876883e9ed67c0919
+    summary: "FAILED (Z2, Z3 excluded; Z1 borderline). User's idea: quarks = throats whose charges come from the vacuum angle theta (theta = 2 pi/3); horizons may set dark energy. Literature: Urban & Zhitnitsky - QCD's theta-vacuum in a universe of size 1/H gives rho_DE ~ H Lambda_QCD^3, the right order of magnitude. Z1: coefficient needed c = 0.093 at the fit's h = 0.61 (0.104 at h = 0.68) vs natural band 0.1-10 - borderline; graded FAIL by 0.007. Z2: rho_DE = alpha H (no extra parameter) vs DESI DR2 + Planck + Pantheon+: chi2 1666.2 vs LambdaCDM 1402.1, delta +264 (SN +54, BAO +87, CMB +124) - EXCLUDED; w0 -0.74, w(z=1) -0.59, dark energy twice today's value at z = 1. Z3: alpha H + beta H^2 - beta driven to 0, same +264, EXCLUDED. Z4: Gyre would only have borrowed the mechanism. Not tested: Zhitnitsky 2025/26 refined model (w crossing -1). Limits: simplest forms; compressed CMB; no perturbations."

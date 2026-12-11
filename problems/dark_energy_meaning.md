@@ -54,3 +54,21 @@ Pause and analyse.
 - Decision pending the user. Until then: Lambda stays an input; branch H stands; the tension is recorded in CORE_MODEL V5.
 - DECIDED (user, 10 Dec 2026 17:28, option 1): keep branch H. CosMIn is not Lambda's mechanism in Gyre; Lambda is an input. The
   ledger-capacity reading (~1e122 cells) stays an interpretation only. Lambda thread CLOSED (DE1, v251, v253-v255, v267).
+
+
+## v275 (pre-registered, code/qcdde_predeclared.md, SHA on file): quarks and dark energy via the horizons - FAIL (shape excluded)
+User's idea (10 Dec): quarks were throats/gaps in the 2D bit matrix whose fractional charges come from the vacuum angle theta = 2 pi/3;
+the 2D boundary is now every horizon; horizons may set dark energy - so quarks may be tied to dark energy.
+Published version of the same chain: Urban & Zhitnitsky - QCD's theta-vacuum (the Veneziano ghost) in a universe of size 1/H carries
+vacuum energy rho_DE ~ H Lambda_QCD^3. (code/qcdde.py, qcdde.json)
+- Z1 size: right order of magnitude - the coefficient needed is ~0.1 (0.093 at the fit's h, 0.104 at h = 0.68); borderline.
+- Z2 shape: dark energy proportional to H (no extra parameter) against DESI DR2 + Planck + Pantheon+: delta chi2 = +264 vs LambdaCDM -
+  EXCLUDED. It puts twice today's dark energy at z = 1 (w0 = -0.74, w(1) = -0.59); supernovae, BAO and the CMB all object.
+- Z3 variant alpha H + beta H^2: the fit sets beta to zero; same +264, EXCLUDED.
+Pause and analyse.
+- Diagnosis: the QCD-horizon coincidence gets the SIZE of dark energy right from quark/gluon physics, but dark energy proportional to
+  the horizon rate H grows too fast into the past. Data want something close to constant (or DESI's mild evolution).
+- Possible fixes: Zhitnitsky's refined 2025/26 model (DESI-motivated, w crossing -1, rho approaching a constant set by Lambda_QCD) -
+  not tested here; it would be a new pre-registered test of that published model, with Gyre borrowing it.
+- Questions for you: do you want the refined model tested (it is the live version of your idea in the literature)?
+- Decision: the simple quark-horizon-dark-energy link is excluded by data; the idea's order-of-magnitude success is recorded.

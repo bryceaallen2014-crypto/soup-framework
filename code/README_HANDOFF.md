@@ -1472,3 +1472,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v272 edge: P(random phase as close to edge as electron) = 7.7%; neutrinos 37%; no mechanism needed, closed.
 - v273 quarksign: one-negative patterns give Q 0.82-1.53 (nearest 0.155 off); leptons-only; closed.
 - v274 quarkrun: at 1.2e19 GeV Q_u 0.894, Q_d 0.736 (nearest 0.069 off); QCD cancels in Q, only y_t moves ratios; closed.
+- v275 qcdde: rho_DE = alpha H: delta chi2 +264 (excluded); +beta H^2 no help; size c ~ 0.1 borderline. Refined Zhitnitsky model open.
