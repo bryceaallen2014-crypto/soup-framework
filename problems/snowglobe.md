@@ -222,3 +222,10 @@ two constants: grain spacing l sets G (G ~ l^2, branch H) and the smoothing leng
   bubble's formation and inflation (v295), not in the universe we observe.
 - T4 (conditional, Gyre-specific): if the grain spacing drifts with the smoothing length fixed, alpha and G must drift together with
   dalpha/alpha = 6 dG/G. Recorded only.
+Image detail added by the user (10 Dec, 22:53): in the almost-full-resolution stage everything in the bubble shimmers or waves within
+one field of energy; objects are just the parts that are assigned colour.
+Reading (framing): quantum field theory's picture - one field filling space, vacuum fluctuations everywhere ("shimmer"), objects as
+regions carrying energy and labels ("assigned colour") - and the original soup / V2 one-field idea (light as the twist of the same
+field whose knots are baryons). V5 has split this (light from grain links, baryons from a Skyrme field, leptons and QCD separate),
+each split forced by data (v188, v190, v193). Candidate quick kill test (not registered): light built from the baryon field would be
+screened at the pion scale (~1.4 fm), i.e. a massive photon - unless something protects it.
