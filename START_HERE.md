@@ -71,6 +71,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v304: one coupling survives with two smoothing scales - gravity coarser than light, l_g ~ l_L^2/l_P (2.4e-10 m - 52 um if grains sit
   at the ledger spacing); light window 1.2e-22 - 5.6e-20 m. Hierarchy relocated into tiny kernel fractions; no number predicted.
 - v305 FAIL: the ledger read as the horizon's membrane-paradigm conductor gives 1/alpha = 1.2 - 3.5 (needs 106 - 137). Alpha stays an input.
+- KN1 (knot scale) and CF1 (confinement) CLOSED (user, 11 Dec 00:45): Skyrme knot and QCD borrowed; leads recorded (one-loop knot,
+  colour horizon, Z3 Y-junction).
 - CORE_MODEL V5 re-audited 11 Dec 2026 (state v305): Lambda/DE3 contradiction fixed, smoothing window, hierarchy wording, inputs list.
 - ONE-TRIANGLE-RULE / ALPHA-G THREAD CLOSED (11 Dec 2026, user option 1): the one-weight rule is recorded as SHAPE-ONLY (CORE_MODEL);
   alpha and G are inputs; smoothing window 1.2e-22 - 1e-19 m.

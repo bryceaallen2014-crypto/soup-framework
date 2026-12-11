@@ -37,3 +37,8 @@ Pause and analyse.
   rules to fix in advance.
 - Questions for you: pursue the rotational band, or record "knots give the gap's scale order only" and stop?
 - Decision (pending): no mass-gap or glueball-spectrum result from Gyre's knots.
+
+## CLOSED (user, 11 Dec 2026 00:45)
+KN1 closed: the Skyrme knot stays as BORROWED effective structure - consistent, not predictive. With the physical stiffness the
+classical knot misses the proton (r_p 0.688 fm, M_N 1.70 GeV; v288); glueball reading weak (v289). Proton radius and Y-junction string
+tension are not derived. Recorded lead (untested): one-loop/Casimir corrections to the knot.

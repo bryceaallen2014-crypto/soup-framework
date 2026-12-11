@@ -58,3 +58,9 @@ Pause and analyse.
   asymptotic freedom and a QCD-sized scale), and the chirality bill. None is in Gyre now.
 - Questions for you: none blocking.
 - Decision: SU(3) stays borrowed. Recorded as an interesting partial: Gyre's three states naturally give the Z3 centre and Y-junctions.
+
+## CLOSED (user, 11 Dec 2026 00:45)
+CF1 closed: the strong force and confinement are BORROWED QCD. The twist medium cannot confine (no N-ality; strings 1e21-1e38x too
+stiff; v290); a colour-horizon ledger has no failable prediction (v291); SU(3) does not emerge from three-state grains (v292).
+Recorded leads, interpretation only: string breaking as Unruh tunnelling through a colour horizon (Castorina-Kharzeev-Satz; T 176 vs
+156.5 MeV); a Z3 Y-junction from three-state grains (N-ality and junctions, but first-order and grain-scale).

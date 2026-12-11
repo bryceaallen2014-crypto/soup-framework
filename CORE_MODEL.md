@@ -11,6 +11,7 @@
   (quarks as crease ends) has no field support (pi_1(S^3) = 0) - interpretation only.
   v290: the strong force is borrowed QCD - the twist medium cannot confine (no N-ality in its abelian sector; its strings are
   1e21-1e38 x too stiff). String breaking pictured as Unruh tunnelling through a colour horizon (Castorina-Kharzeev-Satz): interpretation.
+  KN1 and CF1 CLOSED (user, 11 Dec 2026): Skyrme knot = borrowed effective structure; strong force and confinement = borrowed QCD.
 - Gravity = GR in 3+1 form (rulers, clocks, flow; C20). Consistent, not predictive.
   One-weight rule (v300-v305, thread CLOSED 11 Dec 2026, SHAPE-ONLY, not adopted as a law): one shared weight Q on the grains gives both
   Maxwell light (triangle sums, v301) and Einstein gravity (Box - R/2 via the generalized causal-set dAlembertian, v302) at toy level.
@@ -92,7 +93,7 @@ Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw 
 - Snowglobe results v293-v299 added (no failable prediction). One-weight rule recorded as shape-only (v300-v305).
 - Inputs now: alpha, G, smoothing length, Koide phase, lepton mixing/CP, seesaw scale M, z_q and dz_q, alpha_s ~ 1/49 at the grain scale,
   twist field scale f, slip nucleation rate; borrowed: QCD (strong force, confinement, baryon stiffness), inflation.
-- Still open for the user: close KN1 (knot scale) and CF1 (confinement) as borrowed QCD.
+- KN1 and CF1 closed by the user after this audit (11 Dec 2026 00:45): borrowed, leads recorded.
 
 
 ## V4. Charge and light from the grains (10 Dec 2026, v234-v244; adds to V3, supersedes nothing)

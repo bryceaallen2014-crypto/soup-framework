@@ -1506,3 +1506,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v304 twoscale: E PASS (l_g >= 1e-18 m); D2 (l = 2.096 l_P) l_g 2.4e-10 m - 52 um, l_L <= 5.6e-20 m. Partial: nothing predicted.
 - v305 ledgerz: honeycomb R_sheet = sqrt3 R_link; 1/alpha = 2n/sqrt3 = 1.15-3.46 for n = 1-3: FAIL (needs n ~ 92-119).
 - Thread closed (11 Dec): one-weight rule shape-only; alpha, G inputs; smoothing window 1.2e-22 - 1e-19 m (CORE_MODEL Inputs).
+- KN1, CF1 closed (user, 11 Dec 00:45): borrowed Skyrme knot / QCD; see problems/knot_scale.md, CF1_confinement.md.

@@ -240,7 +240,7 @@ problems:
     kill_test: "v288: with Gyre's stiffness = physical f_pi and e from the Delta-N splitting, r_p 0.688 fm (-18%), r_n^2 2x, M_N 1.70 GeV (+81%), crease-tube string 0.39x lattice; pi_1(S^3) = 0 (no topological crease strings)."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 2}
-    next: "problems/knot_scale.md. FAILED at classical level. Pending user: accept the Skyrme knot as borrowed effective structure (consistent, not predictive), or spend a variant on one-loop/Casimir corrections. v289 (mass-gap follow-up): knots as glueballs - G1 weak pass (E2/E1 1.634 vs 0++*/0++ 1.720; generic Q^(3/4)), G2 and G3 fail (knots too sparse). No mass-gap content."
+    next: "problems/knot_scale.md. FAILED at classical level. Pending user: accept the Skyrme knot as borrowed effective structure (consistent, not predictive), or spend a variant on one-loop/Casimir corrections. v289 (mass-gap follow-up): knots as glueballs - G1 weak pass (E2/E1 1.634 vs 0++*/0++ 1.720; generic Q^(3/4)), G2 and G3 fail (knots too sparse). No mass-gap content. CLOSED (user, 11 Dec 2026 00:45): the Skyrme knot is BORROWED effective structure (consistent, not predictive); proton radius and string tension are not derived. Recorded lead: one-loop/Casimir corrections (untested)."
   - id: CF1
     title: "Strong force in Gyre: can the twist medium confine colour?"
     status: partial
@@ -249,7 +249,7 @@ problems:
     kill_test: "v290: compact abelian confinement lacks N-ality; grain-scale Z3 vortices 2.6e38 x and twist strings 5.5e21 x the lattice tension; colour-horizon Unruh temperature 176 vs 156.5 MeV consistent but borrowed."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "problems/CF1_confinement.md. Confinement = borrowed QCD. Pending user: record the colour-horizon picture (C4) as interpretation, or pursue a colour-horizon ledger with ~1/sigma cells. v291: colour-horizon ledger REJECTED (N = 2/c with c unfixed; no failable prediction). v292: emergent SU(3) from three-state grains not viable (needs >= 10 bits/link; Z3 gives N-ality + Y-junctions but first-order, grain-scale; qutrit cannot be a three-parton singlet; chirality bill). Pending user: close CF1 (and KN1)."
+    next: "problems/CF1_confinement.md. Confinement = borrowed QCD. Pending user: record the colour-horizon picture (C4) as interpretation, or pursue a colour-horizon ledger with ~1/sigma cells. v291: colour-horizon ledger REJECTED (N = 2/c with c unfixed; no failable prediction). v292: emergent SU(3) from three-state grains not viable (needs >= 10 bits/link; Z3 gives N-ality + Y-junctions but first-order, grain-scale; qutrit cannot be a three-parton singlet; chirality bill). CLOSED (user, 11 Dec 2026 00:45): confinement and the strong force are BORROWED QCD. Recorded leads (interpretation, no prediction): colour horizon / Unruh string breaking (C4, T 176 vs 156.5 MeV); Z3 Y-junction from three-state grains (partial, v292)."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial
