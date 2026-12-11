@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v305, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v306, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v305; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v306; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -71,6 +71,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v304: one coupling survives with two smoothing scales - gravity coarser than light, l_g ~ l_L^2/l_P (2.4e-10 m - 52 um if grains sit
   at the ledger spacing); light window 1.2e-22 - 5.6e-20 m. Hierarchy relocated into tiny kernel fractions; no number predicted.
 - v305 FAIL: the ledger read as the horizon's membrane-paradigm conductor gives 1/alpha = 1.2 - 3.5 (needs 106 - 137). Alpha stays an input.
+- NEW THREAD HB1 (user, 11 Dec 00:51): every bulk field read out from the 2D ledger (problems/HB1_fields_from_ledger.md).
+  v306 PASS: rebuilt from the whole surface, the honeycomb leaks no direction (anisotropy ~ (ka)^2, scale 1.2e20 GeV). Next: trit amplitudes.
 - KN1 (knot scale) and CF1 (confinement) CLOSED (user, 11 Dec 00:45): Skyrme knot and QCD borrowed; leads recorded (one-loop knot,
   colour horizon, Z3 Y-junction).
 - CORE_MODEL V5 re-audited 11 Dec 2026 (state v305): Lambda/DE3 contradiction fixed, smoothing window, hierarchy wording, inputs list.

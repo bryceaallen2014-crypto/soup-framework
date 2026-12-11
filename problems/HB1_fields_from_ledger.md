@@ -17,3 +17,16 @@ fermions - is the inward projection of ledger data, the way a field inside a clo
    gives a small number unaided (Higgs vev / Planck ~ 1e-17), HB1 is a re-description, not a derivation (same wall as v303).
 5. Our universe is not anti-de Sitter: the ledger is spread over every horizon (observers' and black holes'), and de Sitter
    holography is unsolved. Any result here is toy-level.
+
+## v306 (pre-registered, code/hbleak_predeclared.md, SHA on file; code/hbleak.py, hbleak.json): kill test 1, lattice leak - PASS
+Scalar wave rebuilt inside a unit sphere from a honeycomb of inward sources (discrete Kirchhoff-Helmholtz, 1,280 - 81,920 cells).
+- K0 PASS: at 81,920 cells the rebuilt wave matches the exact one to 2.3e-4.
+- K1 PASS: direction-dependence of the wave speed A falls as (ka)^1.99 (A 2.2e-3 at ka 0.99 -> 3.5e-5 at ka 0.12): no first-order leak.
+  The mean speed shift is ~1e-9 (none).
+- K2 PASS: the coefficient c2 = A/(ka)^2 stays 6e-4 - 2.3e-3 for kR 5, 10, 20 (no growth with size).
+- K3 PASS: with cells at the ledger spacing (2.096 l_P) the leak scale is E_A = 1.2e20 GeV - above the Planck energy, 1e9 x beyond the
+  Fermi GRB 090510 bound (1.3e11 GeV).
+Reading: the old boundary-pixel model's problem (v193) came from rebuilding each bulk point from NEARBY boundary points. Rebuilt from
+the whole surface (the holographic way), the honeycomb's directions cancel to second order and are invisible. HB1 survives kill test 1.
+Honest weight: this is mostly a check that the projection is a good quadrature - expected to pass. The hard tests are 2 (one trit per
+cell, not a real number) and 4 (what sets the laws and the Higgs's size).

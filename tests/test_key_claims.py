@@ -204,3 +204,8 @@ def test_v305_ledgerz():
     import json, os, math
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'ledgerz.json')))
     assert d['H0'] and not d['H1'] and abs(d['c_net'] - math.sqrt(3)) < 1e-9
+
+def test_v306_hbleak():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbleak.json')))
+    assert d['K0'] and d['K1'] and d['K2'] and d['K3'] and d['slope_p'] > 1.9

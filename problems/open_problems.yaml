@@ -250,6 +250,15 @@ problems:
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
     next: "problems/CF1_confinement.md. Confinement = borrowed QCD. Pending user: record the colour-horizon picture (C4) as interpretation, or pursue a colour-horizon ledger with ~1/sigma cells. v291: colour-horizon ledger REJECTED (N = 2/c with c unfixed; no failable prediction). v292: emergent SU(3) from three-state grains not viable (needs >= 10 bits/link; Z3 gives N-ality + Y-junctions but first-order, grain-scale; qutrit cannot be a three-parton singlet; chirality bill). CLOSED (user, 11 Dec 2026 00:45): confinement and the strong force are BORROWED QCD. Recorded leads (interpretation, no prediction): colour horizon / Unruh string breaking (C4, T 176 vs 156.5 MeV); Z3 Y-junction from three-state grains (partial, v292)."
+  - id: HB1
+    title: "Every bulk field (Higgs, light, fermions) read out from the 2D ledger by inward projection"
+    status: partial
+    evidence: [v306]
+    depends_on: []
+    kill_test: "Kill tests in problems/HB1_fields_from_ledger.md: 1 lattice leak (v306 PASS, leak scale 1.2e20 GeV); 2 three-state amplitudes (noise of one trit per cell); 3 spin (vectors, spinors); 4 dynamics (what sets the Higgs potential and size); 5 de Sitter holography unsolved."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 2}
+    next: "Kill test 2: rebuild the wave from cells holding one trit each (dithered), measure the bulk noise and compare with the swerve/noise bounds (v299, v301)."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial

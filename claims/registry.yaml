@@ -1086,3 +1086,9 @@ claims:
     preregistration: code/ledgerz_predeclared.md
     sha256: 2b356afa2a540d2f1a4ff9ad6e3032c2b14bf110f1d7f2d869ebfaf79dc730b8
     summary: "FAIL. H0 PASS: honeycomb sheet resistance = sqrt3 x link resistance (exact to 1e-12). H1: alpha_pred = sqrt3/(2n) gives 1/alpha = 1.15, 2.31, 3.46 (n = 1, 2, 3 channels) vs 105.9 - 137: off 30-120x; needs 92-119 channels per link, no ledger number near. Same miss as v201; alpha stays an input."
+  - id: v306
+    title: "HB1 kill test 1: does a honeycomb of inward boundary sources (fields read out from the ledger) leak its directions into bulk waves?"
+    result: passed
+    preregistration: code/hbleak_predeclared.md
+    sha256: 8865371ea1f22986823b577f2056eae0811978f17f6e18549d680eabd64634c4
+    summary: "PASS. Discrete Kirchhoff-Helmholtz rebuild of a scalar wave from 1,280-81,920 honeycomb cells on a sphere: K0 error 2.3e-4; K1 anisotropy ~ (ka)^1.99 (no first-order leak), mean shift ~1e-9; K2 c2 6e-4 - 2.3e-3 for kR 5-20; K3 leak scale 1.2e20 GeV at the ledger spacing (GRB bound 1.3e11). Whole-surface (holographic) rebuild removes v193's lattice problem. Mostly a quadrature check; hard tests are trit amplitudes and dynamics."
