@@ -75,6 +75,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   black-hole particle-making gives delta chi2 +54 vs LambdaCDM; growing share <= ~25% at 2 sigma (problems/EX1_expansion_from_particle_making.md).
   v310 PARTIAL: tension built at the particle-making RATE and relaxing (tau 12 Gyr) plus a constant floor fits as well as QCD dark
   energy (-7.61 vs -7.89); predicts 0.65/0.60 of today at z 2.5/3 vs QCD 0.43/0.28. FORK DE4 pending.
+- NEW THREAD EX2 (user, 11 Dec 14:36): dark energy as the lag of a bunched, nearly incompressible medium. Design note
+  problems/EX2_medium_bunching.md: static bunching averages to ZERO (von Laue/virial); only the lag gives pressure, p = (1/6V) d2I/dt2;
+  sign is negative only while inflow to clumps speeds up. K1 (sign today) next.
 - NEW THREAD HB1 (user, 11 Dec 00:51): every bulk field read out from the 2D ledger (problems/HB1_fields_from_ledger.md).
   v306 PASS: rebuilt from the whole surface, the honeycomb leaks no direction (anisotropy ~ (ka)^2, scale 1.2e20 GeV). Next: trit amplitudes.
   v307 PARTIAL: one trit per cell gives noise 0.22 (E/5.8e18 GeV); worst case misses the foam bound by 1.35x, realistic passes.
