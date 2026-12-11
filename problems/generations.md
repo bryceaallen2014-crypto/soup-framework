@@ -247,3 +247,19 @@ Pause and analyse.
 - Questions for you: none.
 - Decision: no reliable delta_CP prediction yet (the 0/180 result needs a symmetric origin of mixing, which is excluded). Recorded under
   NU1: mixing, CP phase and leptogenesis likely share one missing ingredient.
+
+
+## v282 (pre-registered, code/joint_predeclared.md, SHA on file): one ingredient for mixing + matter excess - FAIL
+(code/joint.py, joint.json) The only single ingredient that can reach both - a real rotation between the neutrino Dirac couplings and
+the heavy reflection matrix - was fitted with 4 numbers (3 angles + Yukawa) to 5 observables. Best of 250 starts: chi2 = 2010. The mass
+ratio (+2.0 sigma) and theta12 (-0.3 sigma) fit, but theta13 (-35 sigma), theta23 (-23 sigma) and the matter excess (6e-17 vs 6.1e-10)
+do not; the best point is still CP-conserving.
+Pause and analyse.
+- Diagnosis: the three-state reflection structure keeps the neutrino mass states too close to the charged-lepton ones; one rotation
+  cannot produce two large angles, a small one and CP violation together.
+- Possible fixes: more ingredients (each an input) - that would be fitting, not explaining.
+- Questions for you: none.
+- Decision: CLOSE this line at the present level. Lepton mixing and leptonic CP violation are INPUTS in Gyre (like quark masses);
+  leptogenesis needs those inputs. What Gyre does derive in the lepton sector: one three-state rule for charged leptons and Majorana
+  neutrinos (Q = 2/3; v199, v269, v278), exact neutrality of matter (v276 + fork NU1), and an exact generalized CP symmetry of the masses
+  (v280) that mixing must break.

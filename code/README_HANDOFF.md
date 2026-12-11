@@ -1479,3 +1479,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v279 lepto: P-preserving splittings CP-free (<1e-15); CP ~0.5 x breaking; eta_B needs breaking >= 0.56%; max eta 7.6e-5. Partial.
 - v280 radbreak: breaking 0.025-1.7% (y 0.1-1) but CP ~1e-28; H* = P H P exact (generalized CP); eta < 1e-30. FAIL; outside CP input needed.
 - v281 gcpmix: J = 0 (1e-15) for the P-preserving rotation family; best fit s12^2 1e-4 (-47 sigma), s23^2 0.023 (-26 sigma). Partial.
+- v282 joint: R between Dirac circulant and reflection M_R, 4 params / 5 observables: chi2 2010. FAIL; mixing and CP are inputs.
