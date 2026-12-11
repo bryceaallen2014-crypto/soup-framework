@@ -266,3 +266,20 @@ with constant k). Relic neutrinos must stay cold: k < 1e-61 GeV^3 (Kaloper & Mat
   l_k = 1e-31 m (excluded) but 2e-77 GeV^3 at 1e-19 m (fine). The bound needs l_k >= 5e-23 m (1.3e-23 m with a pure 1/sqrt N fall-off).
 Result: the smoothing-length window narrows from 1e-31 - 1e-19 m (12 decades) to ~5e-23 - 1e-19 m (3.3 decades). The user's
 "everything connected through one substrate" thus has a measurable cost, and the data already pin the substrate's smoothing scale.
+
+## v300 (pre-registered, code/onerule_predeclared.md, SHA on file; code/onerule.py, onerule.json): one triangle rule - FAILED as graded
+Question (from the user's "infinite 2D possibilities converging at 3 points"): can ONE weight on the grains give both Maxwell light
+(triangle sums) and Einstein gravity (Benincasa-Dowker pair sums)?
+- U1 PASS: both weights follow ONE rule - cancel three divergences, sum c_k Gamma(k + s) = 0 at three consecutive half-steps - on
+  different measures: gravity (BD) at s = 1/2, 1, 3/2; light (P*) at s = 2, 5/2, 3. The triangle's middle event shifts the rule by 3/2.
+- U2 FAIL (expected): no single cubic satisfies both (residual 0.37).
+- U3 FAIL: the unique degree-6 weight Q = 1 - 27 xi + 77.5 xi^2 - 62.83 xi^3 + 19 xi^4 - 2.27 xi^5 + 0.0889 xi^6 cancels all six
+  divergences, keeps gravity's sign (1/20 of BD's strength) but FLIPS light's sign (-10 x P*). Exact rational ratios.
+Pause and analyse.
+- Diagnosis: a shared weight must satisfy both cancellation sets; the extra freedom costs light its sign. Light and gravity still carry
+  separate couplings, so the flip could be absorbed by reversing the light-link coupling beta - whether that stays healthy (bounded
+  energy) was not checked, and it would change v261's alpha = 12.5 eps^3 / beta to -1.25 eps^3 / beta.
+- Possible fixes: (a) check a reversed beta's stability (one variant); (b) accept "one RULE, two weights" - the same divergence-
+  cancelling principle on each object's own measure - as the honest unification.
+- Questions for you: try (a), or record (b)?
+- Decision (pending): literal one-weight unification fails as graded; "one rule, shifted by the triangle's middle event" recorded.

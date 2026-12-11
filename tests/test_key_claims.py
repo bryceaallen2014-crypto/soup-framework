@@ -171,3 +171,9 @@ def test_v299_swerves():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'swerves.json')))
     assert d['K2_grade'] == 'PASS' and 4e-23 < d['K2']['0.47']['l_min_m'] < 6e-23
     assert d['K1']['ratio_m2mP'] > 1e50
+
+def test_v300_onerule():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'onerule.json')))
+    assert d['U1_pass'] and not d['U2']['exists'] and not d['U3_pass']
+    assert abs(d['U3_ratios']['L_Q_over_L_Pstar'] + 10) < 1e-9 and abs(d['U3_ratios']['G_Q_over_G_BD'] - 0.05) < 1e-9
