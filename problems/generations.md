@@ -181,3 +181,16 @@ Pause and analyse.
   Testable: neutrinoless double-beta decay must exist (rate unknown until the neutrino structure is rebuilt).
   Next in this thread: a three-state structure for the heavy-neutrino matrix that restores lepton unification (justify on paper first);
   leptogenesis viability check.
+
+
+## v278 (pre-registered, code/reflect_predeclared.md, SHA on file): Majorana neutrinos keep the three-state rule - PASS
+(code/reflect.py, reflect.json)
+- Idea (justified on paper before computing): a Majorana mass pairs a particle with its antiparticle. On the three-state cycle the mode
+  that winds one way pairs with the mode that winds the other way - that pairing is a REFLECTION of the triangle (swap states 1 and 2).
+  So the heavy (right-handed) neutrino mass matrix is M times a reflection: symmetric, real, no new number except the scale M.
+- Result: the light Majorana masses come out exactly as v269's lambda_k^2 (to 2e-14), Q = 2/3 holds, and the sum is 0.05905 eV as in v266.
+  All three reflections work. Heavy neutrinos all have the same mass M; M = 6.1e14 GeV if the Yukawa coupling is 1 for the heaviest state.
+- Majorana phases come out zero; neutrinoless double-beta decay m_bb = 1.7-3.9 meV (Dirac CP phase free) - below next-generation reach.
+- Known gap (unchanged): lepton mixing (PMNS) is not produced by the circulants; it remains unexplained.
+Meaning: fork NU1's cost is repaired. One three-state rule covers charged leptons and Majorana neutrinos; the neutrino mass structure is
+no longer "incomplete". Remaining open: lepton mixing; a splitting of the heavy masses for leptogenesis.

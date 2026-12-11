@@ -215,10 +215,10 @@ problems:
     next: "problems/dark_energy_meaning.md. v255: microscopic ledger features change H^2 by ~1e-122 (undetectable); open curvature adds nothing new. Only a macroscopic rule for the information drain could make it testable. v267 + user decision (10 Dec): CosMIn incompatible with branch H; H kept; Lambda an input. CLOSED."
   - id: NU1
     title: "Neutrino mass structure under the adopted Majorana fork (restore the three-state rule; heavy-neutrino matrix; leptogenesis)"
-    status: open
-    evidence: [v200, v266, v269, v276, v277]
+    status: partial
+    evidence: [v200, v266, v269, v276, v277, v278]
     depends_on: [R3]
     kill_test: "Neutrinoless double-beta decay must exist (Majorana fork); a measured nonzero neutron charge would kill the fork's neutrality derivation."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 2}
-    next: "Fork decided by the user 10 Dec (Majorana). Find a three-state structure for the heavy-neutrino matrix that restores lepton unification (paper first); check leptogenesis viability."
+    next: "Fork decided by the user 10 Dec (Majorana). v278 PASS: heavy-neutrino matrix = M x reflection of the triangle restores the three-state rule (light masses lambda^2, Q = 2/3). Open: lepton mixing (PMNS); heavy-mass splitting for leptogenesis; leptogenesis viability."

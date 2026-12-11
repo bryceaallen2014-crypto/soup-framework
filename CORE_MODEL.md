@@ -24,8 +24,9 @@
 - DECIDED (user, 10 Dec, after v267): branch H kept. CosMIn, the one route from the ledger to Lambda's value, works only with a
   bit-valued ledger (Dec 6 rule W1; trits give mu 1.27 > 1.042), so it is not Gyre's mechanism. Lambda is an input; thread closed.
 - FORK NU1 DECIDED (user, 10 Dec): neutrinos are MAJORANA. Then charge equality is exact (q_p = -q_e, q_n = 0; v276), neutrino lightness
-  comes from the seesaw, and leptogenesis is reopened. Cost: the three-state rule does not fit Majorana neutrinos as it stands (v277) -
-  neutrino mass structure INCOMPLETE; heavy-neutrino matrix an input for now. Predicts neutrinoless double-beta decay.
+  comes from the seesaw, and leptogenesis is reopened. The three-state rule keeps working (v278): heavy-neutrino matrix = M x a reflection of the
+  triangle (Majorana pairs winding k with -k); light masses = v269's lambda^2 exactly; seesaw scale M (~6e14 GeV at Yukawa 1) is the only
+  new number. Predicts neutrinoless double-beta decay, m_bb 1.7-3.9 meV. Open: lepton mixing; heavy-mass splitting for leptogenesis.
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).
@@ -35,8 +36,7 @@
 (branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270).
 Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed (>= 94% at low spin, 72% at 0.8, none above ~0.93;
 v218, v265, v270); decided by one moderate-spin Einstein Telescope / Cosmic Explorer binary or one LISA EMRI with a <~ 0.9. No first-order Lorentz violation from the grains.
-Neutrinos: Majorana (fork NU1); normal ordering favoured; the v266/v269 three-state fit (sum 0.0591 eV) is Dirac-reading only and must
-be re-derived for Majorana masses.
+Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw (v278); normal ordering, sum 0.0591 eV, m_bb 1.7-3.9 meV.
 **Corrections made by this audit**
 - v243b's "mild log running" is a higher-derivative correction ~(l_k/lambda)^2 ln, not charge running (found in v261).
 - The ~1e-20 m smoothing requirement (v239, V4 first wording) was a per-event artifact (v260).

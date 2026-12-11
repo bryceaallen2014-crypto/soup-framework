@@ -1,0 +1,64 @@
+{
+ "sanity_PSP_equals_Sinv": 0.0,
+ "sanity_PHtP_equals_H": 0.0,
+ "J1": {
+  "0": {
+   "max_rel_dev": 1.0276507523461947e-14,
+   "symmetric_dev": 0.0,
+   "Pj_symmetric": true,
+   "heavy_masses": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "1": {
+   "max_rel_dev": 1.7983888166058408e-14,
+   "symmetric_dev": 4.336808689942018e-19,
+   "Pj_symmetric": true,
+   "heavy_masses": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "2": {
+   "max_rel_dev": 2.0553015046923893e-14,
+   "symmetric_dev": 4.336808689942018e-19,
+   "Pj_symmetric": true,
+   "heavy_masses": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "J1_grade": "PASS",
+ "J2_grade": "PASS",
+ "J3": {
+  "Q_signed": 0.6666666666666669,
+  "sum_eV": 0.05905274304010832,
+  "v266_sum": 0.05905274304013852,
+  "grade": "PASS"
+ },
+ "J4": {
+  "M_R_GeV_for_y1": 605112431976506.4
+ },
+ "J5_mass_basis_offdiag": 1.4236190954611508e-17,
+ "J5_diag": [
+  "(0.05009120354872634-1.8811751175960944e-20j)",
+  "(0.008602829357804508+4.164587366137368e-18j)",
+  "(0.0003587101335774457+4.61375505752478e-19j)"
+ ],
+ "J5_majorana_phases_rel": [
+  0.0,
+  4.844706299872419e-16,
+  1.286582608464933e-15
+ ],
+ "J5_mbb_meV": [
+  1.688719583677834,
+  3.907759900886411
+ ],
+ "J6": "same Fourier basis diagonalises charged-lepton and neutrino circulants: no mixing from this construction (PMNS unexplained, as before)",
+ "overall": "PASS"
+}
