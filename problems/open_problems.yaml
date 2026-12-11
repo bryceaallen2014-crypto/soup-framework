@@ -253,12 +253,12 @@ problems:
   - id: HB1
     title: "Every bulk field (Higgs, light, fermions) read out from the 2D ledger by inward projection"
     status: partial
-    evidence: [v306, v307, v308]
+    evidence: [v306, v307, v308, v316]
     depends_on: []
     kill_test: "Kill tests in problems/HB1_fields_from_ledger.md: 1 lattice leak (v306 PASS, leak scale 1.2e20 GeV); 2 three-state amplitudes (noise of one trit per cell); 3 spin (vectors, spinors); 4 dynamics (what sets the Higgs potential and size); 5 de Sitter holography unsolved."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v307 PARTIAL: trit noise 0.22 ka; worst-case coherent reading misses the stochastic-foam bound by 1.35x, realistic reading passes by 1e21. v308: dithered trit code makes the noise second order (0.060 (ka)^1.97; 5.8e-36 at 30 GeV, 17 orders under the foam line) - graded FAIL as worded (bar written for linear noise). Kill test 2 accepted as cleared (user, 11 Dec 01:03; dithered-code condition). HB1 PAUSED; next: kill test 3 (light) or 4 (Higgs size)."
+    next: "v316 PASS: light read out from the ledger (transverse, both polarisations, 4 trits per cell, quiet when dithered). Next: kill test 3b (fermions: spinors with handedness), then 4 (Higgs size)."
   - id: EX1
     title: "Does making particles (stars, black holes, Schwinger-level events) drive the expansion?"
     status: partial

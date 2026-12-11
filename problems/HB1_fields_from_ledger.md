@@ -58,3 +58,15 @@ make, not derived from the three-state rule.
 
 ## DECISION (user, 11 Dec 2026 01:03): kill test 2 accepted as CLEARED, with the condition that the ledger stores fields with a
 dithered (error-diffusion) trit code - a choice, not derived. HB1 PAUSED after v308; open: kill test 3 (light, fermions), 4 (Higgs size).
+
+## v316 (pre-registered, code/hblight_predeclared.md, SHA on file; code/hblight.py, hblight.json): kill test 3a, light - PASS
+A light wave (transverse vector, two polarisations, six directions) rebuilt from TANGENTIAL surface data only (Franz / Stratton-Chu
+form; each cell holds 4 numbers: two tangential E, two tangential H). Sign convention fixed by the K0 check: (-1, -1).
+- L0 PASS: at 81,920 cells the rebuilt wave matches the exact one to 1.4e-4 (2.3e-3 at 5,120 cells; falls as (cell size)^2).
+- L1 PASS: no spurious longitudinal part: |khat . E| <= 1.1e-4 at the finest grid, falling ~4x per halving of cell size. Light comes
+  out transverse with both polarisations.
+- L2 PASS: with dithered trits (4 per cell; cell twice as wide), noise = 0.155 (ka)^1.92 (all four grids; 0.153, 1.92 on the three
+  finest); worst-case speed noise at 30 GeV 3e-34, 15 orders under the foam line.
+- Reported: a light-carrying ledger cell needs 4 trits = 16 ln 3 Planck areas.
+Reading: the ledger can store light as well as scalar fields - transverse, both polarisations, no leak, quiet with a dithered code.
+Kill test 3 still needs its second half: fermions (spinors with handedness, 3b).

@@ -1146,3 +1146,9 @@ claims:
     preregistration: code/mirrordm_predeclared.md
     sha256: ccb4a84d886b2e8a08f51758c3787576cfb1741dbc30960b506071c44adf108c
     summary: "FAIL. Hottest allowed reheating T_rh <= 6e15 GeV (r < 0.036); with a 1e10-generous prefactor, mirror states at 1e18 GeV reach Omega h^2 ~ 1e-135 (freeze-in), at the Planck mass 1e-1760; inflationary production 1e-58049. Never made. Mirror partners carry SM charges (only neutral bound states could serve). Heaviest makeable mass ~7e16 GeV; Gyre's smoothing scale (~2-160 TeV) is in the PIDM range but charged mirror fermions there are excluded. Dark matter stays an input."
+  - id: v316
+    title: "HB1 kill test 3a: can light (a transverse vector wave) be read out from the three-state ledger?"
+    result: passed
+    preregistration: code/hblight_predeclared.md
+    sha256: ab6ee2397ed51c7339a76ce23cdeb1b6889339a46c7083fc22d1ea1b62c2cf3b
+    summary: "PASS. Franz/Stratton-Chu rebuild from tangential data (4 numbers per cell): L0 error 1.4e-4 at 81,920 cells; L1 longitudinal part <= 1.1e-4, falling with grid (transverse, both polarisations); L2 dithered trits (4 per cell) noise 0.155 (ka)^1.92, worst case at 30 GeV 3e-34 vs foam line 8.8e-19. Light cell = 4 trits = 16 ln 3 Planck areas. Fermions (3b) next."

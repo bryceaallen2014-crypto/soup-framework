@@ -254,3 +254,8 @@ def test_v315_mirrordm():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'mirrordm.json')))
     assert not d['M1'] and d['best_log10_bound'] < -100
+
+def test_v316_hblight():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hblight.json')))
+    assert d['L0'] and d['L1'] and d['L2'] and d['fit_all_four']['L2']
