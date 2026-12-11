@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v275, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v276, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -72,6 +72,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v273: quarks with signed circulant roots - all patterns miss 2/3 by >= 0.155; Koide circulant is leptons-only. Quark thread closed.
   v274: quark masses run to the grain scale (one loop) - Q_u 0.894, Q_d 0.736; nearest 0.069 off. Running route closed.
   v275: quarks-horizons-dark energy (user idea) = QCD theta-vacuum DE (Urban-Zhitnitsky): right size (c ~ 0.1) but rho ~ H excluded (delta chi2 +264); refined 2025 model untested.
+  v276: electron/proton charge equality - exact (and neutron neutral) IF neutrinos are Majorana; Gyre allows but does not force that. Partial.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;

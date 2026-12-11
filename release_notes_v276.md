@@ -1,4 +1,4 @@
-Results v245–v275 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 13 passed, 4 partial or fork, 14 failed, every failure recorded with a diagnosis.
+Results v245–v276 (10 Dec 2026). Every test pre-registered with SHA-256 hashes (code/soup_predictions_SHA256.txt). Previous release notes: v225–v244 (release_notes_v244.md). Tally: 13 passed, 5 partial or fork, 14 failed, every failure recorded with a diagnosis.
 
 **Headline 1: light and charge closed at toy level; the fine-structure constant is an input (v259–v262)**
 - A per-event noise estimate squeezed the smoothing length into a narrow window just below collider reach, with no Gyre scale inside it (v259).
@@ -42,6 +42,8 @@ Results v245–v275 (10 Dec 2026). Every test pre-registered with SHA-256 hashes
 
 **Quarks and dark energy (v275)**: the user proposed that quarks, as throats whose charges come from the vacuum angle, tie to dark energy through the horizons. The published version is Urban & Zhitnitsky's QCD theta-vacuum dark energy, rho ~ H Lambda_QCD^3. It gets the size right (coefficient ~0.1), but dark energy proportional to H is excluded by DESI DR2 + Planck + Pantheon+ (delta chi2 = +264), and adding an H^2 term does not help. Zhitnitsky's refined 2025/26 model is untested.
 
+**Charge equality (v276)**: Gyre's compact twist field makes charges whole multiples of one unit. Together with the anomaly cancellation its chirality route requires, the proton's charge is exactly minus the electron's, and the neutron is exactly neutral, if neutrinos are Majorana. Gyre allows that but does not force it.
+
 **Λ and the ledger (v267, decision)**: Padmanabhan's CosMIn fixes Λ from the inflation scale if the information budget is fixed. Gyre's Dec 6 rule (budget = one ledger cell's surface) allows it for a bit-valued ledger. Branch H's three-state cells give mu = 1.27, above the allowed 1.042, which would need inflation at 9e21 GeV. This was never checked when H was adopted. Decision (user): keep branch H; Λ is an input; the Λ thread is closed.
 
 **Chirality (v268, paper)**: averaged over random events, a Dirac operator has no lattice doublers. Gauge invariance brings them back (Griffin & Kieu, random lattices), and so does the anomaly argument for any finite region. The two known escapes do not fit Gyre: overlap fermions need Euclidean signature, which causal sets lack, and a domain wall on the horizon layer would give 2+1-dimensional modes. Chirality is allowed with v224's bill (three right-handed neutrinos, plus a grain-scale mirror sector gapped by symmetric mass generation) but not derived. Thread closed.
@@ -65,4 +67,4 @@ v247 (a vacuum step at the wall has the wrong sign), v251, v254, v255, v258, v25
 5. Space is open (Omega_k > 0).
 6. Black-hole area steps of 4 ln 3: tidal heating suppressed for holes spinning below about 0.9 (94% at low spin), not above about 0.93.
 
-**Records**: claims registry (150 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.
+**Records**: claims registry (151 entries); problems/R3_chirality.md; problems/dark_energy_meaning.md; problems/layer_as_links.md; problems/generations.md; problems/R1_light.md, problems/alpha_check.md, problems/snowglobe.md, problems/dark_energy_meaning.md, problems/birefringence.md, problems/predictions_0209.md.

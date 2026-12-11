@@ -134,3 +134,19 @@ the top-quark Yukawa coupling changes ratios. From M_Z to 1.2e19 GeV: m_t/m_c x1
 scale graded, fixed in advance): Q_u = 0.894, Q_d = 0.736 - nearest 0.069 from 2/3. Running moves the down family toward 2/3 by only
 0.012 and the up family away.
 Decision: the strong-force / running route is closed. Quark masses stay inputs (v226, v273, v274).
+
+
+## v276 (pre-registered, code/chargeq_predeclared.md, SHA on file): electron and proton charges - PARTIAL (conditional derivation)
+- Gyre's compact twist field makes every charge a whole multiple of one unit (v234-v236), so the electron/proton ratio is rational.
+- Anomaly cancellation (required by the v224 chirality route, with three right-handed neutrinos) fixes the charges only up to shifts by
+  B - L and family lepton-number differences: hydrogen stays exactly neutral, but neutrons and neutrinos could carry a tiny charge.
+- A Majorana mass for the right-handed neutrinos (allowed by v224, keeps its Z4) removes that freedom: then the proton's charge is
+  exactly minus the electron's and the neutron is exactly neutral (Babu & Mohapatra 1989-90).
+- Gyre allows Majorana masses but does not require them. Data agree with exact neutrality (< 1e-21 e).
+Pause and analyse.
+- Diagnosis: exact charge matching is derived only conditionally; the missing piece is a reason for Majorana neutrinos.
+- Possible fixes: a Gyre reason for Majorana masses (e.g. if the three-state circulant's signed eigenvalues (v269) are physical Majorana
+  phases, not removable signs) - not established.
+- Questions for you: none.
+- Decision: record "charge equality <=> Majorana neutrinos" as Gyre's statement. Test: neutrinoless double-beta decay (out of reach for
+  v266's tiny m_bb) or any nonzero neutron charge (would refute the Majorana option).
