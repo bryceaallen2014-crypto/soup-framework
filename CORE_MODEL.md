@@ -28,6 +28,8 @@
   triangle (Majorana pairs winding k with -k); light masses = v269's lambda^2 exactly; seesaw scale M (~6e14 GeV at Yukawa 1) is the only
   new number. Predicts neutrinoless double-beta decay, m_bb 1.7-3.9 meV. Open: lepton mixing. Leptogenesis (v279): the exact reflection
   conserves CP; the matter excess needs the reflection broken by >= ~0.6% - accommodated, not predicted.
+  v280: the lepton sector has an exact generalized CP symmetry (H* = P H P; CP x reflection) that quantum corrections keep - the CP
+  violation must come from outside the three-state lepton sector.
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).

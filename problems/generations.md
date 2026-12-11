@@ -210,3 +210,22 @@ Pause and analyse.
   sector); or the matter excess from another source (knot handedness, B2, Dec 6).
 - Questions for you: none.
 - Decision: leptogenesis is ACCOMMODATED (one new small parameter, reflection breaking >= 0.6%), not predicted. Recorded under NU1.
+
+
+## v280 (pre-registered, code/radbreak_predeclared.md, SHA on file): quantum corrections and leptogenesis - FAIL (a hidden symmetry)
+(code/radbreak.py, radbreak.json)
+- Quantum corrections from the grain scale down do break the reflection (0.025% at Yukawa 0.1 up to 1.7% at Yukawa 1), but they carry no
+  CP violation at all: the CP-odd invariants are ~1e-28 and the matter excess stays below 1e-30 for every Yukawa tried.
+- Reason (exact): Gyre's lepton circulant satisfies H* = P H P. Complex conjugation (CP) acts on it exactly like the triangle reflection.
+  So the three-state lepton sector has an exact GENERALIZED CP symmetry - CP combined with the reflection - which the reflection seesaw
+  and all its quantum corrections respect. That is also why the Majorana phases came out zero (v278).
+- Cost noted: the corrections shift the light masses by 0.1% (Yukawa 0.05) to 25% (Yukawa 1).
+Pause and analyse.
+- Diagnosis: the lepton sector cannot make the CP violation that leptogenesis needs; this is a symmetry, not a small number.
+- Possible fixes: an explicit breaking of the generalized CP from outside the three-state lepton sector (an input); the matter excess
+  from the quark sector or the knots (B2, Dec 6); or a reason the generalized CP is broken at the grain scale.
+- Questions for you: none.
+- Decision: the ~1% breaking has no Gyre origin; leptogenesis needs an explicit input. Recorded under NU1.
+- Observation only (not claimed): in the literature, a generalized CP of this kind (the "mu-tau reflection") predicts maximal theta23 and
+  delta_CP = +-90 deg. In Gyre the reflected pair would be e and mu in the charged-lepton basis, and lepton mixing is not yet produced,
+  so nothing is predicted - but it is the natural place to look for mixing.
