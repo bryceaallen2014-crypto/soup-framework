@@ -199,3 +199,8 @@ def test_v304_twoscale():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'twoscale.json')))
     assert d['E'] and d['D2'] and abs(d['D2_narrowed_window_m'][1] - 5.57e-20) < 1e-21
+
+def test_v305_ledgerz():
+    import json, os, math
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'ledgerz.json')))
+    assert d['H0'] and not d['H1'] and abs(d['c_net'] - math.sqrt(3)) < 1e-9

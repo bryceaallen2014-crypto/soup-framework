@@ -328,3 +328,12 @@ One coupling, one weight Q, but pairs (gravity) smoothed at l_g and triangles (l
 Reading: the alpha-G mismatch can be absorbed, but not explained: alpha is traded for the free scale l_L, and the hierarchy reappears
 as tiny kernel fractions (eps_L ~ 1e-51 - 1e-61, eps_g ~ 1e-100 - 1e-123). No number is predicted. Testable only in principle: gravity
 departs from Newton below l_g (an Angstrom to 52 micrometres), linked to light's smoothing by l_g ~ l_L^2 / l_P.
+
+## v305 (pre-registered, code/ledgerz_predeclared.md, SHA on file; code/ledgerz.py, ledgerz.json): ledger sets alpha? - FAIL
+Membrane paradigm: a horizon is a resistive sheet of Z0 = 376.7 ohm = 2 alpha h/e^2. Read the ledger (honeycomb of three-state grains) as
+a quantum conductor with n Landauer channels per link: alpha_pred = c_net/(2n).
+- H0 PASS: honeycomb sheet resistance = sqrt 3 x link resistance (1.7320508, exact to 1e-12 at 40-160 cells).
+- H1 FAIL: 1/alpha_pred = 1.15 (n = 1), 2.31 (n = 2), 3.46 (n = 3) vs 105.9 - 137 (factor 2 allowed): off by 30-120x. Matching needs
+  92 - 119 channels per link; no ledger number comes close (largest natural one, 4 pi = 12.6).
+Reading: the same miss as v201 (natural numbers give 1/alpha ~ 1 - 12). The ledger does not set light's strength. With routes (b) and
+(c) done (v304, v305) and induced alpha already failed (v262), alpha stays an input and the one-weight rule stays shape-only.
