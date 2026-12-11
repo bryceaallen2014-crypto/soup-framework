@@ -137,3 +137,10 @@ Pause and analyse.
   eps computed from matter alone. Each adds a shape choice; with z_acc ~ z_q this risks a post-hoc fit.
 - Questions for you: spend the last DE3 variant, or accept z_q, dz_q as inputs (recommended)?
 - Decision (pending the user): the switch epoch is not derived; z_q, dz_q remain inputs; prediction 7 stands unchanged.
+
+## DECIDED (user, 10 Dec 2026 20:06, option 1): z_q, dz_q accepted as inputs; last DE3 variant NOT spent. DE3 thread CLOSED.
+Final state of the dark-energy line: dark energy = QCD's topological vacuum term in an expanding universe (borrowed, Zhitnitsky et al.;
+fork DE3). Explained: its size to an order of magnitude (Hbar ~ Lambda_QCD^3/M_pl^2, v283 Q3) and that it scales with H (v283 Q2).
+Inputs: Hbar (cube-sensitive coefficient), switch epoch z_q and width dz_q (v285: not derivable from the adiabatic condition).
+Live test: prediction 7 (fading dark energy, v284) with kill lines K1-K3; rerun code/qcdde2.py unchanged on DESI DR3 for K2.
+DE3 variant budget: 2 of 3 used; the last is reserved for a new reason (e.g. a QCD computation of the suppression), not for fitting.

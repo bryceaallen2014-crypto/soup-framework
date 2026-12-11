@@ -16,7 +16,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
-- Forks decided by the user: LH1 = branch H (kept after v267); NU1 = Majorana neutrinos (10 Dec, 18:49); DE3 = adopt QCD dark energy (10 Dec, 19:47).
+- Forks decided by the user: LH1 = branch H (kept after v267); NU1 = Majorana neutrinos (10 Dec, 18:49); DE3 = adopt QCD dark energy (10 Dec, 19:47;
+  switch accepted as inputs and thread closed 20:06).
 - Derived (toy level): Maxwell light + quantized charge (v235-v244, v260); 0.209 deg = alpha/2 ladder (v197, v245); Koide Q = 2/3 for charged
   leptons and (via the reflection seesaw, v278) Majorana neutrinos; exact neutrality of matter (v276 + NU1); lepton masses carry an exact
   generalized CP symmetry H* = P H P (v280).
@@ -30,7 +31,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   1.25 better than w0wa); ADOPTED (fork DE3, user). Lambda replaced by Hbar ~ Lambda_QCD^3/M_pl^2 (natural size); switch z_q, dz_q inputs.
   Prediction 7: dark energy fades into the past - 0.43 of today at z = 2.5, 0.28 at z = 3; w crosses -1 at z 0.59-0.67; kill lines K1-K3.
   v285: the switch epoch is NOT derived - switches tied to -Hdot/H^2 are either frozen and unstable (S1) or runaway (S2); z_q, dz_q stay inputs.
-- Open threads worth taking up next: (last DE3 variant only if wanted: a background-clock switch); matter excess from knot handedness (B2, Dec 6); quark Y-junction string
+- DE3 thread CLOSED (user, 20:06): switch z_q, dz_q are inputs; last variant reserved. Rerun code/qcdde2.py on DESI DR3 (K2).
+- Open threads worth taking up next: matter excess from knot handedness (B2, Dec 6); quark Y-junction string
   tension / proton radius from the knot stiffness.
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

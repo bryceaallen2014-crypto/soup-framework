@@ -25,7 +25,7 @@
   natural size) gives delta chi2 -7.89 vs LambdaCDM; its switch beta(z) is two fitted numbers. FORK DE3 DECIDED (user, 10 Dec 19:47): ADOPTED -
   dark energy = QCD's topological vacuum term (borrowed); Lambda replaced by Hbar ~ Lambda_QCD^3/M_pl^2; inputs z_q, dz_q. Prediction 7 (v284):
   rho_DE(3)/rho_DE(0) = 0.28 (0.21-0.44), w crosses -1 at z 0.59-0.67; kill lines K1-K3 (problems/predictions_0209.md).
-  v285: the switch epoch is not derived (adiabatic-condition switches fail: S1 unstable, S2 too abrupt); z_q, dz_q stay inputs.
+  v285: the switch epoch is not derived (adiabatic-condition switches fail: S1 unstable, S2 too abrupt); z_q, dz_q stay inputs. Thread CLOSED (user, 20:06).
 - DECIDED (user, 10 Dec, after v267): branch H kept. CosMIn, the one route from the ledger to Lambda's value, works only with a
   bit-valued ledger (Dec 6 rule W1; trits give mu 1.27 > 1.042), so it is not Gyre's mechanism. Lambda is an input; thread closed.
 - FORK NU1 DECIDED (user, 10 Dec): neutrinos are MAJORANA. Then charge equality is exact (q_p = -q_e, q_n = 0; v276), neutrino lightness
