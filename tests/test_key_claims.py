@@ -128,3 +128,9 @@ def test_v292_emergent_su3():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'emergsu3.json')))
     assert d['K1']['grade'] == 'FAIL' and 6 < d['K1']['ratio'] < 7
     assert d['K2']['y_junction'] and not d['K3']['qutrit_possible']
+
+def test_v293_honeycell():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'honeycell.json')))
+    assert not d['K1']['excluded'] and d['K1']['N_conservative'] < 0.01
+    assert 9 < d['K2']['lam0.24_ok0.0018']['HF_over_HI_max'] < 10

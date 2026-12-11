@@ -1492,3 +1492,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v290 confine: alpha_c(compact U1) 0.079 between alpha_em and alpha_s but no N-ality; Z3 grain vortices 2.6e38x; twist strings 5.5e21x; Unruh T 176 vs 156.5 MeV (consistent, borrowed). FAIL.
 - v291 colourledger: N = 2/c (sigma cancels); c unfixed; T borrowed; cap 2.20 vs 0.99/2.38 nats (not counted). REJECTED.
 - v292 emergsu3: 1.58 vs 10.1 bits/link; Z3 N-ality + Y PASS, scale FAIL (first order); qutrit not a 3-parton singlet (C(D+2,3) != 3); chirality bill. NOT VIABLE.
+- v293 honeycell: N = (4pi lam/3)(HF/HI)^2 sqrt(Ok); conservative 0.0018 < 4.0 (not excluded); HF/HI max 9.7-65; literal tiling = percolation. PARTIAL.

@@ -198,12 +198,12 @@ problems:
   - id: SNOW1
     title: "The snowglobe: is our universe a bubble that is finite outside and infinite (open) inside?"
     status: partial
-    evidence: [v225, v248, v249, v250, v251, v252, v253, v254, v263]
+    evidence: [v225, v248, v249, v250, v251, v252, v253, v254, v263, v293]
     depends_on: []
     kill_test: "Closed spatial curvature Omega_k < -1e-4 at > 3 sigma kills it (Kleban-Schillo). Now: Omega_k = 0.0018 +- 0.0012 (own fit; DESI DR2 + CMB 2.1 +- 1.1 e-3)."
     variants_used: 0
     rank: {payoff: 2, odds: 2, cost: 1}
-    next: "problems/snowglobe.md. Adopted as the working picture (10 Dec). v249: CONFLICT - Poplawski's torsion bounce gives a CLOSED universe; fork SG-open vs SG-closed, decided by Omega_k (data lean open, 1.5 sigma). Possible reconciliation: bounce then an open bubble nucleates inside. Recorded 10 Dec (user): three layers - parent -> black hole (ledger overflow) -> child region in a separate part of the 2D sea -> our open bubble; boundary is distributed (each observer's horizon = the glass; black holes = the drains). Tests: CMB bubble-collision discs, draining signs at black holes, open curvature."
+    next: "problems/snowglobe.md. Adopted as the working picture (10 Dec). v249: CONFLICT - Poplawski's torsion bounce gives a CLOSED universe; fork SG-open vs SG-closed, decided by Omega_k (data lean open, 1.5 sigma). Possible reconciliation: bounce then an open bubble nucleates inside. Recorded 10 Dec (user): three layers - parent -> black hole (ledger overflow) -> child region in a separate part of the 2D sea -> our open bubble; boundary is distributed (each observer's horizon = the glass; black holes = the drains). Tests: CMB bubble-collision discs, draining signs at black holes, open curvature. v293 (user honeycomb image): our bubble as one cell of a near-packed honeycomb is allowed (0.002-0.4 expected discs; WMAP < 4); literal tiling = percolation (hides curvature). Six-fold sky pattern not yet computed."
   - id: DE2
     title: "Meaning of dark energy: space emerging to balance 2D ledger and 3D bulk (Lambda = ledger capacity)"
     status: partial

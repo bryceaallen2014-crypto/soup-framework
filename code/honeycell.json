@@ -1,0 +1,30 @@
+{
+ "K1": {
+  "N_conservative": 0.0017771531752633467,
+  "excluded": false
+ },
+ "K2": {
+  "lam0.24_ok0.0018": {
+   "HF_over_HI_max": 9.684159726052568,
+   "N_at_ratio1": 0.042651676206320314,
+   "N_at_ratio3": 0.3838650858568828
+  },
+  "lam0.24_ok0.0005": {
+   "HF_over_HI_max": 13.33943911318217,
+   "N_at_ratio1": 0.02247940713933032,
+   "N_at_ratio3": 0.20231466425397288
+  },
+  "lam0.01_ok0.0018": {
+   "HF_over_HI_max": 47.442499832879435,
+   "N_at_ratio1": 0.0017771531752633467,
+   "N_at_ratio3": 0.01599437857737012
+  },
+  "lam0.01_ok0.0005": {
+   "HF_over_HI_max": 65.34963856444091,
+   "N_at_ratio1": 0.0009366419641387636,
+   "N_at_ratio3": 0.008429777677248873
+  }
+ },
+ "K3": "literal tiling = percolation; needs extra inside inflation -> curvature and collisions unobservable",
+ "verdict": "allowed (not excluded); testable only with collision discs + open curvature; H_F/H_I free -> no sharp prediction"
+}

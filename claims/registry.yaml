@@ -1008,3 +1008,9 @@ claims:
     preregistration: code/emergsu3_predeclared.md
     sha256: 074f23730f711e2c6d4826a2c5536619bb7decd816609c9dc8780e161a31308c
     summary: "NOT VIABLE. K1 FAIL: SU(3) emulation needs >= 10.1 bits/link (1080-element subgroup) vs 1.58 (6.4x short). K2: Z3 route gives N-ality and real Y-junctions (structural PASS) but 4D Z3 is first-order - confining scale stuck at grain scale (2.6e38x) FAIL. K3 FAIL: a qutrit cannot be a colour-singlet three-parton site (dims 1, 4, 10, 20...). K4 FAIL without the v224 chirality bill. SU(3) stays borrowed; Z3 centre + Y-junction noted as a partial."
+  - id: v293
+    title: "Our bubble as one cell of a honeycomb (user image): CMB bubble-collision signature? (paper)"
+    result: partial
+    preregistration: code/honeycell_predeclared.md
+    sha256: 2827d28166e703339bdf88b6554ac14e9f02298ae0e70ef06e52fadf63dd17fe
+    summary: "PARTIAL - allowed, not predictive. Ledger reading (cells are information cells): no collisions, untestable. Geometric reading (near-percolation packing, lambda/H_F^4 0.01-0.24): conservative expected visible discs 0.002 (WMAP < 4.0 at 95%) - not excluded; H_F/H_I allowed up to ~10-65; with Omega_k 0.0018 and H_F/H_I 1-3, 0.002-0.4 discs. Literal tiling = Guth-Weinberg percolation, needs extra inside inflation that hides curvature and collisions. Regular six-neighbour sky pattern not computed (projection for far observers)."
