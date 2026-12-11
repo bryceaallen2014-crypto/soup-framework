@@ -1518,3 +1518,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v314 staticcmb: log-normal smear of Planck spectrum; FIRAS s <= 0.0029 -> l_k >= 1.18e-21 m; PIXIE band 1.2e-21 - 5.0e-21 m.
 - v315 mirrordm: T_rh <= 6e15 GeV; mirror at 1e18 GeV Omega h^2 <~ 1e-135 (generous): FAIL; DM stays input.
 - v316 hblight: Franz rebuild, signs (-1,-1); err 1.4e-4, longitudinal 1.1e-4; trits 0.155 (ka)^1.92: PASS (HB1 3a).
+- v317 hbfermion: Weyl kernel c = -i, err 2e-4, RH 9.7e-5; S-readout RH 1e-14 (F2 FAIL as worded); trits 0.181 (ka)^2.08.

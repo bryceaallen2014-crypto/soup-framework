@@ -70,3 +70,15 @@ form; each cell holds 4 numbers: two tangential E, two tangential H). Sign conve
 - Reported: a light-carrying ledger cell needs 4 trits = 16 ln 3 Planck areas.
 Reading: the ledger can store light as well as scalar fields - transverse, both polarisations, no leak, quiet with a dithered code.
 Kill test 3 still needs its second half: fermions (spinors with handedness, 3b).
+
+## v317 (pre-registered, code/hbfermion_predeclared.md, SHA on file; code/hbfermion.py, hbfermion.json): kill test 3b, fermions - FAIL as worded (F2), physically clean
+A left-handed Weyl spinor wave (6 directions) rebuilt from surface data. Weyl kernel convention c = -i (fixed by F0).
+- F0 PASS: Weyl-kernel readout (4 numbers per cell) matches the exact wave to 2.0e-4 at 81,920 cells (falls as (cell size)^2).
+- F1 PASS: right-handed admixture <= 9.7e-5 (only quadrature error in other directions; the kernel itself is left-handed).
+- F2 FAIL as worded: componentwise readout has right-handed admixture ~1e-14 - zero to rounding at every grid - so it cannot "fall
+  with cell size". Wording flaw: for a plane wave the projector commutes with a scalar readout, so purity is exact by linearity.
+- F3 PASS: dithered trits, noise 0.181 (ka)^2.08; worst case at 30 GeV 7e-37, under the foam line by 18 orders.
+- Reported: the same left-handed surface data read with the RIGHT-handed kernel give garbage (error 3.6, i.e. no wave): the
+  handedness lives in the readout rule (the kernel), not in the stored trits.
+Reading: the ledger can store fermion waves as well as scalars and light; handedness is a property of the readout, so chirality stays
+an input (as v224 found from the bulk side). Not tested: Fermi statistics (trits are not anticommuting numbers).

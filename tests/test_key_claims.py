@@ -259,3 +259,8 @@ def test_v316_hblight():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hblight.json')))
     assert d['L0'] and d['L1'] and d['L2'] and d['fit_all_four']['L2']
+
+def test_v317_hbfermion():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbfermion.json')))
+    assert d['F0'] and d['F1'] and not d['F2'] and d['F3'] and d['cont']['64']['wrong_kernel_err'] > 1

@@ -1152,3 +1152,9 @@ claims:
     preregistration: code/hblight_predeclared.md
     sha256: ab6ee2397ed51c7339a76ce23cdeb1b6889339a46c7083fc22d1ea1b62c2cf3b
     summary: "PASS. Franz/Stratton-Chu rebuild from tangential data (4 numbers per cell): L0 error 1.4e-4 at 81,920 cells; L1 longitudinal part <= 1.1e-4, falling with grid (transverse, both polarisations); L2 dithered trits (4 per cell) noise 0.155 (ka)^1.92, worst case at 30 GeV 3e-34 vs foam line 8.8e-19. Light cell = 4 trits = 16 ln 3 Planck areas. Fermions (3b) next."
+  - id: v317
+    title: "HB1 kill test 3b: can a fermion (left-handed Weyl spinor wave) be read out from the three-state ledger?"
+    result: failed
+    preregistration: code/hbfermion_predeclared.md
+    sha256: a362d17436ace52c42ac3e07bdc4416939bb40464db644e62f0df5ccdab9f0f3
+    summary: "FAIL as worded (F2), physically clean. F0 PASS: Weyl-kernel readout error 2.0e-4 at 81,920 cells. F1 PASS: right-handed admixture <= 9.7e-5. F2: componentwise readout admixture ~1e-14 (exact by linearity) cannot 'fall with grid' - wording flaw. F3 PASS: dithered trits 0.181 (ka)^2.08, 7e-37 at 30 GeV. Left data read with the right-handed kernel: error 3.6 - handedness lives in the readout rule, not the trits (chirality an input, as v224). Fermi statistics not tested."
