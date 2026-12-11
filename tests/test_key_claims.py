@@ -299,3 +299,8 @@ def test_v324_everpresent():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'everpresent.json')))
     assert d['E3'] == 'EXCLUDED' and not d['E1'] and abs(d['sanity_LCDM_as_realization_delta_chi2']) < 0.1
+
+def test_v325_h2h():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'h2h.json')))
+    assert not d['H2'] and d['ranking_by_AIC'][-1] == 'E_const_tension_drain'

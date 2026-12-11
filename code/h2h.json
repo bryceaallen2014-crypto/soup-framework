@@ -1,0 +1,47 @@
+{
+ "models": {
+  "B_QCD": {
+   "delta_chi2": -7.89,
+   "extra": 2,
+   "delta_AIC": -3.8899999999999997
+  },
+  "C_particle_rate": {
+   "delta_chi2": -7.61,
+   "extra": 2,
+   "delta_AIC": -3.6100000000000003
+  },
+  "D_dec4_clumping_drain": {
+   "delta_chi2": -6.919359694773448,
+   "x": [
+    0.6829510911366221,
+    0.12264844171370431,
+    1.7505170813367381,
+    3.5573303468279667
+   ],
+   "dm_loss_pct": -10.458108858952853,
+   "extra": 2,
+   "delta_AIC": -2.9193596947734477
+  },
+  "E_const_tension_drain": {
+   "delta_chi2": -2.522540611829527,
+   "xi": -0.006582184310533367,
+   "flow": "tension -> dark matter",
+   "rho_de_ratio": {
+    "0.5": 1.0019026413001653,
+    "1": 1.0055998106344852,
+    "2": 1.0207515677012586,
+    "3": 1.0501941330472078
+   },
+   "de_negative_before_z3": false,
+   "extra": 1,
+   "delta_AIC": -0.5225406118295268
+  }
+ },
+ "ranking_by_AIC": [
+  "B_QCD",
+  "C_particle_rate",
+  "D_dec4_clumping_drain",
+  "E_const_tension_drain"
+ ],
+ "H2": false
+}

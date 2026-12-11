@@ -1200,3 +1200,9 @@ claims:
     preregistration: code/everpresent_predeclared.md
     sha256: c4413bcffb2d351a6a08f3b6c7af44f72f55c362a0a2bed3a610be8f72c3e3e9
     summary: "EXCLUDED. 500 realizations at the published alpha 0.8824, mu 0.9804, conditioned on today's value: median delta chi2 +4.4e5, best 1% > +2,900, 0/500 within +9; best realization refitted +274. Sanity: LambdaCDM as a realization -0.01. Flickering dark energy at the natural size is far too loud for DESI DR2; supports v313's constant boundary tension."
+  - id: v325
+    title: "Head-to-head of dark-energy drift explanations on identical data, incl. constant tension + dark-matter drain"
+    result: failed
+    preregistration: code/h2h_predeclared.md
+    sha256: dad64e20b3c6baf8d8fb4bda23362b644c9a43237684ffb5f7303b7130851147
+    summary: "H2 FAIL. delta AIC: QCD -3.89, particle-making rate -3.61, 4 Dec clumping switch-on + DM drain (refitted) -2.92 (DM -10.5%), constant tension + DM drain (w=-1, Q = xi H rho_c) -0.52 (xi = -0.0066, tension -> DM, tiny). A constant Lambda trading energy with dark matter does not reproduce the hint; the data reward dark energy weaker in the past. Growth tie-break deferred."

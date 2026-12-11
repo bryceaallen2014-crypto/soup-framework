@@ -167,3 +167,18 @@ Reading: at the published fluctuation size, a randomly flickering dark energy is
 tighter than the BAO used in 2017). Only a much smaller amplitude - well below the natural causal-set size - could survive, and then it
 is close to a constant. This supports v313's choice: the boundary tension is constant; the grains' static shows up in the CMB spectrum
 (prediction 8), not as a flickering Lambda. Consistent with Gyre's own grain-noise versions (v216-v220: too loud early).
+
+## v325 (pre-registered, code/h2h_predeclared.md, SHA on file; code/h2h.py, h2h.json): head-to-head of drift explanations - H2 FAIL
+Identical data (DESI DR2 + compressed Planck + Pantheon+), delta AIC = delta chi2 + 2 x extra numbers:
+| model | delta chi2 | extra | delta AIC |
+| B QCD dark energy (v283) | -7.89 | 2 | -3.89 |
+| C particle-making rate (v310) | -7.61 | 2 | -3.61 |
+| D 4 Dec clumping switch-on + dark-matter drain (refitted) | -6.92 | 2 | -2.92 (dark matter -10.5%) |
+| E constant tension + dark-matter drain (w = -1, Q = xi H rho_c) | -2.52 | 1 | -0.52 |
+- H2 FAIL: a CONSTANT tension trading energy with dark matter does not explain the hint as well as the rivals (3.4 AIC behind QCD).
+  Its best flow is tiny and runs tension -> dark matter (xi = -0.0066); dark energy stays positive (1.05 x today's at z 3).
+- B, C, D are within ~1 AIC of each other: the data reward a dark energy that is weaker in the past (or switches on), not merely a
+  dark-matter exchange with a fixed Lambda. Growth (S8) tie-break deferred (D drains 10% of dark matter; the others do not).
+Reading: if DESI's hint is real, it needs dark energy itself to change (or switch on), which conflicts with v313's exactly-constant
+tension; the simplest reconciliation (constant tension + drain) fails. Prediction 7 stands as worded: constant, with a rival needed
+for any confirmed drift.
