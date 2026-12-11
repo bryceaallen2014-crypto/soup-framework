@@ -1092,3 +1092,9 @@ claims:
     preregistration: code/hbleak_predeclared.md
     sha256: 8865371ea1f22986823b577f2056eae0811978f17f6e18549d680eabd64634c4
     summary: "PASS. Discrete Kirchhoff-Helmholtz rebuild of a scalar wave from 1,280-81,920 honeycomb cells on a sphere: K0 error 2.3e-4; K1 anisotropy ~ (ka)^1.99 (no first-order leak), mean shift ~1e-9; K2 c2 6e-4 - 2.3e-3 for kR 5-20; K3 leak scale 1.2e20 GeV at the ledger spacing (GRB bound 1.3e11). Whole-surface (holographic) rebuild removes v193's lattice problem. Mostly a quadrature check; hard tests are trit amplitudes and dynamics."
+  - id: v307
+    title: "HB1 kill test 2: one trit per ledger cell - how noisy is the field read out inside?"
+    result: partial
+    preregistration: code/hbtrit_predeclared.md
+    sha256: c702fed787bfe77392d3769941cf32ca282dba38e112cb43097d6c4db39f4516
+    summary: "PARTIAL. Noise sigma = 0.219 (ka)^1.03 (T0 PASS, as estimated). T1 (worst case: noise as a speed offset coherent over the whole path) FAIL narrowly: noise scale 2.5e19 GeV vs 3.4e19 GeV needed (stochastic foam, GRB 090510), 1.35x short. T2 (realistic, averaged per wavelength) PASS: 1.5e-40 at 30 GeV. Capacity: 2e122 Hubble-horizon trits fill all bulk modes only to ~0.2 GeV (CKN-type, not a kill)."

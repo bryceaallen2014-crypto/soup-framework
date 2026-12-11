@@ -253,12 +253,12 @@ problems:
   - id: HB1
     title: "Every bulk field (Higgs, light, fermions) read out from the 2D ledger by inward projection"
     status: partial
-    evidence: [v306]
+    evidence: [v306, v307]
     depends_on: []
     kill_test: "Kill tests in problems/HB1_fields_from_ledger.md: 1 lattice leak (v306 PASS, leak scale 1.2e20 GeV); 2 three-state amplitudes (noise of one trit per cell); 3 spin (vectors, spinors); 4 dynamics (what sets the Higgs potential and size); 5 de Sitter holography unsolved."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "Kill test 2: rebuild the wave from cells holding one trit each (dithered), measure the bulk noise and compare with the swerve/noise bounds (v299, v301)."
+    next: "v307 PARTIAL: trit noise 0.22 ka; worst-case coherent reading misses the stochastic-foam bound by 1.35x, realistic reading passes by 1e21. Options: smarter trit code (error diffusion), or kill test 3 (light) / 4 (Higgs size)."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial

@@ -30,3 +30,16 @@ Reading: the old boundary-pixel model's problem (v193) came from rebuilding each
 the whole surface (the holographic way), the honeycomb's directions cancel to second order and are invisible. HB1 survives kill test 1.
 Honest weight: this is mostly a check that the projection is a good quadrature - expected to pass. The hard tests are 2 (one trit per
 cell, not a real number) and 4 (what sets the laws and the Higgs's size).
+
+## v307 (pre-registered, code/hbtrit_predeclared.md, SHA on file; code/hbtrit.py, hbtrit.json): kill test 2, one trit per cell - PARTIAL
+Real field rebuilt from one stochastic trit per sublattice cell (A: the field, B: its inward slope), 2,560 - 163,840 trits.
+- T0 PASS: noise sigma = 0.219 (ka)^1.03 (0.155 at ka 0.70 -> 0.018 at ka 0.088), as estimated (~0.2 ka). Rounding error alone ~1e-4.
+- T1 FAIL (worst case, narrowly): read as a speed offset kept coherent along a photon's whole path, the noise scale is 2.5e19 GeV vs the
+  3.4e19 GeV needed (2.8 Planck energies; stochastic-foam bound, GRB 090510): misses by 1.35x.
+- T2 PASS (realistic): the noise changes from wavelength to wavelength, so over GRB 090510's path it averages to 1.5e-40 for a 30 GeV
+  photon (effective scale 2e41 GeV).
+- Capacity (reported): ~2e122 trits on the Hubble horizon fill every bulk mode only up to ~0.2 GeV; higher-energy physics uses a sparse
+  fraction of modes (the Cohen-Kaplan-Nelson-type holographic limit; consistent, not a kill).
+Reading: the trit ledger is noisy at the level of one part in (E / 5.8e18 GeV) per wavelength - invisible unless that noise is coherent
+along whole paths, where it sits at the edge of the best bound. A smarter trit code (error diffusion, as in image dithering) should cut
+it; untested.

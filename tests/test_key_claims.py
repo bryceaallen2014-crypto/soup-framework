@@ -209,3 +209,8 @@ def test_v306_hbleak():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbleak.json')))
     assert d['K0'] and d['K1'] and d['K2'] and d['K3'] and d['slope_p'] > 1.9
+
+def test_v307_hbtrit():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbtrit.json')))
+    assert d['T0'] and not d['T1'] and d['T2'] and d['verdict'] == 'PARTIAL'
