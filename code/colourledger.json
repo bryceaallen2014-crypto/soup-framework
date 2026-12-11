@@ -1,0 +1,29 @@
+{
+ "L1_N": {
+  "sigma0.16_c0.5": 4.0,
+  "sigma0.16_c1.0": 2.0,
+  "sigma0.16_c2.0": 1.0,
+  "sigma0.19_c0.5": 3.999999999999999,
+  "sigma0.19_c1.0": 1.9999999999999996,
+  "sigma0.19_c2.0": 0.9999999999999998,
+  "sigma0.22_c0.5": 3.999999999999999,
+  "sigma0.22_c1.0": 1.9999999999999996,
+  "sigma0.22_c2.0": 0.9999999999999998
+ },
+ "L1_N_formula": "2/c",
+ "L1_A1": "FAIL: no rule fixes c (gravity uses 1/4G; colour horizon has no entropy-per-area law)",
+ "L2": {
+  "T_MeV": 173.8949084575512,
+  "A2": "FAIL (same as borrowed C4)"
+ },
+ "L3": {
+  "cap_nats_c1": 2.1972245773362196,
+  "flavour_choice_nats": 0.9899490539341391,
+  "flavour_spin_nats": 2.37624341505403,
+  "A2": "FAIL: cap not binding for c ~ 1; binding only if c chosen (A1)"
+ },
+ "L4": {
+  "A2": "FAIL: total entropy not capped (number of breaks grows with energy)"
+ },
+ "verdict": "REJECT - no candidate passes A1-A3; colour-horizon ledger not adopted; C4 stays interpretation"
+}

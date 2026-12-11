@@ -23,3 +23,18 @@ Pause and analyse.
   so it needs a failable prediction first (e.g. a discrete step in string-breaking spectra); not adopted.
 - Questions for you: record C4 as Gyre's picture of string breaking (interpretation only), or pursue the colour-horizon ledger idea?
 - Decision: the twist medium does not confine on its own; confinement stays borrowed QCD.
+
+## v291 (pre-registered paper test, code/colourledger_predeclared.md, SHA on file; code/colourledger.py): colour-horizon ledger - REJECTED
+Idea: give the colour horizon (v290 C4) a three-state ledger with cells of area c/sigma instead of Planck area.
+- L1: cells per colour horizon N = 2/c exactly - sigma cancels (checked for sigma 0.16-0.22 GeV^2). But nothing fixes c: the gravity
+  rule uses 1/(4G) and the colour horizon has no entropy-per-area law. A1 FAIL (c would be fitted).
+- L2: temperature 174-176 MeV = the borrowed Castorina-Kharzeev-Satz value. No new content.
+- L3: capacity 2 ln 3 = 2.20 nats (c = 1) vs a light flavour choice 0.99 nats (with strangeness suppression), or 2.38 nats with spin.
+  Near-coincidence noted, NOT counted: binding only for a chosen c.
+- L4: total entanglement entropy is not capped (more breaks at higher energy) - no clean failable statement vs DIS data.
+Pause and analyse.
+- Diagnosis: the colour-horizon ledger adds a free cell size and reproduces the borrowed temperature; every candidate either needs c
+  fitted or makes no prediction beyond standard hadronization. It fails the moratorium.
+- Possible fixes: a derivation of c (an entropy-per-area law for colour horizons) - none known; would be a research project.
+- Questions for you: none blocking.
+- Decision: idea rejected, not adopted. CF1 can close with C4 (colour horizon) as interpretation only.

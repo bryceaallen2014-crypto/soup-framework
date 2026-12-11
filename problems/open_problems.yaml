@@ -244,10 +244,10 @@ problems:
   - id: CF1
     title: "Strong force in Gyre: can the twist medium confine colour?"
     status: partial
-    evidence: [v226, v288, v290]
+    evidence: [v226, v288, v290, v291]
     depends_on: [KN1]
     kill_test: "v290: compact abelian confinement lacks N-ality; grain-scale Z3 vortices 2.6e38 x and twist strings 5.5e21 x the lattice tension; colour-horizon Unruh temperature 176 vs 156.5 MeV consistent but borrowed."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "problems/CF1_confinement.md. Confinement = borrowed QCD. Pending user: record the colour-horizon picture (C4) as interpretation, or pursue a colour-horizon ledger with ~1/sigma cells (new principle; needs a failable prediction first)."
+    next: "problems/CF1_confinement.md. Confinement = borrowed QCD. Pending user: record the colour-horizon picture (C4) as interpretation, or pursue a colour-horizon ledger with ~1/sigma cells. v291: colour-horizon ledger REJECTED (N = 2/c with c unfixed; no failable prediction). Pending user: close CF1 with the colour horizon as interpretation."
 

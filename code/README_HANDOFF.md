@@ -1490,3 +1490,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v288 knotprobe: f_pi 92.1, e 4.26 (Delta-N): r_p 0.688 (-18%), r_n^2 -0.238, M_N 1.70 GeV, crease tube sigma 0.075 GeV^2 (0.39x). FAIL; T0 massless validation 0.5-1.1% (tail-sensitive).
 - v289 glueknot: E2/E1 1.634 vs 0++*/0++ 1.720 (G1 weak pass); ordered match +14/+48/+66% (G2 FAIL); 2 vs 7 states below 2 gap (G3 FAIL).
 - v290 confine: alpha_c(compact U1) 0.079 between alpha_em and alpha_s but no N-ality; Z3 grain vortices 2.6e38x; twist strings 5.5e21x; Unruh T 176 vs 156.5 MeV (consistent, borrowed). FAIL.
+- v291 colourledger: N = 2/c (sigma cancels); c unfixed; T borrowed; cap 2.20 vs 0.99/2.38 nats (not counted). REJECTED.

@@ -996,3 +996,9 @@ claims:
     preregistration: code/confine_predeclared.md
     sha256: 829e4be53705fed31f3d1add31de720088e60d2a5cb97e492fc1444fcf10720d
     summary: "FAILED - confinement stays borrowed QCD. C1 compact abelian confinement: coupling ordering right (alpha_em 0.0073 < alpha_c 0.079 < alpha_s ~0.5) but no N-ality (no three-quark Y) - structural FAIL. C2 Z3 centre vortices at grain density: sigma 5e37 GeV^2 (2.6e38 x) FAIL. C3 twist-field strings: min tension 1e21 GeV^2 at f = 1.8e9 GeV (5.5e21 x) FAIL. C4 colour horizon (Castorina-Kharzeev-Satz): T = sqrt(sigma/2pi) = 176 MeV vs crossover 156.5 (+12%) PASS, consistent and borrowed; as a Gyre 'glass' it has ~1.4e40 Planck cells - no effect. No new principle adopted."
+  - id: v291
+    title: "Colour-horizon ledger with cells ~1/sigma: does it give a failable prediction? (paper)"
+    result: failed
+    preregistration: code/colourledger_predeclared.md
+    sha256: a9d01ed0927d9c83c887ee91cba331f51af106b7493af82f140e3ee3d9fb5197
+    summary: "REJECTED (moratorium). L1: cells per colour horizon N = 2/c (sigma cancels) but no rule fixes c (A1 FAIL). L2: temperature = borrowed CKS value (no content). L3: cap 2 ln 3 = 2.20 nats at c = 1 vs light flavour choice 0.99 nats, 2.38 with spin - near-coincidence, not counted (c chosen). L4: total entropy uncapped - no failable DIS statement. Colour horizon stays interpretation only."

@@ -116,3 +116,9 @@ def test_v290_confine():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'confine.json')))
     assert d['K1']['ordering'] and d['K2']['ratio'] > 1e37 and d['K3']['ratio'] > 1e20
     assert d['K4']['grade'].startswith('PASS') and 170 < d['K4']['T_unruh_MeV'] < 180
+
+def test_v291_colour_ledger():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'colourledger.json')))
+    assert all(abs(v * float(k.split('_c')[1]) - 2) < 1e-9 for k, v in d['L1_N'].items())
+    assert d['verdict'].startswith('REJECT')
