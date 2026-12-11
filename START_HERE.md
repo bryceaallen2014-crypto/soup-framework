@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v287, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v288, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -12,7 +12,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (10 Dec 2026, v287; full list in CORE_MODEL.md section V5)
+## Current state at a glance (10 Dec 2026, v288; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -37,8 +37,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   predicted (problems/B2_matter_excess.md).
 - v287 (B2 sign): route B keeps electroweak axiogenesis's sign (robust); M1 ~ 5e10-3e11 GeV. With candidate principle P-light (twist
   couples to light only) + same-sense slips: matter iff beta > 0 - CONSISTENT with data. DECIDED (user, 20:32): P-light adopted, early slip accepted; B2 CLOSED (sign predicted: beta > 0).
-- Open threads worth taking up next: quark Y-junction string
-  tension / proton radius from the knot stiffness.
+- v288 (KN1) FAILED: with the physical stiffness (f_pi 92.1 MeV) and e from the Delta-N splitting the knot is too small (r_p 0.688 fm,
+  -18%) and too heavy (1.70 GeV); crease-tube string 0.39x lattice; no topological crease strings. Y-junction = interpretation only.
+- Open threads: KN1 decision (accept borrowed Skyrme structure, or one-loop variant); summary doc + map update (v283-v288).
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.
 

@@ -97,3 +97,10 @@ def test_v287_b2_sign():
     assert d['T1_pass_7279'] and d['T1_pass_2879']
     assert d['T2_sigma_robust'] and d['sigma'] == 1 and d['T4'] == 'CONSISTENT'
     assert all(d[k]['Y'] == '0' for k in d if k.startswith('T2_') and isinstance(d[k], dict))
+
+def test_v288_knot_probe():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'knotprobe.json')))
+    assert abs(d['fit']['split'] - 0.2931) < 1e-6 and 4.2 < d['fit']['e'] < 4.3
+    assert d['P1']['grade'] == 'FAIL' and 0.68 < d['P1']['r_p'] < 0.70
+    assert d['P3']['grade'] == 'FAIL' and d['P4']['grade'] == 'FAIL' and 0.3 < d['P4']['ratio'] < 0.5

@@ -6,6 +6,9 @@
   compact angle links with a derived triangle weight give exactly Maxwell's action on average, frame independent (v238d, v241b-v243b).
 - Charges are quantized (compact U(1), v234-v236); single-universe noise averages away over a wave (v260).
 - Baryons = Skyrme knots of a 4-component field (C16); quarks/gluons ordinary QCD fields (v226); leptons ordinary point fields.
+  v288: with the PHYSICAL stiffness (f_pi = 92.1 MeV) the classical knot is too heavy (1.70 GeV) and too small (r_p 0.688 fm); the
+  Skyrme description works only with a lowered effective F_pi. Proton radius and string tension are not derived; the Y-junction
+  (quarks as crease ends) has no field support (pi_1(S^3) = 0) - interpretation only.
 - Gravity = GR in 3+1 form (rulers, clocks, flow; C20). Consistent, not predictive.
 - 2D layer = horizon counting on a three-state honeycomb (branch H, C22); bulk runs on its own laws (F3).
 - Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a
