@@ -104,3 +104,13 @@ it does not SET their properties (handedness lives in the readout, v317; sizes a
 Reading: the ledger CAN carry real fermions (anticommuting, Pauli exclusion), but only by freezing one of its three states and using
 1.5 cells per fermion mode. Left alone, a three-state ledger's natural particles are Z3 parafermions - anyons with a 120-degree
 exchange phase, not fermions. Fermions are therefore an encoding choice, like handedness (v317).
+
+## v321 (pre-registered, code/parafermion_predeclared.md, SHA on file; code/parafermion.py, parafermion.json): parafermionic horizons - UNOBSERVABLE
+If horizon cells form a Z3 topological phase (v320's native parafermions):
+- O1: the entropy shift (topological term ln 3) is 1e-79 of a 10-solar-mass black hole's entropy; 4e-41 even for a 1e12 kg black hole
+  evaporating today. Unobservable.
+- O2: the area step 4 ln 3 l_P^2 counts states per cell, not exchange statistics: prediction 6 unchanged.
+- O3: any effect on Hawking radiation is a microstate correlation suppressed by e^{-S} (10^(-1e40) or smaller). Unobservable.
+- O4: statistics matter at order one only for black holes of ~2e-8 kg (entropy ~10) - none observed.
+Reading: the parafermion lead is closed: whatever statistics the horizon cells have, only their COUNT (4 ln 3 area steps) can show.
+HB1 COMPLETE (v306-v321): the ledger stores every field type quietly; it sets none of their properties.

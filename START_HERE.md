@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v320, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v321, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v320; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v321; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -76,6 +76,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   black-hole particle-making gives delta chi2 +54 vs LambdaCDM; growing share <= ~25% at 2 sigma (problems/EX1_expansion_from_particle_making.md).
   v310 PARTIAL: tension built at the particle-making RATE and relaxing (tau 12 Gyr) plus a constant floor fits as well as QCD dark
   energy (-7.61 vs -7.89); predicts 0.65/0.60 of today at z 2.5/3 vs QCD 0.43/0.28. FORK DE4 pending.
+- v321 (parafermionic horizons): unobservable on every count (entropy shift 1e-79, e^-S suppression); lead closed.
 - v320 PASS (HB1, Fermi statistics): possible but not native - three-state cells natively give Z3 parafermions; real fermions need
   one state frozen and 1.5 cells per mode (Bravyi-Kitaev encoding, exact on 1-2 hexagons).
 - v319 FAIL (HB1 kill test 4): horizon-ledger counting cannot set the Higgs size (316 tries, none within 5%); any such rule would

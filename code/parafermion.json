@@ -1,0 +1,23 @@
+{
+ "10 Msun": {
+  "S": 1.0494125099603582e+79,
+  "O1_relative_shift": 1.0468831639043545e-79,
+  "O3_microstate_suppression_log10": -4.5575406231602484e+78
+ },
+ "1e6 Msun": {
+  "S": 1.0494125099603578e+89,
+  "O1_relative_shift": 1.046883163904355e-89,
+  "O3_microstate_suppression_log10": -4.557540623160247e+88
+ },
+ "asteroid-mass PBH 1e15 kg (evaporating today)": {
+  "S": 2.6526299624312754e+40,
+  "O1_relative_shift": 4.14159646926846e-41,
+  "O3_microstate_suppression_log10": -1.152022555215133e+40
+ },
+ "O1_observable": false,
+ "O2_area_step_unchanged": true,
+ "O3_observable": false,
+ "O4_mass_S10_kg": 1.94160849997814e-08,
+ "verdict": "UNOBSERVABLE (lead closed)",
+ "label_note": "the third case was computed at 1e12 kg (black holes evaporating today are ~5e11 kg); its label says 1e15 kg by mistake"
+}
