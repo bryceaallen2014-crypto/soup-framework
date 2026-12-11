@@ -1062,3 +1062,9 @@ claims:
     preregistration: code/qweight_predeclared.md
     sha256: 8b15af6b8c004583ba793baae6e17c0f187af37e127a6a2d26fa580b9059b3f7
     summary: "VIABLE at toy level (W1 fails as worded on truncation). Clarification: P* already needs a negative coupling for healthy light (v241b); Q's -10 x means a positive coupling - v300's flip is a convention. W1: S0_Q/S0_P* = -9.999989 (bar 1e-6; P* itself 1.2e-6 off 10/pi at delta 1e-4). W2 PASS: S2_Q 249.87, 397.70, 545.55 at delta 1e-3..1e-5 - constant 147.83/147.85 per decade (log only): massless photon. W3 PASS: noise x26 -> smoothing lower edge 1.2e-22 m (window to 1e-19 open). One weight for light and gravity viable; not adopted (no new observable; BD curvature term with Q unchecked)."
+  - id: v302
+    title: "Does the shared weight Q give Einstein's curvature term Box - R/2, as Benincasa-Dowker does? (one triangle rule, last gap)"
+    result: passed
+    preregistration: code/qcurv_predeclared.md
+    sha256: 676050284d2a687eea4ee181f0ba036afee7886bae686b5795e93bf65c03d465
+    summary: "PASS - thread complete. GCD conditions (Aslanbeigi-Saravani-Sorkin 2014; universality of -R/2, Belenchia 2015): check BD lambda = 4/sqrt6 = 1.633, a = -4/sqrt6 reproduced. C1: Q meets the three vanishing conditions to 1e-38. C2: Q's normalization lambda = 32.66 (= 20 x BD) positive, a = -6.53. So Q is a GCD member -> Box - R/2 -> Einstein-Hilbert with BD's sign. With v301: one weight gives Maxwell light and Einstein gravity at toy level. Viable, not adopted (no new observable; couplings separate)."

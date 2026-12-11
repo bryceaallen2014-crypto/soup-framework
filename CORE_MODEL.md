@@ -12,6 +12,8 @@
   v290: the strong force is borrowed QCD - the twist medium cannot confine (no N-ality in its abelian sector; its strings are
   1e21-1e38 x too stiff). String breaking pictured as Unruh tunnelling through a colour horizon (Castorina-Kharzeev-Satz): interpretation.
 - Gravity = GR in 3+1 form (rulers, clocks, flow; C20). Consistent, not predictive.
+  v300-v302 (option, not adopted): one shared weight Q on the grains gives both Maxwell light (triangle sums, v301) and Einstein gravity
+  (Box - R/2 via the generalized causal-set dAlembertian, v302) at toy level.
 - 2D layer = horizon counting on a three-state honeycomb (branch H, C22); bulk runs on its own laws (F3).
 - Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a
   separate region of the 2D sea; the 2D boundary appears everywhere (horizons) (v248, problems/snowglobe.md). FORK with the torsion

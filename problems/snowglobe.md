@@ -295,3 +295,15 @@ Meaning: ONE weight Q (cancelling all six divergences) can give both Maxwell lig
 Benincasa-Dowker gravity structure (same sign, 1/20 strength - proxy only). The user's "one triangle rule" is viable at toy level.
 Not adopted (moratorium): it predicts nothing new observable - alpha's formula becomes alpha = -1.25 eps^3 / beta (beta > 0) and the
 smoothing window shifts to ~1.2e-22 - 1e-19 m. Gravity's curvature (R) term with Q is not yet checked.
+
+## v302 (pre-registered, code/qcurv_predeclared.md, SHA on file; code/qcurv.py, qcurv.json): Q's curvature term - PASS; thread complete
+Generalized causal-set d'Alembertians (Aslanbeigi, Saravani & Sorkin 2014) are fixed by (i) sum c_n Gamma(n + (k+1)/2) = 0, k = 0, 1, 2,
+(ii) a free local term, (iii) the Box normalization sum c_n Gamma(n+3/2) psi(n+3/2) - exactly v300's G proxy; every member gives
+Box - R/2 in curved spacetime (Belenchia 2015, universal -1/2).
+- Check: BD reproduces its known normalization lambda = 4/sqrt 6 = 1.633 and local term -4/sqrt 6.
+- C1 PASS: Q meets (i) to 1e-38. C2 PASS: Q's rescaling lambda = 32.66 (= 20 x BD's) is positive; local term a = -6.53.
+Result: Q (rescaled) is a generalized causal-set d'Alembertian, so its gravity term is Box - R/2 with BD's sign: B(1) = -R/2 gives
+the Einstein-Hilbert action. With v301 (massless, healthy Maxwell light), ONE weight on the grains - one triangle rule - gives both
+light and Einstein gravity at toy level. The user's image ("infinite 2D possibilities converging at 3 points") is realised: light from
+triangles, gravity from pairs, one shared weight Q = 1 - 27 xi + 77.5 xi^2 - 62.83 xi^3 + 19 xi^4 - 2.27 xi^5 + 0.0889 xi^6.
+Status: viable, NOT adopted (moratorium - no new observable; couplings stay separate). Adopting it is a fork for the user.
