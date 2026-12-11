@@ -1044,3 +1044,9 @@ claims:
     preregistration: code/onefield_predeclared.md
     sha256: 8881937f04363e8300684de6f5eeeae0bd34a83c8dbbf0b404f251dc6b15996c
     summary: "FAILED. K1: pion ripples screen it within 0.7 fm - effective photon mass ~280 MeV vs limit 1e-18 eV (2.8e26 x). K2: even with massless pions a knot's light field falls as r^-5.9 (computed), not r^-2. K3: quadratic light cannot superpose. Survives only as one SUBSTRATE: light (angle links on grains) and matter are different collective modes of the same grains."
+  - id: v299
+    title: "Momentum swerves from Gyre's random grains vs the relic-neutrino bound (user's action-reaction idea)"
+    result: passed
+    preregistration: code/swerves_predeclared.md
+    sha256: c204f1cf267adeea1570cf697e2939f312f0d7630fbed891a5664fca4243b4ac
+    summary: "PASS - smoothing window narrowed. Bound k < 1e-61 GeV^3 (relic neutrinos, Kaloper-Mattingly). K1: point-particle swerves excluded by 1e59-1e118. K2: smoothed fields, kicks ~ N^-0.47 (v260), m_nu 0.05 eV: k 2.7e-20 GeV^3 at l_k 1e-31 m, 2e-77 at 1e-19 m; bound needs l_k >= 5.1e-23 m (1.3e-23 with N^-0.5). Smoothing window 1e-31..1e-19 m -> ~5e-23..1e-19 m."

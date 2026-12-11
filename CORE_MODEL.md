@@ -23,6 +23,7 @@
 **Inputs (not derived; each with the tests that closed the attempt)**
 - alpha: alpha = 12.5 eps^3 / beta exactly (v261); topological number (v201), natural coupling (v261), induced coupling (v262) all fail.
 - Smoothing length l_k: anywhere in ~1e-31 - 1e-19 m (v260); nothing in Gyre sets it (v259).
+  v299: relic-neutrino swerve bound (k < 1e-61 GeV^3) narrows it to ~5e-23 - 1e-19 m (kicks averaged as N^-0.47).
 - Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
 - Lambda: interpretation only (ledger capacity ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).

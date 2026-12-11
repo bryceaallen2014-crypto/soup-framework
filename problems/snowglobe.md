@@ -257,3 +257,12 @@ substrate (Gyre's grains are statistically homogeneous and frame independent, v2
 over histories (inertia). Cautions: butterfly effect = sensitivity, not balance; no signalling faster than light; the ledger keeps
 entanglement bookkeeping (v229), it pushes nothing. Candidate test (not registered): random grains conserve momentum only on average ->
 causal-set "swerves" (Lorentz-invariant momentum diffusion); bound Gyre's rate at ~1 grain per Planck 4-volume against existing limits.
+
+## v299 (pre-registered, code/swerves_predeclared.md, SHA on file; code/swerves.py, swerves.json): swerves - PASS, smoothing window narrowed
+Random grains conserve momentum only on average, so particles get tiny random kicks ("swerves", Lorentz-invariant momentum diffusion
+with constant k). Relic neutrinos must stay cold: k < 1e-61 GeV^3 (Kaloper & Mattingly 2006).
+- K1: point particles hopping grain to grain are excluded by 1e59-1e118 (k ~ m^2 m_P or m_P^3) - as known for naive swerves.
+- K2 PASS: Gyre's particles are fields smoothed over l_k; kicks average down as N^-0.47 (v260). Then k = 2.7e-20 GeV^3 at
+  l_k = 1e-31 m (excluded) but 2e-77 GeV^3 at 1e-19 m (fine). The bound needs l_k >= 5e-23 m (1.3e-23 m with a pure 1/sqrt N fall-off).
+Result: the smoothing-length window narrows from 1e-31 - 1e-19 m (12 decades) to ~5e-23 - 1e-19 m (3.3 decades). The user's
+"everything connected through one substrate" thus has a measurable cost, and the data already pin the substrate's smoothing scale.

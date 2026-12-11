@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v298, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v299, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (10 Dec 2026, v298; full list in CORE_MODEL.md section V5)
+## Current state at a glance (10 Dec 2026, v299; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -22,7 +22,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Derived (toy level): Maxwell light + quantized charge (v235-v244, v260); 0.209 deg = alpha/2 ladder (v197, v245); Koide Q = 2/3 for charged
   leptons and (via the reflection seesaw, v278) Majorana neutrinos; exact neutrality of matter (v276 + NU1); lepton masses carry an exact
   generalized CP symmetry H* = P H P (v280).
-- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (1e-31 - 1e-19 m), lepton circulant phases (charged 0.2222, not exactly 2/9; v264),
+- Inputs: alpha (= 12.5 eps^3/beta), smoothing length (~5e-23 - 1e-19 m after v299), lepton circulant phases (charged 0.2222, not exactly 2/9; v264),
   quark masses (v226, v273, v274), alpha_s at grain scale, QCD dark-energy switch z_q, dz_q (Lambda now Hbar, v284), twist field scale (< 7e15 GeV) and slip rate, seesaw scale
   (~6e14 GeV at Yukawa 1), lepton mixing + leptonic CP + leptogenesis CP source (v281, v282), chirality bill (v224, v268).
 - Seven live predictions (problems/predictions_0209.md; 7 = fading dark energy, v284): 0.2091 deg ladder; LiteBIRD ratio 1; radio step; f < 7e15 GeV; open curvature
@@ -58,6 +58,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   (sets alpha) < 5e-8 since z = 1. The image's sharpening belongs to bubble formation/inflation.
 - v298: V2's one-field light (light from the baryon field) excluded - pion screening (2.8e26 x the photon-mass limit), r^-6 fields,
   no superposition. "One field" survives only as one substrate of grains.
+- v299: random grains give particles tiny momentum kicks (swerves); relic neutrinos must stay cold, so the smoothing length must be
+  >= 5e-23 m - window narrowed from 1e-31..1e-19 m to ~5e-23..1e-19 m.
 - Open threads: KN1 decision (accept borrowed Skyrme structure, or one-loop variant); summary doc + map update (v283-v288).
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

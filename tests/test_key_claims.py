@@ -165,3 +165,9 @@ def test_v298_onefield():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'onefield.json')))
     assert d['K1']['grade'] == 'FAIL' and d['K1']['ratio'] > 1e26
     assert d['K2']['grade'] == 'FAIL' and -6.5 < d['K2']['field_falloff_exponent'] < -5.5
+
+def test_v299_swerves():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'swerves.json')))
+    assert d['K2_grade'] == 'PASS' and 4e-23 < d['K2']['0.47']['l_min_m'] < 6e-23
+    assert d['K1']['ratio_m2mP'] > 1e50
