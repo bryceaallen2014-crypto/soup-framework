@@ -22,7 +22,9 @@
 - Lambda: interpretation only (ledger capacity ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
   v283: a borrowed literature route fits - Zhitnitsky et al.'s refined QCD dark energy (rho = 3 Hbar H beta(z)/8 pi G; Hbar ~ Lambda_QCD^3/M_pl^2,
-  natural size) gives delta chi2 -7.89 vs LambdaCDM; its switch beta(z) is two fitted numbers. Fork DE3 (user): adopt or keep Lambda an input.
+  natural size) gives delta chi2 -7.89 vs LambdaCDM; its switch beta(z) is two fitted numbers. FORK DE3 DECIDED (user, 10 Dec 19:47): ADOPTED -
+  dark energy = QCD's topological vacuum term (borrowed); Lambda replaced by Hbar ~ Lambda_QCD^3/M_pl^2; inputs z_q, dz_q. Prediction 7 (v284):
+  rho_DE(3)/rho_DE(0) = 0.28 (0.21-0.44), w crosses -1 at z 0.59-0.67; kill lines K1-K3 (problems/predictions_0209.md).
 - DECIDED (user, 10 Dec, after v267): branch H kept. CosMIn, the one route from the ledger to Lambda's value, works only with a
   bit-valued ledger (Dec 6 rule W1; trits give mu 1.27 > 1.042), so it is not Gyre's mechanism. Lambda is an input; thread closed.
 - FORK NU1 DECIDED (user, 10 Dec): neutrinos are MAJORANA. Then charge equality is exact (q_p = -q_e, q_n = 0; v276), neutrino lightness
@@ -41,7 +43,8 @@
 **Live predictions (problems/predictions_0209.md current sheet)**
 1. CMB rotation on the 0.2091 deg ladder (v245). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3
-(branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270).
+(branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270). 7. Fading dark energy:
+0.43 of today at z = 2.5, 0.28 at z = 3; phantom crossing z 0.59-0.67 (fork DE3, v284).
 Also carried: black-hole area step 4 ln 3 if branch H - tidal heating suppressed (>= 94% at low spin, 72% at 0.8, none above ~0.93;
 v218, v265, v270); decided by one moderate-spin Einstein Telescope / Cosmic Explorer binary or one LISA EMRI with a <~ 0.9. No first-order Lorentz violation from the grains.
 Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw (v278); normal ordering, sum 0.0591 eV, m_bb 1.7-3.9 meV.

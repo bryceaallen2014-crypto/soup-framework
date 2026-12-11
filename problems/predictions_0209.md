@@ -1,4 +1,4 @@
-# CURRENT SHEET (v265, 10 Dec 2026) - read this first; sections below are the history
+# CURRENT SHEET (v284, 10 Dec 2026) - read this first; sections below are the history
 Six live predictions: four for the light-rotation (birefringence) signal, one for curvature, one for black-hole horizons:
 1. LADDER: any precise measurement of the CMB rotation lands on a multiple of alpha/2 = 0.2091 deg (v245). Now: ACT DR6 0.204 +- 0.058
    (rung 1; rungs 0 and 2 at 3.5-3.7 sigma). Off-ladder but on alpha/6 = 0.0697 deg would mean the slip also moved the gluon angle;
@@ -15,6 +15,12 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
    spin <~ 0.9. Decided by one loud Einstein Telescope / Cosmic Explorer binary (~72 sigma at spins 0.8) or one LISA EMRI around a
    hole with a <~ 0.9; LVK cannot (0.09 sigma now). ~99% of stellar black holes spin below 0.9 (GWTC-4.0), so 3G tests it routinely;
    LISA only if massive-black-hole spins are not near-maximal (v271).
+7. FADING DARK ENERGY (fork DE3-a, adopted QCD dark energy, v283, v284; borrowed from Lee, van de Bruck, Di Valentino, Van Waerbeke &
+   Zhitnitsky 2026): dark energy was weaker in the past - rho_DE(z)/rho_DE(0) = 0.43 at z = 2.5 (band 0.36-0.59) and 0.28 at z = 3
+   (0.21-0.44); LambdaCDM 1, the w0wa fit 0.74 and 0.67. w0 = -0.94 (-0.97 to -0.92), w crosses -1 at z = 0.59-0.67, phantom before.
+   Lyman-alpha BAO: DH/rd at z = 2.33 is 1.1% above LambdaCDM (0.95 DR2 sigma); a 3-sigma split needs 0.37% errors.
+   Killed by: rho_DE(2.5)/rho_DE(0) > 0.59 at > 3 sigma (K1); the v283 fit on newer data giving delta chi2 >= +9 vs LambdaCDM (K2;
+   >= 0 returns Lambda to an input); w > -1 at all z < 1.5, or w0 < -1, at > 3 sigma (K3).
 Explained: size (light = medium's twist, v231), one rung (quantized charge, v245), one slip everywhere (one bubble, v246), wall allowed
 (v256), sign as a consistency relation (v232). Assumed: why a slip (bubble rate ~8 H0^4). Untestable in practice: one bubble vs a
 global time slip (v257, v258). Dead ends: vacuum step at the wall (v247), wall explaining CMB anomalies (v258).

@@ -1481,3 +1481,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v281 gcpmix: J = 0 (1e-15) for the P-preserving rotation family; best fit s12^2 1e-4 (-47 sigma), s23^2 0.023 (-26 sigma). Partial.
 - v282 joint: R between Dirac circulant and reflection M_R, 4 params / 5 observables: chi2 2010. FAIL; mixing and CP are inputs.
 - v283 qcdde2: refined QCD-DE rho = 3 Hbar H beta(z)/8piG: delta chi2 -7.89 (CPL -6.64); z_q 0.78, dz_q 0.73, Hbar 57.6; switched-constant control -3.05; cbar_H 0.44 (100 MeV). PASS, borrowed; fork DE3 open.
+- DE3 DECIDED (user, 10 Dec 19:47): QCD dark energy adopted. v284 qcdfade: rho_DE ratio 0.43 (z 2.5, band 0.36-0.59), 0.28 (z 3); crossing z 0.59-0.67; Lya DH/rd +1.12% vs LCDM (F3 expectation <1% missed, favourable); kill lines K1-K3. Prediction 7.

@@ -93,3 +93,25 @@ today's (LambdaCDM 1, the CPL fit 0.68). DESI Lyman-alpha BAO (z ~ 2.3) and DR3 
 To finish this thread: the user decides fork DE3 - (a) adopt QCD-DE as Gyre's dark-energy reading (borrowed; switch an input; Lambda
 replaced by Hbar ~ Lambda_QCD^3 / M_pl^2) or (b) keep Lambda an input and record QCD-DE as a compatible literature model. Under (a)
 the moratorium requires a failable prediction: the z ~ 2-3 fading forecast is the candidate.
+
+## Fork DE3 DECIDED (user, 10 Dec 2026 19:47, option 1): adopt QCD dark energy as Gyre's dark-energy reading
+Borrowed (Lee, van de Bruck, Di Valentino, Van Waerbeke & Zhitnitsky 2026), not derived. Inputs: Hbar (replaces Lambda; natural size
+Lambda_QCD^3/M_pl^2, v283 Q3), z_q, dz_q. Switch form (logistic) frozen; DE3 variant budget 3, none used. The ledger-capacity reading
+(Lambda ~ 1e122 cells) is retired as the mechanism; DE is QCD's topological vacuum term in an expanding universe of rate H.
+
+## v284 (pre-registered, code/qcdfade_predeclared.md, SHA on file before computing): prediction 7 - forecast filed
+(code/qcdfade.py, qcdfade.json; band = parameter sets within delta chi2 <= 1 of the v283 best fit, profile in z_q)
+- F1: rho_DE(z)/rho_DE(0) = 1.02 (z 1), 0.86 (1.5), 0.64 (2), 0.43 (2.5; band 0.36-0.59), 0.28 (3; band 0.21-0.44). LambdaCDM 1;
+  CPL fit 0.74 (2.5), 0.67 (3). w0 = -0.94 (-0.97 to -0.92); w crosses -1 at z = 0.59-0.67 (CPL fit 0.38). DE peaks near z ~ 0.6-1.
+- F2 (record, already fitted): DR2 Lyman-alpha pulls - QCD-DE +0.64 (DH), -0.19 (DM); LambdaCDM -0.31, -0.19.
+- F3 expectation MISSED (favourable side): DH/rd at z = 2.33 differs from LambdaCDM by 1.12% (expected < 1%; 0.95 DR2 sigma);
+  DM/rd identical (0.000%). A 3-sigma split needs 0.37% errors (expected < 0.35%).
+Pause and analyse.
+- Diagnosis: the expectation guessed both distances would move by under 1%. DM barely moves because the CMB fit pins the integrated
+  distance (the fit trades h and Omega_m to keep it); DH is local, H(2.33) is lower when dark energy has faded, so all the signal sits
+  in DH. The miss is in our favour: Lyman-alpha is a slightly sharper test than expected. No kill line changes.
+- Possible fixes: none needed; the expectation was an estimate, the forecast numbers stand as computed.
+- Questions for you: none blocking. The decisive routes remain K1 (DE reconstruction at z ~ 2-3) and K2 (refit on DESI DR3).
+- Decision: forecast filed as Gyre prediction 7 (problems/predictions_0209.md). Lyman-alpha alone needs ~3x DR2 precision.
+Kill lines: K1 rho_DE(2.5)/rho_DE(0) > 0.59 at > 3 sigma; K2 rerun of qcdde2.py on newer data with delta chi2 >= +9 vs LambdaCDM
+(>= 0 returns Lambda to an input); K3 w > -1 for all z < 1.5, or w0 < -1, at > 3 sigma.

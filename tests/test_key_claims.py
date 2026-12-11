@@ -67,3 +67,12 @@ def test_v283_refined_qcd_dark_energy():
     A = 1 + np.exp((-1 - zq) / dz)
     assert abs(A / (1 + np.exp((-1 - zq) / dz)) - 1) < 1e-12      # beta(z=-1) = 1
     assert abs(d['QCD']['A_q'] - A) < 1e-9 and 0.5 < zq < 1.0
+
+def test_v284_fading_forecast():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'qcdfade.json')))
+    lo, hi = d['QCD_env_ratio']['3']
+    assert lo <= d['QCD_best']['ratio']['3'] <= hi < 0.5          # fading: well below LambdaCDM's 1 and CPL's 0.67
+    assert abs(d['K1_line']['rho_ratio_z25_max'] - 0.595) < 0.01
+    assert 0.55 < d['K3_line']['z_cross_range'][0] < d['K3_line']['z_cross_range'][1] < 0.7
+    assert abs(d['F3']['DH_pct'] - 1.12) < 0.05 and d['F3_expectation_met'] is False

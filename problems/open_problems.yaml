@@ -207,12 +207,12 @@ problems:
   - id: DE2
     title: "Meaning of dark energy: space emerging to balance 2D ledger and 3D bulk (Lambda = ledger capacity)"
     status: partial
-    evidence: [v227, v251, v253, v254, v255, v267, v275, v283]
+    evidence: [v227, v251, v253, v254, v255, v267, v275, v283, v284]
     depends_on: [SNOW1]
     kill_test: "Interpretation only (equivalent to standard cosmology in flat space). Becomes testable only if a Gyre-specific counting rule changes the equipartition law."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "problems/dark_energy_meaning.md. v255: microscopic ledger features change H^2 by ~1e-122 (undetectable); open curvature adds nothing new. Only a macroscopic rule for the information drain could make it testable. v267 + user decision (10 Dec): CosMIn incompatible with branch H; H kept; Lambda an input. CLOSED. v283 (10 Dec): Zhitnitsky refined QCD dark energy (rho = 3 Hbar H beta(z)/8 pi G, logistic switch) PASSES: delta chi2 -7.89 vs LambdaCDM, 1.25 better than w0wa; H factor beats a switched constant by 4.84; size cbar_H 0.44 (Lambda_QCD 100 MeV); switch (z_q 0.78, dz_q 0.73) unexplained. Borrowed, not derived. OPEN FORK DE3 (user): adopt QCD-DE as Gyre's dark-energy reading (switch an input; forecast DE at z = 3 = 0.28 of today) or keep Lambda an input."
+    next: "problems/dark_energy_meaning.md. v255: microscopic ledger features change H^2 by ~1e-122 (undetectable); open curvature adds nothing new. Only a macroscopic rule for the information drain could make it testable. v267 + user decision (10 Dec): CosMIn incompatible with branch H; H kept; Lambda an input. CLOSED. v283 (10 Dec): Zhitnitsky refined QCD dark energy (rho = 3 Hbar H beta(z)/8 pi G, logistic switch) PASSES: delta chi2 -7.89 vs LambdaCDM, 1.25 better than w0wa; H factor beats a switched constant by 4.84; size cbar_H 0.44 (Lambda_QCD 100 MeV); switch (z_q 0.78, dz_q 0.73) unexplained. Borrowed, not derived. FORK DE3 DECIDED (user, 10 Dec 19:47): adopt QCD dark energy (borrowed; inputs Hbar, z_q, dz_q). v284: prediction 7 filed - rho_DE(2.5)/rho_DE(0) = 0.43 (0.36-0.59), (3) = 0.28; w crosses -1 at z 0.59-0.67; kill lines K1-K3 (problems/predictions_0209.md). Lambda no longer a bare input: replaced by Hbar ~ Lambda_QCD^3/M_pl^2 (natural size)."
   - id: NU1
     title: "Neutrino mass structure under the adopted Majorana fork (restore the three-state rule; heavy-neutrino matrix; leptogenesis)"
     status: partial
