@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v282, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v283, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -12,7 +12,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (end of 10 Dec 2026 session, v282; full list in CORE_MODEL.md section V5)
+## Current state at a glance (10 Dec 2026, v283; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -26,8 +26,11 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Six live predictions (problems/predictions_0209.md): 0.2091 deg ladder; LiteBIRD ratio 1; radio step; f < 7e15 GeV; open curvature
   (v263); black-hole area steps 4 ln 3 - tidal heating suppressed for spins < ~0.9 (v265, v270, v271). Also: neutrinoless double-beta
   decay must exist (m_bb 1.7-3.9 meV, v278); neutrino sum 0.0591 eV.
-- Open threads worth taking up next: matter excess from knot handedness (B2, Dec 6); quark Y-junction string tension / proton radius
-  from the knot stiffness; Zhitnitsky's refined QCD dark-energy model (v275 follow-up).
+- v283 (latest): Zhitnitsky's refined QCD dark energy (rho_DE = 3 Hbar H beta(z)/8 pi G, logistic switch) PASSES on DESI DR2 + Planck +
+  Pantheon+: delta chi2 -7.89 vs LambdaCDM, 1.25 better than w0wa; the H factor beats a switched constant by 4.84; size cbar_H 0.44.
+  Borrowed, switch unexplained. OPEN FORK DE3 (user): adopt it as Gyre's dark-energy reading, or keep Lambda an input.
+- Open threads worth taking up next: fork DE3 (above); matter excess from knot handedness (B2, Dec 6); quark Y-junction string
+  tension / proton radius from the knot stiffness.
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.
 
@@ -92,6 +95,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v280: quantum corrections break the reflection but not CP - lepton circulant has exact generalized CP (H* = P H P); leptogenesis needs outside CP input.
   v281: symmetric mismatch gives J = 0 (delta_CP 0/180) but cannot produce the large mixing; mixing, CP and leptogenesis likely share one missing ingredient.
   v282: one ingredient for mixing + matter excess fails (chi2 2010; theta13 -35 sigma, theta23 -23 sigma). Lepton mixing, leptonic CP, leptogenesis source = inputs. Thread closed.
+  v283: refined QCD dark energy (Zhitnitsky et al. 2606.20036) passes: delta chi2 -7.89 (AIC -3.9), z_q 0.78, phantom crossing z 0.59; switch unexplained; fork DE3 open.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;

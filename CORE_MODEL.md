@@ -21,6 +21,8 @@
 - Koide phase: a loop flux Phi = 3 delta = 0.6667 rad; with exact Q = 2/3, delta = 0.2222220471, not exactly 2/9 (v202, v264).
 - Lambda: interpretation only (ledger capacity ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
   v220; holographic DE excluded v251; black-hole coupling excluded v253, v254).
+  v283: a borrowed literature route fits - Zhitnitsky et al.'s refined QCD dark energy (rho = 3 Hbar H beta(z)/8 pi G; Hbar ~ Lambda_QCD^3/M_pl^2,
+  natural size) gives delta chi2 -7.89 vs LambdaCDM; its switch beta(z) is two fitted numbers. Fork DE3 (user): adopt or keep Lambda an input.
 - DECIDED (user, 10 Dec, after v267): branch H kept. CosMIn, the one route from the ledger to Lambda's value, works only with a
   bit-valued ledger (Dec 6 rule W1; trits give mu 1.27 > 1.042), so it is not Gyre's mechanism. Lambda is an input; thread closed.
 - FORK NU1 DECIDED (user, 10 Dec): neutrinos are MAJORANA. Then charge equality is exact (q_p = -q_e, q_n = 0; v276), neutrino lightness

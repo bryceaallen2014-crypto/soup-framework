@@ -72,3 +72,24 @@ Pause and analyse.
   not tested here; it would be a new pre-registered test of that published model, with Gyre borrowing it.
 - Questions for you: do you want the refined model tested (it is the live version of your idea in the literature)?
 - Decision: the simple quark-horizon-dark-energy link is excluded by data; the idea's order-of-magnitude success is recorded.
+
+## v283 (pre-registered, code/qcdde2_predeclared.md, SHA on file before computing): refined QCD dark energy - PASS (borrowed model)
+Model tested: Lee, van de Bruck, Di Valentino, Van Waerbeke & Zhitnitsky, arXiv 2606.20036 (built on Van Waerbeke & Zhitnitsky,
+arXiv 2506.14182). rho_DE = 3 Hbar H beta(z)/(8 pi G): v275's "dark energy proportional to H" times a logistic switch beta(z) that
+turns the QCD topological contribution on at late times (beta(-1) = 1; free: z_q, dz_q). Same data and pipeline as v275.
+(code/qcdde2.py, qcdde2.json)
+- Q1 fit PASS: delta chi2 = -7.89 vs LambdaCDM (delta AIC -3.9), every data set improves (BAO -3.5, CMB -1.7, SN -2.7); 1.25 better
+  than w0wa with the same parameter count. Paper reproduced: z_q 0.78 (1-sigma 0.5-0.9; paper 0.68 +0.31 -0.14), dz_q 0.73
+  (0.82), Hbar 57.6 km/s/Mpc (58.8). w0 = -0.94, phantom crossing at z = 0.59, w(1) = -1.15. A switch later than z ~ 1.1 is excluded.
+- Q2 control PASS: the same switch on a constant is worse by 4.84 - the H factor (the QCD signature) is doing real work.
+- Q3 size PASS: cbar_H = 0.44 at Lambda_QCD = 100 MeV. Cube-sensitive: 0.055 at 200 MeV. An order-of-magnitude match, as in v275.
+- Q4: the switch is two fitted numbers; nothing in QCD (or Gyre) says why the topological term turns on ~6 Gyr ago.
+- Q5: Gyre borrows the model. The late twist wall's z_step is free (v230, v247), so z_q ~ 0.7 earns no credit.
+Meaning: the user's quark-horizon-dark-energy idea (v275) has a live, data-favoured version - with v275's shape failure repaired by
+a switch that is put in by hand. It ties Lambda's SIZE to QCD (order of magnitude) and its late evolution to H; it does not derive
+the switch. Lambda stays an input in Gyre unless the user adopts this reading (fork DE3, below).
+Distinctive output (forward test, not yet pre-registered as a forecast): dark energy fades into the past - at z = 3 it is 0.28 of
+today's (LambdaCDM 1, the CPL fit 0.68). DESI Lyman-alpha BAO (z ~ 2.3) and DR3 / Euclid can test this.
+To finish this thread: the user decides fork DE3 - (a) adopt QCD-DE as Gyre's dark-energy reading (borrowed; switch an input; Lambda
+replaced by Hbar ~ Lambda_QCD^3 / M_pl^2) or (b) keep Lambda an input and record QCD-DE as a compatible literature model. Under (a)
+the moratorium requires a failable prediction: the z ~ 2-3 fading forecast is the candidate.

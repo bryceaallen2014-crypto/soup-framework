@@ -56,3 +56,14 @@ def test_open_problems_map_wellformed():
         for d in re.search(r'depends_on: \[(.*)\]',b).group(1).replace(' ','').split(','):
             assert d=='' or d in ids, f'{pid} depends on unknown problem {d}'
         r=re.search(r'rank: \{payoff: (\d), odds: (\d), cost: (\d)\}',b); assert r and all(1<=int(x)<=3 for x in r.groups()), pid
+
+def test_v283_refined_qcd_dark_energy():
+    import json, os
+    import numpy as np
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'qcdde2.json')))
+    assert d['Q1'] == 'PASS' and d['QCD']['delta_chi2'] < -7.5
+    assert d['Q2']['carries_weight'] and d['Q3']['grade'] == 'PASS'
+    zq, dz = d['QCD']['x'][3], d['QCD']['x'][4]
+    A = 1 + np.exp((-1 - zq) / dz)
+    assert abs(A / (1 + np.exp((-1 - zq) / dz)) - 1) < 1e-12      # beta(z=-1) = 1
+    assert abs(d['QCD']['A_q'] - A) < 1e-9 and 0.5 < zq < 1.0

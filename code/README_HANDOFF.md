@@ -1472,7 +1472,7 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v272 edge: P(random phase as close to edge as electron) = 7.7%; neutrinos 37%; no mechanism needed, closed.
 - v273 quarksign: one-negative patterns give Q 0.82-1.53 (nearest 0.155 off); leptons-only; closed.
 - v274 quarkrun: at 1.2e19 GeV Q_u 0.894, Q_d 0.736 (nearest 0.069 off); QCD cancels in Q, only y_t moves ratios; closed.
-- v275 qcdde: rho_DE = alpha H: delta chi2 +264 (excluded); +beta H^2 no help; size c ~ 0.1 borderline. Refined Zhitnitsky model open.
+- v275 qcdde: rho_DE = alpha H: delta chi2 +264 (excluded); +beta H^2 no help; size c ~ 0.1 borderline. Refined Zhitnitsky model: v283.
 - v276 chargeq (paper): compact U(1) -> rational charges; anomalies + Majorana nu_R -> q_p = -q_e, q_n = 0 exactly; Majorana not forced. Partial.
 - v277 majorana: M1/M2 degenerate pairs, M3 no fit with 3 extra params; Dirac reading native; v276 route unsupported; neutrality open. DECIDED: Majorana adopted (fork NU1); neutrino structure incomplete (open problem NU1).
 - v278 reflect: M_R = M P_j (triangle reflection) -> m_nu = H^2 P / M, masses lambda^2 to 2e-14; Q 2/3; M 6.1e14 GeV (y=1); m_bb 1.7-3.9 meV; PMNS still unexplained.
@@ -1480,3 +1480,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v280 radbreak: breaking 0.025-1.7% (y 0.1-1) but CP ~1e-28; H* = P H P exact (generalized CP); eta < 1e-30. FAIL; outside CP input needed.
 - v281 gcpmix: J = 0 (1e-15) for the P-preserving rotation family; best fit s12^2 1e-4 (-47 sigma), s23^2 0.023 (-26 sigma). Partial.
 - v282 joint: R between Dirac circulant and reflection M_R, 4 params / 5 observables: chi2 2010. FAIL; mixing and CP are inputs.
+- v283 qcdde2: refined QCD-DE rho = 3 Hbar H beta(z)/8piG: delta chi2 -7.89 (CPL -6.64); z_q 0.78, dz_q 0.73, Hbar 57.6; switched-constant control -3.05; cbar_H 0.44 (100 MeV). PASS, borrowed; fork DE3 open.
