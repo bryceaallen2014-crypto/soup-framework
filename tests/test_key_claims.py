@@ -239,3 +239,8 @@ def test_v312_pushout():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'pushout.json')))
     assert not d['B1'] and d['P1_killed'] and not d['B2'] and d['P2_best']['delta_chi2'] < -7
+
+def test_v313_everyw():
+    import json, os, math
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'everyw.json')))
+    assert d['E1_killed'] and abs(d['c2'] - 1 / (2 * math.log(3))) < 1e-12 and d['delta_chi2'] > 9

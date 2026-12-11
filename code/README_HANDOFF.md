@@ -1514,3 +1514,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v310 ratede: R1 best tau 20 Gyr +0.80; R2 floor 0.52 + rate, tau 12 Gyr: -7.61 (Q2 PASS); share-max field buggy, corrected in json.
 - v311 bunchsign: PS f(t), lag 0.1-20 Gyr: f_lag'' < 0 today always -> p > 0 for medium dragged in: FAIL (reversed sign: w0 -0.92, rho<0 by z~1).
 - v312 pushout: pure pushed-out best +618 (killed); floor + 7.6% ripple -7.31 (B2 FAIL as worded, share < 0.1).
+- v313 everyw: R-B Li HDE at fixed c = 0.6746 (trit equipartition): +47.3 killed; R-A local -> w = -1 exactly (analytic).

@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v312, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v313, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v312; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v313; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -75,6 +75,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   black-hole particle-making gives delta chi2 +54 vs LambdaCDM; growing share <= ~25% at 2 sigma (problems/EX1_expansion_from_particle_making.md).
   v310 PARTIAL: tension built at the particle-making RATE and relaxing (tau 12 Gyr) plus a constant floor fits as well as QCD dark
   energy (-7.61 vs -7.89); predicts 0.65/0.60 of today at z 2.5/3 vs QCD 0.43/0.28. FORK DE4 pending.
+- v313 (dark energy as the boundary running through all space): local reading gives w = -1 EXACTLY (a true cosmological constant,
+  value an input); the own-cosmic-horizon reading (c^2 = 1/(2 ln 3), no free number) is killed (+47.3). DECISION PENDING: record
+  dark energy as uniform boundary tension (Lambda, input) with rivals for any drift; close EX1, EX2.
 - NEW THREAD EX2 (user, 11 Dec 14:36): dark energy as the lag of a bunched, nearly incompressible medium. Design note
   problems/EX2_medium_bunching.md: static bunching averages to ZERO (von Laue/virial); only the lag gives pressure, p = (1/6V) d2I/dt2;
   sign is negative only while inflow to clumps speeds up. v311 K1 FAIL: collapse has been slowing for ~10 Gyr, so the pressure is

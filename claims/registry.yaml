@@ -1128,3 +1128,9 @@ claims:
     preregistration: code/pushout_predeclared.md
     sha256: 174b1178145bdf6e5985f02c825c676ec07637c6389e918398eacfa455b4814f
     summary: "FAIL. B1 killed: pure pushed-out dark energy best delta chi2 +618 vs LambdaCDM (tau 2 Gyr; -3.9x today's at z 2). B2 FAIL as worded: floor + small pushed-out part fits (-7.31, tau 2 Gyr, close to QCD -7.89 and v310 -7.61) but share only 0.076 < 0.1 bar. Only a ~5-8% ripple allowed; three mechanisms fit the same low-z feature equally."
+  - id: v313
+    title: "Does a 2D-3D boundary running through every point give dark energy that never thins out (w = -1)?"
+    result: partial
+    preregistration: code/everyw_predeclared.md
+    sha256: ce2782ba1fe6c47e12287ab540593b86ca466e1190fe6153b7c9dd893e0d3a84
+    summary: "PARTIAL. R-A (local horizons through every point): w = -1 exactly by symmetry, drift <~ 1e-122 (v255) - a true cosmological constant, value an input. R-B (each point's own cosmic horizon, trit equipartition, c^2 = 1/(2 ln 3) fixed): delta chi2 +47.3 vs LambdaCDM, w -1.16 today, -0.81 at z 1 - killed. Boundary-everywhere dark energy = Lambda; cannot produce DESI's drift."

@@ -144,3 +144,13 @@ fork DE3). Explained: its size to an order of magnitude (Hbar ~ Lambda_QCD^3/M_p
 Inputs: Hbar (cube-sensitive coefficient), switch epoch z_q and width dz_q (v285: not derivable from the adiabatic condition).
 Live test: prediction 7 (fading dark energy, v284) with kill lines K1-K3; rerun code/qcdde2.py unchanged on DESI DR3 for K2.
 DE3 variant budget: 2 of 3 used; the last is reserved for a new reason (e.g. a QCD computation of the suppression), not for fitting.
+
+## v313 (pre-registered, code/everyw_predeclared.md, SHA on file; code/everyw.py, everyw.json): boundary everywhere -> w = -1? - PARTIAL
+Reading under test (user, 11 Dec 15:29-15:33): dark energy = the uniform tension of the 2D-3D boundary running through all of space.
+- R-A (local horizons through every point, Jacobson-style): w = -1 EXACTLY by symmetry (the tension is the same in every frame);
+  drift only from Planck-scale ledger detail, <~ (H l_P)^2 ~ 1e-122 (v255). Never thins out - a true cosmological constant.
+- R-B (each point's own cosmic horizon, trit equipartition): c^2 = 1/(2 ln 3) fixed, no free number. KILLED: delta chi2 +47.3 vs
+  LambdaCDM (BAO +18, CMB +14); w = -1.16 today, -0.81 at z 1 - it thins and drifts the wrong way (as v251).
+Reading: "the boundary is everywhere" gives dark energy that never thins out only in the LOCAL reading, and then it is exactly a
+cosmological constant (value an input). It cannot produce DESI's drift; if the drift is confirmed, one of the rivals (QCD v283,
+particle-making v310, the 4 Dec dark-matter drain) must carry it on top.
