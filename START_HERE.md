@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v286, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v287, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -12,7 +12,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (10 Dec 2026, v286; full list in CORE_MODEL.md section V5)
+## Current state at a glance (10 Dec 2026, v287; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -35,7 +35,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v286 (B2, paper): Gyre's only native CP source is the sense of a twist slip. Electroweak axiogenesis (~5e5 slips) and the Dec 6
   helicity route fail; one EARLY slip at Majorana nu_R washout freeze-out works (M1 ~ 2-5e10 GeV) with four costs. Accommodated, not
   predicted (problems/B2_matter_excess.md).
-- Open threads worth taking up next: B2 sign (transport coefficient -> "matter iff positive CMB rotation"?); quark Y-junction string
+- v287 (B2 sign): route B keeps electroweak axiogenesis's sign (robust); M1 ~ 5e10-3e11 GeV. With candidate principle P-light (twist
+  couples to light only) + same-sense slips: matter iff beta > 0 - CONSISTENT with data. PENDING USER: adopt P-light; accept an early slip.
+- Open threads worth taking up next: B2 decisions (above); quark Y-junction string
   tension / proton radius from the knot stiffness.
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

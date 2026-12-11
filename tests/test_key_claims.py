@@ -90,3 +90,10 @@ def test_v286_b2_slip_routes():
     assert d['S1']['grade'] == 'FAIL' and d['S1']['k_req'] > 1e5
     assert d['S2']['grade'].startswith('PASS') and 1e10 < d['S2']['M1_req_GeV']['5'] < d['S2']['M1_req_GeV']['10'] < 1e11
     assert d['S3']['grade'] == 'FAIL'
+
+def test_v287_b2_sign():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'b2sign.json')))
+    assert d['T1_pass_7279'] and d['T1_pass_2879']
+    assert d['T2_sigma_robust'] and d['sigma'] == 1 and d['T4'] == 'CONSISTENT'
+    assert all(d[k]['Y'] == '0' for k in d if k.startswith('T2_') and isinstance(d[k], dict))

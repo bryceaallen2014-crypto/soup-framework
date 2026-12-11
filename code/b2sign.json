@@ -1,0 +1,41 @@
+{
+ "T1_EW": {
+  "B_over_S": "72/79",
+  "L_over_S": "72/79",
+  "Y": "0"
+ },
+ "T1_pass_7279": true,
+ "T1_unbiased_B_over_BmL": "28/79",
+ "T1_pass_2879": true,
+ "T2_main": {
+  "BmL_over_S": "92/123",
+  "Bfinal_over_S": "2576/9717",
+  "Y": "0",
+  "sigma": 1,
+  "c_eff": 0.04418373297657027
+ },
+ "T2_a_s_mu_fast": {
+  "BmL_over_S": "40/51",
+  "Bfinal_over_S": "1120/4029",
+  "Y": "0",
+  "sigma": 1,
+  "c_eff": 0.04633076859435757
+ },
+ "T2_b_tau_only": {
+  "BmL_over_S": "92/383",
+  "Bfinal_over_S": "2576/30257",
+  "Y": "0",
+  "sigma": 1,
+  "c_eff": 0.014189553932423351
+ },
+ "T2_c_emu_only": {
+  "BmL_over_S": "528/887",
+  "Bfinal_over_S": "14784/70073",
+  "Y": "0",
+  "sigma": 1,
+  "c_eff": 0.03516332967048649
+ },
+ "T2_sigma_robust": true,
+ "sigma": 1,
+ "T4": "CONSISTENT"
+}

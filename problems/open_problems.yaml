@@ -225,9 +225,9 @@ problems:
   - id: B2
     title: "Matter excess from knot handedness / the twist slip (Gyre's own CP source)"
     status: partial
-    evidence: [v279, v280, v282, v286]
+    evidence: [v279, v280, v282, v286, v287]
     depends_on: [NU1]
     kill_test: "v286 paper: only the slip's sense is a native CPT-odd source; electroweak axiogenesis (~5e5 slips) and the Dec 6 helicity route (slip 1e-7 of a thermal time) fail; surviving route = one early slip at Majorana nu_R washout freeze-out, M1 ~ 2-5e10 GeV."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "problems/B2_matter_excess.md. Route B (wash-in type) alive with four costs (early slip, SU(2)_W coupling, timing coincidence, reheating > ~M1). Accommodated, not predicted. Next: compute the sign of the transport coefficient - a fixed sign would make 'matter iff positive CMB rotation' a failable same-sense relation."
+    next: "problems/B2_matter_excess.md. Route B (wash-in type) alive with four costs (early slip, SU(2)_W coupling, timing coincidence, reheating > ~M1). Accommodated, not predicted. v287: sign computed - route B has the same transport sign as EW axiogenesis (robust, 4 regimes; c 0.014-0.046 -> M1 ~5e10-3e11 GeV). With candidate principle P-light (twist couples to light only; c_W/c_Y = tan^2 theta_W) and same-sense slips: matter iff beta > 0 - CONSISTENT with data. PENDING USER: adopt P-light? accept an early slip?"

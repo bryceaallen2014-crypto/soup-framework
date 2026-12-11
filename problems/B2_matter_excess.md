@@ -30,3 +30,17 @@ Pause and analyse.
   acceptable in the snowglobe picture (the late slip is one bubble wall, v246)?
 - Decision: route B recorded as the surviving candidate; matter excess stays ACCOMMODATED (not predicted) until a failable
   prediction exists. Routes A and C closed.
+
+## v287 (pre-registered, code/b2sign_predeclared.md, SHA on file; code/b2sign.py, b2sign.json): sign check - CONSISTENT
+Literature (disclosed): arXiv 2609.25202 "Cosmic Birefringence and Axiogenesis" ties beta's sign to Y_B's: beta = -(alpha c_gamma/4 pi)
+(theta_0 - theta_LSS), c_gamma = c_Y + c_W, electroweak axiogenesis c_B = -(12/79) c_W (+ direct fermion couplings; none in Gyre).
+CMB convention: beta > 0 = clockwise on the sky.
+- T1 PASS: own chemical-equilibrium solver reproduces 72/79 (= 6 x 12/79) and the standard B = 28/79 (B - L) exactly.
+- T2: route B (Majorana nu_R washout at T ~ 1e10 GeV) has the SAME sign as electroweak axiogenesis in all four flavour regimes - robust.
+  Its transport coefficient is smaller than v286 assumed (c = 0.014-0.046, not 0.1): M1 ~ 5e10-3e11 GeV (sphalerons still active).
+- T3: Gyre does not by itself fix sign(c_W) relative to c_gamma. Candidate principle P-light: "the twist couples to light only" (no
+  Z-photon coupling) gives c_W/c_Y = tan^2 theta_W > 0, the same sign.
+- T4 CONSISTENT: with P-light and same-sense slips (v232), positive beta goes with matter - both observed. A one-bit postdiction (50% prior);
+  it could have failed. Kill line: a precise measurement of NEGATIVE beta kills route B with P-light.
+To finish this thread: the user decides P-light (adopt -> route B becomes Gyre's matter-excess mechanism with a failable sign rule;
+reject -> B2 stays accommodated with the sign undetermined), and whether a second, early slip is acceptable (v286 question).

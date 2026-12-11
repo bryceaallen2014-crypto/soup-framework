@@ -40,6 +40,8 @@
   ingredient fails (chi2 2010) - lepton mixing, leptonic CP and the leptogenesis CP source are INPUTS (thread closed).
   v286 (B2): Gyre's own CP source is the sense of a twist slip; one EARLY slip at the Majorana nu_R washout freeze-out (M1 ~ 2-5e10 GeV)
   can make the matter excess (wash-in type) - costs: early slip, SU(2)_W coupling, timing coincidence. Accommodated, not predicted.
+  v287: sign check CONSISTENT - with candidate principle P-light (twist couples to light only) and same-sense slips, matter goes with
+  beta > 0 (robust transport sign; M1 ~ 5e10-3e11 GeV). P-light awaits the user.
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).
