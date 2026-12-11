@@ -75,7 +75,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v306 PASS: rebuilt from the whole surface, the honeycomb leaks no direction (anisotropy ~ (ka)^2, scale 1.2e20 GeV). Next: trit amplitudes.
   v307 PARTIAL: one trit per cell gives noise 0.22 (E/5.8e18 GeV); worst case misses the foam bound by 1.35x, realistic passes.
   v308: a dithered trit code makes the noise second order (0.06 (E/5.8e18 GeV)^2; 17 orders under the bound at 30 GeV); FAIL as worded
-  only (bar written for linear noise). Kill test 2 physically cleared with a dithered code (a choice, not derived).
+  only (bar written for linear noise). Kill test 2 ACCEPTED as cleared (user, 01:03; dithered code, a choice). HB1 PAUSED: kill tests 3, 4 open.
 - KN1 (knot scale) and CF1 (confinement) CLOSED (user, 11 Dec 00:45): Skyrme knot and QCD borrowed; leads recorded (one-loop knot,
   colour horizon, Z3 Y-junction).
 - CORE_MODEL V5 re-audited 11 Dec 2026 (state v305): Lambda/DE3 contradiction fixed, smoothing window, hierarchy wording, inputs list.

@@ -55,3 +55,6 @@ Ternary error diffusion (sigma-delta) along a serpentine path over the cells, in
 Reading: graded FAIL as worded (the bar was misdesigned, as recorded). Physically, a dithered trit ledger stores a field with noise
 ~0.06 (E / 5.8e18 GeV)^2 per wavelength - invisible even in the worst case. The dithered code is a choice the ledger would have to
 make, not derived from the three-state rule.
+
+## DECISION (user, 11 Dec 2026 01:03): kill test 2 accepted as CLEARED, with the condition that the ledger stores fields with a
+dithered (error-diffusion) trit code - a choice, not derived. HB1 PAUSED after v308; open: kill test 3 (light, fermions), 4 (Higgs size).
