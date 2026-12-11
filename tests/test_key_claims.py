@@ -219,3 +219,8 @@ def test_v308_hbdither():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbdither.json')))
     assert d['D0'] and not d['D1'] and d['D2'] and d['p'] > 1.8 and d['reduction_at_f64'] > 10
+
+def test_v309_makede():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'makede.json')))
+    assert not d['P1'] and d['M1_killed_3sigma'] and not d['P2'] and d['M1']['delta_chi2'] > 9

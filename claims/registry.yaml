@@ -1104,3 +1104,9 @@ claims:
     preregistration: code/hbdither_predeclared.md
     sha256: ddae21d66828ddd7e0f66a894bfa8884f88e3f38dee629a29b5c6895a8012aff
     summary: "FAIL as worded (D1); physically clean. D0 PASS: sigma = 0.060 (ka)^1.97 (38x below v307 at finest grid; noise now second order). D1: E_N = 5.83e18/c^(1/p) = 2.4e19 < 3.4e19 GeV - but with p ~ 2 that is a quadratic scale compared with a linear bound (criterion written for p = 1; wording flaw). D2 PASS: worst-case noise at 30 GeV 5.8e-36 vs foam line 8.8e-19. Dithered code is a choice, not derived."
+  - id: v309
+    title: "Does dark energy track cumulative cosmic particle-making (star formation, black-hole growth)?"
+    result: failed
+    preregistration: code/makede_predeclared.md
+    sha256: d6bf36e24328bc6d4a90881061c5ff769a59ac513d10cebb007e67394a025da9
+    summary: "FAIL. M1 (all dark energy proportional to cumulative stellar mass formed, Madau-Dickinson): delta chi2 +54.0 vs LambdaCDM (BAO +17, CMB +8, SN +29) - kill line (+9) crossed, >7 sigma. M2 (floor + growing part): best fit pure floor (f0 = 1.00); growing share <= ~25% at 2 sigma. Energy multiplier needed ~1.4e5 x all starlight. Particle-making is at most a minor part of dark energy."

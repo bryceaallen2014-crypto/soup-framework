@@ -1510,3 +1510,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v306 hbleak: honeycomb sphere Kirchhoff rebuild; A ~ (ka)^1.99, c2 <= 2.3e-3, E_A 1.2e20 GeV: PASS (HB1 kill test 1).
 - v307 hbtrit: stochastic trits, sigma 0.219 (ka)^1.03; strict E_N 2.5e19 < 3.4e19 GeV (T1 FAIL), path-averaged PASS: PARTIAL.
 - v308 hbdither: sigma-delta trits, sigma 0.060 (ka)^1.97, 38x better; D1 FAIL as worded (quadratic vs linear bar), D2 PASS.
+- v309 makede: rho_DE ~ cumulative SFH: delta chi2 +54.0 (killed); floor+growth best f0 = 1, growing share <= ~25% (2 sigma).

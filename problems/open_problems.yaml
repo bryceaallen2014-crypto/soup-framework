@@ -259,6 +259,15 @@ problems:
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
     next: "v307 PARTIAL: trit noise 0.22 ka; worst-case coherent reading misses the stochastic-foam bound by 1.35x, realistic reading passes by 1e21. v308: dithered trit code makes the noise second order (0.060 (ka)^1.97; 5.8e-36 at 30 GeV, 17 orders under the foam line) - graded FAIL as worded (bar written for linear noise). Kill test 2 accepted as cleared (user, 11 Dec 01:03; dithered-code condition). HB1 PAUSED; next: kill test 3 (light) or 4 (Higgs size)."
+  - id: EX1
+    title: "Does making particles (stars, black holes, Schwinger-level events) drive the expansion?"
+    status: partial
+    evidence: [v309]
+    depends_on: []
+    kill_test: "v309: dark energy proportional to cumulative particle-making gives delta chi2 +54 vs LambdaCDM (excluded); growing share <= ~25% at 2 sigma."
+    variants_used: 0
+    rank: {payoff: 2, odds: 1, cost: 1}
+    next: "problems/EX1_expansion_from_particle_making.md. Pending user: close EX1, or test a variant where tension tracks the particle-making RATE (decays after) instead of the cumulative amount."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial
