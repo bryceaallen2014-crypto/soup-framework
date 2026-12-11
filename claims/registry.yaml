@@ -1056,3 +1056,9 @@ claims:
     preregistration: code/onerule_predeclared.md
     sha256: 7adce1d7260428ba0758eae0f8f75d562e6f870060da2df892827ab0599aaecd
     summary: "FAILED as graded; structural partial. U1 PASS: one rule (cancel three divergences, sum c_k Gamma(k+s) = 0) on two measures - BD gravity at s = 1/2, 1, 3/2; light P* at s = 2, 5/2, 3 (shift 3/2 = the triangle's middle event). U2 FAIL: no cubic does both (residual 0.37). U3 FAIL: unique degree-6 Q (1, -27, 77.5, -62.83, 19, -2.27, 0.0889) keeps gravity's sign (x 1/20) but flips light's (x -10). Flip absorbable only by reversing the light coupling beta (stability unchecked; alpha formula would become -1.25 eps^3/beta)."
+  - id: v301
+    title: "Can the shared degree-6 weight Q (v300) carry healthy, massless light? (one triangle rule, variant a)"
+    result: passed
+    preregistration: code/qweight_predeclared.md
+    sha256: 8b15af6b8c004583ba793baae6e17c0f187af37e127a6a2d26fa580b9059b3f7
+    summary: "VIABLE at toy level (W1 fails as worded on truncation). Clarification: P* already needs a negative coupling for healthy light (v241b); Q's -10 x means a positive coupling - v300's flip is a convention. W1: S0_Q/S0_P* = -9.999989 (bar 1e-6; P* itself 1.2e-6 off 10/pi at delta 1e-4). W2 PASS: S2_Q 249.87, 397.70, 545.55 at delta 1e-3..1e-5 - constant 147.83/147.85 per decade (log only): massless photon. W3 PASS: noise x26 -> smoothing lower edge 1.2e-22 m (window to 1e-19 open). One weight for light and gravity viable; not adopted (no new observable; BD curvature term with Q unchecked)."

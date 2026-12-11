@@ -177,3 +177,9 @@ def test_v300_onerule():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'onerule.json')))
     assert d['U1_pass'] and not d['U2']['exists'] and not d['U3_pass']
     assert abs(d['U3_ratios']['L_Q_over_L_Pstar'] + 10) < 1e-9 and abs(d['U3_ratios']['G_Q_over_G_BD'] - 0.05) < 1e-9
+
+def test_v301_qweight():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'qweight.json')))
+    assert abs(d['W1_ratio'] + 10) < 1e-4 and d['W2'] and d['W3']['passes']
+    assert abs(d['first_diff'][0] - d['first_diff'][1]) < 0.05

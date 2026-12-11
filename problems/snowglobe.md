@@ -283,3 +283,15 @@ Pause and analyse.
   cancelling principle on each object's own measure - as the honest unification.
 - Questions for you: try (a), or record (b)?
 - Decision (pending): literal one-weight unification fails as graded; "one rule, shifted by the triangle's middle event" recorded.
+
+## v301 (pre-registered, code/qweight_predeclared.md, SHA on file; code/qweight.py, qweight.json): one weight for light AND gravity - VIABLE at toy level
+Clarified first: with P* healthy light already needs a negative overall coupling (v241b); Q's light term is -10 x P*'s, so with Q the
+healthy sign needs a positive coupling. v300's "flip" is a convention; light and gravity keep separate couplings.
+- W1 (fails as worded, truncation): S0_Q / S0_P* = -9.999989 (bar 1e-6 relative; P* itself sits 1.2e-6 from 10/pi at delta 1e-4).
+- W2 PASS: massless photon - the wave term grows by a constant 147.83 -> 147.85 per decade (log running only; second difference 0.013);
+  the log correction per unit Maxwell strength is ~2x P*'s.
+- W3 PASS: single-sprinkling noise ~26x P*'s; the smoothing length's lower edge moves from 5.1e-23 m to 1.2e-22 m (window to 1e-19 m open).
+Meaning: ONE weight Q (cancelling all six divergences) can give both Maxwell light (healthy with positive coupling, massless) and the
+Benincasa-Dowker gravity structure (same sign, 1/20 strength - proxy only). The user's "one triangle rule" is viable at toy level.
+Not adopted (moratorium): it predicts nothing new observable - alpha's formula becomes alpha = -1.25 eps^3 / beta (beta > 0) and the
+smoothing window shifts to ~1.2e-22 - 1e-19 m. Gravity's curvature (R) term with Q is not yet checked.

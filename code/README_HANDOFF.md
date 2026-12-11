@@ -1500,3 +1500,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v298 onefield: screening 0.71 fm (m_eff 279 MeV, 2.8e26 x limit); chiral-limit field falloff r^-5.88; no superposition. FAIL.
 - v299 swerves: point-particle swerves excluded (1e59-1e118); smoothed fields k ~ l^-4.76, l_min 5.1e-23 m (1.3e-23 at N^-0.5). PASS; window ~5e-23..1e-19 m.
 - v300 onerule: BD zero at s .5/1/1.5, P* at 2/2.5/3; cubic residual 0.37; degree-6 Q: G x 0.05, L x -10 (sign flip). FAIL as graded.
+- v301 qweight: S0_Q/S0_P* -9.999989; S2_Q +147.8/decade (log only, massless); noise x26 -> l_min 1.2e-22 m. Viable, not adopted. (80-digit run ~25 min, background.)
