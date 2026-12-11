@@ -114,3 +114,15 @@ Meaning: one circulant rule covers both lepton families; they differ only in whi
 - A random phase lands that close 7.7% of the time (E1); the neutrinos' lightest state is ordinary (37%, E2).
 - Decision (rule fixed in advance): nothing to explain. The charged-lepton mass hierarchy is not fine-tuned once written as a phase;
   no formula for the offset will be sought.
+
+
+## v273 (pre-registered, code/quarksign_predeclared.md, SHA on file): signed roots for quarks - FAIL; quark thread closed
+(code/quarksign.py, quarksign.json; v226's mass sets)
+- With one negative root (the neutrino-style window), every quark pattern misses 2/3 by at least 0.155: flipping the lightest root
+  moves Q further from 2/3 (u,c,t 0.86-0.90; d,s,b 0.82-0.83), flipping a heavier root overshoots (1.13-1.53).
+Pause and analyse.
+- Diagnosis: the r = sqrt2 circulant (Q = 2/3 for any signs) cannot fit quark masses; quarks would need a different amplitude r.
+- Possible fixes: a quark-specific r (an extra input, not a derivation); colour or strong-force corrections to the masses
+  (scheme-dependent, untested here).
+- Questions for you: none.
+- Decision: close the quark thread. The three-state Koide rule, with phase windows, covers leptons only (v226, v273).

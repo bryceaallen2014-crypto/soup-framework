@@ -1470,3 +1470,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v270 linewidth: f_abs 0.06 (a=0) -> 0.28 (0.8) -> 0.70 (0.9) -> 1 (>=0.93); graded bar fails; separations 72 sigma (3G, 0.8), 300 (LISA, 0.9), 0 (0.99). H prediction restated with spin window.
 - v271 spincensus: GWTC-4 chi_A peak 0.35, 99th pct 0.92 -> 3G routine; LISA blind under a98, possible if hosts < 2e6 Msun spin slower.
 - v272 edge: P(random phase as close to edge as electron) = 7.7%; neutrinos 37%; no mechanism needed, closed.
+- v273 quarksign: one-negative patterns give Q 0.82-1.53 (nearest 0.155 off); leptons-only; closed.

@@ -888,3 +888,9 @@ claims:
     preregistration: code/edge_predeclared.md
     sha256: 9daa45028b9b203e33ada537cdc523d75bff8f741ca983da37d958c0ea0378c6
     summary: "PASSED (as expected): no mechanism needed; thread closed by the pre-set rule. Near the edge the electron's eigenvalue factor is linear in the distance and m_e ~ factor^2, so the tiny ratio m_e/m_tau ~ 3e-4 costs only a modest phase offset (0.040 of a 2.09 period). E1: a uniform random phase gives a lightest factor as small as the electron's (0.0404) 7.7% of the time. E2: for neutrinos (lightest factor 0.191 of M) 37%. Both > 1%: the charged-lepton hierarchy is not fine-tuned in phase terms; no formula for the offset is sought (look-elsewhere rule). Limit: the uniform prior is a choice."
+  - id: v273
+    title: "Do signed circulant roots (v269's phase windows) bring the quarks to Q = 2/3? (numerics)"
+    result: failed
+    preregistration: code/quarksign_predeclared.md
+    sha256: ea028bfafefae2ac6475f5fc214b278c1e2955ac3e30429e07df578ed5e522b8
+    summary: "FAILED (as predicted); quark thread closed - the three-state circulant with r = sqrt2 is leptons-only. v226's mass sets, one negative root at a time: (u,c,t) 0.86 / 0.90 (u negative), 1.20 / 1.13 (c), 1.21 / 1.14 (t); (d,s,b) 0.82 / 0.83 (d), 1.31 / 1.28 (s), 1.53 / 1.47 (b) - nearest 0.155 from 2/3. Flipping the lightest root moves Q away from 2/3; flipping a heavier root overshoots. Random log-uniform triplets hit within 0.01 with some one-negative pattern 2.9% of the time (no hit here anyway). Meaning: quarks would need a different circulant amplitude (r != sqrt2) - a separate input, consistent with colour and strong-force corrections making quark masses scheme-dependent. Limits: quark masses scheme-dependent."
