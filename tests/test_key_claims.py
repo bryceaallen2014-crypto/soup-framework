@@ -294,3 +294,8 @@ def test_v323_epknot():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'epknot.json')))
     assert d['E1'] and d['E2']['eps_bound'] < 1e-11
+
+def test_v324_everpresent():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'everpresent.json')))
+    assert d['E3'] == 'EXCLUDED' and not d['E1'] and abs(d['sanity_LCDM_as_realization_delta_chi2']) < 0.1

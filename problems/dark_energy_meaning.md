@@ -154,3 +154,16 @@ Reading under test (user, 11 Dec 15:29-15:33): dark energy = the uniform tension
 Reading: "the boundary is everywhere" gives dark energy that never thins out only in the LOCAL reading, and then it is exactly a
 cosmological constant (value an input). It cannot produce DESI's drift; if the drift is confirmed, one of the rivals (QCD v283,
 particle-making v310, the 4 Dec dark-matter drain) must carry it on top.
+
+## v324 (pre-registered, code/everpresent_predeclared.md, SHA on file; code/everpresent.py, everpresent.json): Everpresent Lambda - EXCLUDED (Model 2, published alpha, mu)
+Dark energy fluctuating with the randomness of the spacetime events (Sorkin; Zwane-Afshordi-Sorkin Model 2, alpha 0.8824, mu 0.9804),
+500 realizations conditioned on today's value, vs DESI DR2 + Planck (compressed) + Pantheon+. Sanity: LambdaCDM written as a
+realization gives delta chi2 -0.01 (code correct).
+- E1 FAIL: median delta chi2 +4.4e5; even the best 1% are worse than LambdaCDM by > +2,900.
+- E3 EXCLUDED: 0 of 500 within +9 (bar for "viable" 5%, "excluded" < 0.1%).
+- E2 (reported): the best realization, refitted, is still +274. Typical realizations put dark energy at tens of percent of the total -
+  positive or negative - at z ~ 2-1100, which the CMB distance and DESI's ruler reject.
+Reading: at the published fluctuation size, a randomly flickering dark energy is far too loud for today's data (DESI DR2 is much
+tighter than the BAO used in 2017). Only a much smaller amplitude - well below the natural causal-set size - could survive, and then it
+is close to a constant. This supports v313's choice: the boundary tension is constant; the grains' static shows up in the CMB spectrum
+(prediction 8), not as a flickering Lambda. Consistent with Gyre's own grain-noise versions (v216-v220: too loud early).

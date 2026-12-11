@@ -1194,3 +1194,9 @@ claims:
     preregistration: code/epknot_predeclared.md
     sha256: ed63c589e0722afbd752e7f30d9f7ef994019abcb0805f5b70f3e882222d6271
     summary: "PASS (structural). Every Gyre field lives on the same causal order, which fixes one metric and one light cone; different smoothing lengths add only frame-free higher-derivative corrections. So all energy falls identically. A knot field with its own speed c(1+eps) would need eps < 1.6e-12 (MICROSCOPE eta < 2.7e-15, Ti/Pt binding difference 8.5e-4). Consequence of the causal-set foundation, not a new number."
+  - id: v324
+    title: "Everpresent Lambda (dark energy fluctuating with the randomness of spacetime events; Zwane-Afshordi-Sorkin Model 2) vs DESI DR2 + Planck + Pantheon+"
+    result: failed
+    preregistration: code/everpresent_predeclared.md
+    sha256: c4413bcffb2d351a6a08f3b6c7af44f72f55c362a0a2bed3a610be8f72c3e3e9
+    summary: "EXCLUDED. 500 realizations at the published alpha 0.8824, mu 0.9804, conditioned on today's value: median delta chi2 +4.4e5, best 1% > +2,900, 0/500 within +9; best realization refitted +274. Sanity: LambdaCDM as a realization -0.01. Flickering dark energy at the natural size is far too loud for DESI DR2; supports v313's constant boundary tension."

@@ -1525,3 +1525,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v321 parafermion: ln3/S ~ 1e-79 (10 Msun), e^-S suppression, S=10 at 2e-8 kg: UNOBSERVABLE (third label says 1e15 kg, computed 1e12).
 - v322 ladder26: J 0.277+-0.057: rung1 1.2 sigma, sign 4.9 sigma: PASS; Planck block prefers rung 2; alpha/6 LR 2.0.
 - v323 epknot: one causal order -> one light cone for all fields: EP structural (PASS); eps < 1.6e-12 if violated.
+- v324 everpresent: Model 2 GP (alpha .8824, mu .9804), 500 draws: median +4.4e5, 0 within +9, best refit +274: EXCLUDED.
