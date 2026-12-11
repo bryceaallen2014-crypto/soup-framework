@@ -261,3 +261,13 @@ planar (m = +-l) about their shared axis - the opposite shape. The wall does not
 fades for f below its maximum, so nothing on the CMB separates one bubble from a global slip.
 THREAD STATUS (0.209 deg): complete short of new data. Testable: rotation on the 0.2091 deg ladder; LiteBIRD ratio 1; the radio step
 (4-6e5 sources); twist scale f < 7e15 GeV. Untestable in practice: bubble vs global slip. Assumed: why a slip (bubble rate ~H0^4).
+
+## v322 (pre-registered, code/ladder26_predeclared.md, SHA on file; code/ladder26.py, ladder26.json): the ladder vs 2025-26 data - PASS
+- L1 PASS: joint ACT DR6 x Planck (arXiv 2608.06480) 0.277 +- 0.057 deg is 1.2 sigma from rung 1 (0.2091); rung 0 at 4.9 sigma, rung 2
+  at 2.5 sigma. Equal-prior probabilities: n = 1 0.91, n = 2 0.09.
+- L2 PASS: positive at 4.9 sigma (the sign predicted by P-light / route B, v287).
+- Per data set: ACT DR6 alone 0.215 +- 0.074 (n = 1 0.96); ACT x ACT 0.207 +- 0.073 (0.97); WMAP9 + Planck PR4 0.342 +- 0.093
+  (n = 2 0.66); Planck block 0.387 +- 0.094 (n = 2 0.82). The ground-based data sit on rung 1; Planck leans to rung 2.
+- L3: the alpha/6 rival ladder's rung 4 (0.279) matches the joint value (likelihood ratio 2.0 - not significant). Telling 0.2091 from
+  0.2788 at 3 sigma needs sigma < 0.023 deg (Simons Observatory / LiteBIRD class, calibration-limited).
+- L4: sharpened kill lines recorded on the prediction sheet.

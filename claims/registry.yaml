@@ -1182,3 +1182,9 @@ claims:
     preregistration: code/parafermion_predeclared.md
     sha256: 4027d365a6729bda3cdfb5ffb7111a5394107ad0e543138d7f0a6ee98fb19018
     summary: "UNOBSERVABLE (lead closed). Topological entropy shift ln 3 is 1e-79 of a 10 Msun black hole's entropy (4e-41 for a 1e12 kg one); area step 4 ln 3 counts states, not statistics (prediction 6 unchanged); Hawking-radiation effects suppressed by e^-S; statistics matter only near 2e-8 kg. Only the cell COUNT can show."
+  - id: v322
+    title: "Prediction 1 (beta = alpha/2 = 0.2091 deg ladder, positive) vs 2025-2026 birefringence data"
+    result: passed
+    preregistration: code/ladder26_predeclared.md
+    sha256: e81f1ebf773564152ed747c5872f615e331cd1f53adb0becdc2c7efcf97942b9
+    summary: "PASS. Joint ACT DR6 x Planck 0.277 +- 0.057: rung 1 at 1.2 sigma (P(n=1) 0.91), rung 0 at 4.9 sigma, rung 2 at 2.5 sigma; positive at 4.9 sigma. ACT alone 0.215 +- 0.074 and ACT x ACT 0.207 on rung 1; Planck block 0.387 prefers rung 2 (0.82) - tension to watch. Rival alpha/6 rung 4 (0.279) LR 2.0 over rung 1. Separating 0.2091 from 0.2788 at 3 sigma needs sigma < 0.023 deg. Kill lines sharpened."

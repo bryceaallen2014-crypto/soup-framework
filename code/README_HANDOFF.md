@@ -1523,3 +1523,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v319 hbhiggs: N^-p, 316 tries, nearest 2/15 at 2.0x; BBN drift >= 300x for all p: FAIL. Higgs value an input.
 - v320 hbfermi: FK phase e^{-2pi i/3} (Z3); BKSF exact (qubits); qutrit full-space error 2, frozen-state exact: PASS (possible, not native).
 - v321 parafermion: ln3/S ~ 1e-79 (10 Msun), e^-S suppression, S=10 at 2e-8 kg: UNOBSERVABLE (third label says 1e15 kg, computed 1e12).
+- v322 ladder26: J 0.277+-0.057: rung1 1.2 sigma, sign 4.9 sigma: PASS; Planck block prefers rung 2; alpha/6 LR 2.0.

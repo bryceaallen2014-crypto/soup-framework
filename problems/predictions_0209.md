@@ -5,6 +5,12 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
    off both kills a single full slip.
    SIGN (v287, P-light adopted): beta must be POSITIVE (CMB convention, clockwise) - matter excess and rotation share the slip sense.
    A precise negative beta kills route B + P-light. Now: positive at ~3.4 sigma (ACT DR6).
+   UPDATE v322 (11 Dec 2026, 2025-26 data): joint ACT DR6 x Planck 0.277 +- 0.057 deg - rung 1 at 1.2 sigma (P(n=1) 0.91, n=2 0.09,
+   n=0 1e-5); sign positive at 4.9 sigma. ACT alone 0.215 +- 0.074 and ACT x ACT 0.207 +- 0.073 sit ON rung 1; the Planck block (0.387
+   +- 0.094) prefers rung 2 (0.82) - the ACT/Planck tension is the thing to watch. Rival alpha/6 ladder: rung 4 = 0.279 matches the
+   joint value (likelihood ratio 2.0 over rung 1, not significant). SHARPENED KILL LINES: killed if |beta - 0.2091| > 3 sigma AND the
+   nearest other alpha/2 rung > 3 sigma; confirmed as a ladder only with sigma <= 0.02 deg and beta within 1 sigma of 0.2091 (separating
+   0.2091 from 0.2788 at 3 sigma needs sigma < 0.023 deg).
 2. RATIO: LiteBIRD's reionization-era rotation equals the recombination rotation (ratio 1) for a slip after z ~ 6 (v219, v246: typical
    slip at z ~ 1.3). Ratio 0 would mean an early slip; 0.30 is reading C; anything else kills all readings.
 3. RADIO STEP: polarized radio sources beyond the slip are rotated by 0.209 deg, nearer ones not; 4-6e5 sources needed (v222).

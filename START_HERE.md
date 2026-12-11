@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v321, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v322, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v321; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v322; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -76,6 +76,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   black-hole particle-making gives delta chi2 +54 vs LambdaCDM; growing share <= ~25% at 2 sigma (problems/EX1_expansion_from_particle_making.md).
   v310 PARTIAL: tension built at the particle-making RATE and relaxing (tau 12 Gyr) plus a constant floor fits as well as QCD dark
   energy (-7.61 vs -7.89); predicts 0.65/0.60 of today at z 2.5/3 vs QCD 0.43/0.28. FORK DE4 pending.
+- v322 PASS (prediction 1 vs 2025-26 data): joint ACT x Planck 0.277 +- 0.057 deg, rung 1 at 1.2 sigma, positive at 4.9 sigma;
+  ACT on rung 1, Planck leans to rung 2; telling the ladder from an alpha/6 rival needs sigma < 0.023 deg.
 - HOUSEKEEPING 11 Dec 16:30 (user): HB1, DM1 CLOSED; P4 (dup of B2), D1 (superseded by HB1), LH1 (decided) closed; R1 solved_in_toy.
   Inputs now include the Higgs value and dark matter.
 - v321 (parafermionic horizons): unobservable on every count (entropy shift 1e-79, e^-S suppression); lead closed.

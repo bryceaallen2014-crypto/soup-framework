@@ -284,3 +284,8 @@ def test_v321_parafermion():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'parafermion.json')))
     assert not d['O1_observable'] and not d['O3_observable'] and d['O2_area_step_unchanged']
+
+def test_v322_ladder26():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'ladder26.json')))
+    assert d['L1'] and d['L2'] and d['J_joint_ACTxPlanck']['P_n']['1'] > 0.9
