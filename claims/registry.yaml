@@ -1170,3 +1170,9 @@ claims:
     preregistration: code/hbhiggs_predeclared.md
     sha256: d24ecc8efedff46ac8c7b8dc7e94060756229aa8c380a66a907a66bbce70be4d
     summary: "FAIL. v/M = N^-p over all p = m/n (n <= 16), 2 Planck conventions x 2 counts (N = 9.0e122 Planck areas, 2.0e122 trits): 316 tries, no hit within 5% (nearest p = 2/15, 2.0-2.5x off; look-elsewhere 6.5% per target). H2: any horizon-count rule drifts with cosmic time - Higgs value would change >= 300x since BBN (limit ~10%). Higgs value stays an input. HB1: ledger stores all field types, does not set their properties."
+  - id: v320
+    title: "HB1: can the three-state ledger carry Fermi statistics (anticommuting fermions)?"
+    result: passed
+    preregistration: code/hbfermi_predeclared.md
+    sha256: 8a46fa4f944164ee87cb6f515346d1dfcbb62b2e263d2dfceee4dc62bdd9cbd0
+    summary: "PASS (possible, not native). C1: native Fradkin-Kadanoff excitations of 3-state cells exchange with phase e^{-2 pi i/3} (Z3 parafermions, not fermions). C2: BKSF encoding on honeycomb edges exact on 1 and 2 hexagons (1.5 cells per mode). C3: on qutrits it fails (error 2) unless state 2 is frozen; then exact, using 63% of each cell's capacity. Fermions are an encoding choice, like handedness."

@@ -274,3 +274,8 @@ def test_v319_hbhiggs():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbhiggs.json')))
     assert not d['H1'] and not d['H2_any_p_passes'] and d['verdict'] == 'FAIL' and d['n_tries'] == 316
+
+def test_v320_hbfermi():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbfermi.json')))
+    assert d['C1_is_Z3'] and not d['C1_is_fermion'] and d['C2'] and d['C3_full_fails'] and d['C3_frozen_ok']

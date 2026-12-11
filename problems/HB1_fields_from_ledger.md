@@ -93,3 +93,14 @@ Reading: ledger counting cannot set the Higgs's size; and ANY rule tying a parti
 it drift over cosmic time, which nucleosynthesis forbids. The Higgs value stays an input (as alpha, G and dark energy's value).
 HB1 summary: the ledger can STORE every field type (scalars v306-v308, light v316, fermion waves v317) quietly, with no lattice leak;
 it does not SET their properties (handedness lives in the readout, v317; sizes are inputs, v319). Fermi statistics untested.
+
+## v320 (pre-registered, code/hbfermi_predeclared.md, SHA on file; code/hbfermi.py, hbfermi.json): Fermi statistics - PASS (possible, not native)
+- C1: the three-state cells' NATIVE excitations (Fradkin-Kadanoff) exchange with phase e^{-2 pi i/3} - Z3 parafermions, not fermions
+  (fermions need phase -1).
+- C2 PASS: the Bravyi-Kitaev "superfast" encoding carries fermions locally on a honeycomb's edges; every anticommutation relation holds
+  exactly on one and two hexagons (1.5 cells per fermion mode).
+- C3: on three-state cells the same encoding FAILS (relation error 2, from state 2) unless state 2 is frozen out; with it frozen it is
+  exact. Cost: each cell then uses ln 2 / ln 3 = 63% of its capacity.
+Reading: the ledger CAN carry real fermions (anticommuting, Pauli exclusion), but only by freezing one of its three states and using
+1.5 cells per fermion mode. Left alone, a three-state ledger's natural particles are Z3 parafermions - anyons with a 120-degree
+exchange phase, not fermions. Fermions are therefore an encoding choice, like handedness (v317).

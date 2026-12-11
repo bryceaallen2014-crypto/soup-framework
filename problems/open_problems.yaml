@@ -253,12 +253,12 @@ problems:
   - id: HB1
     title: "Every bulk field (Higgs, light, fermions) read out from the 2D ledger by inward projection"
     status: partial
-    evidence: [v306, v307, v308, v316, v317, v319]
+    evidence: [v306, v307, v308, v316, v317, v319, v320]
     depends_on: []
     kill_test: "Kill tests in problems/HB1_fields_from_ledger.md: 1 lattice leak (v306 PASS, leak scale 1.2e20 GeV); 2 three-state amplitudes (noise of one trit per cell); 3 spin (vectors, spinors); 4 dynamics (what sets the Higgs potential and size); 5 de Sitter holography unsolved."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v319 FAIL: ledger counting cannot set the Higgs size (316 tries, none within 5%; any horizon-count rule drifts since BBN by >= 300x). HB1 result: the ledger STORES every field type quietly but does not SET handedness or sizes. Open: Fermi statistics. Pending user: close HB1 as a consistent reading (storage, not derivation)."
+    next: "v320: Fermi statistics possible but not native (native excitations Z3 parafermions; fermions need one state frozen, 1.5 cells per mode). HB1 complete: the ledger STORES every field type (incl. fermion statistics by encoding) but SETS none of their properties. Pending user: close HB1 as a consistent reading."
   - id: EX1
     title: "Does making particles (stars, black holes, Schwinger-level events) drive the expansion?"
     status: partial

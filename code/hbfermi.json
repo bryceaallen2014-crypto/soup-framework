@@ -1,0 +1,18 @@
+{
+ "C1_phase": [
+  -0.5000000000000003,
+  -0.8660254037844384
+ ],
+ "C1_is_Z3": true,
+ "C1_is_fermion": false,
+ "C2_hex1": 0.0,
+ "C2_hex2": 0.0,
+ "C3_full_qutrit": 2.0,
+ "C3_state2_frozen": 0.0,
+ "C2": true,
+ "C3_full_fails": true,
+ "C3_frozen_ok": true,
+ "cells_per_fermion_mode": 1.5,
+ "capacity_used": 0.6309297535714574,
+ "verdict": "PASS (possible, not native)"
+}
