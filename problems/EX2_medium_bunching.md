@@ -61,3 +61,13 @@ Collapsed fraction (Press-Schechter, haloes > 1e8 Msun/h), lag tau 0.1 - 20 Gyr,
 Reading: EX2 as written (bunching + lag) is dead. Its sign is set by how collapse is changing NOW, and collapse has been slowing for
 billions of years. The old flagship's collapsed-fraction rule worked as a spring driven by f itself, not by the virial pressure; it
 has no virial derivation.
+
+## v312 (pre-registered, code/pushout_predeclared.md, SHA on file; code/pushout.py, pushout.json): medium pushed OUT - FAIL
+- B1 FAIL, killed: all dark energy from the pushed-out medium is excluded at every lag: best delta chi2 +618 vs LambdaCDM (tau 2 Gyr);
+  dark energy goes strongly negative before z ~ 1.5 (-3.9 x today's at z 2), which the CMB and BAO distances reject. Lags >= 12 Gyr
+  make the expansion rate imaginary (dark energy below minus matter).
+- B2 FAIL as worded: a constant floor plus a SMALL pushed-out part fits well - delta chi2 -7.31 (tau 2 Gyr), close to QCD (-7.89) and
+  particle-making (-7.61) - but the pushed-out share is only 0.076, under the pre-set 0.1 bar.
+Reading: the medium-moves-out picture can only be a ~5-8% ripple on a constant. That ripple is the same feature the data reward in
+every model here (dark energy slightly larger around z ~ 0.5); three different mechanisms fit it equally (QCD, particle-making rate,
+small pushed-out ripple), so the data do not single out a mechanism. EX2 closed in both directions pending the user.

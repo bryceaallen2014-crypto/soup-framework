@@ -234,3 +234,8 @@ def test_v311_bunchsign():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'bunchsign.json')))
     assert not d['K1a'] and not d['K1b'] and d['verdict'] == 'FAIL'
+
+def test_v312_pushout():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'pushout.json')))
+    assert not d['B1'] and d['P1_killed'] and not d['B2'] and d['P2_best']['delta_chi2'] < -7

@@ -271,12 +271,12 @@ problems:
   - id: EX2
     title: "Dark energy as the lag of a bunched, nearly incompressible medium (clumps squeezed, voids stretched)"
     status: partial
-    evidence: [v311]
+    evidence: [v311, v312]
     depends_on: [EX1]
     kill_test: "Design note problems/EX2_medium_bunching.md: static bunching averages to zero (von Laue / virial), so net pressure p = (1/6V) d2I/dt2 exists only during lag; K1 sign today with lag tau; K2 fit vs QCD and particle-making; K3 voids; K4 growth."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v311 K1 FAIL: collapse has been slowing for ~10 Gyr, so a medium dragged into clumps gives positive pressure today for every lag; dark energy also changes sign by z ~ 1. EX2 dead as written. Reversed sign (medium pushed out) accelerates today but makes dark energy negative beyond z ~ 1. Pending user: close EX2 or test the reversed form."
+    next: "v311 FAIL (dragged in: wrong sign today); v312 FAIL (pushed out: pure version +618, only a ~5-8% ripple on a constant fits, -7.31). Pending user: close EX2. Note: QCD (-7.89), particle-making rate (-7.61) and a small ripple (-7.31) fit the same low-z feature equally - data do not pick a mechanism."
   - id: INF1
     title: "Inflation sector inside our bubble (V5 has no inflaton of its own)"
     status: partial
