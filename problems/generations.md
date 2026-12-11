@@ -105,3 +105,12 @@ The real risk is shared: if LambdaCDM cosmology settles below ~0.0587 eV, every 
 - S4 (not graded): delta_nu - delta_e mod 2 pi/3 = 1.395. Post hoc, using the spectrum's delta -> -delta symmetry: 0.2553 vs pi/12 =
   0.2618 (-2.5%), i.e. Brannen's delta_nu ~ delta_e + pi/12 holds approximately. Observation only (look-elsewhere), not claimed.
 Meaning: one circulant rule covers both lepton families; they differ only in which phase window they occupy. Both phases are inputs.
+
+
+## v272 (pre-registered, code/edge_predeclared.md, SHA on file): is the electron's near-edge phase a coincidence? - no; closed
+(code/edge.py, edge.json)
+- Near the window edge the electron's eigenvalue is proportional to the distance from the edge, and its mass to the square of it. So
+  m_e/m_tau ~ 3e-4 needs a phase only 0.040 (2% of the period) from the edge.
+- A random phase lands that close 7.7% of the time (E1); the neutrinos' lightest state is ordinary (37%, E2).
+- Decision (rule fixed in advance): nothing to explain. The charged-lepton mass hierarchy is not fine-tuned once written as a phase;
+  no formula for the offset will be sought.

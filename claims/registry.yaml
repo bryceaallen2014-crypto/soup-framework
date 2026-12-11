@@ -882,3 +882,9 @@ claims:
     preregistration: code/spincensus_predeclared.md
     sha256: 48b47fa04535c927ca75de6b88fcf529f1e7e61f4a9c405680d1a1de006c7c17
     summary: "PASSED for 3G (C1, C2); C3 model-dependent, as expected. Literature disclosed (GWTC-4.0 population; Babak et al. 2017; Reynolds 2013). C1: GWTC-4.0's faster-spinning component peaks at 0.35 with its 99th percentile at 0.92 - about 99% of stellar black holes spin below 0.9, where H is testable. C2: the useful window (suppression large, tidal heating measurable) is roughly 0.5-0.85; the broad chi_A distribution reaches it, so loud 3G binaries in that window will occur. C3: LISA is model-dependent - under the 'a98' model (most hosts a ~ 0.98) H is invisible; X-ray reflection finds many rapid SMBH spins (biased to luminous AGN) but hints of slower spins below 2e6 Msun, inside LISA's EMRI mass range. Meaning: 3G will test branch H routinely; LISA only if massive-black-hole spins are not near-maximal, which LISA's own EMRI spins will reveal. Limits: shapes not posteriors; no selection effects; measurability vs spin qualitative."
+  - id: v272
+    title: "Is the charged-lepton phase's closeness to the window edge a coincidence that needs explaining? (arithmetic)"
+    result: pass
+    preregistration: code/edge_predeclared.md
+    sha256: 9daa45028b9b203e33ada537cdc523d75bff8f741ca983da37d958c0ea0378c6
+    summary: "PASSED (as expected): no mechanism needed; thread closed by the pre-set rule. Near the edge the electron's eigenvalue factor is linear in the distance and m_e ~ factor^2, so the tiny ratio m_e/m_tau ~ 3e-4 costs only a modest phase offset (0.040 of a 2.09 period). E1: a uniform random phase gives a lightest factor as small as the electron's (0.0404) 7.7% of the time. E2: for neutrinos (lightest factor 0.191 of M) 37%. Both > 1%: the charged-lepton hierarchy is not fine-tuned in phase terms; no formula for the offset is sought (look-elsewhere rule). Limit: the uniform prior is a choice."
