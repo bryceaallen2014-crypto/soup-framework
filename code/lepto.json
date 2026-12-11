@@ -1,0 +1,13 @@
+{
+ "L1": {
+  "max_cp_invariant": 0.24471444773715023,
+  "median_cp_invariant": 1.148866511626874e-09,
+  "grade": "FAIL"
+ },
+ "L2": {
+  "max_eta_B": 7.614764771746922e-05,
+  "target": 6.1e-10,
+  "grade": "PASS"
+ },
+ "diag_h_imag_max": 0.04751078149588492
+}

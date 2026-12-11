@@ -1476,3 +1476,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v276 chargeq (paper): compact U(1) -> rational charges; anomalies + Majorana nu_R -> q_p = -q_e, q_n = 0 exactly; Majorana not forced. Partial.
 - v277 majorana: M1/M2 degenerate pairs, M3 no fit with 3 extra params; Dirac reading native; v276 route unsupported; neutrality open. DECIDED: Majorana adopted (fork NU1); neutrino structure incomplete (open problem NU1).
 - v278 reflect: M_R = M P_j (triangle reflection) -> m_nu = H^2 P / M, masses lambda^2 to 2e-14; Q 2/3; M 6.1e14 GeV (y=1); m_bb 1.7-3.9 meV; PMNS still unexplained.
+- v279 lepto: P-preserving splittings CP-free (<1e-15); CP ~0.5 x breaking; eta_B needs breaking >= 0.56%; max eta 7.6e-5. Partial.

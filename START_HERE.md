@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v278, 10 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v279, 10 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -75,6 +75,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v276: electron/proton charge equality - exact (and neutron neutral) IF neutrinos are Majorana; Gyre allows but does not force that. Partial.
   v277: Majorana readings of the neutrino circulant all fail (degenerate pair). DECIDED (user, fork NU1): Majorana adopted - neutrality derived, seesaw, leptogenesis reopened; neutrino structure incomplete.
   v278: Majorana neutrinos keep the three-state rule - heavy-neutrino matrix = M x reflection of the triangle gives light masses lambda^2 exactly (Q = 2/3, sum 0.05905 eV); m_bb 1.7-3.9 meV.
+  v279: leptogenesis - exact reflection conserves CP; matter excess needs reflection broken by >= ~0.6% (one new small parameter). Partial.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;

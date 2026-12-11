@@ -194,3 +194,19 @@ Pause and analyse.
 - Known gap (unchanged): lepton mixing (PMNS) is not produced by the circulants; it remains unexplained.
 Meaning: fork NU1's cost is repaired. One three-state rule covers charged leptons and Majorana neutrinos; the neutrino mass structure is
 no longer "incomplete". Remaining open: lepton mixing; a splitting of the heavy masses for leptogenesis.
+
+
+## v279 (pre-registered, code/lepto_predeclared.md, SHA on file): leptogenesis from the reflection seesaw - PARTIAL
+(code/lepto.py, lepto.json; post hoc diagnostic lepto_posthoc.py, labelled as such)
+- The exact reflection structure conserves CP: splittings of the heavy masses that keep the reflection symmetry give no CP violation
+  (< 1e-15). CP violation appears only when the reflection is broken, in proportion to the breaking (~0.5 x its size).
+- Graded L1 (CP for generic splittings, median over sizes 1e-16 - 0.1) failed (median 1.1e-9); L2 (can the observed excess be reached)
+  passed (up to 7.6e-5 vs 6.1e-10 needed).
+- The observed matter excess needs the reflection broken by >= ~0.6% of the heavy mass (M ~ 6e14 GeV, resonant regime, strong washout).
+Pause and analyse.
+- Diagnosis: the same symmetry that makes the three-state rule work for Majorana neutrinos (v278) forbids CP violation in the heavy
+  sector; the matter excess needs that symmetry to be slightly imperfect.
+- Possible fixes: a reason in Gyre for a ~1% breaking of the reflection (e.g. the circulant's own phase delta, or the charged-lepton
+  sector); or the matter excess from another source (knot handedness, B2, Dec 6).
+- Questions for you: none.
+- Decision: leptogenesis is ACCOMMODATED (one new small parameter, reflection breaking >= 0.6%), not predicted. Recorded under NU1.
