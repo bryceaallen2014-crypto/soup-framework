@@ -5,6 +5,7 @@
 Repo: github.com/bryceaallen2014-crypto/soup-framework (Zenodo DOI 10.5281/zenodo.24990868)
 Map: whiteboard "Gyre framework map" (claude.ai artifact 04ae5230-2881-4cc4-8cea-c07d4704953b)
 Summary doc: "The Gyre Framework: A Clean Summary" (claude.ai artifact 7dT4uXX6Esa4qYgVPM3k3Q)
+Both updated through v296 on 10 Dec 2026 (summary: one-pager facts + "Latest (v283-v296)" table; map: predictions, dark energy, matter excess, strong force).
 
 ## Method (unchanged)
 Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> record in claims/build_registry.py (rebuild registry.yaml)
