@@ -162,3 +162,12 @@ Pause and analyse.
 - Questions for you: none blocking.
 - Decision: recorded - the honeycomb image is allowed; its distinctive hexagon is visible only near the bubble centre; no CMB anomaly
   link. Thread complete at paper level.
+Image detail added by the user (10 Dec, 22:24): the 3D bubble keeps expanding but the 2D circles never change - only new ones are
+moved into place from the bottom; low-res objects and people appear made of 3D triangles before being fully resolved.
+Reading (framing, no principle adopted): (1) fixed circle around an ever-growing interior = a de Sitter horizon (constant radius
+c/H, fixed bit count) - the future of the adopted QCD dark energy (Hbar ~ 58 km/s/Mpc) and the fixed bubble budget (v215);
+(2) new circles added in order = new horizons (black-hole drains seeding child regions), the sheet's order = its time;
+(3) triangles before resolution = Gyre's causal-triangle action on random events (v240-v243: smooth Maxwell only on average,
+converging as 1/T^2), cf. Causal Dynamical Triangulations. Candidate test (not registered): if the grain density / smoothing length
+changed with cosmic time ("resolution improves"), high-redshift image sharpness and photon timing bound the rate (spacetime-foam
+image-blurring tests already excluded the old soup's holographic foam, C15).
