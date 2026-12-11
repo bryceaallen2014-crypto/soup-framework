@@ -1474,4 +1474,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v274 quarkrun: at 1.2e19 GeV Q_u 0.894, Q_d 0.736 (nearest 0.069 off); QCD cancels in Q, only y_t moves ratios; closed.
 - v275 qcdde: rho_DE = alpha H: delta chi2 +264 (excluded); +beta H^2 no help; size c ~ 0.1 borderline. Refined Zhitnitsky model open.
 - v276 chargeq (paper): compact U(1) -> rational charges; anomalies + Majorana nu_R -> q_p = -q_e, q_n = 0 exactly; Majorana not forced. Partial.
-- v277 majorana: M1/M2 degenerate pairs, M3 no fit with 3 extra params; Dirac reading native; v276 route unsupported; neutrality open. Decision pending.
+- v277 majorana: M1/M2 degenerate pairs, M3 no fit with 3 extra params; Dirac reading native; v276 route unsupported; neutrality open. DECIDED: Majorana adopted (fork NU1); neutrino structure incomplete (open problem NU1).

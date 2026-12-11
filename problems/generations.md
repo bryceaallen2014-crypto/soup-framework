@@ -170,3 +170,14 @@ Pause and analyse.
 - Questions for the user: (a) accept the Dirac reading and treat neutrality as open; (b) keep Majorana as a stated belief and mark the
   neutrino circulant as incomplete; (c) look for a different Majorana structure (a new variant - must be justified first).
 - Decision pending the user. Until then the record says: the circulant points to Dirac; neutrality unexplained.
+- DECIDED (user, 10 Dec 2026 18:49, fork NU1): Gyre ADOPTS Majorana neutrinos (option 1 after the gains/costs review).
+  Gains: exact neutrality of matter derived (q_p = -q_e, q_n = 0; v276, now conditional only on this adopted fork); seesaw explains why
+  neutrinos are light (heavy right-handed neutrinos, v224 content); leptogenesis reopened as the route to the matter excess (X3's veto
+  rested on the bit-ledger inflation scale, dropped with v267); consistent with v224's Spin-Z4.
+  Costs: the three-state rule no longer covers the neutrinos as it stands (v277: Majorana readings give a degenerate pair) - the neutrino
+  mass structure is marked INCOMPLETE; the heavy-neutrino mass matrix is new input unless a three-state structure for it is found;
+  v266's sum (0.0591 eV) needs re-deriving.
+  Untouched: light and charge, 0.209 deg (strengthened by exact quantization), snowglobe, branch H, quarks, Lambda.
+  Testable: neutrinoless double-beta decay must exist (rate unknown until the neutrino structure is rebuilt).
+  Next in this thread: a three-state structure for the heavy-neutrino matrix that restores lepton unification (justify on paper first);
+  leptogenesis viability check.

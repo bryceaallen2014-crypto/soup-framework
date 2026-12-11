@@ -73,7 +73,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   v274: quark masses run to the grain scale (one loop) - Q_u 0.894, Q_d 0.736; nearest 0.069 off. Running route closed.
   v275: quarks-horizons-dark energy (user idea) = QCD theta-vacuum DE (Urban-Zhitnitsky): right size (c ~ 0.1) but rho ~ H excluded (delta chi2 +264); refined 2025 model untested.
   v276: electron/proton charge equality - exact (and neutron neutral) IF neutrinos are Majorana; Gyre allows but does not force that. Partial.
-  v277: Majorana readings of the neutrino circulant all fail (symmetric part / simplest seesaw give a degenerate pair); circulant points to Dirac; neutrality now open. User decision pending.
+  v277: Majorana readings of the neutrino circulant all fail (degenerate pair). DECIDED (user, fork NU1): Majorana adopted - neutrality derived, seesaw, leptogenesis reopened; neutrino structure incomplete.
   v247 FAILED: no vacuum-energy step at the wall in DESI+SN data (opposite sign preferred); any step < few % of Lambda.
 
 - Snowglobe (adopted 10 Dec, problems/snowglobe.md): our universe is a bubble, finite from outside, infinite (open) from inside;
