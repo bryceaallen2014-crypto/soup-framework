@@ -3,6 +3,8 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
 1. LADDER: any precise measurement of the CMB rotation lands on a multiple of alpha/2 = 0.2091 deg (v245). Now: ACT DR6 0.204 +- 0.058
    (rung 1; rungs 0 and 2 at 3.5-3.7 sigma). Off-ladder but on alpha/6 = 0.0697 deg would mean the slip also moved the gluon angle;
    off both kills a single full slip.
+   SIGN (v287, P-light adopted): beta must be POSITIVE (CMB convention, clockwise) - matter excess and rotation share the slip sense.
+   A precise negative beta kills route B + P-light. Now: positive at ~3.4 sigma (ACT DR6).
 2. RATIO: LiteBIRD's reionization-era rotation equals the recombination rotation (ratio 1) for a slip after z ~ 6 (v219, v246: typical
    slip at z ~ 1.3). Ratio 0 would mean an early slip; 0.30 is reading C; anything else kills all readings.
 3. RADIO STEP: polarized radio sources beyond the slip are rotated by 0.209 deg, nearer ones not; 4-6e5 sources needed (v222).

@@ -17,7 +17,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
 - Forks decided by the user: LH1 = branch H (kept after v267); NU1 = Majorana neutrinos (10 Dec, 18:49); DE3 = adopt QCD dark energy (10 Dec, 19:47;
-  switch accepted as inputs and thread closed 20:06).
+  switch accepted as inputs and thread closed 20:06); P-light + early slip for the matter excess (10 Dec, 20:32).
 - Derived (toy level): Maxwell light + quantized charge (v235-v244, v260); 0.209 deg = alpha/2 ladder (v197, v245); Koide Q = 2/3 for charged
   leptons and (via the reflection seesaw, v278) Majorana neutrinos; exact neutrality of matter (v276 + NU1); lepton masses carry an exact
   generalized CP symmetry H* = P H P (v280).
@@ -36,8 +36,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   helicity route fail; one EARLY slip at Majorana nu_R washout freeze-out works (M1 ~ 2-5e10 GeV) with four costs. Accommodated, not
   predicted (problems/B2_matter_excess.md).
 - v287 (B2 sign): route B keeps electroweak axiogenesis's sign (robust); M1 ~ 5e10-3e11 GeV. With candidate principle P-light (twist
-  couples to light only) + same-sense slips: matter iff beta > 0 - CONSISTENT with data. PENDING USER: adopt P-light; accept an early slip.
-- Open threads worth taking up next: B2 decisions (above); quark Y-junction string
+  couples to light only) + same-sense slips: matter iff beta > 0 - CONSISTENT with data. DECIDED (user, 20:32): P-light adopted, early slip accepted; B2 CLOSED (sign predicted: beta > 0).
+- Open threads worth taking up next: quark Y-junction string
   tension / proton radius from the knot stiffness.
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

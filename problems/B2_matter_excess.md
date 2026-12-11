@@ -44,3 +44,10 @@ CMB convention: beta > 0 = clockwise on the sky.
   it could have failed. Kill line: a precise measurement of NEGATIVE beta kills route B with P-light.
 To finish this thread: the user decides P-light (adopt -> route B becomes Gyre's matter-excess mechanism with a failable sign rule;
 reject -> B2 stays accommodated with the sign undetermined), and whether a second, early slip is acceptable (v286 question).
+
+## DECIDED (user, 10 Dec 2026 20:32, option 1): principle P-light ADOPTED (the twist couples to light only - no Z-photon coupling, c_W/c_Y = tan^2 theta_W) and a second, EARLY slip (T ~ 1e10 GeV, before recombination) accepted in the snowglobe picture. Route B is Gyre's matter-excess mechanism. B2 CLOSED.
+Mechanism on record: one EARLY twist slip, same sense as the late one, at the washout freeze-out of the lightest Majorana nu_R
+(M1 ~ 5e10-3e11 GeV, T ~ 1e10 GeV, weak sphalerons active) turns the slip's sense into the matter excess (wash-in type).
+Inputs: M1 (within the seesaw range), the early slip's timing (a coincidence, within ~one Hubble time of washout freeze-out),
+reheating above ~M1. Moratorium met: P-light carries a failable sign rule - beta > 0 (prediction 1 sharpened); a negative beta kills it.
+Status: the SIZE of the matter excess is accommodated (timing and M1 chosen); its SIGN relative to the CMB rotation is predicted.

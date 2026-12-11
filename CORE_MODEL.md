@@ -41,12 +41,13 @@
   v286 (B2): Gyre's own CP source is the sense of a twist slip; one EARLY slip at the Majorana nu_R washout freeze-out (M1 ~ 2-5e10 GeV)
   can make the matter excess (wash-in type) - costs: early slip, SU(2)_W coupling, timing coincidence. Accommodated, not predicted.
   v287: sign check CONSISTENT - with candidate principle P-light (twist couples to light only) and same-sense slips, matter goes with
-  beta > 0 (robust transport sign; M1 ~ 5e10-3e11 GeV). P-light awaits the user.
+  beta > 0 (robust transport sign; M1 ~ 5e10-3e11 GeV). DECIDED (user, 20:32): P-light ADOPTED, early slip accepted - route B is
+  Gyre's matter-excess mechanism (size accommodated, sign predicted: beta > 0). B2 closed.
 - Chirality (R3): allowed, not derived - anomaly-free content (nu_R x 3) plus a grain-scale mirror sector gapped by SMG (v224); no
   escape without that bill on random events (v268: gauge invariance revives doublers; overlap needs Euclidean signature).
 - alpha_s ~ 1/49 at the grain scale (C17); twist field scale and mass (f < 7e15 GeV, v256); slip nucleation rate (~8 H0^4, v246).
 **Live predictions (problems/predictions_0209.md current sheet)**
-1. CMB rotation on the 0.2091 deg ladder (v245). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
+1. CMB rotation on the 0.2091 deg ladder (v245), positive in sign (v287, P-light). 2. LiteBIRD reionization/recombination ratio 1 (v219, v246). 3. Radio-source step
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3
 (branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270). 7. Fading dark energy:
 0.43 of today at z = 2.5, 0.28 at z = 3; phantom crossing z 0.59-0.67 (fork DE3, v284).
