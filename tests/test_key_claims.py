@@ -264,3 +264,8 @@ def test_v317_hbfermion():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'hbfermion.json')))
     assert d['F0'] and d['F1'] and not d['F2'] and d['F3'] and d['cont']['64']['wrong_kernel_err'] > 1
+
+def test_v318_staticpol():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'staticpol.json')))
+    assert not d['P1_narrows'] and not d['P2_future_sees_in_window'] and d['bound_over_mu_at_edge'] > 100

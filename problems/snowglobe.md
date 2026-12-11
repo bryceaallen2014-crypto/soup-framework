@@ -356,3 +356,12 @@ blackbody (COBE/FIRAS: deviations < 5e-5 of peak).
   CMB bound (3e-44); same physics, stricter shape criterion here.
 Reading: the CMB is a more sensitive "static meter" than relic neutrinos. Gyre's static is not seen yet, and a future CMB spectrometer
 could see it in a third of the allowed range. Smoothing window now 1.18e-21 - 1e-19 m.
+
+## v318 (pre-registered, code/staticpol_predeclared.md, SHA on file; code/staticpol.py, staticpol.json): static vs CMB polarization - FAIL to narrow (as expected)
+Polarization-angle kicks of the same size as v314's energy kicks depolarize CMB light by exp(-2 s^2).
+- P1: the polarization bound (mu < 0.024, Contaldi-Dowker-Philpott 2010) allows smoothing lengths down to 2.6e-22 m - looser than the
+  spectral edge (1.18e-21 m). At the spectral edge mu = 1.6e-5, ~1,500x under the bound. Polarization does not narrow the window.
+- P2: even a 1e-3 depolarization limit (optimistic future) reaches only 5.0e-22 m - outside the allowed window. Polarization can never
+  see Gyre's static if the spectrum does not.
+- Signature (reported): Gyre's depolarization is frequency-independent (Contaldi et al.'s model scales as 1/nu).
+Reading: the CMB SPECTRUM is the sharper static meter; prediction 8 stays as written (PIXIE-class, 1.2e-21 - 5.0e-21 m).

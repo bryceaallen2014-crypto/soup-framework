@@ -1158,3 +1158,9 @@ claims:
     preregistration: code/hbfermion_predeclared.md
     sha256: a362d17436ace52c42ac3e07bdc4416939bb40464db644e62f0df5ccdab9f0f3
     summary: "FAIL as worded (F2), physically clean. F0 PASS: Weyl-kernel readout error 2.0e-4 at 81,920 cells. F1 PASS: right-handed admixture <= 9.7e-5. F2: componentwise readout admixture ~1e-14 (exact by linearity) cannot 'fall with grid' - wording flaw. F3 PASS: dithered trits 0.181 (ka)^2.08, 7e-37 at 30 GeV. Left data read with the right-handed kernel: error 3.6 - handedness lives in the readout rule, not the trits (chirality an input, as v224). Fermi statistics not tested."
+  - id: v318
+    title: "Does CMB polarization narrow the spacetime-static window (prediction 8) further?"
+    result: failed
+    preregistration: code/staticpol_predeclared.md
+    sha256: d2128ad8d8a32f4f67b8e3b1409293a52a70ebdce0b13817caf82d3e64a53a6e
+    summary: "FAIL to narrow (as expected). Angle kicks equal to v314's energy kicks depolarize by exp(-2 s^2); mu < 0.024 (Contaldi-Dowker-Philpott) allows l_k down to 2.6e-22 m, looser than the spectral edge 1.18e-21 m (mu there 1.6e-5, 1,500x under). Even a 1e-3 future limit reaches only 5.0e-22 m. The spectrum is the sharper meter; prediction 8 unchanged. Gyre's depolarization would be frequency-independent."

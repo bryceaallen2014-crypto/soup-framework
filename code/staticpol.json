@@ -1,0 +1,10 @@
+{
+ "l_pol_m": 2.5529163861482707e-22,
+ "l_spectral_m": 1.1810539956374013e-21,
+ "P1_narrows": false,
+ "mu_at_spectral_edge": 1.6356914707162824e-05,
+ "bound_over_mu_at_edge": 1467.2693738196365,
+ "l_future_mu1em3_m": 4.977335731632137e-22,
+ "P2_future_sees_in_window": false,
+ "signature": "frequency-independent depolarization (Contaldi et al.: 1/nu)"
+}

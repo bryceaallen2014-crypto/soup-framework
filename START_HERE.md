@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v317, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v318, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v317; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v318; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -76,6 +76,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   black-hole particle-making gives delta chi2 +54 vs LambdaCDM; growing share <= ~25% at 2 sigma (problems/EX1_expansion_from_particle_making.md).
   v310 PARTIAL: tension built at the particle-making RATE and relaxing (tau 12 Gyr) plus a constant floor fits as well as QCD dark
   energy (-7.61 vs -7.89); predicts 0.65/0.60 of today at z 2.5/3 vs QCD 0.43/0.28. FORK DE4 pending.
+- v318 (static vs CMB polarization): polarization is ~1,500x weaker than the spectrum at the edge; does not narrow the window;
+  prediction 8 unchanged.
 - v317 (HB1 3b, fermions): stored cleanly (error 2e-4, trit noise 0.18 (ka)^2.08) - FAIL as worded only (F2 trivially exact);
   handedness lives in the readout kernel, not the trits: chirality stays an input. Fermi statistics untested.
 - v316 PASS (HB1 kill test 3a): light read out from the ledger - transverse, both polarisations, no leak, 4 trits per cell,
