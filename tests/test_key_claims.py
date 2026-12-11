@@ -289,3 +289,8 @@ def test_v322_ladder26():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'ladder26.json')))
     assert d['L1'] and d['L2'] and d['J_joint_ACTxPlanck']['P_n']['1'] > 0.9
+
+def test_v323_epknot():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'epknot.json')))
+    assert d['E1'] and d['E2']['eps_bound'] < 1e-11

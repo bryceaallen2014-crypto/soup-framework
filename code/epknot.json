@@ -1,0 +1,21 @@
+{
+ "E1": true,
+ "fields": {
+  "light (twist links on events, v235-v244, v301)": "causal order of the events (links only between related events); smoothing averages over the same order",
+  "baryons (Skyrme knots, C16; field on the same events)": "same causal order (fields on the event set); Lorentz-invariant kernel",
+  "leptons (point fields, C19)": "same causal order",
+  "binding fields (QCD borrowed, EM twist)": "same causal order",
+  "gravity (pairs, Box - R/2, v302)": "the causal order itself"
+ },
+ "smoothing_note": "Different smoothing lengths (v304) change only how fine each field is averaged - a Lorentz-invariant, frame-free kernel on the same order: it adds higher-derivative corrections ~(l/lambda)^2 but cannot tilt or widen the light cone (v238d: the averaged operator is exactly frame independent).",
+ "E2": {
+  "eta_bound": 2.7e-15,
+  "delta_binding_fraction": 0.0008519701810436642,
+  "eps_bound": 1.5845624999999987e-12
+ },
+ "E3": {
+  "clock_test_bound": 2.5e-05,
+  "note": "knot cycle redshift = GR exactly iff eps = 0; clock bound far weaker than E2"
+ },
+ "verdict": "PASS (equivalence principle structural: one causal order, one light cone for every field)"
+}
