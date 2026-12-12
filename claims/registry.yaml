@@ -1290,3 +1290,9 @@ claims:
     preregistration: code/shortcut_predeclared.md
     sha256: b35fd5a3213a55dd9901ff0bd776d49be98b22568ee40fdacabf6d460817bc5e
     summary: "FAIL (D1, D2), and the diagnosis reverses the reading. Deleting only the direct A-B links removes ~70% of the residual (I/N at f 0.15: 0.0106 -> 0.0034, bar 0.002) but ALSO destroys the flat-ball agreement above the switch-on (f 0.40: 0.310 -> 0.090 vs flat 0.292). The direct long links are not a defect; they carry the interior connection (the catenoid tube) itself. X = 2 rank(Gamma[A,B]) overcounts the effect 3-5x (D2 FAIL). New reading: a graph state has no interior, so connections between opposite caps must be direct links, which exist at every cap size; the flat ball's sharp switch-on is a large-bond-dimension effect. With one qutrit per site the onset is smoothed - a finite-bond-dimension correction, testable by raising the number of qutrits per site."
+  - id: v340
+    title: "Does the sponge switch-on sharpen with more qutrits per site (bond dimension 3^m), as v339 read it?"
+    result: failed
+    preregistration: code/sharpen_predeclared.md
+    sha256: 83132a0e42d32bf6087dfaa1b097d211d8f02e9698de1667e6f519a7f9d3d03f
+    summary: "FAIL (S1). Below-switch-on sharing per qutrit at f 0.15 (N 800): m=1 0.0108, m=2 0.0092, m=3 0.0086 - down 20%, bar 50%. Above the switch-on flatness holds and improves (S2 PASS): f 0.40 I/q 0.329 vs flat 0.306 (k_3 1.07), black hole 0.64. N 1600 (m 1, 2) the same. The v339 reading (smoothing = small bond dimension) is mostly wrong: the residual long-range sharing is built into the 1/d^2 sponge itself, carried by the same long links that make the interior tube. The sponge horizon is flat-like at large scales with an intrinsic ~1% long-range sharing below the flat switch-on."

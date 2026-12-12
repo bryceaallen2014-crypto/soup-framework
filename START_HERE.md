@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v339, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v340, 12 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v339; full list in CORE_MODEL.md section V5)
+## Current state at a glance (12 Dec 2026, v340; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v340 FAIL (sharpening): more qutrits per site cuts the below-switch-on sharing only 20% (bar 50%); flatness above it holds
+  (0.33 vs 0.31). The ~1% long-range sharing is intrinsic to the sponge. HC1 summary: a 1/d^2 sponge horizon gives flat-like
+  space at large scales (single caps exact, two caps within 6-8%) plus a built-in sprinkle of long-range sharing.
 - v339 FAIL (diagnosis): cutting the direct cap-to-cap links removes most of the residual but also the flat agreement (0.31 ->
   0.09 vs 0.29): the long links ARE the interior tube. Smoothed switch-on reads as a one-qutrit-per-site (small bond dimension)
   effect; next test raises qutrits per site and checks the onset sharpens.

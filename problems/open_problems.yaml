@@ -307,9 +307,9 @@ problems:
   - id: HC1
     title: "Grains as the inside view of a three-state horizon code (user, 2026-12-11: bits on one sphere, splayed out in 3D)"
     status: partial
-    evidence: [v336, v337, v338, v339]
+    evidence: [v336, v337, v338, v339, v340]
     depends_on: []
     kill_test: "Scrambled horizon bits must encode flat space (not a black hole); random wiring must give isotropic area where a lattice does not; bulk information must scale by area."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v339: the long links ARE the interior tube (cutting them kills flat agreement). Smoothed switch-on = one qutrit per site. Next: m qutrits per site (bond dimension 3^m), check the onset sharpens toward the flat-ball switch-on at f 0.267."
+    next: "v340 FAIL: sharing below the switch-on is intrinsic to the 1/d^2 sponge (bond dimension cuts it only 20%). HC1 stands as: sponge horizon = flat-like interior at large scales + ~1% built-in long-range sharing. Open: is that sharing a flaw or a prediction (ER=EPR-like nonlocality); does a different sponge kernel remove it without a hand-chosen cutoff."

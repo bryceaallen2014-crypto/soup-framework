@@ -394,3 +394,9 @@ def test_v339_shortcut():
     assert not d['D1']['pass_'] and not d['D2']['pass_']
     o = d['by_N']['3200']; j = d['f'].index(0.4)
     assert o['Icut_over_N'][j] < 0.5 * o['I_over_N'][j]
+
+
+def test_v340_sharpen():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'sharpen.json')))
+    assert d['verdict'] == 'FAIL' and not d['S1']['pass_'] and d['S2']['pass_']

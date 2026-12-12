@@ -85,3 +85,18 @@ per site, the transition is smeared. That fits: the residual's size is set per s
 Possible fix (testable, not a tweak): m qutrits per site (each site m copies, independent links), bond dimension 3^m. Prediction if
 the reading is right: the onset sharpens toward f = 0.267 as m grows, below-switch-on sharing per bit falls, above-switch-on stays flat.
 Decision: keep v338 as FAIL; the shortcut reading is withdrawn; next test is the m-qutrit sharpening.
+
+## Result v340 (code/sharpen_predeclared.md; code/sharpen.py, sharpen.json): FAIL
+| qutrits per site m (N 800) | 1 | 2 | 3 |
+|---|---|---|---|
+| sharing per qutrit, f 0.15 (flat: 0) | 0.0108 | 0.0092 | 0.0086 |
+| sharing per qutrit, f 0.40 (flat 0.29-0.31) | 0.274 | 0.316 | 0.329 |
+| single-cap amplitude k (flat 1) | 0.94 | 1.04 | 1.07 |
+S1 FAIL: 20% drop, not 50%. S2 PASS: large caps stay flat. N 1600 the same.
+## Pause and analyse
+Diagnosis: the v339 explanation (one qutrit per site smears the switch) is mostly wrong. The leftover long-range sharing belongs
+to the sponge itself: the same long links that build the interior tube also link small opposite caps directly.
+Possible fixes: a different kernel (e.g. links fading faster only beyond some scale) - but any cutoff must come from Gyre, not be
+chosen to pass; or read it as a prediction: horizon bits linked like this give flat space plus faint long-range correlations.
+Decision: HC1 stands as PARTIAL - the user's sponge gives a flat-like interior at large scales (single caps exact; two caps within
+6-8% above switch-on) with a built-in ~1% long-range sharing below it. Not a perfect flat ball; the best result of the line.

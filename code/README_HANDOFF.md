@@ -1541,3 +1541,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v337 sponge: SS_2 FLAT (beta 0.92, S/N vs f(1-f) ratio 1.00-1.11), SS_2.5 FLAT (borderline), SS_3/3.5 SADDLE, FP/CP SHELL, BH control BLACK HOLE: PASS.
 - v338 twocap: I/N(0.4) 0.310 vs flat 0.292 (M2 PASS); k 1.156/1.067/1.024; beta 0.95 (L1 PASS); I/N(0.15) 0.0096/0.0081/0.0106 not falling (M1 FAIL): FAIL.
 - v339 shortcut: I/N(0.15) 0.0106 -> cut 0.0034 (D1 FAIL); I/N(0.4) 0.310 -> cut 0.090; X overcounts 3-5x (D2 FAIL). Long links carry the tube.
+- v340 sharpen: I/q(0.15) m1 0.0108, m2 0.0092, m3 0.0086 (S1 FAIL); I/q(0.4) m3 0.329 vs flat 0.306 (S2 PASS): FAIL. Residual intrinsic.
