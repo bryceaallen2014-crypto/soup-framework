@@ -225,3 +225,21 @@ With translation switching on at a LOCAL density threshold (v327's calibration):
   not expand anyway, so this is invisible too.
 Reading: the local version is consistent but has no visible signature today. The switch-on line is complete: the data reward a
 peak-and-settle shape (v325-v328) without telling us its trigger.
+
+## v330 (pre-registered, code/growthtb_predeclared.md, SHA on file; code/growthtb.py, growthtb.json): growth tie-break - DECISIVE: the 4 Dec model
+Same linear-growth code for all; amplitude fixed in the early universe; SDSS DR16 f sigma8 (4 points) + DES Y6 S8 0.789 +- 0.012.
+| model | background dchi2 | growth dchi2 | total | S8 |
+| LambdaCDM | 0 | 0 | 0 | 0.812 |
+| QCD (v283) | -7.89 | +11.55 | +3.67 | 0.837 |
+| particle-making rate (v310) | -7.61 | +9.14 | +1.53 | 0.833 |
+| 4 Dec clumping switch-on + dark-matter drain | -6.92 | -4.15 | -11.06 | 0.789 |
+| overshoot-and-settle (v328) | -8.16 | +13.71 | +5.54 | 0.841 |
+- G1 DECISIVE (spread 17.9): the dark-energy-only mechanisms make dark energy weaker in the past, which LETS structure grow MORE (S8 up
+  to 0.83-0.84) and the growth data punish it; the 4 Dec model removes ~10% of dark matter into the tension, so clustering is weaker
+  (S8 0.789, exactly DES's value) and growth improves.
+- Total with growth: the 4 Dec model -11.06 (2 numbers: delta AIC -7.06); every other mechanism ends WORSE than LambdaCDM.
+- CAVEATS: (1) the 4 Dec model's family was chosen on 3-4 Dec using a fit that included growth data (DES S8) - not an independent
+  confirmation; (2) the growth amplitude ignores ~1% transfer-function differences; (3) S8 values differ between surveys (the "S8
+  tension" is itself debated); (4) linear growth only.
+Reading: if DESI's hint is real, the growth data favour a mechanism that drains dark matter into the expansion-driving tension as
+structure forms - the user's picture of translation switched on by clumping - over dark energy changing on its own.

@@ -324,3 +324,8 @@ def test_v329_voidthresh():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'voidthresh.json')))
     assert d['V1'] == 'UNOBSERVABLE' and d['-0.8']['dH_over_H_today'] < 1e-3
+
+def test_v330_growthtb():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'growthtb.json')))
+    assert d['G1_decisive'] and d['growth_winner'] == 'dec4_drain' and d['models']['dec4_drain']['total_dchi2'] < -9

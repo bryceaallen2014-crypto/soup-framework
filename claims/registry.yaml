@@ -1230,3 +1230,9 @@ claims:
     preregistration: code/voidthresh_predeclared.md
     sha256: 679bf6dd0dc05ba7b1eae1fedcb459ff9f2a93e0ac5e78ef784f9d9dcf5631c0
     summary: "UNOBSERVABLE. Extra void expansion today dH/H 5e-5 (delta -0.5) to 6e-5 (delta -0.8) vs ordinary gravity 0.08-0.13; difference peaked ~0.4-0.6% near z 2; integrated extra stretch since z 3 0.2-0.3%. Clusters keep translation ~off (2%) but are bound. No signature today; switch-on line complete."
+  - id: v330
+    title: "Growth tie-break (SDSS f sigma8 + DES Y6 S8) among the four mechanisms that fit DESI's peak-and-settle shape"
+    result: passed
+    preregistration: code/growthtb_predeclared.md
+    sha256: f223eae1c83aa0157850e2c2ddc45ab093257a3c05ec3ad79b6902f981d89640
+    summary: "DECISIVE (spread 17.9). Growth dchi2: QCD +11.6, particle rate +9.1, overshoot +13.7 (S8 0.83-0.84), 4 Dec clumping + DM drain -4.1 (S8 0.789). Totals with background: 4 Dec -11.06 (delta AIC -7.06); all others worse than LambdaCDM. Caveats: 4 Dec family chosen on 3-4 Dec with growth data in the fit (not independent); simplified amplitude; S8 survey dependence."
