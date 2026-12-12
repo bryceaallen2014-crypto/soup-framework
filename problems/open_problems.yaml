@@ -143,13 +143,13 @@ problems:
     next: "Paper stage done (problems/S3D_brainstorm.md): grain floor fails (v178), quantum jiggle indeterminate, the gyre's own light energy (Faddeev-Skyrme = Ranada F^2, knot/knot.py) stabilizes. v179 FAIL: at the 4.52-grain toy width the knot unwinds on the grain lattice (also at 9 grains with the gap, post-hoc). CLOSED 2026-12-09 (user): the gyre's light holds knots open in the continuum (knot.py 4 Dec); on a grain lattice knots a few grains wide unwind (v178-v180) and a grain-scale gap crushes them. Size hierarchy moved to R4; core model in CORE_MODEL.md."
   - id: A1
     title: "Knot formation by shedding from a mother knot (user, 2026-12-09: aerosolization, vortices spinning off a larger one)"
-    status: not_started
-    evidence: []
+    status: partial
+    evidence: [v334]
     depends_on: [S3D]
     kill_test: "Twist approximately conserved in shedding, so the mother knot carries the universe's total; cascade gives a spread of sizes (possible handle on masses/generations). Needs stable 3D knots first."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "Design note problems/A1_knot_shedding.md (11 Dec, after v333): fission costs energy (E ~ Q^(3/4) concave) so shedding needs expansion work; pairs +Q/-Q; generations as higher Q fail (need Q ~1200, 52000). Tests T1 energetics, T2 cascade spectrum, T3 Q=1 excited modes."
+    next: "v334: T1 PASS (fission costs energy, E ~ Q^0.76; shedding needs expansion work), T3 FAIL (excited-knot generations capped at 3x by pair emission). Masses not from shedding. Open only T2 (cascade size spectrum), expected power law."
   - id: O1
     title: "Cosmic birefringence prediction beta = +alpha/2 = +0.209 deg"
     status: partial
@@ -295,4 +295,12 @@ problems:
     variants_used: 0
     rank: {payoff: 1, odds: 1, cost: 1}
     next: "problems/snowglobe.md (v295). Inflaton borrowed (open-inflation class). Only conditional: a detected r implies twist scale f > H_I/2pi."
-
+  - id: DE6
+    title: "Size of dark energy from the ledger (user, 2026-12-11: the 'reactor' was meant to give a mechanism for the number)"
+    status: not_started
+    evidence: []
+    depends_on: []
+    kill_test: "Routes with Gyre's own numbers (2.096 l_P, ln 3, trit variance, smoothing window): 3^-n suppression needs n ~ 230 from geometry; sqrt(N) ledger imbalance gives the right order (M_P^2 H^2) but needs a derived frozen length. PASS within 2x with no fitted input; FAIL if nothing within 1e10."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 1}
+    next: "Design note problems/DE6_tension_from_ledger.md (11 Dec). Pre-register DE6-T1 and compute."

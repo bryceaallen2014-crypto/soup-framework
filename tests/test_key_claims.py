@@ -348,3 +348,11 @@ def test_v333_fingerprint():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'fingerprint.json')))
     assert d['N1'] == 'PARTIAL' and d['n_separated'] == 1
     assert d['pairs']['particle_rate|overshoot']['best'] == 'w0' and d['pairs']['particle_rate|overshoot']['best_sigma'] > 3
+
+
+def test_v334_shed():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'knot', 'shed.json')))
+    E = d['E']
+    assert d['C1'] == 'PASS' and E['2'] < 2 * E['1'] and E['3'] < E['1'] + E['2']
+    assert 0.65 <= d['p'] <= 0.85 and d['G1']['max_stable_ratio'] < 207

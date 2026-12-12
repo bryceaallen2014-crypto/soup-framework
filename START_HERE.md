@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v333, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v334, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v333; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v334; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v334 PARTIAL (A1 knot shedding): splitting a knot costs energy (E ~ Q^0.76; 2->1+1 costs 0.37 E1), so shedding needs
+  expansion work - your picture is consistent as an origin. Generations as excited knots FAIL: pair emission caps stable
+  excitations at 3x, not 207x / 3477x. Masses stay inputs. Next: DE6 (dark energy size from the ledger), design note written.
 - v333 PARTIAL (fingerprint scan): only today's w0 splits the dark-energy-only trio - QCD -0.94, particle rate -0.89, overshoot
   -0.99; at sigma 0.02 rate vs overshoot 4.8 sigma, QCD vs either ~2.4 sigma. Early H(z), redshift drift, ISW: nothing.
 - v332 DECISIVE for classes (Euclid decision table): splitting drain / constant / dark-energy-only needs sigma(S8) <= 0.007,
@@ -139,7 +142,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - CORE_MODEL V5 re-audited 11 Dec 2026 (state v305): Lambda/DE3 contradiction fixed, smoothing window, hierarchy wording, inputs list.
 - ONE-TRIANGLE-RULE / ALPHA-G THREAD CLOSED (11 Dec 2026, user option 1): the one-weight rule is recorded as SHAPE-ONLY (CORE_MODEL);
   alpha and G are inputs; smoothing window 1.2e-22 - 1e-19 m.
-- Summary doc and map updated to v333 (11 Dec 20:15). A1 (knot shedding) design note: problems/A1_knot_shedding.md. Release notes v283-v331: release_notes_v331.md; Zenodo section draft:
+- Summary doc and map updated to v333 (11 Dec 20:15). A1 (knot shedding) design note: problems/A1_knot_shedding.md (T1/T3 done v334). DE6 design note:
+  problems/DE6_tension_from_ledger.md. Release notes v283-v331: release_notes_v331.md; Zenodo section draft:
   docs/zenodo_section_2026-12-11.md (user publishes). Open threads: HB1 kill tests 3 (light, fermions) and 4 (Higgs size); release notes v283-v305 (user publishes); tighten kill lines on predictions 1 and 7.
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.

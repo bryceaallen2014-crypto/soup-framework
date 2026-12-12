@@ -43,3 +43,14 @@ leaves a spread of sizes - possibly a handle on masses and the three generations
 T1 almost certainly confirms concavity (it is a theorem-backed bound). T2 likely gives a power law. T3 likely gives O(1) ratios.
 So A1 most likely ends as: shedding is a consistent, expansion-driven origin for knots (structure, again), but it does not set
 particle masses or generations (sizes, again). Worth running because a surprise in T2 or T3 would be the first size Gyre derives.
+
+## Result v334 (pre-registered code/knot/shed_predeclared.md + amendment; code/knot/knotQ.py, shed.py, shed.json): PARTIAL
+- T1 PASS: E(1) 1.197, E(2) 1.958, E(3) <= 2.766 (grid h 0.127, near published minima). Concave, E ~ Q^0.76. Splitting costs
+  0.37 E1 (2 -> 1+1), 0.33 E1 (3 -> 1+2), 0.69 E1 (3 -> 1+1+1). Shedding needs outside work: expansion stretching.
+- T3 FAIL for generations: stable excitations of the Q = 1 knot stop at 3 E1 (above that it emits a knot-antiknot pair), far below
+  207 and 3477; mu -> eee < 1e-12 rules out that decay route anyway. Breathing mode omega 0.61 per soliton length (O(1), as
+  expected for solitons).
+- Process: the first grid (h 0.175) unwound even Q = 1 (v179 effect) - invalid, amendment registered; the (1,3) start for Q = 3
+  unwound and was excluded; long runs capped (energies are upper bounds, conservative for T1).
+Decision: the shedding picture is a consistent, expansion-driven ORIGIN for knots (structure). It does not set masses or
+generations (sizes). T2 (cascade spectrum) left open, expected power law.
