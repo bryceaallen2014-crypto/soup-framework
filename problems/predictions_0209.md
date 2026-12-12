@@ -34,6 +34,13 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
    Any drift that is confirmed must come from a recorded rival on top: QCD switch (above; 0.43 at z 2.5, 0.28 at z 3), particle-making
    rate (v310; 0.65, 0.60), or the 4 Dec dark-matter drain (~0.45 at z 2). Killed (as Gyre's whole account) only if a drift is confirmed
    at >= 5 sigma AND every rival fails it.
+9. CLUMPINESS DECIDES THE DRIFT (v325-v331, registered 11 Dec 2026): the dark-energy drift explanations split cleanly on S8 (= sigma8
+   sqrt(Omega_m/0.3)): constant boundary tension alone (no drift) -> S8 ~ 0.81; dark matter drained into the tension as structure forms
+   (4 Dec model) -> S8 ~ 0.79 and ~10% less dark matter today; dark energy changing on its own (QCD switch, particle-making rate,
+   overshoot) -> S8 ~ 0.83-0.84. Now: KiDS-Legacy 0.815, ACT DR6 lensing 0.818 (S8_CMBL) - nearest the constant. Decided by Euclid's
+   lensing (S8 to ~0.01) together with DESI's final expansion data. KILL LINES: if DESI/Euclid confirm a drift at >= 5 sigma, the
+   constant-alone reading dies and S8 picks the rival - S8 < 0.80 at 3 sigma keeps only the drain; S8 > 0.825 at 3 sigma keeps only the
+   dark-energy-only rivals; S8 in between with a confirmed drift kills all four as tested (v325-v331).
 8. SPACETIME STATIC (v314): the random grains smear the CMB's blackbody by a tiny energy jitter. Allowed now (FIRAS) only for smoothing
    lengths >= 1.18e-21 m; a PIXIE-class spectrometer (1000x FIRAS) would SEE the smear if the smoothing length is 1.2e-21 - 5.0e-21 m.
    Killed (for that band) by a PIXIE-class null result; the whole static by any distortion shape that differs from log-normal smearing

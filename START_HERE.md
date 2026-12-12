@@ -25,7 +25,7 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - Inputs: alpha (= 12.5 eps^3/beta) and G (the alpha-G thread is closed: v303-v305), smoothing length (1.2e-22 - 1e-19 m; 5e-23 m without Q), lepton circulant phases (charged 0.2222, not exactly 2/9; v264),
   quark masses (v226, v273, v274), alpha_s at grain scale, QCD dark-energy switch z_q, dz_q (Lambda now Hbar, v284), twist field scale (< 7e15 GeV) and slip rate, seesaw scale
   (~6e14 GeV at Yukawa 1), lepton mixing + leptonic CP + leptogenesis CP source (v281, v282), chirality bill (v224, v268).
-- Eight live predictions (problems/predictions_0209.md; 7 = dark energy constant, w = -1 (v313), rivals for any drift; 8 = spacetime
+- Nine live predictions (problems/predictions_0209.md; 9 = S8 decides any dark-energy drift: 0.79 drain / 0.81 constant / 0.83 DE-only; 7 = dark energy constant, w = -1 (v313), rivals for any drift; 8 = spacetime
   static seen as a CMB smear by PIXIE-class if l_k 1.2e-21 - 5.0e-21 m (v314)): 0.2091 deg ladder; LiteBIRD ratio 1; radio step; f < 7e15 GeV; open curvature
   (v263); black-hole area steps 4 ln 3 - tidal heating suppressed for spins < ~0.9 (v265, v270, v271). Also: neutrinoless double-beta
   decay must exist (m_bb 1.7-3.9 meV, v278); neutrino sum 0.0591 eV.
@@ -80,7 +80,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
 - v331 INCONCLUSIVE (independent check): KiDS-Legacy + ACT DR6 lensing give the 4 Dec drain +2.60 vs LambdaCDM (leaning against);
-  independent lensing sits near LambdaCDM. The drain stays a rival, not the leader; Euclid lensing decides. DE5 pending.
+  independent lensing sits near LambdaCDM. The drain stays a rival, not the leader; Euclid lensing decides. DE5 -> (c), all rivals equal;
+  prediction 9 registered (user, 18:54).
 - v329 UNOBSERVABLE (local threshold, voids): extra void expansion today ~5e-5, 2,000x below ordinary gravity's; no signature.
   Dark-energy drift line complete: four mechanisms fit one peak-and-settle shape; growth and z 2-3 data decide.
 - v328 PARTIAL (overshoot and settle): dAIC -2.16 with 3 numbers, peak 1.10 at z 0.63 - but the threshold sits at its edge; a ~10 Gyr

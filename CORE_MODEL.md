@@ -49,6 +49,9 @@
   space (local horizons at every point, v313): a true cosmological constant, w = -1 exactly, value an INPUT. Rivals carried for any
   confirmed drift: QCD switch (v283), particle-making rate (v310), 4 Dec dark-matter drain. Excluded: dark energy from cumulative
   particle-making (v309), bunched medium (v311), pushed-out medium (v312), each point's own cosmic horizon (v313 R-B). EX1, EX2 closed.
+  Drift study (v325-v331): Everpresent Lambda excluded (v324); frozen relic (v326), gravity threshold (v327), constant tension + drain
+  (v325) do not explain the hint; QCD, particle-making rate, 4 Dec drain, overshoot (v328) fit its peak-and-settle shape equally; growth
+  splits them (v330) but independent lensing sits near LambdaCDM (v331). All rivals equal (fork DE5 -> c); prediction 9.
 - Dark energy, previous stance (DE3, 10 Dec, now a rival): QCD's topological vacuum term (borrowed, v283); a constant Lambda is
   no longer used; the inputs are z_q and dz_q (and Hbar's natural QCD size). History: Lambda as interpretation only (ledger capacity
   ~1e122 cells, Padmanabhan balance; v255); every derivation route failed (DE1: v216, v217,
@@ -87,9 +90,10 @@
 (4-6e5 sources, v222). 4. f < 7e15 GeV (v256). 5. Space open, Omega_k > 0 (v248, v263). 6. Black-hole area steps of 4 ln 3
 (branch H): tidal heating suppressed - strongly for slow spins, vanishing above spin ~0.93 (v218, v265, v270). 7. Dark energy constant,
 w = -1 exactly (v313); any confirmed drift needs a recorded rival (QCD: 0.28 of today at z 3; particle-making: 0.60). 8. Spacetime
-static: CMB blackbody smear, seen by a PIXIE-class spectrometer if the smoothing length is 1.2e-21 - 5.0e-21 m (v314).
+static: CMB blackbody smear, seen by a PIXIE-class spectrometer if the smoothing length is 1.2e-21 - 5.0e-21 m (v314). 9. Clumpiness
+decides any drift: constant alone S8 ~ 0.81; dark-matter drain ~0.79; dark-energy-only rivals ~0.83-0.84 (v325-v331; Euclid decides).
 Detail for 6: >= 94% suppression at low spin, 72% at 0.8, none above ~0.93; decided by one moderate-spin Einstein Telescope / Cosmic
-Explorer binary or one LISA EMRI with a <~ 0.9. Also carried (not counted in the eight): no first-order Lorentz violation from the grains.
+Explorer binary or one LISA EMRI with a <~ 0.9. Also carried (not counted in the nine): no first-order Lorentz violation from the grains.
 Neutrinos: Majorana (fork NU1); same three-state rule via the reflection seesaw (v278); normal ordering, sum 0.0591 eV, m_bb 1.7-3.9 meV.
 **Corrections made by this audit**
 - v243b's "mild log running" is a higher-derivative correction ~(l_k/lambda)^2 ln, not charge running (found in v261).
