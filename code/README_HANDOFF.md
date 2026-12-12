@@ -1537,3 +1537,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v333 fingerprint: w0 QCD -0.938, rate -0.893, overshoot -0.988 (sigma 0.02: rate|over 4.8, QCD pairs 2.3-2.5); H(3-5) <= 0.35 sigma, drift <= 0.3 cm/s, ISW <= 2%: PARTIAL.
 - v334 shed (code/knot): E1 1.197, E2 1.958, E3 <= 2.766, p 0.76: concave (T1 PASS); excited-knot generations capped at 3x (T3 FAIL). PARTIAL.
 - v335 tension: rho_L 1.1e-123 rho_P; route 2 needs n 223-227, candidates 57-132 (Hubble cells 256, drifts); route 3 frozen R miss 1e9-1e95, Hubble today 4x (drifts), needs R 2.0 c/H0: PARTIAL.
+- v336 bits: B1 Page tent rss 0.17 vs flat 3.28 (FAIL, black hole); B2 Poisson aniso 1.12 vs lattice 1.43 (PASS); B3 p 1.79 (FAIL as worded, area-like). PARTIAL.

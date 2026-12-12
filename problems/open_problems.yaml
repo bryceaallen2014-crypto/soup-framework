@@ -304,3 +304,12 @@ problems:
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
     next: "v335 PARTIAL: no frozen ledger length gives the size; only the drifting Hubble horizon gets the order (4x). Size stays an input unless a fixed length near 2 c/H0 is derived."
+  - id: HC1
+    title: "Grains as the inside view of a three-state horizon code (user, 2026-12-11: bits on one sphere, splayed out in 3D)"
+    status: partial
+    evidence: [v336]
+    depends_on: []
+    kill_test: "Scrambled horizon bits must encode flat space (not a black hole); random wiring must give isotropic area where a lattice does not; bulk information must scale by area."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 2}
+    next: "v336: scrambled bits = black hole (B1 FAIL); random wiring isotropic (B2 PASS); area-like (B3 FAIL as worded, p 1.79). Open: which structured (low-scramble) boundary state gives a flat interior; whether the grains' Lorentz invariance follows from a random code."

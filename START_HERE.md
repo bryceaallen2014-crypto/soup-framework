@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v335, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v336, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v335; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v336; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v336 PARTIAL (HC1, bits on the horizon instead of grains; problems/HC1_bits_to_grains.md): scrambled horizon qutrits
+  encode a black hole, not space (B1 FAIL); random grain wiring makes the code's area direction-blind (1.12) where a lattice
+  does not (1.43) (B2 PASS); bulk info scales ~ area (r^1.79, FAIL as worded vs 1.8). Grains survive as the code's wiring.
 - v335 PARTIAL (DE6, dark energy size from the ledger): no frozen ledger length works (misses by 1e9 to 1e95); only today's
   Hubble horizon gives the right order (4x high, no fit) - but that drifts with H, which v313 killed. The size stays an input.
 - v334 PARTIAL (A1 knot shedding): splitting a knot costs energy (E ~ Q^0.76; 2->1+1 costs 0.37 E1), so shedding needs

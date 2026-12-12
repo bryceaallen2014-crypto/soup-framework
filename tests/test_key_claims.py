@@ -363,3 +363,11 @@ def test_v335_tension():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'tension.json')))
     assert d['verdict'] == 'PARTIAL' and abs(d['route3']['hubble_today[drifts]']['log10_ratio']) < 1
     assert d['route3']['recombination_c_over_H']['log10_ratio'] > 3
+
+
+def test_v336_bits():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'bits.json')))
+    assert d['B1']['verdict'] == 'FAIL' and d['B1']['tent_rss'] < d['B1']['flat_rss'] / 2
+    assert d['B2']['verdict'] == 'PASS' and d['B2']['lattice_aniso'] > d['B2']['poisson_aniso']
+    assert d['B3']['verdict'] == 'FAIL' and 1.6 < d['B3']['p'] < 2.2

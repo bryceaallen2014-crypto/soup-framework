@@ -20,3 +20,16 @@ it at area. Bridge idea: grains = the inside view of a three-state code, randomn
 B1 scrambled sphere: do random qutrits on a sphere encode a flat interior or a black hole?
 B2 isotropy: does random (Poisson) wiring give direction-independent area where a lattice does not?
 B3 area law: does a code wired through random grains cap bulk regions by area (r^2) not volume (r^3)?
+
+## Result v336 (code/bits_predeclared.md, SHA on file; code/bits.py, bits.json): PARTIAL
+- B1 FAIL: 12 random qutrits on a sphere: cap entropy follows the Page tent (min(k, 12-k) ln 3, residual 0.17) not a flat interior
+  (residual 3.28). A fully scrambled horizon encodes a black hole: one thermal blob, no room, no distances. "Bits alone" do not
+  make space; the bits must be mostly UNscrambled, in a structured pattern.
+- B2 PASS: with random-qutrit tensors on the wiring, a region's information = min-cut x ln 3. Through Poisson grain wiring the cut
+  is direction-blind (max/min 1.12 over 24 directions, statistical scatter); through a cubic lattice it is not (1.43: diagonal cuts
+  cost more). Randomness is what makes space look the same in every direction.
+- B3 FAIL as worded: information reachable from a bulk ball scales as r^1.79 (bar 1.8-2.2) while the grains inside grow as ~r^3;
+  cut/r^2 droops 18.7 -> 15.0 (small-r discreteness, large r near the shell). Physically an area law, recorded as a FAIL.
+Reading: the user's picture works as the outside description (finite bits on the horizon, area caps), but to make isotropic 3D
+space the bits need random wiring - and that random wiring is exactly what the grains are. Grains change role: from "added by
+hand" to "the code's wiring", and the code supplies the area cap causal sets lack.
