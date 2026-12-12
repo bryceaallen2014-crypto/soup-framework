@@ -259,3 +259,21 @@ Data the 4 Dec model never saw: KiDS-Legacy S8 = 0.815 +0.016 -0.021 and ACT DR6
 Reading: v330's growth win does not carry over cleanly to independent data. Galaxy lensing (KiDS-Legacy) and CMB lensing now sit close
 to LambdaCDM; DES Y6's lower S8 drove much of v330's preference. Euclid's first lensing results will decide. The 4 Dec model stays a
 rival, not the leader.
+
+## v332 (pre-registered, code/euclidtable_predeclared.md, SHA on file; code/euclidtable.py, euclidtable.json): Euclid decision table - DECISIVE for classes
+Five frozen v330 fits, same growth code. Separation = |difference| >= 3 x assumed survey sigma.
+| model | S8 | f sigma8(0.5) | D_H/r_d(2.33) vs LCDM |
+|---|---|---|---|
+| LambdaCDM (constant tension) | 0.812 | 0.528 | - |
+| 4 Dec drain | 0.789 | 0.454 | +1.52% |
+| particle rate | 0.833 | 0.472 | +0.74% |
+| QCD | 0.837 | 0.475 | +1.12% |
+| overshoot | 0.841 | 0.474 | +1.38% |
+- E1 PASS: class gaps 0.024 (drain-constant) and 0.021 (constant-particle rate); needs sigma(S8) <= 0.007. Euclid (0.002-0.004
+  assumed) splits the classes at 5-10 sigma; today's ~0.012 cannot.
+- E2 FAIL: QCD, particle rate and overshoot differ by <= 0.004 in S8 and <= 0.5% in every f sigma8 and BAO bin. Unseparable.
+- E3 FAIL: z 2.33 expansion sits 0.7-1.5% from LambdaCDM in D_H, D_M <= 0.1%; DESI final (~0.7%) gets at most 2.2 sigma.
+- Found: f sigma8 at z 0.5-0.9 is 7-16% below LambdaCDM for every drift fit (lower matter density + less growth) - a second,
+  independent drift-vs-constant check at 2% per bin. Drain vs dark-energy-only by f sigma8: ~4%, needs 6%: not separable.
+Decision: prediction 9 now has dated targets. If a drift is confirmed, Gyre can say "drain" or "dark energy on its own", never which
+one of the three dark-energy-only stories.

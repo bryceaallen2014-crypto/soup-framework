@@ -1242,3 +1242,9 @@ claims:
     preregistration: code/indepgrowth_predeclared.md
     sha256: edbd17978558cd7a4a00968a3bad5e8c91e5ccb10e1197c4fe04adc01bd507dc
     summary: "INCONCLUSIVE (leaning against). Independent delta chi2 vs LambdaCDM: 4 Dec drain +2.60 (KiDS -1.4 sigma, ACT -0.9 sigma), QCD +1.48, particle rate +0.86, overshoot +2.15. Independent lensing (0.815-0.82) sits near LambdaCDM, between the drain (0.79) and the DE-only mechanisms (0.83-0.84). ACT x DESI-LS (0.772) favours the drain; ACT+SPT+Planck (0.825) disfavours it. DES Y6 drove v330's preference; Euclid decides."
+  - id: v332
+    title: "Decision table for prediction 9: precision Euclid and DESI final need to split the drift explanations"
+    result: partial
+    preregistration: code/euclidtable_predeclared.md
+    sha256: 287c664128985424bcc2672be276f4e68b768dea1dc33b5aef48c4fa7ada23af
+    summary: "DECISIVE for the three classes (E1 PASS), but not inside them (E2, E3 FAIL). S8 gaps: drain vs constant 0.024, constant vs nearest dark-energy-only (particle rate) 0.021; 3-sigma split needs sigma(S8) <= 0.007, inside Euclid's assumed 0.002-0.004 (current lensing ~0.012 does not). The three dark-energy-only mechanisms (QCD, particle rate, overshoot) differ by <= 0.004 in S8 and <= 0.5% in every f sigma8 and BAO observable: no planned survey separates them (E2 FAIL). Expansion at z 2.33 departs from LambdaCDM by only 0.7-1.5% in D_H (DESI final ~0.7%: <= 2.2 sigma), so it is not an independent check (E3 FAIL). Second separator found: f sigma8 at z 0.5-0.9 is 7-16% below LambdaCDM for every drift model, splitting drift from constant at 2% per bin."

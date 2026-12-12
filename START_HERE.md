@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v331, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v332, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v331; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v332; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v332 DECISIVE for classes (Euclid decision table): splitting drain / constant / dark-energy-only needs sigma(S8) <= 0.007,
+  inside Euclid's reach (0.002-0.004); f sigma8 at z 0.5-0.9 (7-16% below LambdaCDM for every drift) is a second check. The three
+  dark-energy-only mechanisms can never be told apart (<= 0.5% everywhere); z 2-3 expansion is too close to LambdaCDM (<= 2.2 sigma).
 - v331 INCONCLUSIVE (independent check): KiDS-Legacy + ACT DR6 lensing give the 4 Dec drain +2.60 vs LambdaCDM (leaning against);
   independent lensing sits near LambdaCDM. The drain stays a rival, not the leader; Euclid lensing decides. DE5 -> (c), all rivals equal;
   prediction 9 registered (user, 18:54).

@@ -41,6 +41,10 @@ Six live predictions: four for the light-rotation (birefringence) signal, one fo
    lensing (S8 to ~0.01) together with DESI's final expansion data. KILL LINES: if DESI/Euclid confirm a drift at >= 5 sigma, the
    constant-alone reading dies and S8 picks the rival - S8 < 0.80 at 3 sigma keeps only the drain; S8 > 0.825 at 3 sigma keeps only the
    dark-energy-only rivals; S8 in between with a confirmed drift kills all four as tested (v325-v331).
+   DECISION TABLE (v332): a 3-sigma split of the three classes needs sigma(S8) <= 0.007 - Euclid (0.002-0.004 assumed) reaches it,
+   today's lensing (~0.012) does not. Second check: f sigma8 at z 0.5-0.9 sits 7-16% below LambdaCDM for every drift reading
+   (Euclid spectroscopy / DESI full shape at 2% per bin). Not decidable by any planned survey: which dark-energy-only mechanism
+   (QCD, particle rate, overshoot - all within 0.5%); z 2-3 expansion alone (drifts only 0.7-1.5% off LambdaCDM in D_H).
 8. SPACETIME STATIC (v314): the random grains smear the CMB's blackbody by a tiny energy jitter. Allowed now (FIRAS) only for smoothing
    lengths >= 1.18e-21 m; a PIXIE-class spectrometer (1000x FIRAS) would SEE the smear if the smoothing length is 1.2e-21 - 5.0e-21 m.
    Killed (for that band) by a PIXIE-class null result; the whole static by any distortion shape that differs from log-normal smearing

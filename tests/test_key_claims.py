@@ -334,3 +334,10 @@ def test_v331_indepgrowth():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'indepgrowth.json')))
     assert d['I1'] == 'INCONCLUSIVE' and 0 < d['dec4_delta'] < 4
+
+
+def test_v332_euclidtable():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'euclidtable.json')))
+    assert d['E1']['verdict'] == 'PASS' and 0.004 <= d['E1']['required_sigma'] < 0.01
+    assert d['E2']['verdict'] == 'FAIL' and d['E3']['verdict'] == 'FAIL' and d['overall'] == 'DECISIVE'
