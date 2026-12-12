@@ -1314,3 +1314,9 @@ claims:
     preregistration: code/curvsel_predeclared.md
     sha256: 89a9306643424341a4b73cf5915374d0ea517d30b2529ec3962146b4a798938b
     summary: "INVALID - the pre-registered validity check failed: at kappa = 0 the minimal-surface code reproduces the flat disk exactly but the flat two-cap value at f 0.45 only to 4.9% (1.506 vs 1.583, bar 2%), and the optimiser gives non-smooth output at kappa -0.8, -0.9 and 0.9-1.0. The raw output (best kappa 0.30, 'closed', chi2 23.9 vs flat 96.0) is NOT a result. Also noted after the run: the f 0.30 two-cap point (0.483 vs flat 0.264) sits in the smoothed switch-on region of v339-v340 and would bias any fit toward larger I; a valid rerun must decide its treatment in advance."
+  - id: v344
+    title: "Valid rerun of v343 with an exact minimal-surface solver: does the sponge horizon choose its interior curvature?"
+    result: failed
+    preregistration: code/curvsel2_predeclared.md
+    sha256: 28598b7f9f67881ba4c73607ee2fcfbfbb384b9c405a050ea409b346d671030f
+    summary: "CURVED SELECTED (closed) - the sponge does NOT choose flat space. Solver validated to ~1e-9 (flat disk, flat catenoid, exact totally geodesic disks). Fit to 7 pre-ruled points (v338 N 3200, 5% errors): best kappa 0.15 (interval 0.10-0.15), chi2 2.0 (excellent), flat chi2 12.2 (excluded at dchi2 10.2 > 4). Singles alone prefer 0.10, two-cap alone 0.20. Not scored: same models on N 800 / 1600 / 3200 give best 0.20 / 0.15 / 0.15 and flat penalty 22.6 / 12.9 / 12.2 - drifting toward flat slowly, apparently plateauing. A closed interior with curvature radius ~1.3x the horizon conflicts with Gyre prediction 5 (open space) and, if the toy boundary is our cosmic horizon, with measured flatness (|Omega_k| < ~0.002). Caveat: the 5% error is an assumption."

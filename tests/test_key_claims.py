@@ -422,3 +422,10 @@ def test_v343_curvsel_invalid():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'curvsel.json')))
     assert d['validity']['pass_'] is False and max(d['validity']['dev']) > 0.02
+
+
+def test_v344_curvsel2():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'curvsel2.json')))
+    assert d['validation']['pass_'] and d['verdict'].startswith('CURVED') and d['best_kappa'] > 0
+    assert d['chi2_flat'] - d['chi2_min'] > 4

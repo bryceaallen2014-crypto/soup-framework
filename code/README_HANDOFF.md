@@ -1545,3 +1545,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v341 routed: I/S_half f<=0.25 = 0 (W1 PASS), first > 0.05 at f 0.30 (W3 PASS), f 0.40 0.444/0.657/0.745 vs flat 1.142 (W2 FAIL): FAIL.
 - v342 routed2: R 16 0.791, R 20 0.834 vs flat 1.142 (W2 FAIL); W1, W3 PASS; a+b/R -> 1.113 (97.5% of flat). FAIL.
 - v343 curvsel: INVALID (kappa=0 two-cap f 0.45 off 4.9% > 2%; optimiser unstable). Raw best kappa 0.30 not a result.
+- v344 curvsel2: exact solver (1e-9); best kappa 0.15 [0.10, 0.15], chi2 2.0 vs flat 12.2: CURVED (closed). N trend 0.20/0.15/0.15.

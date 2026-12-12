@@ -145,3 +145,18 @@ Diagnosis: the two-cap tube near the rims is poorly resolved by an 80-point prof
 Possible fix: solve the minimal-surface equations as ODEs by shooting (exact for surfaces of revolution), validate on flat disks,
 catenoids and known hyperbolic values, then rerun with an advance rule for points near the switch-on (e.g. use only f >= 0.35).
 Decision: v343 recorded INVALID; the curvature question stays open.
+
+## Result v344 (code/curvsel2_predeclared.md; code/msurf.py, curvsel2.py, curvsel2.json): CURVED SELECTED (closed)
+Exact solver (validated to ~1e-9). Interior family: closed (kappa > 0) - flat (0) - open (< 0). Sponge data (v338) prefers
+kappa = 0.15 (0.10-0.15), chi2 2.0 for 7 points; flat chi2 12.2, excluded. Both data halves agree (singles 0.10, two-cap 0.20).
+Diagnostic (not scored): N 800 / 1600 / 3200 -> best 0.20 / 0.15 / 0.15, flat penalty 22.6 / 12.9 / 12.2.
+## Pause and analyse
+Diagnosis: the sponge's caps hold slightly less information at small size and its opposite caps share slightly more than a flat
+ball - exactly the signature of positive curvature (geodesic disks shrink, tubes get cheaper). The drift toward flat with N is slow
+and may plateau.
+Possible readings / fixes: (a) finite size - needs N far beyond 3200 to tell; (b) kernel - alpha between 2 and 2.5 changes how much
+long-range linking there is and may tune the curvature (v337: alpha 2.5 sat lower), so "flat" might pick out one alpha - but that
+must be predicted, not fitted; (c) real - a horizon's interior being closed is natural for de Sitter, whose global space is a 3-sphere.
+Questions for the user: is a closed interior acceptable (it contradicts prediction 5, open space, and today's flatness bounds if the
+toy boundary is our horizon), or should the next test ask which kernel exponent gives flat and whether Gyre can predict it?
+Decision: recorded as CURVED (closed); HC1's "sponge chooses flat" claim is not supported at these sizes.
