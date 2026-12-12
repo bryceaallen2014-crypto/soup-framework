@@ -69,3 +69,19 @@ thin sprinkle of shortcuts (the ER = EPR idea that entanglement and tiny wormhol
 residual tracks the antipodal link count exactly (a direct diagnosis).
 Decision: recorded as FAIL. The sponge reproduces flat space's large-scale information structure, with a persistent ~1% excess of
 long-range sharing. Next step is diagnosis (c) before any fix.
+
+## Result v339 (code/shortcut_predeclared.md; code/shortcut.py, twocap_lib.py, shortcut.json): FAIL - and the reading flips
+| f (N 3200) | 0.15 | 0.20 | 0.25 | 0.30 | 0.35 | 0.40 | 0.45 |
+|---|---|---|---|---|---|---|---|
+| sponge I/N | 0.011 | 0.026 | 0.066 | 0.126 | 0.213 | 0.310 | 0.417 |
+| direct cap-to-cap links deleted | 0.003 | 0.010 | 0.027 | 0.052 | 0.079 | 0.090 | 0.070 |
+| flat ball | 0 | 0 | 0 | 0.068 | 0.178 | 0.292 | 0.405 |
+Deleting the direct links removes most of the residual (D1 still fails: 0.0034 > 0.002) but also most of the flat agreement. So the
+long links are not shortcuts spoiling flat space - they are how this toy builds the interior connection at all. A graph state has no
+bulk: whatever connects opposite caps has to be direct links, present at every cap size, so the switch-on is smooth.
+## Pause and analyse
+Diagnosis: in holography the sharp switch-on (two disks -> one tube) comes from many degrees of freedom per site; with one qutrit
+per site, the transition is smeared. That fits: the residual's size is set per site and does not shrink with N.
+Possible fix (testable, not a tweak): m qutrits per site (each site m copies, independent links), bond dimension 3^m. Prediction if
+the reading is right: the onset sharpens toward f = 0.267 as m grows, below-switch-on sharing per bit falls, above-switch-on stays flat.
+Decision: keep v338 as FAIL; the shortcut reading is withdrawn; next test is the m-qutrit sharpening.

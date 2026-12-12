@@ -1284,3 +1284,9 @@ claims:
     preregistration: code/twocap_predeclared.md
     sha256: 236813cc893aff4d634be47c86963d9c09df6efd6489d0db4f476f2eb6194afe
     summary: "FAIL (M1b only), with striking agreement elsewhere. Above the switch-on the sponge matches the flat ball with no tuning: I/N at N 3200 = 0.310 vs 0.292 (f 0.40), 0.417 vs 0.405 (0.45); black hole would be 0.61 (M2 PASS). Single-cap amplitude converges to the exact flat value: k = 1.156, 1.067, 1.024 (N 800, 1600, 3200); local exponent 0.88 -> 0.95 (L1 PASS). Failure: below the switch-on the caps still share a little (I/N ~0.01 at f 0.15, under the 0.029 bound) and it does NOT die away with N (0.0096, 0.0081, 0.0106), so the onset is smoothed (0.026 at f 0.2, 0.066 at 0.25, flat 0). Diagnosis: the 1/d^2 kernel keeps direct long links between opposite caps - shortcuts through the interior."
+  - id: v339
+    title: "Diagnosis of v338: is the residual below-switch-on sharing carried by direct links between the two caps?"
+    result: failed
+    preregistration: code/shortcut_predeclared.md
+    sha256: b35fd5a3213a55dd9901ff0bd776d49be98b22568ee40fdacabf6d460817bc5e
+    summary: "FAIL (D1, D2), and the diagnosis reverses the reading. Deleting only the direct A-B links removes ~70% of the residual (I/N at f 0.15: 0.0106 -> 0.0034, bar 0.002) but ALSO destroys the flat-ball agreement above the switch-on (f 0.40: 0.310 -> 0.090 vs flat 0.292). The direct long links are not a defect; they carry the interior connection (the catenoid tube) itself. X = 2 rank(Gamma[A,B]) overcounts the effect 3-5x (D2 FAIL). New reading: a graph state has no interior, so connections between opposite caps must be direct links, which exist at every cap size; the flat ball's sharp switch-on is a large-bond-dimension effect. With one qutrit per site the onset is smoothed - a finite-bond-dimension correction, testable by raising the number of qutrits per site."

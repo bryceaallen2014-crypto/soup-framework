@@ -386,3 +386,11 @@ def test_v338_twocap():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'twocap.json')))
     assert d['verdict'] == 'FAIL' and d['M2']['pass_'] and not d['M1']['pass_'] and d['L1']['pass_']
     assert abs(d['by_N']['3200']['k'] - 1) < 0.05
+
+
+def test_v339_shortcut():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'shortcut.json')))
+    assert not d['D1']['pass_'] and not d['D2']['pass_']
+    o = d['by_N']['3200']; j = d['f'].index(0.4)
+    assert o['Icut_over_N'][j] < 0.5 * o['I_over_N'][j]
