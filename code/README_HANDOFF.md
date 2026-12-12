@@ -1539,3 +1539,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v335 tension: rho_L 1.1e-123 rho_P; route 2 needs n 223-227, candidates 57-132 (Hubble cells 256, drifts); route 3 frozen R miss 1e9-1e95, Hubble today 4x (drifts), needs R 2.0 c/H0: PARTIAL.
 - v336 bits: B1 Page tent rss 0.17 vs flat 3.28 (FAIL, black hole); B2 Poisson aniso 1.12 vs lattice 1.43 (PASS); B3 p 1.79 (FAIL as worded, area-like). PARTIAL.
 - v337 sponge: SS_2 FLAT (beta 0.92, S/N vs f(1-f) ratio 1.00-1.11), SS_2.5 FLAT (borderline), SS_3/3.5 SADDLE, FP/CP SHELL, BH control BLACK HOLE: PASS.
+- v338 twocap: I/N(0.4) 0.310 vs flat 0.292 (M2 PASS); k 1.156/1.067/1.024; beta 0.95 (L1 PASS); I/N(0.15) 0.0096/0.0081/0.0106 not falling (M1 FAIL): FAIL.

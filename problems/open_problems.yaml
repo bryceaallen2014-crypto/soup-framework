@@ -307,9 +307,9 @@ problems:
   - id: HC1
     title: "Grains as the inside view of a three-state horizon code (user, 2026-12-11: bits on one sphere, splayed out in 3D)"
     status: partial
-    evidence: [v336, v337]
+    evidence: [v336, v337, v338]
     depends_on: []
     kill_test: "Scrambled horizon bits must encode flat space (not a black hole); random wiring must give isotropic area where a lattice does not; bulk information must scale by area."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v337 PASS: a self-similar sponge (links at every scale, ~1/d^2) encodes a flat interior in the cap test. Decisive next: two-cap mutual information vs the flat-ball prediction (disconnected disks vs connecting tube), and larger N for beta -> 1."
+    next: "v338 FAIL (near miss): flat-ball sharing matched within 6% above switch-on, amplitude -> 1.02; residual ~1% sharing below switch-on does not fade (long-link shortcuts). Options: kernel cutoff (new, must be justified), or read the shortcuts as physics (ER=EPR-like)."

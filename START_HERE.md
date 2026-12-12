@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v337, 11 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v338, 11 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (11 Dec 2026, v337; full list in CORE_MODEL.md section V5)
+## Current state at a glance (11 Dec 2026, v338; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v338 FAIL as pre-registered (two-cap check), near miss: above the switch-on the sponge matches a flat ball within 6% (0.310
+  vs 0.292; black hole 0.61) and its amplitude converges to exactly flat (1.16 -> 1.07 -> 1.02); but a small sharing below
+  the switch-on (~1% of N) does not fade with N - long links act as shortcuts. Flat space + a sprinkle of shortcuts.
 - v337 PASS (HC1 sponge, user's idea): a horizon of qutrits linked like a self-similar sponge (links at every scale, ~1/d^2)
   encodes a FLAT interior in the cap test - curve N f(1-f) within 11%, height 0.28 vs 0.25. Fixed-pore and percolation sponges give
   shells, steeper kernels saddles, dense random a black hole. Toy, caps only: two-cap mutual information is the decisive next check.

@@ -379,3 +379,10 @@ def test_v337_sponge():
     c = d['classes']
     assert d['verdict'] == 'PASS' and c['SS_2']['cls'] == 'FLAT' and c['BH']['cls'] == 'BLACK HOLE'
     assert c['FP']['cls'] == 'SHELL' and c['SS_3']['cls'] == 'SADDLE'
+
+
+def test_v338_twocap():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'twocap.json')))
+    assert d['verdict'] == 'FAIL' and d['M2']['pass_'] and not d['M1']['pass_'] and d['L1']['pass_']
+    assert abs(d['by_N']['3200']['k'] - 1) < 0.05

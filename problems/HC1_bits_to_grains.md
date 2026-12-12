@@ -49,3 +49,23 @@ Steeper sponges give the saddle universes holography already knows; one pore siz
 hole. Caveats: caps alone do not determine an interior; graph states are special; the result may be the kernel's geometry; two of
 six patterns passed. Decisive next: two separated caps - a flat interior predicts their mutual information switches on at a
 specific separation (two disks vs a connecting tube).
+
+## Result v338 (code/twocap_predeclared.md; code/twocap.py, flat_twocap.py, twocap.json): FAIL as pre-registered - near miss
+Two opposite caps of the 1/d^2 sponge, N 800-3200, against the flat-ball catenoid prediction computed in advance.
+| cap fraction f | 0.15 | 0.20 | 0.25 | 0.30 | 0.35 | 0.40 | 0.45 |
+|---|---|---|---|---|---|---|---|
+| sponge I/N (N 3200) | 0.011 | 0.026 | 0.066 | 0.126 | 0.213 | 0.310 | 0.417 |
+| flat ball | 0 | 0 | 0 | 0.068 | 0.178 | 0.292 | 0.405 |
+| black hole | 0 | 0 | 0 | 0.20 | 0.40 | 0.60 | 0.80 |
+- M2 PASS: above the switch-on, flat within 6%, black hole ruled out.
+- L1 PASS: single-cap amplitude 1.156 -> 1.067 -> 1.024 (exact flat = 1), exponent 0.88 -> 0.95: converging on a flat ball.
+- M1 FAIL: below the switch-on, ~1% of the bits stay shared and the fraction does not shrink with N.
+## Pause and analyse
+Diagnosis: links at every scale include a fixed share of direct links between opposite sides of the sphere. In the interior they
+act as shortcuts: tiny tunnels that let distant regions share information without a connecting surface. Everything else looks
+like flat space, increasingly so as N grows.
+Possible fixes: (a) cut the kernel off at long range - new and needs a reason, not a fit; (b) read it as physics: flat space plus a
+thin sprinkle of shortcuts (the ER = EPR idea that entanglement and tiny wormholes are the same thing); (c) test whether the
+residual tracks the antipodal link count exactly (a direct diagnosis).
+Decision: recorded as FAIL. The sponge reproduces flat space's large-scale information structure, with a persistent ~1% excess of
+long-range sharing. Next step is diagnosis (c) before any fix.
