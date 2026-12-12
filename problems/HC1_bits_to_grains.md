@@ -33,3 +33,19 @@ B3 area law: does a code wired through random grains cap bulk regions by area (r
 Reading: the user's picture works as the outside description (finite bits on the horizon, area caps), but to make isotropic 3D
 space the bits need random wiring - and that random wiring is exactly what the grains are. Grains change role: from "added by
 hand" to "the code's wiring", and the code supplies the area cap causal sets lack.
+
+## Result v337 (code/sponge_predeclared.md, SHA on file; code/sponge.py, sponge.json): PASS (toy, caps only)
+User's idea (23:19): the boundary pattern is like a sponge. Qutrit graph states on N = 200-1600 sphere points, exact entropies.
+| pattern | how a cap's information grows | reads as |
+|---|---|---|
+| self-similar sponge, links ~ 1/d^2 (every scale equal) | N^0.92; curve N f(1-f) within 11%; height 0.28 N (flat ball 0.25 N) | FLAT |
+| self-similar, ~ 1/d^2.5 | N^0.86; parabola shape, 0.78 of flat height | FLAT (borderline) |
+| self-similar, ~ 1/d^3, 1/d^3.5 | N^0.69, N^0.60 with log growth | SADDLE (AdS-like) |
+| fixed pore size | N^0.54, flat ratio | SHELL |
+| critical percolation | N^0.41 | SHELL |
+| dense random (control) | exact tent, N^1.00 | BLACK HOLE |
+The exponent 2 that works is the one where a 2D surface gets equal linking at every scale - the exact self-similar sponge.
+Steeper sponges give the saddle universes holography already knows; one pore size gives a hollow shell; full scrambling a black
+hole. Caveats: caps alone do not determine an interior; graph states are special; the result may be the kernel's geometry; two of
+six patterns passed. Decisive next: two separated caps - a flat interior predicts their mutual information switches on at a
+specific separation (two disks vs a connecting tube).

@@ -371,3 +371,11 @@ def test_v336_bits():
     assert d['B1']['verdict'] == 'FAIL' and d['B1']['tent_rss'] < d['B1']['flat_rss'] / 2
     assert d['B2']['verdict'] == 'PASS' and d['B2']['lattice_aniso'] > d['B2']['poisson_aniso']
     assert d['B3']['verdict'] == 'FAIL' and 1.6 < d['B3']['p'] < 2.2
+
+
+def test_v337_sponge():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'sponge.json')))
+    c = d['classes']
+    assert d['verdict'] == 'PASS' and c['SS_2']['cls'] == 'FLAT' and c['BH']['cls'] == 'BLACK HOLE'
+    assert c['FP']['cls'] == 'SHELL' and c['SS_3']['cls'] == 'SADDLE'

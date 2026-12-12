@@ -1272,3 +1272,9 @@ claims:
     preregistration: code/bits_predeclared.md
     sha256: 956ac52bb5a2d58ea39fadfc0a87f7bab61695203491b2ca46bb7f91cd521b20
     summary: "B1 FAIL (as expected): 12 Haar-random qutrits on a sphere give the Page tent (fit residual 0.17 vs 3.28 for a flat interior) - scrambled horizon bits encode a black hole, not space; space needs a structured, wired state. B2 PASS: min-cut area through random (Poisson) grain wiring is direction-blind (max/min 1.12) where a cubic lattice is not (1.43) - randomness is what makes the code's area isotropic. B3 FAIL as worded: bulk information through grain wiring scales as r^1.79 (bar 1.8-2.2) vs grains inside r^~3 - physically an area law with a finite-size droop (cut/r^2 18.7 -> 15.0). Reading: bits on a horizon need random wiring to make isotropic space; that wiring is the grains."
+  - id: v337
+    title: "Sponge-patterned horizon (user, 23:19): do qutrit graph states with sponge-like linking on a sphere encode a flat interior?"
+    result: passed
+    preregistration: code/sponge_predeclared.md
+    sha256: b75d3cc2aa191ed6f807b3fb2501956302775184826d04c209f0c74ce020a1a4
+    summary: "PASS (first flat-interior signal; toy, caps only). Exact GF(3) cap entropies, N 200-1600, mean degree 6. Self-similar sponge with links at every scale, P ~ d^-2 (equal weight per scale on a 2D surface): S(f=1/2) ~ N^0.92, cap curve = N f(1-f) within 0-11% for f 0.1-0.5, height 0.28 N vs flat-ball 0.25 N - FLAT. alpha 2.5 also FLAT (borderline: beta 0.86, height 0.78 of flat). alpha 3, 3.5 SADDLE; fixed-pore sponge SHELL; critical-percolation sponge SHELL; dense random control BLACK HOLE (tent, beta 1.00) as required. Caveats: caps alone do not fix an interior (two-cap mutual information is the next check); graph states are a special class; sparse-graph rank ~ crossing links, so the result may be the d^-2 kernel's geometry; 6 patterns tried, 2 passed; beta 0.92 not 1 (possible N/ln N)."
