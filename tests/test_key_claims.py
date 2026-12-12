@@ -400,3 +400,11 @@ def test_v340_sharpen():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'sharpen.json')))
     assert d['verdict'] == 'FAIL' and not d['S1']['pass_'] and d['S2']['pass_']
+
+
+def test_v341_routed():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'routed.json')))
+    assert d['verdict'] == 'FAIL' and d['W1'] and not d['W2'] and d['W3']['pass_']
+    r = d['runs']; j = d['f'].index(0.4)
+    assert r['8']['I_over_Shalf'][j] < r['10']['I_over_Shalf'][j] < r['12']['I_over_Shalf'][j]

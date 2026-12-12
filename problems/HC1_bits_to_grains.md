@@ -100,3 +100,19 @@ Possible fixes: a different kernel (e.g. links fading faster only beyond some sc
 chosen to pass; or read it as a prediction: horizon bits linked like this give flat space plus faint long-range correlations.
 Decision: HC1 stands as PARTIAL - the user's sponge gives a flat-like interior at large scales (single caps exact; two caps within
 6-8% above switch-on) with a built-in ~1% long-range sharing below it. Not a perfect flat ball; the best result of the line.
+
+## Result v341 (code/routed_predeclared.md; code/routed.py, routed.json): FAIL (W2) - leak fixed
+Links routed through interior Poisson grains (flat ball as input), information = min-cut. I / S_half for two opposite caps:
+| f | <= 0.25 | 0.30 | 0.35 | 0.40 | 0.45 |
+|---|---|---|---|---|---|
+| R 8 | 0 | 0.20 | 0.36 | 0.44 | 0.83 |
+| R 10 | 0 | 0.16 | 0.37 | 0.66 | 1.00 |
+| R 12 | 0 | 0.15 | 0.50 | 0.75 | 1.03 |
+| flat ball | 0 | 0.26 | 0.70 | 1.14 | 1.58 |
+W1 PASS (zero early sharing - the leak is gone), W3 PASS (switch-on between 0.25 and 0.30), W2 FAIL (65-71% of flat above it).
+## Pause and analyse
+Diagnosis: the gap shrinks steadily with ball size (f 0.40: 39% -> 58% -> 65% of flat), the signature of a finite, coarse ball: the
+boundary is a one-grain-thick shell and caps have few hundred grains, so the connecting tube is under-resolved.
+Possible fix: larger balls (R 16-20) or a thicker boundary layer, same criteria - a resolution check, not a change of rules.
+Decision: FAIL recorded. The physics point stands: routing through interior grains removes the long-range leak the boundary-only
+sponge could not. HC1 picture: horizon bits as the outside description, random interior grains as their wiring.

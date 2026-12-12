@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v340, 12 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v341, 12 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (12 Dec 2026, v340; full list in CORE_MODEL.md section V5)
+## Current state at a glance (12 Dec 2026, v341; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v341 FAIL (W2) but the leak is fixed: routing horizon links through interior grains gives exactly zero sharing between
+  small opposite caps and a switch-on at f 0.25-0.30 (flat 0.267); sharing above it is 65-71% of flat, rising with size (finite ball).
+  Supports "grains = the horizon code's wiring" (flatness of the interior was an input).
 - v340 FAIL (sharpening): more qutrits per site cuts the below-switch-on sharing only 20% (bar 50%); flatness above it holds
   (0.33 vs 0.31). The ~1% long-range sharing is intrinsic to the sponge. HC1 summary: a 1/d^2 sponge horizon gives flat-like
   space at large scales (single caps exact, two caps within 6-8%) plus a built-in sprinkle of long-range sharing.

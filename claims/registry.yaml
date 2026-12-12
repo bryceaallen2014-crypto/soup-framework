@@ -1296,3 +1296,9 @@ claims:
     preregistration: code/sharpen_predeclared.md
     sha256: 83132a0e42d32bf6087dfaa1b097d211d8f02e9698de1667e6f519a7f9d3d03f
     summary: "FAIL (S1). Below-switch-on sharing per qutrit at f 0.15 (N 800): m=1 0.0108, m=2 0.0092, m=3 0.0086 - down 20%, bar 50%. Above the switch-on flatness holds and improves (S2 PASS): f 0.40 I/q 0.329 vs flat 0.306 (k_3 1.07), black hole 0.64. N 1600 (m 1, 2) the same. The v339 reading (smoothing = small bond dimension) is mostly wrong: the residual long-range sharing is built into the 1/d^2 sponge itself, carried by the same long links that make the interior tube. The sponge horizon is flat-like at large scales with an intrinsic ~1% long-range sharing below the flat switch-on."
+  - id: v341
+    title: "HC1 repair: route the horizon's links through interior grains (min-cut RT through a Poisson ball; flatness an input) - does the long-range leak vanish and the switch-on sharpen?"
+    result: failed
+    preregistration: code/routed_predeclared.md
+    sha256: dc078cc6402054ddc6fd795b3e0555df6bf6cbe7beac8f4e5780730c919a33b1
+    summary: "FAIL (W2 only). The repair works where it was aimed: sharing between small opposite caps is EXACTLY zero for f <= 0.25 at every size (W1 PASS; direct sponge 0.038), and it switches on between f 0.25 and 0.30 (W3 PASS; flat 0.267). Above the switch-on it is too low: I/S_half at R 12 = 0.495 (f 0.35, flat 0.695), 0.745 (0.40, flat 1.142), 1.031 (0.45, flat 1.583) - 65-71% of flat; but it climbs with size (f 0.40: 0.444, 0.657, 0.745 at R 8, 10, 12), consistent with a finite-ball effect (one-grain-thick boundary shell, coarse caps). Reading: routing through interior grains removes the leak; the remaining gap is resolution."
