@@ -408,3 +408,11 @@ def test_v341_routed():
     assert d['verdict'] == 'FAIL' and d['W1'] and not d['W2'] and d['W3']['pass_']
     r = d['runs']; j = d['f'].index(0.4)
     assert r['8']['I_over_Shalf'][j] < r['10']['I_over_Shalf'][j] < r['12']['I_over_Shalf'][j]
+
+
+def test_v342_routed2():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'routed2.json')))
+    assert d['verdict'] == 'FAIL' and d['W1'] and not d['W2']
+    t = [d['trend_I40'][k] for k in ('8', '10', '12', '16', '20')]
+    assert all(a < b for a, b in zip(t, t[1:])) and 0.9 < d['fit_a_plus_b_over_R']['a_over_flat'] < 1.1

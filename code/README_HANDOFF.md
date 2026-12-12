@@ -1543,3 +1543,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v339 shortcut: I/N(0.15) 0.0106 -> cut 0.0034 (D1 FAIL); I/N(0.4) 0.310 -> cut 0.090; X overcounts 3-5x (D2 FAIL). Long links carry the tube.
 - v340 sharpen: I/q(0.15) m1 0.0108, m2 0.0092, m3 0.0086 (S1 FAIL); I/q(0.4) m3 0.329 vs flat 0.306 (S2 PASS): FAIL. Residual intrinsic.
 - v341 routed: I/S_half f<=0.25 = 0 (W1 PASS), first > 0.05 at f 0.30 (W3 PASS), f 0.40 0.444/0.657/0.745 vs flat 1.142 (W2 FAIL): FAIL.
+- v342 routed2: R 16 0.791, R 20 0.834 vs flat 1.142 (W2 FAIL); W1, W3 PASS; a+b/R -> 1.113 (97.5% of flat). FAIL.

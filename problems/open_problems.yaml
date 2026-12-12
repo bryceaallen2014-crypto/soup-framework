@@ -307,9 +307,9 @@ problems:
   - id: HC1
     title: "Grains as the inside view of a three-state horizon code (user, 2026-12-11: bits on one sphere, splayed out in 3D)"
     status: partial
-    evidence: [v336, v337, v338, v339, v340, v341]
+    evidence: [v336, v337, v338, v339, v340, v341, v342]
     depends_on: []
     kill_test: "Scrambled horizon bits must encode flat space (not a black hole); random wiring must give isotropic area where a lattice does not; bulk information must scale by area."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 2}
-    next: "v341: routing links through interior grains removes the leak (zero early sharing, switch-on 0.25-0.30); above-switch sharing 65-71% of flat, rising with R. Next: larger R / thicker boundary to see if it reaches flat. Picture: horizon bits (outside) + random grain wiring (inside)."
+    next: "v342: routed sharing climbs 44 -> 83% of flat over R 8-20, extrapolates to ~97% (1/R fit, not scored); early sharing zero and switch-on right at all sizes. Picture: horizon bits (sponge-linked, outside) + random interior grains (wiring). Open: does a boundary pattern select the interior's flatness (here an input)."

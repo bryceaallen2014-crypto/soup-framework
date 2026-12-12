@@ -116,3 +116,20 @@ boundary is a one-grain-thick shell and caps have few hundred grains, so the con
 Possible fix: larger balls (R 16-20) or a thicker boundary layer, same criteria - a resolution check, not a change of rules.
 Decision: FAIL recorded. The physics point stands: routing through interior grains removes the long-range leak the boundary-only
 sponge could not. HC1 picture: horizon bits as the outside description, random interior grains as their wiring.
+
+## Result v342 (code/routed2_predeclared.md; code/routed2.py, routed2.json): FAIL (W2) - slow approach to flat
+Sharing at f 0.40 as a share of the flat ball: R 8 39%, R 10 58%, R 12 65%, R 16 69%, R 20 73%. Fit a + b/R -> 97.5% (reported only).
+Early sharing zero and switch-on at 0.25-0.30 at every size.
+## Pause and analyse
+Diagnosis: a 1/R approach, as expected from a boundary one grain thick (the cut near the edge costs extra per unit area at small R).
+Possible fix: none needed as physics; a thicker boundary layer or R ~ 40+ would test convergence, at high cost. Not run.
+Decision: FAIL recorded; the extrapolation supports, but does not demonstrate, convergence to the flat ball.
+## Thread summary (v336-v342, 11-12 Dec)
+- Scrambled horizon bits = a black hole (v336). Random wiring makes space direction-blind; a lattice does not (v336).
+- A self-similar sponge of horizon bits (links at every scale, 1/d^2) encodes a flat-like interior: single caps exactly flat as N
+  grows, two caps within 6-8% above the switch-on (v337-v338), but direct long links leak ~1% sharing between small far patches,
+  built into the sponge (v339-v340).
+- Routing those links through interior grains removes the leak exactly and puts the switch-on in the right place; the amount above
+  it approaches flat slowly (73% at R 20, ~97% extrapolated) (v341-v342).
+Picture recorded: the user's horizon bits are the outside description; the grains are their random wiring. Interior flatness was an
+input in v341-v342; whether a boundary pattern selects it (the sponge's hint) stays open.
