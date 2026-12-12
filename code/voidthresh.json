@@ -1,0 +1,18 @@
+{
+ "-0.5": {
+  "dH_over_H_today": 4.8112575649850164e-05,
+  "max_dH_over_H": 0.0037817193438179687,
+  "z_of_max": 2.02,
+  "extra_stretch_since_z3": 0.0022218141969447542,
+  "ordinary_gravity_dH_over_H": 0.08333333333333333
+ },
+ "-0.8": {
+  "dH_over_H_today": 5.8547887090476536e-05,
+  "max_dH_over_H": 0.005904118022514453,
+  "z_of_max": 2.09,
+  "extra_stretch_since_z3": 0.003371620360408759,
+  "ordinary_gravity_dH_over_H": 0.13333333333333333
+ },
+ "cluster_translation_fraction_today": 0.022632670928973107,
+ "V1": "UNOBSERVABLE"
+}

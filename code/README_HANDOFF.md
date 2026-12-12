@@ -1530,3 +1530,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v326 frozen: Scherrer-Sen thawing, w0 -0.945, dchi2 -2.09, dAIC -0.09: R1 FAIL (DE 1.08x at z 3).
 - v327 gravthresh: smooth step in rho_m, z_th 2.44, n 2.3, dchi2 -3.30, dAIC +0.70: T1 FAIL.
 - v328 overshoot: spring T 10.5 Gyr, zeta 0.60, z_th at edge 6; dchi2 -8.16, dAIC -2.16 (narrow PASS, caveat). ~9 min run.
+- v329 voidthresh: local S(rho), dH/H today 5-6e-5 (vs gravity 0.08-0.13): UNOBSERVABLE.

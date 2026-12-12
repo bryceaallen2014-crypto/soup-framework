@@ -319,3 +319,8 @@ def test_v328_overshoot():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'overshoot.json')))
     assert d['O1'] and d['overshoots'] and d['z_th'] > 5.9
+
+def test_v329_voidthresh():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'voidthresh.json')))
+    assert d['V1'] == 'UNOBSERVABLE' and d['-0.8']['dH_over_H_today'] < 1e-3

@@ -214,3 +214,14 @@ Threshold switch-on driving a damped spring (reactor going critical, then settli
 - Ranking (delta AIC): QCD -3.89, particle-making -3.61, 4 Dec model -2.92, overshoot-settle -2.16, threshold alone +0.70.
 Reading: "overshoot then settle" reproduces the bump the data reward, but the timing comes from a ~10 Gyr ringing time, not from
 gravity weakening past a threshold; with three numbers it ranks fourth. Not adopted.
+
+## v329 (pre-registered, code/voidthresh_predeclared.md, SHA on file; code/voidthresh.py, voidthresh.json): local threshold and voids - UNOBSERVABLE
+With translation switching on at a LOCAL density threshold (v327's calibration):
+- V1 UNOBSERVABLE: extra void expansion today dH/H = 5e-5 (typical void) to 6e-5 (deep void) - today both voids and the mean sit far
+  below the threshold, so translation is fully on in both. Ordinary gravity's void effect is 0.08-0.13, ~2,000x larger.
+- The difference peaked near z ~ 2 (0.4-0.6%), when the mean density was near the threshold; the integrated extra stretch since z = 3
+  is 0.2-0.3%.
+- Dense regions: inside clusters (density ~200x mean) translation would still be almost OFF (2% of the mean) - but bound clusters do
+  not expand anyway, so this is invisible too.
+Reading: the local version is consistent but has no visible signature today. The switch-on line is complete: the data reward a
+peak-and-settle shape (v325-v328) without telling us its trigger.

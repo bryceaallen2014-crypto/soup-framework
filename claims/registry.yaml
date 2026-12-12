@@ -1224,3 +1224,9 @@ claims:
     preregistration: code/overshoot_predeclared.md
     sha256: 1657b1d65e4001e7c418fa0792c5696cbcd16a1b043fc98cd57bd8c6e297a55e
     summary: "O1 PASS (narrow): delta chi2 -8.16, delta AIC -2.16 (3 numbers). Period 10.5 Gyr, damping 0.60, peak 1.10 at z 0.63; DE 0.50 at z 2, 0.19 at z 3. Caveat: threshold z_th pinned at its upper edge (6) - the spring makes the bump, not the threshold; shape matches the 4 Dec model. Ranks 4th (QCD -3.89, rate -3.61, 4 Dec -2.92)."
+  - id: v329
+    title: "Local gravity threshold: how much faster would voids expand if translation switches on at a local density threshold?"
+    result: failed
+    preregistration: code/voidthresh_predeclared.md
+    sha256: 679bf6dd0dc05ba7b1eae1fedcb459ff9f2a93e0ac5e78ef784f9d9dcf5631c0
+    summary: "UNOBSERVABLE. Extra void expansion today dH/H 5e-5 (delta -0.5) to 6e-5 (delta -0.8) vs ordinary gravity 0.08-0.13; difference peaked ~0.4-0.6% near z 2; integrated extra stretch since z 3 0.2-0.3%. Clusters keep translation ~off (2%) but are bound. No signature today; switch-on line complete."
