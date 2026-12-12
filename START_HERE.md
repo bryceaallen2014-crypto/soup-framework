@@ -134,7 +134,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - CORE_MODEL V5 re-audited 11 Dec 2026 (state v305): Lambda/DE3 contradiction fixed, smoothing window, hierarchy wording, inputs list.
 - ONE-TRIANGLE-RULE / ALPHA-G THREAD CLOSED (11 Dec 2026, user option 1): the one-weight rule is recorded as SHAPE-ONLY (CORE_MODEL);
   alpha and G are inputs; smoothing window 1.2e-22 - 1e-19 m.
-- Summary doc and map updated to v321 (11 Dec 16:40). Open threads: HB1 kill tests 3 (light, fermions) and 4 (Higgs size); release notes v283-v305 (user publishes); tighten kill lines on predictions 1 and 7.
+- Summary doc and map updated to v331 (11 Dec 19:30). Release notes v283-v331: release_notes_v331.md; Zenodo section draft:
+  docs/zenodo_section_2026-12-11.md (user publishes). Open threads: HB1 kill tests 3 (light, fermions) and 4 (Higgs size); release notes v283-v305 (user publishes); tighten kill lines on predictions 1 and 7.
 - Release: release_notes_v282.md ready (v245-v282); v224 and v244 notes also unpublished. Only v172 is a published GitHub release.
 - Lines below are the history; where they conflict with V5, V5 wins.
 
