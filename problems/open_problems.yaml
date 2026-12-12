@@ -297,10 +297,10 @@ problems:
     next: "problems/snowglobe.md (v295). Inflaton borrowed (open-inflation class). Only conditional: a detected r implies twist scale f > H_I/2pi."
   - id: DE6
     title: "Size of dark energy from the ledger (user, 2026-12-11: the 'reactor' was meant to give a mechanism for the number)"
-    status: not_started
-    evidence: []
+    status: partial
+    evidence: [v335]
     depends_on: []
     kill_test: "Routes with Gyre's own numbers (2.096 l_P, ln 3, trit variance, smoothing window): 3^-n suppression needs n ~ 230 from geometry; sqrt(N) ledger imbalance gives the right order (M_P^2 H^2) but needs a derived frozen length. PASS within 2x with no fitted input; FAIL if nothing within 1e10."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "Design note problems/DE6_tension_from_ledger.md (11 Dec). Pre-register DE6-T1 and compute."
+    next: "v335 PARTIAL: no frozen ledger length gives the size; only the drifting Hubble horizon gets the order (4x). Size stays an input unless a fixed length near 2 c/H0 is derived."

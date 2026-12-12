@@ -1536,3 +1536,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v332 euclidtable: S8 gaps 0.024 / 0.021, need sigma(S8) <= 0.007 (Euclid 0.002-0.004): E1 PASS; DE-only trio inseparable (E2 FAIL); D_H(2.33) 0.7-1.5% off LCDM (E3 FAIL). DECISIVE for classes.
 - v333 fingerprint: w0 QCD -0.938, rate -0.893, overshoot -0.988 (sigma 0.02: rate|over 4.8, QCD pairs 2.3-2.5); H(3-5) <= 0.35 sigma, drift <= 0.3 cm/s, ISW <= 2%: PARTIAL.
 - v334 shed (code/knot): E1 1.197, E2 1.958, E3 <= 2.766, p 0.76: concave (T1 PASS); excited-knot generations capped at 3x (T3 FAIL). PARTIAL.
+- v335 tension: rho_L 1.1e-123 rho_P; route 2 needs n 223-227, candidates 57-132 (Hubble cells 256, drifts); route 3 frozen R miss 1e9-1e95, Hubble today 4x (drifts), needs R 2.0 c/H0: PARTIAL.

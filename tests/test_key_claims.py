@@ -356,3 +356,10 @@ def test_v334_shed():
     E = d['E']
     assert d['C1'] == 'PASS' and E['2'] < 2 * E['1'] and E['3'] < E['1'] + E['2']
     assert 0.65 <= d['p'] <= 0.85 and d['G1']['max_stable_ratio'] < 207
+
+
+def test_v335_tension():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'tension.json')))
+    assert d['verdict'] == 'PARTIAL' and abs(d['route3']['hubble_today[drifts]']['log10_ratio']) < 1
+    assert d['route3']['recombination_c_over_H']['log10_ratio'] > 3

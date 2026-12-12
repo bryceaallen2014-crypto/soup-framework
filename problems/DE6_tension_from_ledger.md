@@ -41,3 +41,15 @@ l_s), and the frozen-length candidates for route 3 (l_s, knot size, BBN-era hori
 Expectation: route 3 gives the right order but needs a frozen length Gyre does not fix; route 2 needs n ~ 230 that no geometry
 picks out. Likely outcome: PARTIAL or FAIL, i.e. the size stays an input - but a route-3 hit on a derived length would be the
 first size Gyre explains.
+
+## Result v335 (pre-registered code/tension_predeclared.md; code/tension.py, tension.json): PARTIAL
+Target rho_Lambda = 5.25e-10 J/m^3 = 1.13e-123 rho_P.
+- Route 2 (each cell counts with probability 3^-n): needs n = 227 (l_s low) / 223 (l_s high). Geometric candidates: address a
+  cell on an l_s patch 57-65, in 3D 85-97, in a 4D causal diamond 116-132, cells on a proton knot 84; cells across or on a patch
+  1e13-1e31. Only today's Hubble horizon (n = 256, drifts) comes within ~30. No hit.
+- Route 3 (sqrt(N) trit imbalance on a horizon of radius R): l_s 1e91-1e95 too big, proton 1e83, BBN horizon 1e35,
+  recombination horizon 1e9; today's Hubble radius 4x (10^0.61) - right order with nothing fitted, but it scales as H^2 and
+  drifts. Exact match would need R = 2.0 c/H0 (post-hoc; not today's particle, event or de Sitter horizon).
+Reading: the ledger reproduces the famous holographic coincidence rho_Lambda ~ M_P^2 H0^2 - which explains WHY dark energy is
+noticeable now - only if the horizon sets it, and a horizon-set value drifts, contradicting w = -1 (v313 killed that version at
++47). With dark energy constant, its size stays an input.
