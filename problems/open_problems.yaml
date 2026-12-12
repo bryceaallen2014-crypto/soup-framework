@@ -143,7 +143,7 @@ problems:
     next: "Paper stage done (problems/S3D_brainstorm.md): grain floor fails (v178), quantum jiggle indeterminate, the gyre's own light energy (Faddeev-Skyrme = Ranada F^2, knot/knot.py) stabilizes. v179 FAIL: at the 4.52-grain toy width the knot unwinds on the grain lattice (also at 9 grains with the gap, post-hoc). CLOSED 2026-12-09 (user): the gyre's light holds knots open in the continuum (knot.py 4 Dec); on a grain lattice knots a few grains wide unwind (v178-v180) and a grain-scale gap crushes them. Size hierarchy moved to R4; core model in CORE_MODEL.md."
   - id: A1
     title: "Knot formation by shedding from a mother knot (user, 2026-12-09: aerosolization, vortices spinning off a larger one)"
-    status: design
+    status: not_started
     evidence: []
     depends_on: [S3D]
     kill_test: "Twist approximately conserved in shedding, so the mother knot carries the universe's total; cascade gives a spread of sizes (possible handle on masses/generations). Needs stable 3D knots first."
