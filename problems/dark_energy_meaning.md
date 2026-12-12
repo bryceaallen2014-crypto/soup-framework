@@ -243,3 +243,19 @@ Same linear-growth code for all; amplitude fixed in the early universe; SDSS DR1
   tension" is itself debated); (4) linear growth only.
 Reading: if DESI's hint is real, the growth data favour a mechanism that drains dark matter into the expansion-driving tension as
 structure forms - the user's picture of translation switched on by clumping - over dark energy changing on its own.
+
+## v331 (pre-registered, code/indepgrowth_predeclared.md, SHA on file; code/indepgrowth.py, indepgrowth.json): independent growth check - INCONCLUSIVE (leaning against)
+Data the 4 Dec model never saw: KiDS-Legacy S8 = 0.815 +0.016 -0.021 and ACT DR6 CMB lensing S8_CMBL = 0.818 +- 0.022.
+| model | S8 | S8_CMBL | independent delta chi2 vs LambdaCDM |
+| LambdaCDM | 0.812 | 0.809 | 0 |
+| QCD | 0.837 | 0.828 | +1.48 |
+| particle-making rate | 0.833 | 0.824 | +0.86 |
+| 4 Dec drain | 0.789 | 0.799 | +2.60 (KiDS pull -1.4 sigma, ACT -0.9 sigma) |
+| overshoot | 0.841 | 0.831 | +2.15 |
+- I1 INCONCLUSIVE (+2.60: between the confirm bar 0 and refute bar +4), leaning against: independent lensing sits at ~0.815-0.82,
+  between the 4 Dec model's 0.79 and the dark-energy-only mechanisms' 0.83-0.84, and closest to LambdaCDM.
+- Reported: ACT x DESI Legacy galaxies (S8 0.772 +- 0.040) favours the 4 Dec model (pull +0.4 vs LambdaCDM's +1.0); ACT + SPT + Planck
+  lensing (0.825) disfavours it (-1.9 sigma).
+Reading: v330's growth win does not carry over cleanly to independent data. Galaxy lensing (KiDS-Legacy) and CMB lensing now sit close
+to LambdaCDM; DES Y6's lower S8 drove much of v330's preference. Euclid's first lensing results will decide. The 4 Dec model stays a
+rival, not the leader.

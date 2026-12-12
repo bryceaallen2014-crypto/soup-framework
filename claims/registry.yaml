@@ -1236,3 +1236,9 @@ claims:
     preregistration: code/growthtb_predeclared.md
     sha256: f223eae1c83aa0157850e2c2ddc45ab093257a3c05ec3ad79b6902f981d89640
     summary: "DECISIVE (spread 17.9). Growth dchi2: QCD +11.6, particle rate +9.1, overshoot +13.7 (S8 0.83-0.84), 4 Dec clumping + DM drain -4.1 (S8 0.789). Totals with background: 4 Dec -11.06 (delta AIC -7.06); all others worse than LambdaCDM. Caveats: 4 Dec family chosen on 3-4 Dec with growth data in the fit (not independent); simplified amplitude; S8 survey dependence."
+  - id: v331
+    title: "Independent check of the 4 Dec model's growth win: KiDS-Legacy S8 and ACT DR6 CMB lensing (data it never saw)"
+    result: partial
+    preregistration: code/indepgrowth_predeclared.md
+    sha256: edbd17978558cd7a4a00968a3bad5e8c91e5ccb10e1197c4fe04adc01bd507dc
+    summary: "INCONCLUSIVE (leaning against). Independent delta chi2 vs LambdaCDM: 4 Dec drain +2.60 (KiDS -1.4 sigma, ACT -0.9 sigma), QCD +1.48, particle rate +0.86, overshoot +2.15. Independent lensing (0.815-0.82) sits near LambdaCDM, between the drain (0.79) and the DE-only mechanisms (0.83-0.84). ACT x DESI-LS (0.772) favours the drain; ACT+SPT+Planck (0.825) disfavours it. DES Y6 drove v330's preference; Euclid decides."

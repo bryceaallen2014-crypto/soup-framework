@@ -329,3 +329,8 @@ def test_v330_growthtb():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'growthtb.json')))
     assert d['G1_decisive'] and d['growth_winner'] == 'dec4_drain' and d['models']['dec4_drain']['total_dchi2'] < -9
+
+def test_v331_indepgrowth():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'indepgrowth.json')))
+    assert d['I1'] == 'INCONCLUSIVE' and 0 < d['dec4_delta'] < 4

@@ -1532,3 +1532,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v328 overshoot: spring T 10.5 Gyr, zeta 0.60, z_th at edge 6; dchi2 -8.16, dAIC -2.16 (narrow PASS, caveat). ~9 min run.
 - v329 voidthresh: local S(rho), dH/H today 5-6e-5 (vs gravity 0.08-0.13): UNOBSERVABLE.
 - v330 growthtb: own linear growth, A from Planck LCDM s8 0.811; growth dchi2 QCD +11.6, rate +9.1, dec4 -4.1, over +13.7: DECISIVE (dec4).
+- v331 indepgrowth: KiDS-Legacy 0.815, ACT DR6 S8CMBL 0.818; dec4 +2.60, QCD +1.48, rate +0.86, over +2.15: INCONCLUSIVE.
