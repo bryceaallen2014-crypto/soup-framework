@@ -194,3 +194,12 @@ User's "vents and fish" (17:26): dark energy as the symptom of a relic field fro
   the opposite at high z - dark energy weaker before z ~ 1-2 (switch-on or bump) - which a frozen field that only thaws cannot do.
 Reading: a frozen relic that merely thaws is allowed (it is nearly Lambda) but does not explain DESI's hint. If the hint is real, the
 mechanism has to make dark energy SWITCH ON or grow from below, as QCD, particle-making and the 4 Dec model do.
+
+## v327 (pre-registered, code/gravthresh_predeclared.md, SHA on file; code/gravthresh.py, gravthresh.json): gravity-threshold switch-on - T1 FAIL
+User's "reactor going critical" (17:59): translation turns on as mean matter density drops below a threshold.
+- T1 FAIL: best switch at z_th = 2.44 (threshold density 12.5 x today's critical), sharpness n = 2.3: delta chi2 -3.30, delta AIC +0.70
+  (two numbers do not pay for themselves). Dark energy 0.26 x today's at z 3, 0.72 at z 2, ~1 by z 1; w = -1.00 today.
+- Why weaker than QCD (-3.89): a monotone switch-on completes before z ~ 1 and leaves w = -1 today; the data also reward the slight
+  peak around z ~ 0.5 and fade since (w just above -1 now), which QCD's H-factor and the particle-making rate provide.
+Reading: "the reactor goes critical when gravity weakens" fits about as well as LambdaCDM but not better once its two numbers are
+paid for. A switch-on alone is not enough; the hint needs a switch-on PLUS a slight decline since z ~ 0.5. Void test not run.

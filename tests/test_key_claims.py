@@ -309,3 +309,8 @@ def test_v326_frozen():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'frozen.json')))
     assert not d['R1'] and d['rho_ratio']['3'] > 1
+
+def test_v327_gravthresh():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'gravthresh.json')))
+    assert not d['T1'] and d['delta_AIC'] > -2

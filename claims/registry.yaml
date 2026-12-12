@@ -1212,3 +1212,9 @@ claims:
     preregistration: code/frozen_predeclared.md
     sha256: d474f8e66059d194e93037f5727533913e134bf15ca4aff41160ba6d315d22b2
     summary: "R1 FAIL. Best w0 = -0.945, delta chi2 -2.09, delta AIC -0.09 vs LambdaCDM (needed <= -2); w0 > -0.9 disfavoured (-0.85 +4.1, -0.80 +12.3). Thawing makes dark energy slightly larger in the past (1.08x at z 3); the data reward dark energy weaker before z ~ 1-2 (switch-on). Allowed but explains nothing; ranks last with the constant tension + drain."
+  - id: v327
+    title: "2D-3D translation switching on as mean matter density falls below a threshold (user's reactor going critical)"
+    result: failed
+    preregistration: code/gravthresh_predeclared.md
+    sha256: e45dec78287a9451c42f6eeb1b5b2463b4b862301170cb0c52a4ae6105b84fba
+    summary: "T1 FAIL. Best z_th = 2.44 (threshold 12.5 x today's critical density), n = 2.3: delta chi2 -3.30, delta AIC +0.70. DE 0.26 at z 3, 0.72 at z 2, ~1 by z 1; w = -1.00 today. A monotone switch-on leaves w = -1 now; the hint also needs the slight peak near z 0.5 and fade since (QCD, particle-making rate)."
