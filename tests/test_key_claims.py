@@ -341,3 +341,10 @@ def test_v332_euclidtable():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'euclidtable.json')))
     assert d['E1']['verdict'] == 'PASS' and 0.004 <= d['E1']['required_sigma'] < 0.01
     assert d['E2']['verdict'] == 'FAIL' and d['E3']['verdict'] == 'FAIL' and d['overall'] == 'DECISIVE'
+
+
+def test_v333_fingerprint():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'fingerprint.json')))
+    assert d['N1'] == 'PARTIAL' and d['n_separated'] == 1
+    assert d['pairs']['particle_rate|overshoot']['best'] == 'w0' and d['pairs']['particle_rate|overshoot']['best_sigma'] > 3

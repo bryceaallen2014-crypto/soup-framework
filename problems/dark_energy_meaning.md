@@ -277,3 +277,17 @@ Five frozen v330 fits, same growth code. Separation = |difference| >= 3 x assume
   independent drift-vs-constant check at 2% per bin. Drain vs dark-energy-only by f sigma8: ~4%, needs 6%: not separable.
 Decision: prediction 9 now has dated targets. If a drift is confirmed, Gyre can say "drain" or "dark energy on its own", never which
 one of the three dark-energy-only stories.
+
+## v333 (pre-registered, code/fingerprint_predeclared.md, SHA on file; code/fingerprint.py, fingerprint.json): fingerprint scan - PARTIAL
+| mechanism | w0 (today) | H(z=4) km/s/Mpc | 20-yr drift z=0.5 / z=4 (cm/s) | ISW vs LCDM |
+|---|---|---|---|---|
+| LambdaCDM | -1.000 | 427.1 | 5.22 / -10.40 | 1.00 |
+| QCD | -0.938 | 426.4 | 4.46 / -10.63 | 1.01 |
+| particle rate | -0.893 | 427.3 | 4.44 / -10.82 | 1.02 |
+| overshoot | -0.988 | 427.1 | 4.34 / -10.65 | 1.00 |
+- Only w0 carries information: particle rate vs overshoot 4.8 sigma at sigma(w0) = 0.02; QCD vs either 2.3-2.5 sigma.
+- Everything else is below 0.4 sigma: the mechanisms only differ where dark energy matters, and that is the window DESI already pins.
+- Caveat: surveys measure w averaged over z 0-0.5, not the instantaneous w(0); the 0.02 assumption is generous.
+Reading: the drift class is decidable (v332); inside it, today's slope can at best split particle-making from overshoot. QCD stays
+between them. The mechanism is not a measurable property of the expansion; it would need micro-physics Gyre does not give these
+stories (uniform tension, no couplings).

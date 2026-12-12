@@ -1248,3 +1248,9 @@ claims:
     preregistration: code/euclidtable_predeclared.md
     sha256: 287c664128985424bcc2672be276f4e68b768dea1dc33b5aef48c4fa7ada23af
     summary: "DECISIVE for the three classes (E1 PASS), but not inside them (E2, E3 FAIL). S8 gaps: drain vs constant 0.024, constant vs nearest dark-energy-only (particle rate) 0.021; 3-sigma split needs sigma(S8) <= 0.007, inside Euclid's assumed 0.002-0.004 (current lensing ~0.012 does not). The three dark-energy-only mechanisms (QCD, particle rate, overshoot) differ by <= 0.004 in S8 and <= 0.5% in every f sigma8 and BAO observable: no planned survey separates them (E2 FAIL). Expansion at z 2.33 departs from LambdaCDM by only 0.7-1.5% in D_H (DESI final ~0.7%: <= 2.2 sigma), so it is not an independent check (E3 FAIL). Second separator found: f sigma8 at z 0.5-0.9 is 7-16% below LambdaCDM for every drift model, splitting drift from constant at 2% per bin."
+  - id: v333
+    title: "Non-S8 fingerprints for QCD / particle-making / overshoot dark energy: early expansion, today's w0, redshift drift, late ISW"
+    result: partial
+    preregistration: code/fingerprint_predeclared.md
+    sha256: c478acd6a0564e594277c246ca0ddbf416c5774e3eae0ece8f07221dc76983ba
+    summary: "PARTIAL (1 of 3 pairs). Only today's rate of change separates anything: w0 = -0.938 (QCD), -0.893 (particle rate), -0.988 (overshoot). At sigma(w0) 0.02: particle rate vs overshoot 4.8 sigma (separated); QCD vs either 2.3-2.5 sigma (not). Early expansion H(z 3-5) <= 0.35 sigma, 20-year redshift drift <= 0.3 cm/s, late ISW <= 2% - all useless. Caveat: w0 here is the instantaneous value at z 0; surveys measure an average over z 0-0.5, so 0.02 on it is generous."

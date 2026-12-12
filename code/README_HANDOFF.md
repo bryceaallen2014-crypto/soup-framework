@@ -1534,3 +1534,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v330 growthtb: own linear growth, A from Planck LCDM s8 0.811; growth dchi2 QCD +11.6, rate +9.1, dec4 -4.1, over +13.7: DECISIVE (dec4).
 - v331 indepgrowth: KiDS-Legacy 0.815, ACT DR6 S8CMBL 0.818; dec4 +2.60, QCD +1.48, rate +0.86, over +2.15: INCONCLUSIVE.
 - v332 euclidtable: S8 gaps 0.024 / 0.021, need sigma(S8) <= 0.007 (Euclid 0.002-0.004): E1 PASS; DE-only trio inseparable (E2 FAIL); D_H(2.33) 0.7-1.5% off LCDM (E3 FAIL). DECISIVE for classes.
+- v333 fingerprint: w0 QCD -0.938, rate -0.893, overshoot -0.988 (sigma 0.02: rate|over 4.8, QCD pairs 2.3-2.5); H(3-5) <= 0.35 sigma, drift <= 0.3 cm/s, ISW <= 2%: PARTIAL.
