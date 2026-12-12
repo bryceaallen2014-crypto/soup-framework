@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v342, 12 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v343, 12 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (12 Dec 2026, v342; full list in CORE_MODEL.md section V5)
+## Current state at a glance (12 Dec 2026, v343; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v343 INVALID (does the sponge choose the interior curvature?): validity check failed (flat two-cap value off 4.9%, bar 2;
+  optimiser unstable at some kappa). Raw "closed, kappa 0.3" output does not count; the f 0.30 point is also contaminated by the
+  smoothed switch-on. Needs a better minimal-surface solver and an advance rule for near-switch-on points.
 - v342 FAIL (W2) resolution check: at R 20 routed sharing is 73% of flat (f 0.40), still rising (44 -> 83% over R 8-20);
   a + b/R extrapolates to 97.5% of flat (not scored). Early sharing zero, switch-on right, at every size.
 - v341 FAIL (W2) but the leak is fixed: routing horizon links through interior grains gives exactly zero sharing between

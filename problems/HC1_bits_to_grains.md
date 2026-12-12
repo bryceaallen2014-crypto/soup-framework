@@ -133,3 +133,15 @@ Decision: FAIL recorded; the extrapolation supports, but does not demonstrate, c
   it approaches flat slowly (73% at R 20, ~97% extrapolated) (v341-v342).
 Picture recorded: the user's horizon bits are the outside description; the grains are their random wiring. Interior flatness was an
 input in v341-v342; whether a boundary pattern selects it (the sponge's hint) stays open.
+
+## Result v343 (code/curvsel_predeclared.md; code/curvsel.py, curvsel.json): INVALID
+Question: does the sponge's boundary data pick the interior's curvature (kappa > 0 closed, 0 flat, < 0 open)?
+The pre-registered validity check failed: in flat space the solver matched the flat disk exactly but the flat two-cap value at
+f 0.45 only to 4.9% (bar 2%); the optimiser also misbehaved at kappa -0.8, -0.9, 0.9-1.0. The raw best fit (kappa 0.30, closed)
+is not a result. A second issue seen only after running: the f 0.30 two-cap point sits in the smoothed switch-on (v339-v340)
+and pulls any fit toward more sharing - its treatment must be fixed in advance next time.
+## Pause and analyse
+Diagnosis: the two-cap tube near the rims is poorly resolved by an 80-point profile with box bounds; the solver can stall.
+Possible fix: solve the minimal-surface equations as ODEs by shooting (exact for surfaces of revolution), validate on flat disks,
+catenoids and known hyperbolic values, then rerun with an advance rule for points near the switch-on (e.g. use only f >= 0.35).
+Decision: v343 recorded INVALID; the curvature question stays open.

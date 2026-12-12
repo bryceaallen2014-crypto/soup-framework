@@ -1308,3 +1308,9 @@ claims:
     preregistration: code/routed2_predeclared.md
     sha256: 373eab72879c12124635b1fd330dd55e07b2afc67097c2ced013e3d5c76a2b03
     summary: "FAIL (W2 again; W1, W3 PASS). At R 20 (33,800 grains) early sharing is still exactly zero and the switch-on still lies at 0.25-0.30, but I/S_half at f 0.40 is 0.834 vs flat 1.142 (73%). The approach is steady: 0.444, 0.657, 0.745, 0.791, 0.834 at R 8, 10, 12, 16, 20; the fit a + b/R extrapolates to 1.113 = 97.5% of flat (reported, not scored). Reading: convergence toward the flat ball is slow, consistent with a 1/R resolution effect, but not demonstrated within the sizes run."
+  - id: v343
+    title: "Does the sponge horizon choose its interior curvature? Fit kappa (closed / flat / open conformally flat ball) to v338's cap and two-cap data via RT minimal surfaces"
+    result: failed
+    preregistration: code/curvsel_predeclared.md
+    sha256: 89a9306643424341a4b73cf5915374d0ea517d30b2529ec3962146b4a798938b
+    summary: "INVALID - the pre-registered validity check failed: at kappa = 0 the minimal-surface code reproduces the flat disk exactly but the flat two-cap value at f 0.45 only to 4.9% (1.506 vs 1.583, bar 2%), and the optimiser gives non-smooth output at kappa -0.8, -0.9 and 0.9-1.0. The raw output (best kappa 0.30, 'closed', chi2 23.9 vs flat 96.0) is NOT a result. Also noted after the run: the f 0.30 two-cap point (0.483 vs flat 0.264) sits in the smoothed switch-on region of v339-v340 and would bias any fit toward larger I; a valid rerun must decide its treatment in advance."

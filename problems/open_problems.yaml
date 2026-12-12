@@ -307,7 +307,7 @@ problems:
   - id: HC1
     title: "Grains as the inside view of a three-state horizon code (user, 2026-12-11: bits on one sphere, splayed out in 3D)"
     status: partial
-    evidence: [v336, v337, v338, v339, v340, v341, v342]
+    evidence: [v336, v337, v338, v339, v340, v341, v342, v343]
     depends_on: []
     kill_test: "Scrambled horizon bits must encode flat space (not a black hole); random wiring must give isotropic area where a lattice does not; bulk information must scale by area."
     variants_used: 0
