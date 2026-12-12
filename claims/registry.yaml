@@ -1218,3 +1218,9 @@ claims:
     preregistration: code/gravthresh_predeclared.md
     sha256: e45dec78287a9451c42f6eeb1b5b2463b4b862301170cb0c52a4ae6105b84fba
     summary: "T1 FAIL. Best z_th = 2.44 (threshold 12.5 x today's critical density), n = 2.3: delta chi2 -3.30, delta AIC +0.70. DE 0.26 at z 3, 0.72 at z 2, ~1 by z 1; w = -1.00 today. A monotone switch-on leaves w = -1 now; the hint also needs the slight peak near z 0.5 and fade since (QCD, particle-making rate)."
+  - id: v328
+    title: "Gravity-threshold switch-on that overshoots and settles (damped spring; reactor going critical then settling)"
+    result: partial
+    preregistration: code/overshoot_predeclared.md
+    sha256: 1657b1d65e4001e7c418fa0792c5696cbcd16a1b043fc98cd57bd8c6e297a55e
+    summary: "O1 PASS (narrow): delta chi2 -8.16, delta AIC -2.16 (3 numbers). Period 10.5 Gyr, damping 0.60, peak 1.10 at z 0.63; DE 0.50 at z 2, 0.19 at z 3. Caveat: threshold z_th pinned at its upper edge (6) - the spring makes the bump, not the threshold; shape matches the 4 Dec model. Ranks 4th (QCD -3.89, rate -3.61, 4 Dec -2.92)."

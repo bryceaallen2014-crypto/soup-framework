@@ -1529,3 +1529,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v325 h2h: AIC QCD -3.89, rate -3.61, dec4 c -2.92 (refit, DM -10.5%), IV drain -0.52 (xi -0.0066): H2 FAIL. Run takes ~5 min.
 - v326 frozen: Scherrer-Sen thawing, w0 -0.945, dchi2 -2.09, dAIC -0.09: R1 FAIL (DE 1.08x at z 3).
 - v327 gravthresh: smooth step in rho_m, z_th 2.44, n 2.3, dchi2 -3.30, dAIC +0.70: T1 FAIL.
+- v328 overshoot: spring T 10.5 Gyr, zeta 0.60, z_th at edge 6; dchi2 -8.16, dAIC -2.16 (narrow PASS, caveat). ~9 min run.

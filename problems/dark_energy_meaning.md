@@ -203,3 +203,14 @@ User's "reactor going critical" (17:59): translation turns on as mean matter den
   peak around z ~ 0.5 and fade since (w just above -1 now), which QCD's H-factor and the particle-making rate provide.
 Reading: "the reactor goes critical when gravity weakens" fits about as well as LambdaCDM but not better once its two numbers are
 paid for. A switch-on alone is not enough; the hint needs a switch-on PLUS a slight decline since z ~ 0.5. Void test not run.
+
+## v328 (pre-registered, code/overshoot_predeclared.md, SHA on file; code/overshoot.py, overshoot.json): overshoot and settle - O1 PASS (narrow), with a caveat
+Threshold switch-on driving a damped spring (reactor going critical, then settling); three extra numbers.
+- O1 PASS (just): delta chi2 -8.16, delta AIC -2.16 (bar -2). Best: period 10.5 Gyr, damping ratio 0.60 (under-damped: it overshoots),
+  peak 1.10 x today's at z 0.63, then settles; dark energy 0.50 x today's at z 2, 0.19 at z 3.
+- CAVEAT: the threshold z_th sits at the edge of its range (6.0): the fit wants the switch as EARLY as allowed, so the gravity
+  threshold is not doing the work - the spring's period and damping make the bump. The shape matches the 4 Dec model's (peak 1.10 at
+  z 0.63) almost exactly.
+- Ranking (delta AIC): QCD -3.89, particle-making -3.61, 4 Dec model -2.92, overshoot-settle -2.16, threshold alone +0.70.
+Reading: "overshoot then settle" reproduces the bump the data reward, but the timing comes from a ~10 Gyr ringing time, not from
+gravity weakening past a threshold; with three numbers it ranks fourth. Not adopted.

@@ -314,3 +314,8 @@ def test_v327_gravthresh():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'gravthresh.json')))
     assert not d['T1'] and d['delta_AIC'] > -2
+
+def test_v328_overshoot():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'overshoot.json')))
+    assert d['O1'] and d['overshoots'] and d['z_th'] > 5.9
