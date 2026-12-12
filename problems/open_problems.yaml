@@ -143,13 +143,13 @@ problems:
     next: "Paper stage done (problems/S3D_brainstorm.md): grain floor fails (v178), quantum jiggle indeterminate, the gyre's own light energy (Faddeev-Skyrme = Ranada F^2, knot/knot.py) stabilizes. v179 FAIL: at the 4.52-grain toy width the knot unwinds on the grain lattice (also at 9 grains with the gap, post-hoc). CLOSED 2026-12-09 (user): the gyre's light holds knots open in the continuum (knot.py 4 Dec); on a grain lattice knots a few grains wide unwind (v178-v180) and a grain-scale gap crushes them. Size hierarchy moved to R4; core model in CORE_MODEL.md."
   - id: A1
     title: "Knot formation by shedding from a mother knot (user, 2026-12-09: aerosolization, vortices spinning off a larger one)"
-    status: not_started
+    status: design
     evidence: []
     depends_on: [S3D]
     kill_test: "Twist approximately conserved in shedding, so the mother knot carries the universe's total; cascade gives a spread of sizes (possible handle on masses/generations). Needs stable 3D knots first."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "After S3D: paper picture of a stretched mother vortex shedding loops as the bubble expands (superfluid reconnection cascades)."
+    next: "Design note problems/A1_knot_shedding.md (11 Dec, after v333): fission costs energy (E ~ Q^(3/4) concave) so shedding needs expansion work; pairs +Q/-Q; generations as higher Q fail (need Q ~1200, 52000). Tests T1 energetics, T2 cascade spectrum, T3 Q=1 excited modes."
   - id: O1
     title: "Cosmic birefringence prediction beta = +alpha/2 = +0.209 deg"
     status: partial
