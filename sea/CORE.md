@@ -260,6 +260,26 @@ Translation (established physics):
 - Testable version of "electrostatics set the patch": Lambda from electromagnetic quantities alone (electron mass and alpha) with
   G - a known proposal (Beck 2009: Lambda = G^2 (m_e/alpha)^6 / hbar^4). Pre-registered as SEA-T4 before computing.
 
+## S5a. What is an electron? (user, 13 Dec 17:03; decision pending)
+Electrons are special. If they belong to the discharge of the strong force (electromagnetism) and are ripples in that field, are
+they knots like other particles - or closer to pure energy that makes measurable dips as it moves, like vapour thrown off the
+surface of knots, gathering at the knots' dips? That they coast without stopping matches how something from the orientation-free
+2D sea would appear in 3D.
+Checks (established facts):
+- An electron can be held AT REST: single electrons sit in a Penning trap for months (Dehmelt's "geonium"). A pure ripple (light)
+  can never stop - it always moves at c and has no rest mass. Electrons have rest mass 0.511 MeV -> a SETTLED dip, not a ripple.
+- Coasting is inertia, shared by every particle (S4c); the special thing about electrons is that they NEVER DECAY (lifetime
+  > 6.6e28 yr, Borexino). Standard reason: the electron is the lightest particle with electric charge, and charge is conserved,
+  so there is nothing lower to retune into.
+- Point-like to < 1e-18 m (collider and magnetic-moment tests), far smaller than the "classical electron radius" 2.8 fm where its
+  field energy would equal its mass - so the electron is NOT a spread-out ball of field energy.
+- Spin 1/2 and Pauli exclusion: knot-like (Gyre registry: Hopf solitons with odd charge quantise as fermions).
+- "Vapour gathering at the knots' dips" fits BOUND electrons: atomic orbitals are clouds around the nuclear dip.
+Proposed reading: the electron is the SHALLOWEST knot that can carry a twist (charge) - no strong-force lock, dip built by the Higgs
+(S4a) - stable because nothing lighter carries charge. Its electric surface reaches out (corona), and around nuclei it spreads into
+orbital clouds (the "vapour"). Tie to SEA-T4: m_e/alpha is the electron's "surface" mass scale (field energy at 2.8 fm) - a
+possible reason that scale, not m_e, would set a patch-wide tension; the sixth power is still unexplained.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
