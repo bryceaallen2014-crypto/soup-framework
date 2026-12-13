@@ -325,6 +325,24 @@ see. (S5c-3 = E2) mostly Higgs plus an EM share of up to ~9% -> Higgs grip up to
 so not separable soon). Decision pending.
 Caution for any frequency-ratio test: m_p/m_e = 1836.15 ~ 6 pi^5 (Lenz 1951) is a famous numerical coincidence - SEA-T2's lesson.
 
+## S5d. Not layers - colours of one heated layer (user, 13 Dec 17:24)
+Stop thinking in layers: think of colour changing with heat. Dump energy into metal and it glows red, then white. The "layers" are
+one unified layer showing different colours at different energies.
+Translation (established physics) - a strong match:
+- The universe's thermal history IS this: one medium cooling, each "colour" (phase) appearing at its temperature, hottest first:
+  Higgs floor below ~160 GeV (electroweak), strong lock below ~156 MeV (quarks -> protons), atoms below ~0.3 eV (~3000 K,
+  recombination / CMB). The confirmed order (S5b) is the order the colours appeared: deepest = earliest = hottest.
+- SMOOTH, not stepped: with the measured Higgs mass, lattice calculations find BOTH transitions are smooth CROSSOVERS (electroweak
+  ~159.5 GeV, D'Onofrio-Rummukainen; QCD ~156.5 MeV, HotQCD) - no sharp boundary, exactly like a glow changing colour.
+- Which particles exist = which "colours" glow: a species is abundant while the temperature exceeds its mass frequency (S5b) and
+  freezes out below it (Wien: a glow's peak frequency tracks its temperature).
+Consequences:
+- Candidate standing prediction SEA-P3: no cosmological first-order phase transition -> no gravitational-wave background from the
+  electroweak or QCD era (LISA; also not the source of the NANOGrav background). Same as the Standard Model; against many
+  extensions.
+- COST (links to barrier_brainstorm C4): electroweak baryogenesis needs a sharp (first-order) transition. Smooth glow + H1 (B - L
+  exact) leaves only Dirac leptogenesis (or something new) for the matter excess. Pressure is building on Gyre problem B2.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
