@@ -33,7 +33,8 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
   10-member family hits by chance 11% of the time. Needs a derivation (S5: electrostatics set the patch).
 - STANDING PREDICTIONS pre-registered (sea/standing_predictions.md): SEA-P1 (no proton decay; Dirac neutrinos / no 0nubb),
   SEA-P2 (transverse-only GWs), SEA-P3 (no phase-transition GW background), SEA-P4 (electron Higgs grip = SM), watch SEA-W1
-  (constant dark energy vs DESI). Status log: sea/standing_status.md.
+  (constant dark energy vs DESI). Status log: sea/standing_status.md (check 1, 13 Dec: all ALIVE; P3 at risk from
+  PTA phase-transition fits at 2-3 sigma; W1 under pressure from DESI 2.8-4.2 sigma).
 - (earlier note) Candidate standing predictions: SEA-P1 (barrier H1, sea/barrier_brainstorm.md): no proton decay
   (tau ~1e43-1e48 yr) and Dirac neutrinos (no neutrinoless double-beta decay). SEA-P2 (S4f): no breathing / longitudinal
   gravitational-wave modes.

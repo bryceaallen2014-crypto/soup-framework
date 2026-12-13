@@ -1,0 +1,11 @@
+# Status log for sea/standing_predictions.md (SHA-256 3fc2aad3..., commit 436649d)
+
+## Check 1 - 13 Dec 2026 (17:35 CT), after pushing
+| item | today's data | status |
+|---|---|---|
+| SEA-P1a no proton decay | Super-Kamiokande I-IV: tau/B(p -> e+ pi0) > 2.4e34 yr, p -> mu+ pi0 > 1.6e34 yr (90% CL; PRD 102, 112011, 2020). No signal. | ALIVE (prediction 1e43-1e48 yr) |
+| SEA-P1b Dirac / no 0nubb | KamLAND-Zen complete dataset: T1/2(136Xe) > 3.8e26 yr (90% CL; PRL Dec 2025); m_bb < 28-122 meV. No signal. | ALIVE |
+| SEA-P2 transverse-only GWs | LVK GWTC-4.0 tests of GR (Mar 2026, 91 events): no evidence for non-GR polarisation modes. | ALIVE |
+| SEA-P3 no phase-transition GW background | Pulsar timing arrays see a nanohertz background; fully consistent with supermassive-black-hole binaries; some analyses prefer a ~GeV first-order transition at 2-3 sigma (Winkler-Freese 2024), others find no decisive preference (2025). | ALIVE, AT RISK (watch PTA spectra; kill needs > 5 sigma) |
+| SEA-P4 electron Higgs grip = SM | Upper bound only, kappa_e < ~240 (ECFA 2025). Untested until FCC-ee (~1.3-1.6x reach). | ALIVE (untested) |
+| SEA-W1 constant dark energy | DESI DR2 + CMB + SNe prefer evolving dark energy at 2.8-4.2 sigma (2025). | WATCH, under pressure |
