@@ -362,6 +362,13 @@ Link to S1 (user, 17:49: "didn't we already describe the 2D sea as negative?" - 
 = the piece falls back into its hole, releasing 2 m c^2 as light. Dirac's old problem (an infinitely deep, infinitely charged sea)
 is removed by S4f: the sea is incompressible, its absolute level does not act - only lifted pieces and holes (differences) do.
 Open: boson mirrors (W+/W-) still need a non-hole reading; the matter excess (more pieces than holes) is pinned.
+Mechanism (Q, user 17:50 "how would this create antiparticles"): energy forms a passing dip (S4g); above 2 m c^2 it lifts ONE piece
+of that pattern out of the sea and the vacancy stays behind. The vacancy MOVES as neighbouring pieces fill it - the zipper of S4c
+(the medium stays, the pattern travels) - so it acts as a particle: same depth (same lift cost), opposite twist (the neutral sea
+minus a -1 piece reads +1), positive energy. Established analogue: HOLES in semiconductors - a missing electron in a filled band
+moves and acts as a positive charge with positive mass (transistors run on them). Thresholds: e+e- 1.022 MeV (one photon needs a
+nucleus nearby to balance momentum; two photons alone also work - Breit-Wheeler, seen at RHIC 2021); antiprotons 1.876 GeV of
+pair energy (first made 1955 at the Bevatron, 6.2 GeV beam on a fixed target).
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
