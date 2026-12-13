@@ -37,7 +37,10 @@ tension; only pressure DIFFERENCES act (unimodular-gravity analogue); no longitu
 standing prediction: no breathing/longitudinal GW modes. B ~ (grain x leak)^4 within 5x; not derived.
 S4g (user, 15:55): energy forms passing dips (streaks, ripples) that settle back; past threshold a matching new particle forms.
 Translated: virtual vs real particles; vacuum polarisation, Lamb shift, g-2, Casimir; dynamical Casimir, Schwinger. Constraint:
-Holometer (no Planck-scale position jitter). Visuals: auto-turn now off by default (user).
+Holometer (no Planck-scale position jitter).
+S4h (user, 16:11): gravity only from settled knots (tension of a pinned knot). Literal reading CONFLICTS with checklist (light,
+binding and kinetic energy gravitate). Proposed fix: real energy gravitates (knots + real ripples + bound dressing); free virtual
+fluctuations don't. Awaiting user. Visuals: auto-turn now off by default (user).
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 

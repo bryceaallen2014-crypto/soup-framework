@@ -185,6 +185,24 @@ Constraints:
 - With S4f (incompressible; only differences act), the fluctuations' average energy does not gravitate - otherwise the
   vacuum-energy problem returns.
 
+## S4h. Gravity comes only from settled knots (user, 13 Dec 16:11; refines S4d, S4g)
+Passing dips do not create gravity - not even forming a dip at the Schwinger level. Only producing a particle does: once the
+ghost particle climbs the dip, crosses the threshold and relaxes in balance on the other side. That balance is what gravity
+is. The 2D sea pulls on the relaxed knot, but because it is knotted it goes nowhere: this creates TENSION. From the sea's side,
+the tension is resolved by bringing these nucleation points of tension toward each other.
+Translation: settled knot = a real, lasting particle; sea pulling on a pinned knot = stored strain; attraction = the sea lowering
+total tension (consistent with S4d). Unpaired virtual fluctuations not gravitating = the S4f / unimodular reading.
+CHECKLIST CONFLICT (literal reading), measured facts:
+- All energy falls and pulls alike, not just settled mass: binding energy (MICROSCOPE 1e-15, Ti vs Pt differ in nuclear and
+  electrostatic binding fractions), kinetic energy, and LIGHT. Light is bent by the Sun and delayed by it exactly as general
+  relativity says (Cassini: to ~2e-5), and radiation's gravity set the early universe's expansion rate (the CMB and element
+  abundances need it, with about 3 neutrino species' worth).
+- Virtual dressing of real particles also gravitates: part of each particle's mass is its cloud of passing dips (e.g. the
+  electromagnetic share of the proton-neutron mass difference), and composition tests see no exception.
+Proposed reconciliation (awaiting user): gravity comes from REAL energy - settled knots AND real ripples (light, gravitational
+waves) AND the passing dips bound to a settled knot (its dressing) - while free virtual fluctuations that settle back with no net
+energy do not gravitate (S4f). Under this reading S4h passes the checklist.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
