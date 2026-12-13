@@ -31,7 +31,10 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
   DESI DR2 wants wa < 0 (dchi2 21-96). Structural (wa > 0 for every c). Size argument (1e-122 = (grain/patch)^2) survives.
 - SEA-T4 emlambda (d1ffcc2): HIT-NOT-SIGNIFICANT - Lambda = G^2 (m_e/alpha)^6/hbar^4 (Beck 2009) is 1.25x observed, but a
   10-member family hits by chance 11% of the time. Needs a derivation (S5: electrostatics set the patch).
-- Candidate standing predictions, NOT yet pre-registered: SEA-P1 (barrier H1, sea/barrier_brainstorm.md): no proton decay
+- STANDING PREDICTIONS pre-registered (sea/standing_predictions.md): SEA-P1 (no proton decay; Dirac neutrinos / no 0nubb),
+  SEA-P2 (transverse-only GWs), SEA-P3 (no phase-transition GW background), SEA-P4 (electron Higgs grip = SM), watch SEA-W1
+  (constant dark energy vs DESI). Status log: sea/standing_status.md.
+- (earlier note) Candidate standing predictions: SEA-P1 (barrier H1, sea/barrier_brainstorm.md): no proton decay
   (tau ~1e43-1e48 yr) and Dirac neutrinos (no neutrinoless double-beta decay). SEA-P2 (S4f): no breathing / longitudinal
   gravitational-wave modes.
 - Checks passed along the way: E = mc^2 bookkeeping for shed tension (Rainville 2005, 4e-7); antimatter falls down (ALPHA-g).
@@ -54,7 +57,7 @@ knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
    structure, harmonics = frequency levels. Matches electroweak unification and mass = frequency; corrections: electron grips the Higgs
    LEAST; Higgs layer (246 GeV) lies DEEPER than confinement (~1 GeV); harmonics are mass frequency, not electrical. ORDER CONFIRMED (17:20): EM top -> strong lock -> Higgs floor -> grain.
    Still open: electron grip fork E1 / E2. S5c (user, 17:21): electron dip formed in the EM layer? EM alone can't make mass
-   (needs ~144x stronger); readings S5c-2 (Higgs depth, EM surface) or S5c-3 (EM share <= ~9%). Pending.
+   (needs ~144x stronger); readings S5c-2 (Higgs depth, EM surface) or S5c-3 (EM share <= ~9%). DECIDED: S5c-2 (17:28).
    S5d (user, 17:24): not layers - colours of one heated layer. Matches thermal history; both transitions are smooth crossovers.
    Candidate SEA-P3: no phase-transition GW background. Cost: no electroweak baryogenesis -> matter excess needs Dirac leptogenesis. Zel'dovich shared-tension route fails (proton 1.8e8 x; needs 39 MeV). CosMIn already failed in Gyre.
 2. Pre-register SEA-P1 and SEA-P2.

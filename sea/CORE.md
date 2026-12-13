@@ -322,7 +322,8 @@ the real strength. If the electron already has mass, its own field adds a share 
 Readings: (S5c-1, literal) dip made by EM alone -> no mass; conflicts. (S5c-2) depth from the Higgs floor, but the electron's
 whole SURFACE lives in the EM layer and it is the shallowest because its Higgs grip is the weakest - its EM face dominates what we
 see. (S5c-3 = E2) mostly Higgs plus an EM share of up to ~9% -> Higgs grip up to ~9% below Standard Model (FCC-ee reach ~30-60%,
-so not separable soon). Decision pending.
+so not separable soon). DECIDED (user, 17:28): S5c-2 - electron depth from the Higgs floor (E1: grip = Standard Model), its whole
+surface in the EM layer; in S5d's terms the coolest colour that still carries charge.
 Caution for any frequency-ratio test: m_p/m_e = 1836.15 ~ 6 pi^5 (Lenz 1951) is a famous numerical coincidence - SEA-T2's lesson.
 
 ## S5d. Not layers - colours of one heated layer (user, 13 Dec 17:24)
