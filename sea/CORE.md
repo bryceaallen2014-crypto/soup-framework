@@ -41,6 +41,15 @@ Which particle forms is decided by frequency; harmonics are the shared language 
 Different forces are faces of one thing seen from different sides of the scale. Established version: electroweak unification.
 Joining the strong force needs charged structure below the boundary or new particles (v349).
 
+## S4a. Anatomy of a dip (user, 13 Dec: "the strong force is the structure of the dip, electromagnetism its surface")
+Fits the proton: ~99% of its mass is gluon energy inside (structure); its charge and field reach outward (surface). Measured: the
+proton's mass radius (~0.76 fm, Jefferson Lab 2023, gluon-dominated) is a little smaller than its charge radius (~0.84 fm) -
+structure inside, electromagnetic layer extending further out.
+Extension needed for particles without strong structure (electron: dip built by the Higgs; neutrino: dip with no surface; photon:
+no dip, it is the surface field itself). Working anatomy: DEPTH = total energy (what gravity sees, all particles); STRUCTURE = what
+builds the depth (strong force for hadrons, Higgs condensate for leptons and quark masses); SURFACE = electromagnetism (charged dips
+only); RETUNING = the weak force (changes one pattern into another, e.g. neutron -> proton).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
