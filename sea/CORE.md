@@ -76,7 +76,8 @@ confining "string" sits), not its floor - at the very bottom (shortest distances
 out costs ~1 GeV per fm until a new quark pair forms: the knot re-ties rather than unties.
 Constraints carried: electric charge and colour are different numbers (neutron: colour structure, zero net charge), so the layer
 must carry both (S0a: colour = one of three internal directions; charge = twist, v245). Barrier height must keep the proton
-alive > 2.4e34 yr. Implied for S4a: structure-inside-surface holds per dip (fix (a) after SEA-T1) - awaiting user confirmation.
+alive > 2.4e34 yr. S4a SCOPE DECIDED (user, 13 Dec 14:13): fix (a) - structure-inside-surface holds PER DIP; a composite's surface is only its
+charged members'. 'Structure' = energy (mass) density. SEA-T1 closed: single dips INCONCLUSIVE / consistent, not distinctive.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).

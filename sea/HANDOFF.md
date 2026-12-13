@@ -21,12 +21,13 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 
 ## First Sea test done
 SEA-T1 s4a_radii (pre-registered 64214e8): single dips INCONCLUSIVE (proton pass, pion straddles, kaon untested; consistent, not
-distinctive); universal reading FAIL (neutron-rich nuclei). Result: sea/s4a_radii_result.md. Awaiting user decision on S4a scope.
+distinctive); universal reading FAIL (neutron-rich nuclei). Result: sea/s4a_radii_result.md. S4a scope DECIDED: fix (a), per dip; SEA-T1 closed.
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 
 ## Open next steps (as offered to the user)
-1. Decide S4a's scope after SEA-T1 (restrict to single dips; whether the scalar/trace-anomaly radius counts as structure).
+1. Barrier height from the knot picture vs proton lifetime > 2.4e34 yr and the ~9 TeV sphaleron (possible distinctive test of S4b).
+   3D knot visual built: sea/visuals/knot_3d.html (published artifact "Knot in the sea": https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB).
 2. Rung 1 of the ladder: how a perfectly symmetric, identity-free sea makes its first choice, which patterns that allows, what it
    predicts.
 3. Check the particle list against S0a: every known particle = a dip + whole-number vibration pattern.
