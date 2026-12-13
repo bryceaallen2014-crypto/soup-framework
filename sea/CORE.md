@@ -317,7 +317,7 @@ DECIDED (user, 17:20): "Higgs on the bottom, EM on top". Confirmed layer order, 
 part that runs through every level. Harmonics = mass frequency; the level a frequency falls in decides which knot forms.
 S5c (user, 17:21): maybe electrons are shallowest because their dip is formed in the EM layer. Check: electromagnetism alone
 cannot give a particle rest mass - it never flips handedness, and mass is the left-right link (S5a). A force can make mass on its
-own only if it is strong enough to condense (as the strong force does for protons); for EM that needs alpha >= ~pi/3, about 143x
+own only if it is strong enough to condense (as the strong force does for protons); for EM that needs alpha >= ~pi/3, about 144x
 the real strength. If the electron already has mass, its own field adds a share ~ (3 alpha / 4 pi) ln(M_Pl / m_e) = ~9% at most.
 Readings: (S5c-1, literal) dip made by EM alone -> no mass; conflicts. (S5c-2) depth from the Higgs floor, but the electron's
 whole SURFACE lives in the EM layer and it is the shallowest because its Higgs grip is the weakest - its EM face dominates what we
