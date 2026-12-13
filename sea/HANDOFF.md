@@ -29,6 +29,8 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 - SEA-T2 hunt52 (2170008): FAIL - no structural number singles out 52 (simple family misses; structural family hits anything).
 - SEA-T3 hde (6ad930c): FAIL - sea tension as c = 1 holographic dark energy (future event horizon) gives w0 -0.885, wa +0.23;
   DESI DR2 wants wa < 0 (dchi2 21-96). Structural (wa > 0 for every c). Size argument (1e-122 = (grain/patch)^2) survives.
+- SEA-T4 emlambda (d1ffcc2): HIT-NOT-SIGNIFICANT - Lambda = G^2 (m_e/alpha)^6/hbar^4 (Beck 2009) is 1.25x observed, but a
+  10-member family hits by chance 11% of the time. Needs a derivation (S5: electrostatics set the patch).
 - Candidate standing predictions, NOT yet pre-registered: SEA-P1 (barrier H1, sea/barrier_brainstorm.md): no proton decay
   (tau ~1e43-1e48 yr) and Dirac neutrinos (no neutrinoless double-beta decay). SEA-P2 (S4f): no breathing / longitudinal
   gravitational-wave modes.
@@ -46,7 +48,8 @@ knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;
    Schwarzschild-de Sitter balance radius; bound things don't expand). Fixed tension (Lambda), size ~ (grain/patch)^2.
    One tension for G and Lambda (sea/one_tension_brainstorm.md): reduces to predicting N_edge = 3.3e122 (patch size in grains,
-   Lambda l_P^2 = 3pi/N_edge) -> rung 1. Zel'dovich shared-tension route fails (proton 1.8e8 x; needs 39 MeV). CosMIn already failed in Gyre.
+   Lambda l_P^2 = 3pi/N_edge) -> rung 1. S5 (user, 16:54): the flash; QGP as the 3D copy of the sea; corona/needle; electrostatics
+   set the patch -> SEA-T4. Zel'dovich shared-tension route fails (proton 1.8e8 x; needs 39 MeV). CosMIn already failed in Gyre.
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).
