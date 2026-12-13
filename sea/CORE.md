@@ -315,6 +315,14 @@ Corrections needed (checklist-level facts):
 DECIDED (user, 17:20): "Higgs on the bottom, EM on top". Confirmed layer order, surface to depth: electromagnetism / atoms (eV)
 -> strong lock (~0.2-1 GeV; proton's frequency) -> Higgs floor (246 GeV; W, Z, Higgs, top) -> grain (~1e19 GeV). EM is the massless
 part that runs through every level. Harmonics = mass frequency; the level a frequency falls in decides which knot forms.
+S5c (user, 17:21): maybe electrons are shallowest because their dip is formed in the EM layer. Check: electromagnetism alone
+cannot give a particle rest mass - it never flips handedness, and mass is the left-right link (S5a). A force can make mass on its
+own only if it is strong enough to condense (as the strong force does for protons); for EM that needs alpha >= ~pi/3, about 143x
+the real strength. If the electron already has mass, its own field adds a share ~ (3 alpha / 4 pi) ln(M_Pl / m_e) = ~9% at most.
+Readings: (S5c-1, literal) dip made by EM alone -> no mass; conflicts. (S5c-2) depth from the Higgs floor, but the electron's
+whole SURFACE lives in the EM layer and it is the shallowest because its Higgs grip is the weakest - its EM face dominates what we
+see. (S5c-3 = E2) mostly Higgs plus an EM share of up to ~9% -> Higgs grip up to ~9% below Standard Model (FCC-ee reach ~30-60%,
+so not separable soon). Decision pending.
 Caution for any frequency-ratio test: m_p/m_e = 1836.15 ~ 6 pi^5 (Lenz 1951) is a famous numerical coincidence - SEA-T2's lesson.
 
 ## Fixed checklist (facts any version must pass)
