@@ -292,6 +292,28 @@ a dedicated FCC-ee run at 125 GeV could reach ~1.3-1.6x. Fork for the Sea: (E1) 
 Standard Model value; (E2) part of the electron's depth is its surface (corona) energy -> grip BELOW the Standard Model value.
 E2 would be distinctive and testable at FCC-ee. Awaiting user.
 
+## S5b. One layer: Higgs = EM surface, strong = its structure; harmonics = frequency levels (user, 13 Dec 17:15; pending)
+Perhaps the Higgs layer is the same layer as electromagnetism - the topological surface of the 2D sea whose structure is the
+strong force - one structure with levels differentiated by energy. Perhaps the electron couples so well to the Higgs field
+because it is part of that field. Maybe harmonics are electrical frequency: the layers' levels are frequencies that decide which
+knot forms. The proton's frequency is closer to the bottom of the layer, in the strong-force range.
+Translation (established physics):
+- Higgs and EM ARE parts of one layer: electroweak unification. Above ~246 GeV electromagnetism and the weak force are one; the Higgs
+  layer splits them, and the photon is exactly the part the Higgs layer leaves untouched (massless). Strong match.
+- Harmonics = frequency: every particle's mass IS a frequency (Compton f = m c^2 / h; S0a "time rate = mass"): electron 1.2e20 Hz,
+  muon 2.6e22, proton 2.3e23, tau 4.3e23, W/Z ~2e25, Higgs 3.0e25, top 4.2e25 Hz.
+- Proton at the strong-force level: yes - its frequency sits at the confinement scale (~1 GeV) and is set by the strong lock, not
+  the Higgs (S4e).
+Corrections needed (checklist-level facts):
+- The electron couples the LEAST to the Higgs layer of any charged particle (grip 2.9e-6; top quark 0.99). "Part of that field" can
+  only mean partnership (the left-handed electron and the Higgs are the same kind of two-component object under the weak force),
+  not strong coupling.
+- Layer ORDER on the depth = energy scale (S4b): EM/atoms (eV) on top -> strong confinement (~0.2-1 GeV) -> Higgs / electroweak
+  (246 GeV) DEEPER -> grain. The Higgs layer sits below the strong level, not at the surface; EM is the massless remainder at every
+  depth.
+- Not "electrical": neutral particles (neutron, neutrinos, Z, Higgs) have frequencies too; harmonics = mass frequency, charge = twist.
+Caution for any frequency-ratio test: m_p/m_e = 1836.15 ~ 6 pi^5 (Lenz 1951) is a famous numerical coincidence - SEA-T2's lesson.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

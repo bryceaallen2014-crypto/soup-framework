@@ -50,7 +50,9 @@ knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
    One tension for G and Lambda (sea/one_tension_brainstorm.md): reduces to predicting N_edge = 3.3e122 (patch size in grains,
    Lambda l_P^2 = 3pi/N_edge) -> rung 1. S5 (user, 16:54): the flash; QGP as the 3D copy of the sea; corona/needle; electrostatics
    set the patch -> SEA-T4. S5a (user, 17:03): is the electron a knot or 'vapour' off knots? Ripple reading fails (electrons
-   can rest; light can't). Proposed: shallowest twisted knot, no strong lock, stable as lightest charged; orbitals = the 'vapour'. Zel'dovich shared-tension route fails (proton 1.8e8 x; needs 39 MeV). CosMIn already failed in Gyre.
+   can rest; light can't). Proposed: shallowest twisted knot, no strong lock, stable as lightest charged; orbitals = the 'vapour'. Electron-Higgs fork E1/E2 (S5a). S5b (user, 17:15): Higgs = EM surface layer, strong = its
+   structure, harmonics = frequency levels. Matches electroweak unification and mass = frequency; corrections: electron grips the Higgs
+   LEAST; Higgs layer (246 GeV) lies DEEPER than confinement (~1 GeV); harmonics are mass frequency, not electrical. Pending. Zel'dovich shared-tension route fails (proton 1.8e8 x; needs 39 MeV). CosMIn already failed in Gyre.
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).
