@@ -39,8 +39,9 @@ S4g (user, 15:55): energy forms passing dips (streaks, ripples) that settle back
 Translated: virtual vs real particles; vacuum polarisation, Lamb shift, g-2, Casimir; dynamical Casimir, Schwinger. Constraint:
 Holometer (no Planck-scale position jitter).
 S4h (user, 16:11): gravity only from settled knots (tension of a pinned knot). Literal reading CONFLICTS with checklist (light,
-binding and kinetic energy gravitate). Proposed fix: real energy gravitates (knots + real ripples + bound dressing); free virtual
-fluctuations don't. Awaiting user. Visuals: auto-turn now off by default (user).
+binding and kinetic energy gravitate). Proposed S4h' (net-tension rule): knots are the only source of real tension;
+light = tension shed by knots; gravity = net tension (pinned/shared/carried/shed). E=mc^2 bookkeeping check passes (4e-7).
+Tension gravitates repulsively -> dark-energy sign. Awaiting user confirmation. Visuals: auto-turn now off by default (user).
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 

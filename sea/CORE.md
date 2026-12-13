@@ -199,9 +199,18 @@ CHECKLIST CONFLICT (literal reading), measured facts:
   abundances need it, with about 3 neutrino species' worth).
 - Virtual dressing of real particles also gravitates: part of each particle's mass is its cloud of passing dips (e.g. the
   electromagnetic share of the proton-neutron mass difference), and composition tests see no exception.
-Proposed reconciliation (awaiting user): gravity comes from REAL energy - settled knots AND real ripples (light, gravitational
-waves) AND the passing dips bound to a settled knot (its dressing) - while free virtual fluctuations that settle back with no net
-energy do not gravitate (S4f). Under this reading S4h passes the checklist.
+S4h' - the net-tension rule (user's lead 16:15: "light = ripples that come off settled particles"; proposed, awaiting confirmation):
+gravity is sourced by NET TENSION in the sea, wherever it sits. Knots are the source of all real tension:
+  pinned tension = a settled knot (mass); shared tension = binding energy between knots; carried tension = a knot's motion
+  (kinetic energy); SHED tension = light / gravitational waves - tension that came off a knot when it changed state and now
+  travels. Passing dips that settle back carry no net tension, so they do not gravitate.
+- Bookkeeping check: when a knot sheds light its dip must get shallower by exactly the light's energy (E = m c^2 for the drop).
+  Measured: neutron capture in Si and S - atomic-mass drop vs gamma-ray energy agree, 1 - dm c^2/E = (-1.4 +- 4.4)e-7
+  (Rainville et al., Nature 438, 1096, 2005). PASS.
+- Matches general relativity's source (all energy, momentum and pressure). Bonus: in GR pressure also gravitates, and a TENSION
+  (p = -rho, the sea's uniform pull of S4c/S4f) gravitates repulsively (rho + 3p < 0) -> accelerating cosmic expansion, the
+  observed sign of dark energy (ladder rung 7).
+- Passes the checklist items S4h's literal reading failed (light bending, radiation-era expansion, binding/kinetic energy).
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
