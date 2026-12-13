@@ -70,7 +70,7 @@ Translation (established physics):
   its winding number, conserved because it cannot be undone smoothly (hopfions are the knotted version).
 - Climb in / climb out with only a starting energy = stable states separated by a barrier: electroweak sphalerons (~9 TeV) and
   QCD instantons change baryon/topological number only by crossing or tunnelling through such a barrier; below it the rate is
-  ~exp(-4 pi / alpha), effectively zero. Bound states need no running energy input.
+  ~exp(-4 pi / alpha_W) ~ 1e-162, effectively zero. Bound states need no running energy input.
 Correction needed (from asymptotic freedom): the lock is at the dip's WALL (~1 fm, where the strong coupling is ~1 and the
 confining "string" sits), not its floor - at the very bottom (shortest distances) quarks move almost freely. Pulling a quark
 out costs ~1 GeV per fm until a new quark pair forms: the knot re-ties rather than unties.

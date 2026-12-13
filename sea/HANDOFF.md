@@ -29,7 +29,7 @@ S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thin
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 
 ## Open next steps (as offered to the user)
-1. Barrier height from the knot picture vs proton lifetime > 2.4e34 yr and the ~9 TeV sphaleron (possible distinctive test of S4b).
+1. Barrier brainstorm done (sea/barrier_brainstorm.md): hypothesis H1 (only grain-scale + sphaleron locks) predicts tau_p ~1e43-1e48 yr and Dirac neutrinos (no 0nubb). Awaiting user: pre-register H1 as standing prediction SEA-P1? Why is the knot invariant B - L?
    3D knot visual built: sea/visuals/knot_3d.html (published artifact "Knot in the sea": https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB).
 2. Rung 1 of the ladder: how a perfectly symmetric, identity-free sea makes its first choice, which patterns that allows, what it
    predicts.
