@@ -98,6 +98,11 @@ Translation (established physics):
 - Impact: forming a knot sends ripples outward (energy carried away = radiation); what stays is a static crater (the field). A
   knot in uniform motion does not ripple; only acceleration does (radiation from accelerated charges/masses).
 - "Pull" = tension (negative pressure), the same sign as the dark-energy term (ladder rung 7).
+- Warp-drive comparison (user, 13 Dec 14:23): knots are like tiny warp drives, but perfectly symmetric, so they go nowhere
+  except where they are moved. Established version: an Alcubierre warp bubble moves because its distortion is LOPSIDED
+  (space squeezed ahead, stretched behind, needing negative energy). A symmetric dip has no lopsidedness, so no self-propulsion:
+  it keeps its state of motion until pushed (inertia, momentum conservation). A push makes the distortion briefly lopsided -
+  which is when ripples (radiation) leave.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
