@@ -279,6 +279,12 @@ Proposed reading: the electron is the SHALLOWEST knot that can carry a twist (ch
 (S4a) - stable because nothing lighter carries charge. Its electric surface reaches out (corona), and around nuclei it spreads into
 orbital clouds (the "vapour"). Tie to SEA-T4: m_e/alpha is the electron's "surface" mass scale (field energy at 2.8 fm) - a
 possible reason that scale, not m_e, would set a patch-wide tension; the sixth power is still unexplained.
+Q (user, 17:06): why can the Higgs make a shallow dip without reaching the Schwinger level? Answer recorded: it cannot skip it -
+the Schwinger threshold IS set by the electron's depth (pair threshold 2 m_e c^2 = 1.022 MeV; critical field m_e^2 c^3/(e hbar)
+= 1.3e18 V/m). The Higgs does not create electrons; it is a uniform layer the sea settled into everywhere at ~1e-11 s (~160 GeV),
+and it sets how DEEP each lepton/quark dip is: depth = grip x layer height (y v / sqrt2, v = 246 GeV). Electron grip 2.9e-6 ->
+shallow (0.511 MeV); top grip 0.99 -> deep (173 GeV). Why the grips differ is the unsolved flavour puzzle (Gyre's three-state
+circulant gives Koide Q = 2/3 for the charged leptons, v199, as a partial pattern).
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
