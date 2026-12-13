@@ -145,6 +145,27 @@ Translation (established physics):
 Status: not yet a prediction - R_base is put in, not derived. A prediction needs the balance to fix R_base in GRAIN units
 (R_base / l_grain ~ 3e19) from the sea's own pressure. Open: what is the inward "sea pressure" B in Sea terms?
 
+## S4f. The sea's pressure: the 2D-3D transition, the same everywhere, incompressible (user, 13 Dec 15:49)
+The 2D sea pressure is the 2D-3D transition. It is the same everywhere and incompressible. Dips are the only way it moves, so
+energy can cause ripples.
+Translation (established physics):
+- Same everywhere AND no rest frame (S4c) forces the form p = -rho: a TENSION, not a push (matches S4c's "pull"). This is the
+  only stress a Lorentz-invariant medium can have - the cosmological-constant form.
+- Incompressible -> its absolute pressure has no meaning (in incompressible flow pressure is only a constraint; only its
+  DIFFERENCES act). Only the difference across a dip's wall pushes: that difference is the bag constant B. Gravity analogue:
+  unimodular gravity (volume-preserving = incompressible spacetime), where uniform vacuum energy does NOT gravitate and the
+  cosmological constant is a free integration constant. This removes the famous 1e120 mismatch's source (it does not explain
+  why the leftover constant is small).
+- Incompressible -> NO compression (longitudinal) waves; ripples are transverse only. Matches nature: light and gravitational
+  waves are purely transverse. Precedent: MacCullagh (1839) - an incompressible medium that resists twisting gives Maxwell's
+  transverse light. Check: LIGO/Virgo polarisation tests favour pure tensor (transverse) modes; a detected breathing or
+  longitudinal gravitational-wave mode would kill S4f.
+- Size: needed B^1/4 = 145 MeV (bag model). B^1/4 / grain = 2.5e-20, within ~5x of the leak factor exp(-2 pi 52.1/7) = 4.9e-21:
+  B ~ (grain x leak)^4, consistent with the leak reading - still not derived.
+Constraint: three different "vacuum pressures" exist in nature - grain (~1e19 GeV)^4, QCD (0.145 GeV)^4, dark energy (2.3 meV)^4,
+spanning ~1e122. A single sea pressure can only be consistent if (as incompressibility allows) absolute values do not act and
+only local differences do.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

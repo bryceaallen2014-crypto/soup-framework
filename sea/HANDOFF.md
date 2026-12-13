@@ -31,7 +31,10 @@ precedents). Open: why gravity is ~1e-38 of the strong force -> leak brainstorm 
 is grain x exp(-2pi/(b0 alpha_s)) (standard); Sea prediction only if it derives 1/alpha_s(grain) = 52 +- 0.8.
 SEA-T2 hunt52 (2170008): FAIL - family A (k pi^n) misses; family B hits but hits anything (P_chance 1.00). Needs a mechanism.
 S4e (user, 15:01): ghost particle and dip balance; lock at the outer base; base width = strength. Translated: bag-model balance +
-1/alpha_s(grain) = (b0/2pi) ln(R_base/l_grain) (~50-64 for R_base ~1 fm). Open: derive the sea pressure B (fixes R_base in grain units). Visuals: auto-turn now off by default (user).
+1/alpha_s(grain) = (b0/2pi) ln(R_base/l_grain) (~50-64 for R_base ~1 fm). Open: derive the sea pressure B (fixes R_base in grain units).
+S4f (user, 15:49): sea pressure = the 2D-3D transition, uniform, incompressible; dips are its only motion. Translated: p = -rho
+tension; only pressure DIFFERENCES act (unimodular-gravity analogue); no longitudinal waves (light, GWs transverse). Candidate
+standing prediction: no breathing/longitudinal GW modes. B ~ (grain x leak)^4 within 5x; not derived. Visuals: auto-turn now off by default (user).
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 
