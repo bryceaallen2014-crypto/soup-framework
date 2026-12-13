@@ -127,6 +127,24 @@ Constraints / checks:
 - Open (the hard one): gravity is ~1e-38 times the strong force between two protons. Why is the remerging drive so weak in 3D?
   Candidate in the picture: it acts THROUGH the barrier, so only a leak reaches the 3D side.
 
+## S4e. Balance of ghost particle and dip; the outer base measures the strength (user, 13 Dec 15:01)
+Most of the 2D-to-3D boundary is weak - those are the parts of the dip that are in 3D space. It is strongest closest to the 2D
+sea. Once the dip is tall enough to support itself, no more energy is needed. Seen from the side: the forming (ghost)
+particle and the dip produced around it to contain it grow until matched; then they push equally against each other and cancel.
+The lock at the OUTER BASE of the dip, on the other side of the ghost particle, makes the particle stay put in 3D. The WIDTH
+of the outer base may measure the strength of the process.
+Translation (established physics):
+- Weak inside, strongest at the base where the dip meets the sea = asymptotic freedom read spatially: the strong coupling is
+  small at short distance (the raised 3D interior) and reaches ~1 at ~1 fm (the outer base). Consistent with S4b's correction.
+- Ghost particle vs containing dip, equal push = the MIT bag model: quark pressure outward (~1/R) balances the vacuum's pressure
+  inward (B R^3); balance fixes R ~ 1.1 fm (B^1/4 = 145 MeV; mass ~1.4 GeV before standard corrections). Also Derrick's
+  theorem: a stable 3D knot NEEDS two pushes that scale differently with size, or it collapses/spreads.
+- Base width = strength: EXACTLY the standard relation 1/alpha_s(grain) = (b0/2 pi) ln(R_base / l_grain). With R_base ~1 fm and
+  l_grain = 2.096 l_P: ln = 44.8, giving ~50 (b0 = 7) to ~64 (b0 = 9); two-loop SM gives 52.1. The user's statement is the
+  standard one, read as geometry.
+Status: not yet a prediction - R_base is put in, not derived. A prediction needs the balance to fix R_base in GRAIN units
+(R_base / l_grain ~ 3e19) from the sea's own pressure. Open: what is the inward "sea pressure" B in Sea terms?
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
