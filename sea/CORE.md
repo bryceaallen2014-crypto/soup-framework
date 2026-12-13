@@ -243,6 +243,23 @@ Translation (established physics):
 Not distinctive: this is general relativity with a cosmological constant. Open: does ONE tension fix both G and Lambda (a link
 standard physics does not have)? If so, that relation would be the Sea's distinctive number.
 
+## S5. The flash (rung 1; user, 13 Dec 16:54)
+During the flash, quark-gluon plasma was the closest thing to a copy of the 2D sea on the 3D side of the threshold: a single,
+seamless fluid. As it expanded, the Schwinger-level energy of the flash nucleated countless knots; tension was denser. As the
+plasma separated, electromagnetism and other effects were a 3D manifestation of knots trying to remerge into 2D - surface
+effects of something happening in 2D. Electromagnetism is like corona discharge from an electrode tip; the strong force is the
+current in the needle. Perhaps electrostatics set the patch size, i.e. the cosmic microwave background.
+Translation (established physics):
+- QGP as one seamless fluid: RHIC and LHC found the quark-gluon plasma is the most nearly perfect liquid known, viscosity/entropy
+  near 1/(4 pi) - and that value is CALCULATED by holography (a 3D fluid computed from a boundary description). Strong match.
+- Timing caveat: the QGP era is ~1e-12 s to ~1e-5 s (above ~155 MeV) - after the electroweak split; the "flash" in the ladder's
+  sense (rung 1) is earlier (inflation / reheating). QGP is the last 3D state that resembles the sea, at rung 4.
+- Corona vs needle: matches S4a (structure inside, electromagnetic surface reaching out).
+- CMB: last scattering at ~380,000 yr, ~3000 K - when electrons and nuclei combined and light was set free. It marks the edge of
+  what light can show us (the visible patch), set by electrostatics (atomic binding).
+- Testable version of "electrostatics set the patch": Lambda from electromagnetic quantities alone (electron mass and alpha) with
+  G - a known proposal (Beck 2009: Lambda = G^2 (m_e/alpha)^6 / hbar^4). Pre-registered as SEA-T4 before computing.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
