@@ -1,4 +1,4 @@
-# The Sea picture: core claims (started 13 Dec 2026; user-led, built from the 2D sea upward)
+# The Sea picture: core claims (started 13 Dec 2026; user-led, built from the 2D sea upward; S0-S4h' as of 16:20)
 
 Gyre is PAUSED at v349 and kept as a reference library (its tests and constraints are reused here; nothing in it is changed).
 Method: state the picture's claims, translate each into established-physics language, walk up the energy ladder one rung at a
@@ -199,7 +199,7 @@ CHECKLIST CONFLICT (literal reading), measured facts:
   abundances need it, with about 3 neutrino species' worth).
 - Virtual dressing of real particles also gravitates: part of each particle's mass is its cloud of passing dips (e.g. the
   electromagnetic share of the proton-neutron mass difference), and composition tests see no exception.
-S4h' - the net-tension rule (user's lead 16:15: "light = ripples that come off settled particles"; proposed, awaiting confirmation):
+S4h' - the net-tension rule (user's lead 16:15: "light = ripples that come off settled particles"; CONFIRMED by user 16:19):
 gravity is sourced by NET TENSION in the sea, wherever it sits. Knots are the source of all real tension:
   pinned tension = a settled knot (mass); shared tension = binding energy between knots; carried tension = a knot's motion
   (kinetic energy); SHED tension = light / gravitational waves - tension that came off a knot when it changed state and now
