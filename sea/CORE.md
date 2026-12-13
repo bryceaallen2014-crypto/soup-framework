@@ -212,6 +212,20 @@ gravity is sourced by NET TENSION in the sea, wherever it sits. Knots are the so
   observed sign of dark energy (ladder rung 7).
 - Passes the checklist items S4h's literal reading failed (light bending, radiation-era expansion, binding/kinetic energy).
 
+## S4i. Tension is only visible around dips (user, 13 Dec 16:29; after SEA-T3)
+If the tension is in 2D and only visible around the dips, everywhere else it would be unnoticeable, because the 2D sea has no
+characteristics or orientation. Only the layers near the top of the boundary would experience tension, and it would show as
+electromagnetic signatures rather than gravitational ones.
+Two readings (decision pending):
+- R1 (strong): empty sea carries NO tension; tension exists only near dips and acts only electromagnetically. CONFLICTS:
+  (i) the expansion accelerates (supernovae, CMB, BAO): something smooth, filling empty space, ~68% of today's energy, with
+  w close to -1 - tension only near dips would clump with matter and dilute like it (w ~ 0, no acceleration); (ii) field energy
+  around charges gravitates (MICROSCOPE: Ti and Pt differ in electrostatic energy, fall alike to 1e-15; S4h' confirmed).
+- R2 (weak): the uniform tension exists but is LOCALLY invisible - with no orientation it exerts no local force and has no EM
+  signature; only its effect on cosmic expansion shows. Near dips, tension DIFFERENCES appear as the EM surface (S4a) and
+  gravitate with the dip (S4h'). This is exactly the established property of a cosmological constant (Lorentz invariant, no lab
+  signature). Passes the checklist; closes the pressure thread with a FIXED tension (option (a) after SEA-T3).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

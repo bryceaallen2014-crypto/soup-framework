@@ -43,7 +43,8 @@ knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB
 knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
 
 ## Open questions / next steps
-1. Sea pressure: decide after SEA-T3 (constant tension = Lambda, or tension that changes as knots form / the patch grows?).
+1. Sea pressure: S4i (user, 16:29) - tension only visible around dips. R1 (no tension in empty sea) conflicts with acceleration and
+   MICROSCOPE; R2 (uniform tension locally invisible, felt only by expansion = Lambda) passes. Awaiting user's choice.
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).
