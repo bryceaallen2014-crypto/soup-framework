@@ -42,7 +42,8 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 
 ## Brainstorms (sea/)
 barrier_brainstorm.md (three locks; H1); leak_brainstorm.md (gravity's weakness = (m_p/M_Pl)^2 = (grain x leak)^2; needs
-1/alpha_s(grain) = 52 +- 0.8); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
+1/alpha_s(grain) = 52 +- 0.8); matter_brainstorm.md (only Dirac leptogenesis survives the Sea's choices: right-handed neutrinos grip too
+weakly to join the glow and hide the mirror lepton number; total B-L = 0; missing: heavy CP-violating knot); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
 
 ## Visuals (sea/visuals/, published as artifacts; auto-turn off by default per user)
 knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB ; space_around_knot.html "Space around the
