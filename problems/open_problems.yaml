@@ -322,3 +322,12 @@ problems:
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
     next: "DONE as tests go (v345-v347): three discrete dips give walls/Y-junctions, not particles or families; dips must attract by total energy; no Gyre scale fixes a condensate dark-matter mass. Dip picture kept as interpretation consistent with GR and Gyre knots."
+  - id: UF1
+    title: "One force split by the 2D/3D boundary: electromagnetism and the strong force as two faces (user, 2026-12-13)"
+    status: partial
+    evidence: [v348]
+    depends_on: []
+    kill_test: "The three Standard Model force strengths must meet (within 3%) at Gyre's grain scale 5.8e18 GeV."
+    variants_used: 0
+    rank: {payoff: 3, odds: 1, cost: 1}
+    next: "v348 FAIL: 33.5 / 48.8 / 52.1 at the grain scale; meeting there needs hypercharge delta b = -2.74 (new particles). Grain-scale unification would be safe from proton decay (~7e46 yr). Open: does anything in Gyre (horizon ledger thresholds) supply delta b = -2.74? Electroweak unification (proven) is the established version of the user's picture."

@@ -1,0 +1,26 @@
+# UF1: one force, two faces (user, 13 Dec 2026)
+
+User: electromagnetism is the 3D, macroscopic face of the strong force; zooming in crosses toward the 2D side where the stronger
+face shows; the two look different because they reach into two sides of reality, like a pole sticking out of the water.
+
+## Established counterparts
+- Electromagnetism + weak force ARE one force above ~100 GeV (electroweak); the Higgs condensate splits them on our side (W, Z 1983;
+  Higgs 2012). That is the user's picture, proven, for a different pair.
+- Strong force weakens and electromagnetism strengthens at short distance; grand unified theories join them at ~1e16 GeV, but the
+  simplest versions are excluded by proton stability (> 2.4e34 yr).
+- Differences that stay real on our side: electrons feel electromagnetism but not the strong force; gluons self-interact, photons
+  do not; the strong force is confined (it never reaches us), which is why it seems "below".
+
+## Result v348 (code/unify_predeclared.md; code/unify.py, unify.json): FAIL
+Two-loop Standard Model running from measured values. At Gyre's grain scale (5.8e18 GeV): 1/alpha = 33.5 (hypercharge, the
+electromagnetic family), 48.8 (weak), 52.1 (strong) - spread 55%. Pairwise crossings 1.1e13, 1.7e14, 2.9e16 GeV: a triangle, no
+common point.
+## Pause and analyse
+Diagnosis: the strong and weak strengths nearly meet near the grain scale (gap 3.3); the electromagnetic family runs too fast and
+misses by ~15 units. In the Standard Model alone the forces never meet at one point.
+Possible fixes: new particles that slow hypercharge running by delta b = -2.74 (supersymmetry-like spectra do something similar
+but meet at ~2e16 GeV, not the grain scale); or a Gyre horizon-scale threshold that changes the running - not yet in the model.
+Useful fact: unification at the grain scale would make protons live ~7e46 yr, far beyond any bound, so it is not excluded if
+something supplies the missing running.
+Decision: FAIL recorded. The one-force-two-faces principle is real (electroweak); extending it to the strong force at Gyre's
+boundary needs physics Gyre does not have.

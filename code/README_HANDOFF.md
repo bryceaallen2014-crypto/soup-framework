@@ -1549,3 +1549,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v345 z3dips: bubble collapses, junction pair annihilates (D1 FAIL); 2 species (D2 FAIL); Y at 117.5-123.1 deg (D3 PASS, generic). PARTIAL.
 - v346 dipgrav: eta Ti/Pt: energy 0, knots 9.0e-4, constituents 4.2e-2, entropy 1.0 (bound 1.5e-15): FAIL - ledger must count energy.
 - v347 dmmass: scales miss W [2e-21,1e-19] eV by 12-47 orders; nearest pair sqrt(mH mL) 1.8e-18 (-1.25): FAIL.
+- v348 unify: 1/alpha at 5.8e18 GeV = 33.5/48.8/52.1 (spread 55%); crossings 1.1e13/1.7e14/2.9e16; delta b1 -2.74; tau_p 7e46 yr: FAIL.

@@ -449,3 +449,9 @@ def test_v347_dmmass():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'dmmass.json')))
     assert d['verdict'] == 'FAIL' and not d['single_hits'] and not d['pair_hits']
+
+
+def test_v348_unify():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'unify.json')))
+    assert d['verdict'] == 'FAIL' and d['spread'] > 0.3 and d['proton_lifetime_yr_if_unified_at_mu_g'] > d['superK_bound_yr']

@@ -1338,3 +1338,9 @@ claims:
     preregistration: code/dmmass_predeclared.md
     sha256: a46152507d0cf4308ca6815633aaa99f3f4a543430235dc7826d54765e0c1f55
     summary: "FAIL. Window for wave-like dark matter [2e-21, 1e-19] eV. Gyre's five scales miss it by 12-47 orders: horizon 1.4e-33 eV (+12.1), dark-energy 2.2e-3 eV (-16.4), smoothing ends 2.0e12-1.7e14 eV, ledger cell 5.8e27 eV. None of the 10 pair means hit either; nearest sqrt(horizon x dark-energy) = 1.8e-18 eV, 1.25 orders too heavy (not a coincidence by the pre-set rule). Dark matter stays an input; condensate dark matter remains a stance with an unfixed mass."
+  - id: v348
+    title: "User's one-force idea: do the Standard Model force strengths meet at Gyre's grain scale (two-loop running)?"
+    result: failed
+    preregistration: code/unify_predeclared.md
+    sha256: 83a874956efa768a36bcd6931f8e7c1e5e51a6b992648611391d6693060c68ad
+    summary: "FAIL (U1, U2). At mu_g = 5.8e18 GeV: 1/alpha = 33.5 (hypercharge), 48.8 (weak), 52.1 (strong) - spread 55% (bar 3%); weak-strong gap 3.3 (bar 2). Pairwise crossings: hypercharge-weak 1.1e13, hypercharge-strong 1.7e14, weak-strong 2.9e16 GeV - a triangle, no common point. Meeting at mu_g would need hypercharge to run slower by delta b = -2.74 (new particles). If they did meet there, protons would last ~7e46 yr (Super-K bound 2.4e34): unification at the grain scale is not excluded by proton decay. Disclosed: one-loop numbers were shown in chat before pre-registration. Reading: one force splitting into two faces is real for electromagnetism + weak (electroweak, proven); joining the strong force needs physics beyond the Standard Model, which Gyre does not supply."
