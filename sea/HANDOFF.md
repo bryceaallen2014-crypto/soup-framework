@@ -27,6 +27,8 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 - SEA-T1 s4a_radii (64214e8): single dips INCONCLUSIVE (proton pass; pion straddles; kaon untested; not distinctive); universal
   reading FAIL (neutron-rich nuclei) -> S4a restricted per dip. sea/s4a_radii_result.md.
 - SEA-T2 hunt52 (2170008): FAIL - no structural number singles out 52 (simple family misses; structural family hits anything).
+- SEA-T3 hde (6ad930c): FAIL - sea tension as c = 1 holographic dark energy (future event horizon) gives w0 -0.885, wa +0.23;
+  DESI DR2 wants wa < 0 (dchi2 21-96). Structural (wa > 0 for every c). Size argument (1e-122 = (grain/patch)^2) survives.
 - Candidate standing predictions, NOT yet pre-registered: SEA-P1 (barrier H1, sea/barrier_brainstorm.md): no proton decay
   (tau ~1e43-1e48 yr) and Dirac neutrinos (no neutrinoless double-beta decay). SEA-P2 (S4f): no breathing / longitudinal
   gravitational-wave modes.
@@ -34,14 +36,14 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 
 ## Brainstorms (sea/)
 barrier_brainstorm.md (three locks; H1); leak_brainstorm.md (gravity's weakness = (m_p/M_Pl)^2 = (grain x leak)^2; needs
-1/alpha_s(grain) = 52 +- 0.8); pressure_brainstorm.md (in progress: deriving the sea's pressure).
+1/alpha_s(grain) = 52 +- 0.8); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
 
 ## Visuals (sea/visuals/, published as artifacts; auto-turn off by default per user)
 knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB ; space_around_knot.html "Space around the
 knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
 
 ## Open questions / next steps
-1. Derive the sea's pressure (in progress).
+1. Sea pressure: decide after SEA-T3 (constant tension = Lambda, or tension that changes as knots form / the patch grows?).
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).

@@ -9,7 +9,7 @@
 | 4 | ~200 MeV | strong-force confinement: quarks lock into protons | knots settle: ghost particle and dip balance, lock at the outer base ~1 fm (S4b, S4e = bag model); base width in grain units sets 1/alpha_s(grain) ~52; proton mass = grain x leak (S4e, leak) | described; size of wall pressure not derived (SEA-T2 fail) |
 | 5 | ~1 MeV | pair creation threshold for electrons; nuclei bind | lightest charged dips can form | to work out |
 | 6 | ~1 eV | atoms, chemistry, light | our everyday side; electromagnetism's surface | to work out |
-| 7 | ~1e-3 eV | dark-energy scale | the sea's uniform tension (p = -rho, S4f); tension gravitates repulsively -> expansion accelerates (S4h', sign correct) | sign done; size: pressure brainstorm |
+| 7 | ~1e-3 eV | dark-energy scale | the sea's uniform tension (p = -rho, S4f); tension gravitates repulsively -> expansion accelerates (S4h', sign correct) | sign done; size ~ (grain/patch)^2 (holographic, order of magnitude); event-horizon behaviour FAILED (SEA-T3) |
 | 8 | ~1e-33 eV | cosmic horizon | the edge of our patch of the sea; candidate for setting the sea tension's size (holographic, pressure brainstorm) | to work out |
 
 Reading of the ladder so far: going up from the sea is a sequence of symmetry breakings, each at a threshold, each splitting off new
