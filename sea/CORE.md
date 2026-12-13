@@ -55,6 +55,29 @@ dominance predicts the ordering). Universal reading FAILS: neutron-rich nuclei (
 radius. Open: restrict S4a to single dips? Does the scalar (trace-anomaly) radius, 1.07 fm > 0.84 in one extraction, count as
 structure?
 
+## S4b. The regolith and the lock (user, 13 Dec, after SEA-T1)
+Seen from the side, the sea's surface is a graded layer like regolith: electromagnetism on top, grading down to the strong force
+at the bottom. They are one thing; the difference is the energy barrier. Dips are really helical knots in 3D. High-energy
+interactions penetrate the electromagnetic side and reach the strong side. The strong force is how electromagnetism acts once a
+particle has moved into a dip it cannot be untied from without force: a structure that LOCKS the particle in its state, because
+it had to climb to settle and cannot get back without climbing out. Neither state needs constant energy - only a starting
+(activation) energy to move between states.
+Translation (established physics):
+- Graded layer = the running of the forces with energy: probing deeper (higher energy) the electromagnetic strength grows and the
+  strong strength falls (asymptotic freedom); they approach each other (v348: in the Standard Model they do not quite meet).
+- Penetration = deep inelastic scattering: higher energy resolves shorter distances and sees the quarks and gluons inside.
+- Knot that cannot be untied = topological soliton: in the Skyrme model the proton IS a twisted field knot and baryon number is
+  its winding number, conserved because it cannot be undone smoothly (hopfions are the knotted version).
+- Climb in / climb out with only a starting energy = stable states separated by a barrier: electroweak sphalerons (~9 TeV) and
+  QCD instantons change baryon/topological number only by crossing or tunnelling through such a barrier; below it the rate is
+  ~exp(-4 pi / alpha), effectively zero. Bound states need no running energy input.
+Correction needed (from asymptotic freedom): the lock is at the dip's WALL (~1 fm, where the strong coupling is ~1 and the
+confining "string" sits), not its floor - at the very bottom (shortest distances) quarks move almost freely. Pulling a quark
+out costs ~1 GeV per fm until a new quark pair forms: the knot re-ties rather than unties.
+Constraints carried: electric charge and colour are different numbers (neutron: colour structure, zero net charge), so the layer
+must carry both (S0a: colour = one of three internal directions; charge = twist, v245). Barrier height must keep the proton
+alive > 2.4e34 yr. Implied for S4a: structure-inside-surface holds per dip (fix (a) after SEA-T1) - awaiting user confirmation.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

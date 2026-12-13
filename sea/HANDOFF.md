@@ -22,6 +22,8 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 ## First Sea test done
 SEA-T1 s4a_radii (pre-registered 64214e8): single dips INCONCLUSIVE (proton pass, pion straddles, kaon untested; consistent, not
 distinctive); universal reading FAIL (neutron-rich nuclei). Result: sea/s4a_radii_result.md. Awaiting user decision on S4a scope.
+S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
+knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 
 ## Open next steps (as offered to the user)
 1. Decide S4a's scope after SEA-T1 (restrict to single dips; whether the scalar/trace-anomaly radius counts as structure).
