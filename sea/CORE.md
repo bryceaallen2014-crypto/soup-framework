@@ -344,7 +344,7 @@ Consequences:
 - COST (links to barrier_brainstorm C4): electroweak baryogenesis needs a sharp (first-order) transition. Smooth glow + H1 (B - L
   exact) leaves only Dirac leptogenesis (or something new) for the matter excess. Pressure is building on Gyre problem B2.
 
-## S6. Antiparticles: plus and minus in the sea? (user, 13 Dec 17:48; decision pending)
+## S6. Antiparticles: plus and minus in the sea? (user, 13 Dec 17:48; lifted-piece + hole reading CONFIRMED 17:52)
 Do antiparticles mean the 2D sea layer has plus and minus energy?
 Checks (established facts): in 3D, antiparticles carry POSITIVE energy - the positron's mass equals the electron's (to ~1e-8);
 an electron and positron annihilate into two 511 keV photons (energy 2 m c^2, not zero); antihydrogen falls DOWN (ALPHA-g 2023,

@@ -50,7 +50,8 @@ decision deferred; Gyre set aside as a source for now); one_tension_brainstorm.m
 
 ## Visuals (sea/visuals/, published as artifacts; auto-turn off by default per user)
 knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB ; space_around_knot.html "Space around the
-knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
+knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd ; pair_creation.html "A piece and its hole" (S6: lifted piece =
+electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs 1.022 MeV)
 
 ## PINNED (user, 17:39): Gyre (not used as a source until unpinned) and the matter-excess decision (a/b/c).
 

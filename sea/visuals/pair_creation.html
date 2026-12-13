@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A piece and its hole</title>
+<meta name="claude:search" content="An animated side view of a filled sea beneath a surface: a gamma ray arrives, raises a passing dip, and if it carries enough energy lifts one piece above the surface as an electron, leaving a hole that zips through the sea as a positron, until the two meet and annihilate into two flashes of light. An energy slider sets whether the threshold is crossed. Dark night-blue scene with blue electron, amber hole and light-yellow photons. Also a speculative physics model, a Dirac-sea illustration, a pair-production explainer.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--pr:#ffc24a;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{max-width:1240px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:72ch}
+</style>
+<header><h1>A piece and its hole</h1>
+<p>Below the surface is the filled sea, the negative side. A gamma ray with enough energy lifts one piece out as an electron. The gap it leaves moves through the sea as neighbours fill it: that moving gap is the positron.</p></header>
+<style>
+main{max-width:1240px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+#wrap{border-radius:12px;overflow:hidden;background:#071020}
+canvas{display:block;width:100%;height:auto}
+aside{display:flex;flex-direction:column;gap:14px}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ctl h3{margin:0 0 4px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.ctl h3 span{font-weight:400;color:var(--mut)}
+.ctl p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+input[type=range]{width:100%;height:32px;accent-color:var(--pr)}
+button{font:inherit;font-weight:600;color:#1a1200;background:var(--pr);border:0;border-radius:8px;min-height:44px;padding:0 16px;cursor:pointer;width:100%}
+button:focus-visible,input:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+#stage{font-size:15px;color:var(--ink);min-height:3.2em}
+</style>
+<main>
+<div id="wrap"><canvas id="cv" width="1000" height="520" aria-label="Side view of the sea: surface line, filled sea below, electron above, hole moving below"></canvas></div>
+<aside>
+<div class="ctl"><button id="play">Play</button><p id="stage">Set the gamma-ray energy, then press Play.</p></div>
+<div class="ctl"><h3>Gamma-ray energy <span id="vE"></span></h3>
+<input type="range" id="sE" min="50" max="300" value="150">
+<p>Threshold: 1.022 MeV, twice the electron's depth. Below it, the dip settles back.</p></div>
+</aside>
+</main>
+<style>
+.notes{max-width:1240px;margin:0 auto;padding:8px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h2{font-size:17px;font-weight:600;margin:0 0 4px}
+.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1240px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style>
+<section class="notes">
+<div style="border-color:var(--em)"><h2>The lifted piece</h2><p>Energy above 2 × 511 keV lifts one electron-pattern piece onto the positive side, where it settles as an electron.</p></div>
+<div style="border-color:var(--pr)"><h2>The hole moves</h2><p>Neighbours slide into the gap one after another. The sea never travels; the gap does, like the zipper in the knot pages.</p></div>
+<div style="border-color:var(--pr)"><h2>Why it reads as a positron</h2><p>Same lift cost, so the same mass. The neutral sea minus a −1 piece reads +1. Semiconductor holes behave the same way.</p></div>
+<div style="border-color:#fff3b0"><h2>Refill</h2><p>When the piece drops back into its hole the sea is whole again, and the lift energy leaves as two 511 keV flashes of light.</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S1 and S6), not a simulation. A real single gamma ray needs a nucleus nearby to take up the recoil (shown in coral).</p>
+<script>
+{
+const cv=document.getElementById('cv'),c=cv.getContext('2d'),$=id=>document.getElementById(id);
+const W=1000,H=520,SY=300,COLS=23,X0=60,DX=40,ROWS=4,RY=36,NX=500,TH=102.2;
+const slot=i=>X0+i*DX, s0=11, steps=5;
+let t=-1,E=1.5,pair=true,last=0,run=false;
+const lerp=(a,b,f)=>a+(b-a)*f, cl=x=>Math.max(0,Math.min(1,x)), ease=f=>f*f*(3-2*f);
+function wave(x0,y0,ang,len,col,alpha){c.save();c.globalAlpha=alpha;c.strokeStyle=col;c.lineWidth=2.5;c.beginPath();
+for(let s=0;s<=len;s+=3){const w=Math.sin(s*0.35)*7*Math.sin(Math.PI*s/len);const x=x0-Math.cos(ang)*s-Math.sin(ang)*w,y=y0-Math.sin(ang)*s+Math.cos(ang)*w;s?c.lineTo(x,y):c.moveTo(x,y)}c.stroke();c.restore()}
+function dot(x,y,r,f,s){c.beginPath();c.arc(x,y,r,0,7);if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=2;c.stroke()}}
+function label(txt,x,y,col,al='center'){c.font='600 17px "Hanken Grotesk",system-ui,sans-serif';c.fillStyle=col;c.textAlign=al;c.fillText(txt,x,y)}
+function draw(){
+c.fillStyle='#071020';c.fillRect(0,0,W,H);
+c.fillStyle='#0d1f3a';c.fillRect(0,SY,W,H-SY);
+label('3D side (positive)',20,36,'#9fb0c6','left');label('2D sea (negative side, filled)',20,H-16,'#9fb0c6','left');
+const bump=pair? (t<1.5?0:t<2.6?Math.sin(Math.PI*cl((t-1.5)/1.1)*0.5)*26:t<3.4?26*(1-cl((t-2.6)/0.8)):0)
+               : (t<1.5?0:t<3.8?Math.sin(Math.PI*cl((t-1.5)/2.3))*20:0);
+c.strokeStyle='#6ec3ff';c.lineWidth=2;c.beginPath();
+for(let x=0;x<=W;x+=5){const y=SY-bump*Math.exp(-((x-NX)**2)/1800);x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke();
+dot(NX+130,SY-14,11,'#ff7a4d');label('nucleus',NX+130,SY-34,'#ff9a74');
+const zt=t-3.6, k=pair&&t>=3.6?Math.min(steps,Math.floor(zt/0.55)):0, fr=pair&&t>=3.6&&k<steps?ease(cl((zt-k*0.55)/0.55)):0;
+const lifted=pair&&t>=2.6, refilled=pair&&t>=10.4, h=s0+k;
+for(let r=0;r<ROWS;r++)for(let i=0;i<COLS;i++){
+  const x=slot(i),y=SY+28+r*RY;
+  if(r===0&&lifted&&!refilled){
+    if(i===h){ if(k<steps) dot(lerp(slot(i+1),x,fr),y,9,'#3a5578'); continue }
+    if(i===h+1&&k<steps) continue;
+  }
+  dot(x,y,9,'#3a5578');
+}
+if(lifted&&!refilled){const hx=k<steps?lerp(slot(h),slot(h+1),fr):slot(h),hy=SY+28;
+  dot(hx,hy,11,null,'#ffc24a');label('+',hx,hy+6,'#ffc24a');label('positron = the moving hole',hx,hy+64+RY*2.6,'#ffc24a');}
+if(t>=0&&t<1.6){const px=lerp(-40,NX,cl(t/1.5));wave(px,200,0,110,'#fff3b0',1);label(`gamma ray ${E.toFixed(2)} MeV`,Math.max(px-60,90),160,'#fff3b0')}
+if(lifted&&!refilled){let ex,ey;
+  if(t<3.6){const f=ease(cl((t-2.6)/1));ex=NX;ey=lerp(SY+28,170,f)}
+  else if(t<8.6){const f=ease(cl((t-3.6)/5));ex=lerp(NX,300,f);ey=170}
+  else{const f=ease(cl((t-8.6)/1.8)),hx=slot(s0+steps);ex=lerp(300,hx,f);ey=lerp(170,SY+28,f*f)}
+  dot(ex,ey,10,'#6ec3ff');label('−',ex,ey+6,'#0a1424');label('electron = the lifted piece',ex,ey-22,'#6ec3ff')}
+if(pair&&t>=10.4&&t<13){const f=cl((t-10.4)/2.4),hx=slot(s0+steps),hy=SY+20;
+  dot(hx,hy,lerp(14,60,f),null,`rgba(255,243,176,${1-f})`);
+  wave(hx-Math.cos(0.6)*f*230,hy-Math.sin(0.6)*f*230,Math.PI+0.6,90,'#fff3b0',1-f*0.3);
+  wave(hx+Math.cos(0.6)*f*230,hy-Math.sin(0.6)*f*230,-0.6,90,'#fff3b0',1-f*0.3);
+  label('511 keV',hx-Math.cos(0.6)*f*200-30,hy-Math.sin(0.6)*f*200-24,'#fff3b0');label('511 keV',hx+Math.cos(0.6)*f*200+30,hy-Math.sin(0.6)*f*200-24,'#fff3b0')}
+}
+const STG=[[0,'A gamma ray arrives near a nucleus.'],[1.5,'It raises a passing dip in the surface.'],[2.6,'Past 1.022 MeV one piece lifts out: an electron. A hole stays in the sea.'],[3.6,'Neighbours slide into the gap one by one, so the hole moves: a positron. The sea itself stays put.'],[8.6,'The electron and the hole meet.'],[10.4,'The piece drops back in. The sea is whole, and the lift energy leaves as two 511 keV flashes of light.'],[13,'Done. Press Play to run it again.']];
+const STB=[[0,'A gamma ray arrives near a nucleus.'],[1.5,'It raises a passing dip, but it is below 1.022 MeV.'],[3.8,'Not enough to lift a piece: the dip settles back and nothing is made.'],[5,'Done. Raise the energy above 1.022 MeV and press Play.']];
+function stageText(){const L=pair?STG:STB;let s=L[0][1];for(const[a,b]of L)if(t>=a)s=b;$('stage').textContent=s}
+function frame(now){if(!run)return;const dt=Math.min(0.05,(now-last)/1000);last=now;t+=dt;
+  const end=pair?13.2:5.2;if(t>=end){t=end;run=false;$('play').textContent='Play again'}
+  draw();stageText();if(run)requestAnimationFrame(frame)}
+$('play').addEventListener('click',()=>{pair=E*100>=TH;t=0;run=true;last=performance.now();$('play').textContent='Playing…';requestAnimationFrame(frame)});
+$('sE').addEventListener('input',e=>{E=+e.target.value/100;$('vE').textContent=`${E.toFixed(2)} MeV`+(E*100>=TH?'':' (below threshold)')});
+$('vE').textContent=`${E.toFixed(2)} MeV`;
+t=-1;draw();
+}
+</script>
+</body></html>
