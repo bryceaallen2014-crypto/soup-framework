@@ -19,9 +19,12 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
   a gauge-blind ledger cannot fix that (v348-v349); plus the fixed checklist (equal free fall 1e-15, gravity at light speed, pairs
   above thresholds, Bell, proton > 2.4e34 yr).
 
+## First Sea test done
+SEA-T1 s4a_radii (pre-registered 64214e8): single dips INCONCLUSIVE (proton pass, pion straddles, kaon untested; consistent, not
+distinctive); universal reading FAIL (neutron-rich nuclei). Result: sea/s4a_radii_result.md. Awaiting user decision on S4a scope.
+
 ## Open next steps (as offered to the user)
-1. Check the "structure inside surface" ordering (S4a): mass radius vs charge radius for proton (0.76 vs 0.84 fm), pion, kaon, light
-   nuclei.
+1. Decide S4a's scope after SEA-T1 (restrict to single dips; whether the scalar/trace-anomaly radius counts as structure).
 2. Rung 1 of the ladder: how a perfectly symmetric, identity-free sea makes its first choice, which patterns that allows, what it
    predicts.
 3. Check the particle list against S0a: every known particle = a dip + whole-number vibration pattern.

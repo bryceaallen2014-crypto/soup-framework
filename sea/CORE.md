@@ -49,6 +49,11 @@ Extension needed for particles without strong structure (electron: dip built by 
 no dip, it is the surface field itself). Working anatomy: DEPTH = total energy (what gravity sees, all particles); STRUCTURE = what
 builds the depth (strong force for hadrons, Higgs condensate for leptons and quark masses); SURFACE = electromagnetism (charged dips
 only); RETUNING = the weak force (changes one pattern into another, e.g. neutron -> proton).
+SEA-T1 (13 Dec, sea/s4a_radii_result.md): single dips INCONCLUSIVE - proton passes (all 5 mass radii 0.47-0.76 fm < 0.84),
+pion lattice 0.41 < 0.66 but the one experiment-based value straddles, kaon untested; consistent, not distinctive (meson
+dominance predicts the ordering). Universal reading FAILS: neutron-rich nuclei (6He, 208Pb) carry mass outside the charge
+radius. Open: restrict S4a to single dips? Does the scalar (trace-anomaly) radius, 1.07 fm > 0.84 in one extraction, count as
+structure?
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
