@@ -1,0 +1,41 @@
+# The Sea picture: core claims (started 13 Dec 2026; user-led, built from the 2D sea upward)
+
+Gyre is PAUSED at v349 and kept as a reference library (its tests and constraints are reused here; nothing in it is changed).
+Method: state the picture's claims, translate each into established-physics language, walk up the energy ladder one rung at a
+time, and test the first rung where the picture predicts something standard physics does not.
+
+## S0. The sea (user, 13 Dec)
+Space is composed of a static sea of 2D information. Every possible particle in every possible orientation is present, combined as
+one soup with no barriers; everything is perfectly joined as one part.
+
+Translation (established physics): a perfectly symmetric state - no direction, charge or particle type is singled out; all forces
+are one and nothing is separately "a particle". This is how physics describes the symmetric phase above every symmetry breaking
+(the state of the earliest universe, before the forces split).
+
+Decision point (see below): "perfectly joined as one part" must mean ORDERED (one coherent, low-entropy state), not SCRAMBLED
+(maximum entropy). Gyre's v336 showed scrambled horizon bits encode a black hole, not space; a joined, coherent sea is the
+condensate-like reading. Working assumption: ordered.
+
+## S1. The energy scale (user, 12 Dec)
+Energy runs on one scale from the 2D sea (bottom, "negative" side) to the macroscopic 3D world (top, "positive" side). Energy
+belongs to both sides; the flash is where they met.
+
+## S2. Dips and thresholds (user, 12 Dec; constrained by Gyre v345-v346)
+Energy plus the right frequency grows a dip; past a threshold the dip settles into an identical neighbouring state and stays (a
+particle). Constraints carried: lasting particles need a CONTINUOUS family of equivalent states (not three separate ones, v345);
+dips attract in proportion to TOTAL energy (v346).
+
+## S3. Harmonics (user, 12 Dec)
+Which particle forms is decided by frequency; harmonics are the shared language of 2D and 3D.
+
+## S4. Faces of one force (user, 13 Dec; constrained by v348-v349)
+Different forces are faces of one thing seen from different sides of the scale. Established version: electroweak unification.
+Joining the strong force needs charged structure below the boundary or new particles (v349).
+
+## Fixed checklist (facts any version must pass)
+- All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
+- Gravity and light travel at the same speed to ~1e-15 (GW170817).
+- Particles are created in pairs above thresholds; charge, baryon number conserved.
+- Force strengths as measured, and their running (v348 triangle).
+- Bell correlations: no local hidden waves.
+- Proton lifetime > 2.4e34 yr; no stable negative-energy objects.

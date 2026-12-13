@@ -79,6 +79,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- 13 Dec 13:20: GYRE PAUSED at v349 (user). New line of work: the Sea picture, built from the 2D sea upward - sea/CORE.md
+  (core claims S0-S4 + fixed checklist) and sea/LADDER.md (energy ladder, rung by rung). Gyre results are reused as a library.
 - v349 FAIL (UF1 fix): the ledger is gauge-blind (universal shift only) - Gyre cannot make the forces meet; no simple set of new
   particles does it at the grain scale within 3% (closest 3.8% at 1e10 GeV, wino/gluino-like triplets + octets). UF1 closed.
 - v348 FAIL (user's one-force idea: EM and strong as one force split by the 2D/3D boundary): at Gyre's grain scale the three
