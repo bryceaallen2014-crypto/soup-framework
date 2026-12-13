@@ -1548,3 +1548,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v344 curvsel2: exact solver (1e-9); best kappa 0.15 [0.10, 0.15], chi2 2.0 vs flat 12.2: CURVED (closed). N trend 0.20/0.15/0.15.
 - v345 z3dips: bubble collapses, junction pair annihilates (D1 FAIL); 2 species (D2 FAIL); Y at 117.5-123.1 deg (D3 PASS, generic). PARTIAL.
 - v346 dipgrav: eta Ti/Pt: energy 0, knots 9.0e-4, constituents 4.2e-2, entropy 1.0 (bound 1.5e-15): FAIL - ledger must count energy.
+- v347 dmmass: scales miss W [2e-21,1e-19] eV by 12-47 orders; nearest pair sqrt(mH mL) 1.8e-18 (-1.25): FAIL.

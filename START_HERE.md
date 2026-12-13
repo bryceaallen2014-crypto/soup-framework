@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v346, 13 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v347, 13 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (13 Dec 2026, v346; full list in CORE_MODEL.md section V5)
+## Current state at a glance (13 Dec 2026, v347; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v347 FAIL (DIP1-T3): no Gyre scale fixes a condensate dark-matter mass (window 2e-21 - 1e-19 eV; scales miss by 12-47 orders;
+  nearest pair mean 1.8e-18 eV, 1.25 orders off). Dark matter stays an input. DIP1 done: dip picture = interpretation, constrained.
 - v346 FAIL (DIP1-T2, what a dip displaces): counting knots, particles or entropy breaks universal free fall by 11.8-14.8 orders
   (Ti vs Pt, MICROSCOPE); only total energy works. Dip depth = total energy, as GR says.
 - v345 PARTIAL (DIP1-T1, three-dip landscape): bubbles shrink and junction pairs annihilate - no stable closed particle (D1 FAIL);

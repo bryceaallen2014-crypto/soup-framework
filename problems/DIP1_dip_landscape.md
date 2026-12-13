@@ -84,3 +84,13 @@ Fix: none needed - the dip picture simply has to say "depth = total energy". Tha
 causal-order gravity already satisfies it (v323). The ledger may still keep the BOOKS (area-law bits on screens, 1/r^2), but what
 it books must be energy.
 Decision: recorded FAIL for the natural counting rules; the dip picture is constrained to energy-weighted dips.
+
+## Result v347 (code/dmmass_predeclared.md; code/dmmass.py, dmmass.json): FAIL
+Window for wave-like (condensate) dark matter: 2e-21 - 1e-19 eV. Gyre's own scales: horizon 1.4e-33 eV (12 orders too light),
+dark-energy 2.2e-3 eV (16 too heavy), smoothing ends 2e12-1.7e14 eV, ledger cell 5.8e27 eV. No pair mean lands in the window either;
+nearest, sqrt(horizon x dark-energy) = 1.8e-18 eV, misses by 1.25 orders.
+## Pause and analyse
+Diagnosis: the window sits between Gyre's natural scales with nothing pointing at it; condensate dark matter would need its own
+mass input, exactly like the Higgs value and the other masses.
+Decision: dark matter stays an input. DIP1 closes as tests go: the dip picture is a consistent interpretation (particles need a
+continuous family of dips; dips attract by total energy) that adds no new number.

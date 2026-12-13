@@ -443,3 +443,9 @@ def test_v346_dipgrav():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'dipgrav.json')))
     r = d['rules']
     assert d['verdict'] == 'FAIL' and r['E']['eta'] == 0 and r['K']['eta'] > 1e-4 and r['S']['eta'] > 0.1
+
+
+def test_v347_dmmass():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'dmmass.json')))
+    assert d['verdict'] == 'FAIL' and not d['single_hits'] and not d['pair_hits']

@@ -1332,3 +1332,9 @@ claims:
     preregistration: code/dipgrav_predeclared.md
     sha256: 5cd7db29a7cab0b5db2c954e8b18718e36a8aebd2a68ea7325ec075770d81a55
     summary: "FAIL as pre-registered (U2, U3), i.e. the ledger must count energy itself. Eotvos parameter Ti-48 vs Pt-195 (bound ~1.5e-15): total energy R-E 0 (passes, by construction); knot count R-K 9.0e-4 (11.8 orders over); constituent count R-C 4.2e-2 (13.4 orders over); entropy R-S 1.0 (14.8 orders over). 1/r^2 follows from the area law (built in). Process note: criteria and SHA were written before the run, but the script ran in the same command before the commit was pushed (disclosed). Reading: in the dip picture, a dip's depth must be its total energy - binding energy and motion included - not the number of knots, particles or bits it holds."
+  - id: v347
+    title: "DIP1-T3: does Gyre single out a mass for a condensate (fuzzy) dark matter of shallow dips?"
+    result: failed
+    preregistration: code/dmmass_predeclared.md
+    sha256: a46152507d0cf4308ca6815633aaa99f3f4a543430235dc7826d54765e0c1f55
+    summary: "FAIL. Window for wave-like dark matter [2e-21, 1e-19] eV. Gyre's five scales miss it by 12-47 orders: horizon 1.4e-33 eV (+12.1), dark-energy 2.2e-3 eV (-16.4), smoothing ends 2.0e12-1.7e14 eV, ledger cell 5.8e27 eV. None of the 10 pair means hit either; nearest sqrt(horizon x dark-energy) = 1.8e-18 eV, 1.25 orders too heavy (not a coincidence by the pre-set rule). Dark matter stays an input; condensate dark matter remains a stance with an unfixed mass."
