@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v344, 12 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v345, 13 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (12 Dec 2026, v344; full list in CORE_MODEL.md section V5)
+## Current state at a glance (13 Dec 2026, v345; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,9 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v345 PARTIAL (DIP1-T1, three-dip landscape): bubbles shrink and junction pairs annihilate - no stable closed particle (D1 FAIL);
+  two species, not three families (D2 FAIL); walls meet in a stable 120-deg Y (D3 PASS, generic). Particles need a continuous ring
+  or sphere of dips, as Gyre's knots already have; the three-state ledger gives walls and Y-junctions, not particles.
 - 13 Dec (no new test): user's dip-landscape picture folded in (problems/DIP1_dip_landscape.md, CORE_MODEL interpretive layer):
   particles = settled dips, dips attract by depth, annihilation = dips merging, condensates of shallow dips, flash = harmonic impulse.
   Arithmetic check: a three-dip ledger needs one dip chosen bubble-wide (Z3 walls excluded by ~1e65) - fits snowglobe nucleation.

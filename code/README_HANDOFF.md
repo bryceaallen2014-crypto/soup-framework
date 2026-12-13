@@ -1546,3 +1546,4 @@ the pinch-off coincidence, and R1 (light in 3D). PR1 closed; B1 and gravity clos
 - v342 routed2: R 16 0.791, R 20 0.834 vs flat 1.142 (W2 FAIL); W1, W3 PASS; a+b/R -> 1.113 (97.5% of flat). FAIL.
 - v343 curvsel: INVALID (kappa=0 two-cap f 0.45 off 4.9% > 2%; optimiser unstable). Raw best kappa 0.30 not a result.
 - v344 curvsel2: exact solver (1e-9); best kappa 0.15 [0.10, 0.15], chi2 2.0 vs flat 12.2: CURVED (closed). N trend 0.20/0.15/0.15.
+- v345 z3dips: bubble collapses, junction pair annihilates (D1 FAIL); 2 species (D2 FAIL); Y at 117.5-123.1 deg (D3 PASS, generic). PARTIAL.

@@ -50,3 +50,20 @@ no cosmic Z3 domain walls; none are seen.
   family counts.
 - DIP1-T2 (moderate): attraction between energy dips via ledger displacement - universality and 1/r^2.
 - DIP1-T3 (literature + arithmetic): condensate dark matter in Gyre - which mass, if any, Gyre's scales single out.
+
+## Result v345 (code/z3dips_predeclared.md; code/z3dips.py, z3dips.json): PARTIAL
+2D toy field with three identical dips (Gyre's three-state ledger read as a landscape), relaxed by gradient flow.
+- D1 FAIL: a bubble of one dip inside another shrinks to nothing (area 4765 -> 0 by t 210); a three-dip junction and its mirror
+  annihilate (energy 384 -> 0.02). No stable closed particle.
+- D2 FAIL: two species up to symmetry - one wall type (all wall tensions equal, 2.1149) and one junction type (winding +1 / -1 =
+  particle / antiparticle). Not three families.
+- D3 PASS (generic, flagged in advance): three walls meet at a stable Y, angles 117.5-123.1 deg.
+## Pause and analyse
+Diagnosis: with only three separate dips, any closed object has a wall around it, and walls cost energy per length, so the object
+shrinks (Derrick's theorem in landscape form). The "ball settles in an identical dip and stays" particle needs a CONTINUOUS family of
+equally good dips - a ring or a sphere of minima - so the transition can wrap into a knot that cannot shrink away. Gyre's knots
+already use exactly that (a sphere of directions, Hopf charge).
+Possible fixes: (a) let each ledger cell carry a continuous direction plus the three-state choice (ring of dips broken to three
+only weakly) - gives strings with Y-junctions, close to QCD-like pictures; (b) keep the three-state ledger as horizon counting only
+(its present role) and leave particles to the continuous knot field.
+Decision: recorded PARTIAL. The three-state ledger as a landscape gives walls and Y-junctions, not particles or families.

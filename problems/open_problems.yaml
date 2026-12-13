@@ -315,10 +315,10 @@ problems:
     next: "v344: the 1/d^2 sponge picks a CLOSED interior (kappa 0.15, flat excluded dchi2 10), drifting only slowly with N. Open: is it a finite-N artefact (needs N >> 3200), a kernel choice (alpha between 2 and 2.5 may tune curvature), or real (de Sitter global slices are closed)? Conflicts with prediction 5 as it stands."
   - id: DIP1
     title: "Dip landscape: particles as settled dips, gravity as dips merging, condensates (user, 2026-12-12/13)"
-    status: not_started
-    evidence: []
+    status: partial
+    evidence: [v345]
     depends_on: []
     kill_test: "T1: a three-dip (Z3) ledger landscape must give a pattern of stable defects matching something real (Y-junction, families); T2: attraction via ledger displacement must follow total energy for any internal mix (MICROSCOPE 1e-15) and 1/r^2; T3: condensate dark matter mass, if Gyre singles one out, must sit in the allowed window (> ~2e-21 eV)."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "Design note problems/DIP1_dip_landscape.md (13 Dec). Consistency: one dip chosen across the bubble (Z3 walls excluded by ~1e65), fits snowglobe nucleation. Pre-register T1-T3."
+    next: "v345: three discrete dips give walls and 120-deg Y-junctions but no stable closed particles and two species, not three families. Particles need a continuous ring/sphere of dips (Gyre knots). Open: T2 (gravity universality via ledger), T3 (condensate dark-matter mass)."

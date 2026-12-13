@@ -429,3 +429,10 @@ def test_v344_curvsel2():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'curvsel2.json')))
     assert d['validation']['pass_'] and d['verdict'].startswith('CURVED') and d['best_kappa'] > 0
     assert d['chi2_flat'] - d['chi2_min'] > 4
+
+
+def test_v345_z3dips():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'z3dips.json')))
+    assert not d['D1']['pass_'] and not d['D2']['pass_'] and d['D3']['pass_']
+    assert d['walls']['ratio'] == d['walls']['ratio'] and abs(d['walls']['ratio'] - 1) < 1e-6
