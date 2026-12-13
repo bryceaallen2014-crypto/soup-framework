@@ -16,6 +16,15 @@ Decision point (see below): "perfectly joined as one part" must mean ORDERED (on
 (maximum entropy). Gyre's v336 showed scrambled horizon bits encode a black hole, not space; a joined, coherent sea is the
 condensate-like reading. Working assumption: ordered.
 
+## S0a. No identity but pattern (user, 13 Dec)
+The only things that make particles distinct are energy (dips) and harmonics (the particle's frequency). The medium has no
+individual identity of its own.
+Translation: identical particles are truly indistinguishable (exchange symmetry - the root of Pauli exclusion, atomic shells,
+lasers), so the claim fits nature. For it to hold, "harmonics" must mean a particle's FULL vibration pattern, not one number:
+time rate = mass (Compton frequency); internal phase winding = charge (Gyre v245: whole-number twist); angular shape and how it
+turns = spin; which of three internal directions it vibrates in = colour; twist direction as it moves = handedness.
+Consequence (testable stance): every particle property must come from a dip plus a vibration pattern - no separate labels.
+
 ## S1. The energy scale (user, 12 Dec)
 Energy runs on one scale from the 2D sea (bottom, "negative" side) to the macroscopic 3D world (top, "positive" side). Energy
 belongs to both sides; the flash is where they met.
