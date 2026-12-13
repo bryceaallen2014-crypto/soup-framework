@@ -285,6 +285,12 @@ the Schwinger threshold IS set by the electron's depth (pair threshold 2 m_e c^2
 and it sets how DEEP each lepton/quark dip is: depth = grip x layer height (y v / sqrt2, v = 246 GeV). Electron grip 2.9e-6 ->
 shallow (0.511 MeV); top grip 0.99 -> deep (173 GeV). Why the grips differ is the unsolved flavour puzzle (Gyre's three-state
 circulant gives Koide Q = 2/3 for the charged leptons, v199, as a partial pattern).
+Follow-up (user, 17:11): "electrons are related to the Higgs layer" - yes: in the Standard Model the electron's WHOLE depth is its
+grip on the Higgs layer, and the grip links its two handedness states (left-handed electron is the neutrino's partner; the Higgs
+connects left to right). Status: NEVER directly measured. Current bound on the electron's Higgs grip: < ~240x the expected value;
+a dedicated FCC-ee run at 125 GeV could reach ~1.3-1.6x. Fork for the Sea: (E1) electron depth = Higgs grip only -> grip exactly the
+Standard Model value; (E2) part of the electron's depth is its surface (corona) energy -> grip BELOW the Standard Model value.
+E2 would be distinctive and testable at FCC-ee. Awaiting user.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
