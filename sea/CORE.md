@@ -344,6 +344,18 @@ Consequences:
 - COST (links to barrier_brainstorm C4): electroweak baryogenesis needs a sharp (first-order) transition. Smooth glow + H1 (B - L
   exact) leaves only Dirac leptogenesis (or something new) for the matter excess. Pressure is building on Gyre problem B2.
 
+## S6. Antiparticles: plus and minus in the sea? (user, 13 Dec 17:48; decision pending)
+Do antiparticles mean the 2D sea layer has plus and minus energy?
+Checks (established facts): in 3D, antiparticles carry POSITIVE energy - the positron's mass equals the electron's (to ~1e-8);
+an electron and positron annihilate into two 511 keV photons (energy 2 m c^2, not zero); antihydrogen falls DOWN (ALPHA-g 2023,
+~0.75 +- 0.2 g; repulsion excluded). Fixed checklist: no stable negative-energy objects.
+History: Dirac (1930) had exactly this idea - a filled SEA of negative-energy electrons; a missing one (a HOLE) behaves as a
+particle of POSITIVE energy and opposite charge: the positron, predicted then found (1932).
+Sea reading proposed: plus/minus lives in the 2D sea as above/below its level (or opposite twist orientation, S0 "every particle in
+every orientation"); in 3D both sides read as positive depth. Pair creation = pulling one of each orientation out of the sea
+(net twist zero, net energy 2 m c^2 supplied). Caveats: Dirac's hole picture works only for fermions (Pauli); boson antiparticles
+(W+ / W-) are not holes - modern physics treats particle and antiparticle as two positive-energy states with opposite charges.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
