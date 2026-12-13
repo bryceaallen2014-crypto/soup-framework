@@ -12,6 +12,8 @@
 | 7 | ~1e-3 eV | dark-energy scale | the sea's uniform tension (p = -rho, S4f); tension gravitates repulsively -> expansion accelerates (S4h', sign correct) | sign done; size ~ (grain/patch)^2 (holographic, order of magnitude); event-horizon behaviour FAILED (SEA-T3); S4j: same tension = gravity near knots, expansion elsewhere; constant - CLOSED (not distinctive) |
 | 8 | ~1e-33 eV | cosmic horizon | the edge of our patch of the sea; candidate for setting the sea tension's size (holographic, pressure brainstorm) | to work out |
 
+Layer order (S5b, confirmed): EM / atoms on top (rung 6) -> strong lock (rung 4) -> Higgs floor (rung 3) -> grain (rung 0).
+
 Reading of the ladder so far: going up from the sea is a sequence of symmetry breakings, each at a threshold, each splitting off new
 faces (forces) and new dips (particles). This matches the user's "pole through the water": one thing, different faces on each side.
 Next: rung 1 - what makes a perfectly symmetric sea pick one state, and what does that choice predict?

@@ -292,7 +292,7 @@ a dedicated FCC-ee run at 125 GeV could reach ~1.3-1.6x. Fork for the Sea: (E1) 
 Standard Model value; (E2) part of the electron's depth is its surface (corona) energy -> grip BELOW the Standard Model value.
 E2 would be distinctive and testable at FCC-ee. Awaiting user.
 
-## S5b. One layer: Higgs = EM surface, strong = its structure; harmonics = frequency levels (user, 13 Dec 17:15; pending)
+## S5b. One layer: Higgs = EM surface, strong = its structure; harmonics = frequency levels (user, 13 Dec 17:15; ORDER CONFIRMED 17:20)
 Perhaps the Higgs layer is the same layer as electromagnetism - the topological surface of the 2D sea whose structure is the
 strong force - one structure with levels differentiated by energy. Perhaps the electron couples so well to the Higgs field
 because it is part of that field. Maybe harmonics are electrical frequency: the layers' levels are frequencies that decide which
@@ -312,6 +312,9 @@ Corrections needed (checklist-level facts):
   (246 GeV) DEEPER -> grain. The Higgs layer sits below the strong level, not at the surface; EM is the massless remainder at every
   depth.
 - Not "electrical": neutral particles (neutron, neutrinos, Z, Higgs) have frequencies too; harmonics = mass frequency, charge = twist.
+DECIDED (user, 17:20): "Higgs on the bottom, EM on top". Confirmed layer order, surface to depth: electromagnetism / atoms (eV)
+-> strong lock (~0.2-1 GeV; proton's frequency) -> Higgs floor (246 GeV; W, Z, Higgs, top) -> grain (~1e19 GeV). EM is the massless
+part that runs through every level. Harmonics = mass frequency; the level a frequency falls in decides which knot forms.
 Caution for any frequency-ratio test: m_p/m_e = 1836.15 ~ 6 pi^5 (Lenz 1951) is a famous numerical coincidence - SEA-T2's lesson.
 
 ## Fixed checklist (facts any version must pass)
