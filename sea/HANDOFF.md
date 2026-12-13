@@ -36,7 +36,7 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 
 ## Brainstorms (sea/)
 barrier_brainstorm.md (three locks; H1); leak_brainstorm.md (gravity's weakness = (m_p/M_Pl)^2 = (grain x leak)^2; needs
-1/alpha_s(grain) = 52 +- 0.8); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
+1/alpha_s(grain) = 52 +- 0.8); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
 
 ## Visuals (sea/visuals/, published as artifacts; auto-turn off by default per user)
 knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB ; space_around_knot.html "Space around the
@@ -45,7 +45,8 @@ knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;
    Schwarzschild-de Sitter balance radius; bound things don't expand). Fixed tension (Lambda), size ~ (grain/patch)^2.
-   New open question: does one tension fix BOTH G and Lambda? (would be distinctive)
+   One tension for G and Lambda (sea/one_tension_brainstorm.md): reduces to predicting N_edge = 3.3e122 (patch size in grains,
+   Lambda l_P^2 = 3pi/N_edge) -> rung 1. Zel'dovich shared-tension route fails (proton 1.8e8 x; needs 39 MeV). CosMIn already failed in Gyre.
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).
