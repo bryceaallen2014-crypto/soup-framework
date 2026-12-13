@@ -19,7 +19,7 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
   tension; only differences act; transverse-only ripples); S4g passing dips = virtual particles, threshold = real pairs;
   S4h' NET-TENSION RULE: knots are the only source of real tension (pinned = mass, shared = binding, carried = kinetic, shed =
   light/GWs); gravity = net tension; passing dips that settle back do not gravitate; tension gravitates repulsively -> correct
-  dark-energy sign.
+  dark-energy sign; S4i/S4j one uniform tension, locally invisible: gravity around knots, expansion for everything not bound.
 - Overall verdict so far: CONSISTENT with established physics at every step, NOT YET DISTINCTIVE. Missing numbers: the sea's
   pressure / tension (sets the wall pressure, 1/alpha_s(grain) ~52, the proton mass, gravity's strength, dark energy).
 
@@ -43,8 +43,9 @@ knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB
 knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
 
 ## Open questions / next steps
-1. Sea pressure: S4i (user, 16:29) - tension only visible around dips. R1 (no tension in empty sea) conflicts with acceleration and
-   MICROSCOPE; R2 (uniform tension locally invisible, felt only by expansion = Lambda) passes. Awaiting user's choice.
+1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;
+   Schwarzschild-de Sitter balance radius; bound things don't expand). Fixed tension (Lambda), size ~ (grain/patch)^2.
+   New open question: does one tension fix BOTH G and Lambda? (would be distinctive)
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).

@@ -226,6 +226,23 @@ Two readings (decision pending):
   gravitate with the dip (S4h'). This is exactly the established property of a cosmological constant (Lorentz invariant, no lab
   signature). Passes the checklist; closes the pressure thread with a FIXED tension (option (a) after SEA-T3).
 
+## S4j. One tension, inside out: gravity near knots, expansion everywhere else (user, 13 Dec 16:34; settles S4i as R2+)
+The tension in 2D is felt as gravity in 3D: knots are attracted to each other. The geometry changes from 2D to 3D; in 3D the
+same tension may look like EXPANSION for everything that is not a knot - an inside-out effect. The 2D sea has no
+characteristics or orientation of its own, but perhaps it does have them in 3D.
+Translation (established physics):
+- One geometry, two faces: around a mass in a universe with a cosmological constant (Schwarzschild-de Sitter), the pull is
+  -GM/r^2 + (Lambda c^2 / 3) r - attraction near the knot, push-apart beyond a balance radius r = (3GM / Lambda c^2)^(1/3).
+  Bound things (atoms, planets, galaxies) do NOT expand; only unbound distances grow. Computed (Omega_L 0.685, H0 67.4): Sun
+  2.3e7 AU (far beyond the planets); Milky Way 1.3 Mpc; Local Group 1.4 Mpc; Virgo cluster 12 Mpc. Observed: the Local Group's
+  zero-velocity surface is ~1 Mpc, inside its maximum - consistent (Pavlidou-Tomaras maximum-turnaround test).
+- Characterless in 2D, characteristics in 3D = emergent space: directions, positions and distances exist only in 3D, made by the
+  dips and knots (cf. holography, where a bulk geometry emerges from a boundary that has none).
+- Settles S4i: the uniform tension exists (R2), is invisible locally, and its 3D face is the expansion. Pressure thread CLOSED:
+  size ~ (grain/patch)^2 (order of magnitude), behaviour constant (Lambda), wall pressure = same unknown as 52.
+Not distinctive: this is general relativity with a cosmological constant. Open: does ONE tension fix both G and Lambda (a link
+standard physics does not have)? If so, that relation would be the Sea's distinctive number.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
