@@ -79,6 +79,26 @@ must carry both (S0a: colour = one of three internal directions; charge = twist,
 alive > 2.4e34 yr. S4a SCOPE DECIDED (user, 13 Dec 14:13): fix (a) - structure-inside-surface holds PER DIP; a composite's surface is only its
 charged members'. 'Structure' = energy (mass) density. SEA-T1 closed: single dips INCONCLUSIVE / consistent, not distinctive.
 
+## S4c. A medium that never moves; knots that zip through it (user, 13 Dec)
+The medium itself never moves: what it is made of has no spin, orientation or position, even in time. The knots do move,
+through it like a zipper. Space goes around a knot and presses on it equally in all directions - more likely PULLS on it.
+Analogy: an asteroid impact in water - the medium (no spin/orientation/position) forms a large impact wave (dip) around the
+projectile (the 3D knot).
+Translation (established physics):
+- Pattern moves, medium stays: how waves, solitons and crystal dislocations travel. A dislocation moves through a crystal like
+  a zipper (one row of bonds re-forms at a time; no atom goes far), and its strain field CONTRACTS as it nears the crystal's
+  sound speed exactly as Lorentz contraction does (Frank 1949; sine-Gordon kinks the same). Speed limit = the medium's wave speed.
+- No position even in time = no rest frame: the medium must look the same to every uniformly moving observer (Lorentz
+  invariant), like the Higgs condensate. A medium WITH a rest frame is ruled out (Michelson-Morley; modern Lorentz-violation
+  bounds ~1e-17 and tighter). This claim is what keeps the sea from being an old-style ether.
+- Equal pressure/pull from all sides: a lone knot feels no net force and coasts (Newton's first law). Attraction must come from
+  the strain energy around each dip: two dips lower their total strain by moving together (the "Cheerios effect" of floating
+  objects on water is the surface version). Strain energy falls off with distance -> for a 3D dip ~1/r potential, 1/r^2 force,
+  strength set by TOTAL energy (v346).
+- Impact: forming a knot sends ripples outward (energy carried away = radiation); what stays is a static crater (the field). A
+  knot in uniform motion does not ripple; only acceleration does (radiation from accelerated charges/masses).
+- "Pull" = tension (negative pressure), the same sign as the dark-energy term (ladder rung 7).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

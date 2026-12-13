@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Space around the knot</title>
+<meta name="claude:search" content="An interactive 3D picture of the medium around a knotted particle: a lattice of space lines pulled in toward the knot, coloured by tension, with impact ripples when the knot forms. A speed slider sends the knot zipping through the lattice, which squashes its field and shows a marked point that only bobs and returns. A cut-through view shows the same field as a crater. Dark night-blue scene, blue to coral tension colours. Also a speculative physics model, a field visualizer, an impact-in-water analogy.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--pr:#ffc24a;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{max-width:1240px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:72ch}
+</style>
+<header><h1>Space around the knot</h1>
+<p>The medium never travels. Its lines are pulled in toward the knot, tighter the closer they are. Form the knot to see the impact, then send it zipping through and watch a marked point bob and return. Drag to turn, scroll or pinch to zoom.</p></header>
+<style>
+main{max-width:1240px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+#stage{position:relative;height:min(70vh,640px);min-height:360px;border-radius:12px;overflow:hidden;background:#071020;touch-action:none;cursor:grab}
+#stage canvas{display:block;width:100%;height:100%}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut)}
+aside{display:flex;flex-direction:column;gap:14px}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ctl h3{margin:0 0 4px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.ctl h3 span{font-weight:400;color:var(--mut)}
+.ctl p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+input[type=range]{width:100%;height:32px;accent-color:var(--pr)}
+.tg{display:flex;flex-wrap:wrap;gap:8px}
+.tg label{display:flex;align-items:center;gap:6px;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;cursor:pointer;min-height:44px}
+.tg input{width:18px;height:18px}
+button{font:inherit;font-weight:600;color:#1a1200;background:var(--pr);border:0;border-radius:8px;min-height:44px;padding:0 16px;cursor:pointer;width:100%}
+button:focus-visible,input:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+</style>
+<main>
+<div id="stage"><div id="load">Loading the 3D scene…</div></div>
+<aside>
+<div class="ctl"><button id="bForm">Form the knot (impact)</button>
+<p id="pForm">Formed. The ripples have left; the crater of tension stays.</p></div>
+<div class="ctl"><h3>View</h3>
+<div class="tg">
+<label><input type="checkbox" id="tCut">Cut-through</label>
+<label><input type="checkbox" id="tMark" checked>Marked point</label>
+<label><input type="checkbox" id="tSpin" checked>Turn</label>
+</div><p>Cut-through shows one slice of space, drawn as depth: the same field as the dip in the first picture.</p></div>
+<div class="ctl"><h3>Knot speed <span id="vSp"></span></h3>
+<input type="range" id="sSp" min="0" max="95" value="0">
+<p id="pSp"></p></div>
+<div class="ctl"><h3>Knot energy (depth) <span id="vEn"></span></h3>
+<input type="range" id="sEn" min="20" max="100" value="60">
+<p>A heavier knot pulls harder and further; the pull fades with distance.</p></div>
+</aside>
+</main>
+<style>
+.notes{max-width:1240px;margin:0 auto;padding:8px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h2{font-size:17px;font-weight:600;margin:0 0 4px}
+.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1240px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style>
+<section class="notes">
+<div style="border-color:var(--st)"><h2>Pulled in from every side</h2><p>Equal pull all round leaves a lone knot with no net force, so it coasts. Two knots share their strain and lower it by moving closer: attraction set by total energy.</p></div>
+<div style="border-color:var(--pr)"><h2>The impact</h2><p>Forming a knot throws ripples outward, like an asteroid in water. They carry energy away; what stays behind is a still crater of tension around the knot.</p></div>
+<div style="border-color:var(--em)"><h2>A zipper, not a boat</h2><p>The knot moves as a pattern. Each bit of medium shifts as it passes and settles back exactly where it was, the way a crystal dislocation travels.</p></div>
+<div style="border-color:var(--em)"><h2>Squashed at speed</h2><p>Near the medium's wave speed the crater flattens along the motion by the Lorentz factor γ. Moving dislocations do the same at the speed of sound. Steady motion sends out no ripples.</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S4c), not a simulation. Shapes are schematic: pull ∝ 1/√(r² + a²), contraction by γ = 1/√(1 − v²/c²).</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const st=document.getElementById('stage'),$=id=>document.getElementById(id);
+if(!window.THREE){$('load').textContent='The 3D library could not load.';}else{
+$('load').remove();
+const R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));st.appendChild(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color(0x071020);
+const cam=new THREE.PerspectiveCamera(42,1,0.1,100);
+S.add(new THREE.AmbientLight(0xffffff,0.45));const dl=new THREE.DirectionalLight(0xffffff,0.9);dl.position.set(4,8,5);S.add(dl);
+const W=new THREE.Group();S.add(W);
+const n=11,L=5,m=48,mid=(n-1)/2,g=i=>-L+2*L*i/(n-1);
+const lines=[];
+for(const ax of[0,2])for(let k=0;k<n;k++)lines.push([ax,mid,k]);
+for(let a=0;a<3;a++)for(let i=0;i<n;i++)for(let k=0;k<n;k++){if((a===0||a===2)&&i===mid)continue;lines.push([a,i,k])}
+const nCut=2*n,seg=m-1,V=lines.length*seg*2;
+const base=new Float32Array(V*3),pos=new Float32Array(V*3),col=new Float32Array(V*3);
+let q=0;
+for(const[a,i,k]of lines){for(let s=0;s<seg;s++)for(const ss of[s,s+1]){const t=-L+2*L*ss/seg;let x,y,z;
+if(a===0){x=t;y=g(i);z=g(k)}else if(a===1){x=g(i);y=t;z=g(k)}else{x=g(k);y=g(i);z=t}
+base[q]=x;base[q+1]=y;base[q+2]=z;q+=3}}
+const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+const grid=new THREE.LineSegments(geo,new THREE.LineBasicMaterial({vertexColors:true,transparent:true,opacity:0.55}));W.add(grid);
+class K extends THREE.Curve{getPoint(t,o=new THREE.Vector3()){const a=t*2*Math.PI,r=2+Math.cos(3*a);return o.set(r*Math.cos(2*a),Math.sin(3*a),r*Math.sin(2*a)).multiplyScalar(0.2)}}
+const knot=new THREE.Mesh(new THREE.TubeGeometry(new K(),220,0.07,10,true),new THREE.MeshStandardMaterial({color:0xe8e4dc,roughness:0.45}));W.add(knot);
+const shell=new THREE.Mesh(new THREE.SphereGeometry(1,40,24),new THREE.MeshBasicMaterial({color:0xffc24a,wireframe:true,transparent:true,opacity:0}));W.add(shell);
+const mark=new THREE.Mesh(new THREE.SphereGeometry(0.11,16,12),new THREE.MeshBasicMaterial({color:0xffc24a}));W.add(mark);
+const home=new THREE.Mesh(new THREE.SphereGeometry(0.05,10,8),new THREE.MeshBasicMaterial({color:0x9fb0c6}));W.add(home);
+const MP=new THREE.Vector3(0,1,0);home.position.copy(MP);
+const cE=new THREE.Color(0x6ec3ff),cS=new THREE.Color(0xff7a4d),cP=new THREE.Color(0xffc24a),tc=new THREE.Color();
+let v=0,gam=1,A=1.2,form=1,impT=99,cx=0,cut=false,last=performance.now();
+function disp(x,y,z,out){const dx=(x-cx)*gam,dy=y,dz=z,r=Math.hypot(dx,dy,dz)+1e-6;
+const pull=A*form/Math.sqrt(r*r+0.7),rip=impT<12?0.9*Math.exp(-((r-impT*2.2)**2)/0.35)*Math.exp(-impT*0.25):0;
+const s=-1.1*pull*Math.min(1,r/1.4)+rip;out[0]=s*(x-cx)/r;out[1]=s*dy/r;out[2]=s*dz/r;out[3]=pull;out[4]=rip;out[5]=r;return out}
+const o=[0,0,0,0,0,0];
+function update(){const N=cut?nCut*seg*2:V;geo.setDrawRange(0,N);
+for(let p=0;p<N*3;p+=3){const x=base[p],y=base[p+1],z=base[p+2];disp(x,y,z,o);
+if(cut){pos[p]=x;pos[p+2]=z;pos[p+1]=-1.6*o[3]+o[4]*0.8}else{pos[p]=x+o[0];pos[p+1]=y+o[1];pos[p+2]=z+o[2]}
+tc.copy(cE).lerp(cS,Math.min(1,o[3]*1.5));if(o[4]>0.05)tc.lerp(cP,Math.min(1,o[4]*1.4));col[p]=tc.r;col[p+1]=tc.g;col[p+2]=tc.b}
+geo.attributes.position.needsUpdate=true;geo.attributes.color.needsUpdate=true;
+knot.position.set(cx,cut?-1.6*A*form/Math.sqrt(0.7)+0.25:0,0);knot.scale.setScalar(Math.max(0.01,form)*(cut?0.7:1));knot.scale.x*=1/gam;
+disp(MP.x,MP.y,MP.z,o);mark.position.set(MP.x+o[0],MP.y+o[1],MP.z+o[2]);
+const sh=impT<12;shell.visible=sh&&!cut;if(sh){const r=impT*2.2;shell.scale.setScalar(Math.max(0.01,r));shell.material.opacity=0.25*Math.exp(-impT*0.25)}
+mark.visible=home.visible=$('tMark').checked&&!cut}
+function setSp(){v=+$('sSp').value/100;gam=1/Math.sqrt(1-v*v);$('vSp').textContent=`${v.toFixed(2)} c`;
+$('pSp').textContent=v?`γ = ${gam.toFixed(2)}: the crater is squashed ${gam.toFixed(2)}× along the motion. Steady motion: no ripples. The marked point bobs as the knot passes, then returns home.`:'At rest. Each piece of the medium sits pulled toward the knot, with no flow.';if(!v)cx=0}
+function setEn(){A=0.6+1.4*(+$('sEn').value-20)/80;$('vEn').textContent=`${Math.round(+$('sEn').value)}%`}
+$('bForm').addEventListener('click',()=>{form=0;impT=0;$('pForm').textContent='Impact: the knot forms and ripples race outward, carrying energy away.'});
+$('tCut').addEventListener('change',e=>{cut=e.target.checked});
+$('sSp').addEventListener('input',setSp);$('sEn').addEventListener('input',setEn);
+let rx=0.42,ry=0.7,dist=15,drag=null,pinch=null;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)$('tSpin').checked=false;
+st.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};st.setPointerCapture(e.pointerId);st.style.cursor='grabbing'});
+st.addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-drag.x)*0.008;rx=Math.max(-0.3,Math.min(1.45,rx+(e.clientY-drag.y)*0.006));drag={x:e.clientX,y:e.clientY}});
+st.addEventListener('pointerup',()=>{drag=null;st.style.cursor='grab'});
+st.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(5,Math.min(28,dist*(1+e.deltaY*0.001)))},{passive:false});
+st.addEventListener('touchmove',e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)dist=Math.max(5,Math.min(28,dist*pinch/d));pinch=d;drag=null}},{passive:true});
+st.addEventListener('touchend',()=>{pinch=null});
+const ro=new ResizeObserver(()=>{const w=st.clientWidth,h=st.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(st);
+function loop(now){const dt=Math.min(0.05,(now-last)/1000);last=now;
+if(impT<12){impT+=dt;form=Math.min(1,form+dt*1.5);if(impT>=6&&form>=1)$('pForm').textContent='Formed. The ripples have left; the crater of tension stays.'}
+if(v>0){cx+=v*dt*3;if(cx>L+2)cx=-L-2}
+knot.rotation.y+=dt*0.6;
+if($('tSpin').checked&&!drag)ry+=0.003;
+cam.position.set(dist*Math.cos(rx)*Math.sin(ry),dist*Math.sin(rx),dist*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,-0.3,0);
+update();R.render(S,cam);requestAnimationFrame(loop)}
+setSp();setEn();requestAnimationFrame(loop);
+}}
+</script>
+</body></html>

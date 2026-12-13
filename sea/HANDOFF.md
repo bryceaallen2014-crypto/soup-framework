@@ -22,6 +22,9 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 ## First Sea test done
 SEA-T1 s4a_radii (pre-registered 64214e8): single dips INCONCLUSIVE (proton pass, pion straddles, kaon untested; consistent, not
 distinctive); universal reading FAIL (neutron-rich nuclei). Result: sea/s4a_radii_result.md. S4a scope DECIDED: fix (a), per dip; SEA-T1 closed.
+S4c (user, 13 Dec): the medium never moves (no spin/orientation/position, even in time); knots zip through it; space pulls
+equally on a knot from all sides; formation = impact in water. Translated in CORE.md (no rest frame -> Lorentz invariance;
+dislocation 'zipper' with Lorentz-like contraction; attraction from shared strain). Visual: sea/visuals/space_around_knot.html.
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 
