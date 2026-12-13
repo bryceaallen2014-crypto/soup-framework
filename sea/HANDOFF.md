@@ -45,11 +45,14 @@ barrier_brainstorm.md (three locks; H1); leak_brainstorm.md (gravity's weakness 
 1/alpha_s(grain) = 52 +- 0.8); matter_brainstorm.md (only Dirac leptogenesis survives the Sea's choices: right-handed neutrinos grip too
 weakly to join the glow and hide the mirror lepton number; total B-L = 0; missing: heavy CP-violating knot; Gyre candidates both DEAD (lepton sector CP-free v279-282;
 mirror sector never produced v315); Gyre's working route B2 needs MAJORANA nu_R ~1e10-1e11 GeV -> CONFLICT with H1 / SEA-P1b;
-options (a) revise H1 + withdraw P1b, (b) new knot, (c) input. Awaiting user); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
+options (a) revise H1 + withdraw P1b, (b) new knot, (c) input. PINNED by user 17:39 -
+decision deferred; Gyre set aside as a source for now); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
 
 ## Visuals (sea/visuals/, published as artifacts; auto-turn off by default per user)
 knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB ; space_around_knot.html "Space around the
 knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd
+
+## PINNED (user, 17:39): Gyre (not used as a source until unpinned) and the matter-excess decision (a/b/c).
 
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;
