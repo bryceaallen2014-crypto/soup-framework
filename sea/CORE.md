@@ -355,6 +355,13 @@ Sea reading proposed: plus/minus lives in the 2D sea as above/below its level (o
 every orientation"); in 3D both sides read as positive depth. Pair creation = pulling one of each orientation out of the sea
 (net twist zero, net energy 2 m c^2 supplied). Caveats: Dirac's hole picture works only for fermions (Pauli); boson antiparticles
 (W+ / W-) are not holes - modern physics treats particle and antiparticle as two positive-energy states with opposite charges.
+Link to S1 (user, 17:49: "didn't we already describe the 2D sea as negative?" - yes: S1, 12 Dec, "from the 2D sea (bottom,
+'negative' side) to the macroscopic 3D world (top, 'positive' side)"). Combined reading, proposed: the 2D sea IS the negative side
+(Dirac's filled sea). Pair creation LIFTS a piece from the negative side to the positive side (the particle) and leaves a HOLE
+(the antiparticle). Seen from 3D both cost energy (2 m c^2 total), and the hole has the OPPOSITE twist automatically. Annihilation
+= the piece falls back into its hole, releasing 2 m c^2 as light. Dirac's old problem (an infinitely deep, infinitely charged sea)
+is removed by S4f: the sea is incompressible, its absolute level does not act - only lifted pieces and holes (differences) do.
+Open: boson mirrors (W+/W-) still need a non-hole reading; the matter excess (more pieces than holes) is pinned.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
