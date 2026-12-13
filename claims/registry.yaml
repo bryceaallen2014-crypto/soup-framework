@@ -1344,3 +1344,9 @@ claims:
     preregistration: code/unify_predeclared.md
     sha256: 83a874956efa768a36bcd6931f8e7c1e5e51a6b992648611391d6693060c68ad
     summary: "FAIL (U1, U2). At mu_g = 5.8e18 GeV: 1/alpha = 33.5 (hypercharge), 48.8 (weak), 52.1 (strong) - spread 55% (bar 3%); weak-strong gap 3.3 (bar 2). Pairwise crossings: hypercharge-weak 1.1e13, hypercharge-strong 1.7e14, weak-strong 2.9e16 GeV - a triangle, no common point. Meeting at mu_g would need hypercharge to run slower by delta b = -2.74 (new particles). If they did meet there, protons would last ~7e46 yr (Super-K bound 2.4e34): unification at the grain scale is not excluded by proton decay. Disclosed: one-loop numbers were shown in chat before pre-registration. Reading: one force splitting into two faces is real for electromagnetism + weak (electroweak, proven); joining the strong force needs physics beyond the Standard Model, which Gyre does not supply."
+  - id: v349
+    title: "UF1 follow-up: can Gyre's ledger, or simple new particles, make the three forces meet at the grain scale (5.8e18 GeV)?"
+    result: failed
+    preregistration: code/unifyfix_predeclared.md
+    sha256: a5684120e7811af82fa7e6970b6aa9170161635014d2e85cc05ad2584c59957b
+    summary: "FAIL (L1, L2). L1: the ledger carries information and no Standard Model charge, so any running it adds is universal and cannot close gaps between the forces - Gyre does not supply the fix. L2: no combination of up to 3 each of 8 simple new particle types (vector-like quarks/leptons, extra Higgs doublets, weak triplets, colour octets) at a common mass of 1 TeV, 1e10 or 1e15 GeV brings all three within 3% at the grain scale. Closest: 1 TeV 7.3% (1 lepton doublet, 1 Higgs doublet, 2 weak triplets, 2 colour octets); 1e10 GeV 3.8% (1 L, 2 H, 3 W, 3 G); 1e15 GeV 11.4%. The near-misses use weak-triplet and colour-octet fermions - the wino- and gluino-like content of split supersymmetry."

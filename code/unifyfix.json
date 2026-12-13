@@ -1,0 +1,72 @@
+{
+ "base_at_mu_g": [
+  33.53713651216487,
+  48.78041327233274,
+  52.07285042449838
+ ],
+ "L1": {
+  "pass_": false,
+  "reason": "ledger is gauge-blind: universal shift cannot change the gaps"
+ },
+ "L2": {
+  "pass_": false
+ },
+ "by_threshold": {
+  "1e+03": {
+   "n_solutions": 0,
+   "fewest": []
+  },
+  "1e+10": {
+   "n_solutions": 0,
+   "fewest": []
+  },
+  "1e+15": {
+   "n_solutions": 0,
+   "fewest": []
+  }
+ },
+ "best_spread_by_threshold": {
+  "1e+03": {
+   "spread": 0.0732,
+   "combo": {
+    "L": 1,
+    "H": 1,
+    "W": 2,
+    "G": 2
+   },
+   "alphas": [
+    30.65,
+    28.56,
+    28.96
+   ]
+  },
+  "1e+10": {
+   "spread": 0.0376,
+   "combo": {
+    "L": 1,
+    "H": 2,
+    "W": 3,
+    "G": 3
+   },
+   "alphas": [
+    31.61,
+    32.72,
+    32.8
+   ]
+  },
+  "1e+15": {
+   "spread": 0.114,
+   "combo": {
+    "Q": 3,
+    "D": 3,
+    "W": 3,
+    "G": 3
+   },
+   "alphas": [
+    31.88,
+    34.98,
+    35.51
+   ]
+  }
+ }
+}

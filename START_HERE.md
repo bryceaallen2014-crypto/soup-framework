@@ -1,4 +1,4 @@
-# Gyre framework: start here (handoff for a new chat, state at v348, 13 Dec 2026)
+# Gyre framework: start here (handoff for a new chat, state at v349, 13 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.
 
@@ -13,7 +13,7 @@ Pre-register every test (SHA-256 in code/soup_predictions_SHA256.txt) -> run -> 
 Update format: status, results, pause and analyse (on failure), to finish this thread, numbered next steps, numbered options.
 Moratorium: no new principle without a failable prediction. Variant budget 3. Paper kill tests first.
 
-## Current state at a glance (13 Dec 2026, v348; full list in CORE_MODEL.md section V5)
+## Current state at a glance (13 Dec 2026, v349; full list in CORE_MODEL.md section V5)
 - Picture: twist medium on random spacetime events; baryons = knots (Skyrmions); quarks pictured as crease ends of a Y inside the knot
   (interpretation); leptons = point fields arranged by one three-state circulant rule; 2D three-state ledger (branch H) on every horizon;
   our universe = open snowglobe bubble.
@@ -79,6 +79,8 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- v349 FAIL (UF1 fix): the ledger is gauge-blind (universal shift only) - Gyre cannot make the forces meet; no simple set of new
+  particles does it at the grain scale within 3% (closest 3.8% at 1e10 GeV, wino/gluino-like triplets + octets). UF1 closed.
 - v348 FAIL (user's one-force idea: EM and strong as one force split by the 2D/3D boundary): at Gyre's grain scale the three
   strengths are 33.5 / 48.8 / 52.1 (spread 55%, bar 3%); they cross pairwise at 1e13, 2e14, 3e16 GeV. Needs new particles
   (hypercharge delta b -2.74). Grain-scale unification would be safe from proton decay (~7e46 yr) - if something supplied it.

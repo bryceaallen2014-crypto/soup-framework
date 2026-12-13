@@ -455,3 +455,9 @@ def test_v348_unify():
     import json, os
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'unify.json')))
     assert d['verdict'] == 'FAIL' and d['spread'] > 0.3 and d['proton_lifetime_yr_if_unified_at_mu_g'] > d['superK_bound_yr']
+
+
+def test_v349_unifyfix():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'unifyfix.json')))
+    assert not d['L1']['pass_'] and not d['L2']['pass_'] and min(v['spread'] for v in d['best_spread_by_threshold'].values()) > 0.03

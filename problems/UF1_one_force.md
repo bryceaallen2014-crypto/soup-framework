@@ -24,3 +24,14 @@ Useful fact: unification at the grain scale would make protons live ~7e46 yr, fa
 something supplies the missing running.
 Decision: FAIL recorded. The one-force-two-faces principle is real (electroweak); extending it to the strong force at Gyre's
 boundary needs physics Gyre does not have.
+
+## Result v349 (code/unifyfix_predeclared.md; code/unifyfix.py, unifyfix.json): FAIL
+- L1: Gyre's ledger holds information but no Standard Model charge; anything it adds to the running is the same for all three forces,
+  and a shift that is the same for all three cannot close gaps between them. Gyre cannot supply the fix.
+- L2: no set of up to 3 each of 8 simple new particle types, at 1 TeV, 1e10 or 1e15 GeV, brings the three within 3% at the grain
+  scale. Closest: 7.3% at 1 TeV, 3.8% at 1e10 GeV (lepton doublet, 2 Higgs doublets, 3 weak triplets, 3 colour octets), 11.4% at 1e15.
+## Pause and analyse
+Diagnosis: the gaps are charge-specific, and only charged new particles can change them; the ledger is charge-blind. The near
+misses need weak-triplet and colour-octet fermions - what split supersymmetry provides - and still miss Gyre's boundary.
+Decision: UF1 closed. The user's principle (one force, two faces across a boundary) is real as electroweak unification; joining the
+strong force at Gyre's 2D/3D boundary is not supported by the Standard Model or by anything in Gyre.

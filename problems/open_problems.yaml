@@ -325,9 +325,9 @@ problems:
   - id: UF1
     title: "One force split by the 2D/3D boundary: electromagnetism and the strong force as two faces (user, 2026-12-13)"
     status: partial
-    evidence: [v348]
+    evidence: [v348, v349]
     depends_on: []
     kill_test: "The three Standard Model force strengths must meet (within 3%) at Gyre's grain scale 5.8e18 GeV."
     variants_used: 0
     rank: {payoff: 3, odds: 1, cost: 1}
-    next: "v348 FAIL: 33.5 / 48.8 / 52.1 at the grain scale; meeting there needs hypercharge delta b = -2.74 (new particles). Grain-scale unification would be safe from proton decay (~7e46 yr). Open: does anything in Gyre (horizon ledger thresholds) supply delta b = -2.74? Electroweak unification (proven) is the established version of the user's picture."
+    next: "CLOSED as tests go (v348-v349): forces miss at the grain scale (spread 55%); Gyre's ledger is gauge-blind so cannot fix it; simple new particles get to 3.8% at best (wino/gluino-like). The principle stands as electroweak unification (proven); the strong-force extension needs physics outside Gyre."
