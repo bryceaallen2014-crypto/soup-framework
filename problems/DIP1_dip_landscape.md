@@ -67,3 +67,20 @@ Possible fixes: (a) let each ledger cell carry a continuous direction plus the t
 only weakly) - gives strings with Y-junctions, close to QCD-like pictures; (b) keep the three-state ledger as horizon counting only
 (its present role) and leave particles to the continuous knot field.
 Decision: recorded PARTIAL. The three-state ledger as a landscape gives walls and Y-junctions, not particles or families.
+
+## Result v346 (code/dipgrav_predeclared.md; code/dipgrav.py, dipgrav.json): FAIL as pre-registered - the ledger must count energy
+Titanium vs platinum (the MICROSCOPE pair; free fall equal to ~1.5e-15). If a dip's pull were set by:
+| what it counts | Eotvos parameter | verdict |
+|---|---|---|
+| total energy (rest + binding + motion) | 0 | passes (by construction) |
+| knots (protons + neutrons) | 9.0e-4 | 11.8 orders too big |
+| all constituents (knots + electrons) | 4.2e-2 | 13.4 orders too big |
+| information (entropy) | 1.0 | 14.8 orders too big |
+Process note: criteria and hash were written before the run; the script ran in the same command, before the commit was pushed.
+## Pause and analyse
+Diagnosis: platinum holds less binding energy per nucleon than titanium, so per unit mass it has slightly more knots; any rule that
+counts knots, particles or bits makes them fall differently by ~0.1% or more. Experiment says they fall the same to 1e-15.
+Fix: none needed - the dip picture simply has to say "depth = total energy". That is exactly general relativity's rule, and Gyre's
+causal-order gravity already satisfies it (v323). The ledger may still keep the BOOKS (area-law bits on screens, 1/r^2), but what
+it books must be energy.
+Decision: recorded FAIL for the natural counting rules; the dip picture is constrained to energy-weighted dips.

@@ -436,3 +436,10 @@ def test_v345_z3dips():
     d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'z3dips.json')))
     assert not d['D1']['pass_'] and not d['D2']['pass_'] and d['D3']['pass_']
     assert d['walls']['ratio'] == d['walls']['ratio'] and abs(d['walls']['ratio'] - 1) < 1e-6
+
+
+def test_v346_dipgrav():
+    import json, os
+    d = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'code', 'dipgrav.json')))
+    r = d['rules']
+    assert d['verdict'] == 'FAIL' and r['E']['eta'] == 0 and r['K']['eta'] > 1e-4 and r['S']['eta'] > 0.1

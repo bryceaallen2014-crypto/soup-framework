@@ -1,0 +1,30 @@
+{
+ "rules": {
+  "E": {
+   "eta": 0.0,
+   "passes": true,
+   "orders_over": null
+  },
+  "K": {
+   "eta": 0.0009044615329111154,
+   "passes": false,
+   "orders_over": 11.780298841825402
+  },
+  "C": {
+   "eta": 0.04172040301760838,
+   "passes": false,
+   "orders_over": 13.444257235988314
+  },
+  "S": {
+   "eta": 1.0001898939095122,
+   "passes": false,
+   "orders_over": 14.823991202992094
+  }
+ },
+ "bound": 1.5e-15,
+ "U1": true,
+ "U2": false,
+ "U3": false,
+ "verdict": "FAIL",
+ "inverse_square": "analytic: screen cells ~ r^2 (area law) -> F ~ 1/r^2 (built in)"
+}

@@ -1326,3 +1326,9 @@ claims:
     preregistration: code/z3dips_predeclared.md
     sha256: 47b91a13e46c1c4cbec8491125dc81b119f2f4840601d6e54ddf4c31b6d468bb
     summary: "PARTIAL (D1, D2 FAIL; D3 PASS, generic). D1: no closed particle survives - a bubble of one dip inside another shrinks to nothing (area 4765 -> 0 by t 210, energy 258 -> 0) and a junction/anti-junction pair annihilates (energy 384 -> 0.02). D2: two stable species up to symmetry (one wall type, tensions 0|1 = 0|2 = 2.1149 exactly; one junction type, winding +-1), not three families. D3: three walls meet at a stable point junction at 117.5-123.1 deg (bar 120 +- 5), a Y shape like the proton's flux tube - flagged in advance as generic force balance. Reading: three discrete dips support walls and Y-junctions but no stable closed particles; the user's 'ball settles into an identical dip' particle needs a continuous family of dips (circle or sphere of minima), which is what Gyre's knots already use."
+  - id: v346
+    title: "DIP1-T2: what must a dip displace in the ledger for its attraction to be universal (titanium vs platinum, MICROSCOPE pair)?"
+    result: failed
+    preregistration: code/dipgrav_predeclared.md
+    sha256: 5cd7db29a7cab0b5db2c954e8b18718e36a8aebd2a68ea7325ec075770d81a55
+    summary: "FAIL as pre-registered (U2, U3), i.e. the ledger must count energy itself. Eotvos parameter Ti-48 vs Pt-195 (bound ~1.5e-15): total energy R-E 0 (passes, by construction); knot count R-K 9.0e-4 (11.8 orders over); constituent count R-C 4.2e-2 (13.4 orders over); entropy R-S 1.0 (14.8 orders over). 1/r^2 follows from the area law (built in). Process note: criteria and SHA were written before the run, but the script ran in the same command before the commit was pushed (disclosed). Reading: in the dip picture, a dip's depth must be its total energy - binding energy and motion included - not the number of knots, particles or bits it holds."

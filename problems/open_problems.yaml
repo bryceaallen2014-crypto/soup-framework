@@ -316,9 +316,9 @@ problems:
   - id: DIP1
     title: "Dip landscape: particles as settled dips, gravity as dips merging, condensates (user, 2026-12-12/13)"
     status: partial
-    evidence: [v345]
+    evidence: [v345, v346]
     depends_on: []
     kill_test: "T1: a three-dip (Z3) ledger landscape must give a pattern of stable defects matching something real (Y-junction, families); T2: attraction via ledger displacement must follow total energy for any internal mix (MICROSCOPE 1e-15) and 1/r^2; T3: condensate dark matter mass, if Gyre singles one out, must sit in the allowed window (> ~2e-21 eV)."
     variants_used: 0
     rank: {payoff: 2, odds: 1, cost: 1}
-    next: "v345: three discrete dips give walls and 120-deg Y-junctions but no stable closed particles and two species, not three families. Particles need a continuous ring/sphere of dips (Gyre knots). Open: T2 (gravity universality via ledger), T3 (condensate dark-matter mass)."
+    next: "v345: three discrete dips give walls and Y-junctions, no particles or families. v346: a dip must displace the ledger by its total energy (knot/particle/entropy counts fail by 11.8-14.8 orders). Open: T3 (condensate dark-matter mass)."
