@@ -27,7 +27,8 @@ equally on a knot from all sides; formation = impact in water. Translated in COR
 dislocation 'zipper' with Lorentz-like contraction; attraction from shared strain). Visual: sea/visuals/space_around_knot.html.
 S4d (user, 14:35): gravity = DIPS (2D sea raised into 3D, locked behind the barrier) remerging like vortices; knots don't
 attract; stateless -> equal free fall. Translated in CORE.md (equivalence principle, same-signed dips, Bjerknes/Jacobson/Verlinde
-precedents). Open: why gravity is ~1e-38 of the strong force. Visuals: auto-turn now off by default (user).
+precedents). Open: why gravity is ~1e-38 of the strong force -> leak brainstorm (sea/leak_brainstorm.md): alpha_G = (m_p/M_Pl)^2; proton mass
+is grain x exp(-2pi/(b0 alpha_s)) (standard); Sea prediction only if it derives 1/alpha_s(grain) = 52 +- 0.8. Visuals: auto-turn now off by default (user).
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 
