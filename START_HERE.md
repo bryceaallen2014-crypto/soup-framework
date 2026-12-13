@@ -79,6 +79,10 @@ Moratorium: no new principle without a failable prediction. Variant budget 3. Pa
 - v330 DECISIVE (growth tie-break): with growth data the 4 Dec model (clumping switches the tension on and drains ~10% of dark matter)
   wins - total -11.06 (dAIC -7.06), S8 0.789; QCD, particle-making, overshoot end worse than LambdaCDM. Caveat: its family was picked
   on 3-4 Dec with growth in the fit.
+- 13 Dec (no new test): user's dip-landscape picture folded in (problems/DIP1_dip_landscape.md, CORE_MODEL interpretive layer):
+  particles = settled dips, dips attract by depth, annihilation = dips merging, condensates of shallow dips, flash = harmonic impulse.
+  Arithmetic check: a three-dip ledger needs one dip chosen bubble-wide (Z3 walls excluded by ~1e65) - fits snowglobe nucleation.
+  Candidate tests DIP1-T1..T3 (Z3 defect pattern, gravity universality via ledger, condensate dark-matter mass).
 - v344 CURVED (closed), valid: with an exact solver the sponge's boundary data picks a closed interior, kappa 0.15 (curvature
   radius ~1.3x the horizon), chi2 2.0 vs flat 12.2; drifts only slowly toward flat with N (22.6 -> 12.9 -> 12.2). The sponge does
   not choose flat space; closed conflicts with prediction 5 (open) and measured flatness if the toy boundary = our horizon.

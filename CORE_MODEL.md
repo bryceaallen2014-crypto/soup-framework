@@ -22,6 +22,12 @@
   fermion waves; fermion statistics by encoding with one frozen state per cell), with no lattice leak and dithered-trit noise far
   below all bounds. The ledger sets none of their properties: handedness lives in the readout rule, sizes (e.g. the Higgs value)
   are inputs (any horizon-count rule would drift since BBN), its native excitations are Z3 parafermions (unobservable on horizons).
+- Interpretive layer (user, 12-13 Dec; problems/DIP1_dip_landscape.md, not derived): the dip landscape - particles are settled dips
+  (ball over a hill into an identical dip = topological soliton; creation cost and barrier separate), dips attract by depth (= all
+  energy gravitates; uniform sea attracts nothing), opposite dips merge and unravel (annihilation), shallow knot-free dips can condense,
+  the flash was a harmonic impulse from one nucleation point. Consistency (arithmetic): a three-dip ledger must have chosen ONE dip
+  across the bubble (grain-scale Z3 walls would exceed the domain-wall bound by ~1e65) - natural for snowglobe nucleation from a point.
+  Candidate tests DIP1-T1..T3 listed; no new sharp prediction yet.
 - Big picture: the snowglobe - our universe is a bubble, finite outside and open inside, grown from a black hole's ledger overflow in a
   separate region of the 2D sea; the 2D boundary appears everywhere (horizons) (v248, problems/snowglobe.md). FORK with the torsion
   bounce origin, which gives a closed universe (v249); only a clear closed curvature measurement decides it (v263).
