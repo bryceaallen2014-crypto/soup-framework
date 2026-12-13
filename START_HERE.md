@@ -1,3 +1,5 @@
+> **13 Dec 2026: Gyre is PAUSED at v349. Current work is the Sea picture - start with sea/HANDOFF.md.**
+
 # Gyre framework: start here (handoff for a new chat, state at v349, 13 Dec 2026)
 
 > **Name (10 Dec 2026):** formerly the "soup framework"; renamed **Gyre** after the medium's defining property, twist (light is its twist, particles its knots, 0.209 deg its rotation). Historical files (pre-registrations, registry entries, file names such as `soup_predictions_SHA256.txt`) keep the old name, because their hashes and IDs are fixed.

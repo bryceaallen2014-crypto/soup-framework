@@ -1,0 +1,35 @@
+# Sea picture: handoff for a new conversation (13 Dec 2026, 14:00 CT)
+
+## Read in this order
+1. This file.  2. sea/CORE.md (the picture's claims S0-S4a and the fixed checklist).  3. sea/LADDER.md (energy ladder).
+Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*) only when a task needs a past result.
+
+## Status
+- GYRE IS PAUSED at v349 (user decision, 13 Dec 13:15). Its 224 registry entries and 298 passing tests are a reference library:
+  borrow results and constraints, do not extend Gyre unless the user asks. Summary doc and whiteboard map are NOT updated past ~v333
+  (v334-v349 and the Sea picture are missing from them).
+- New line: the Sea picture, built from the 2D sea upward along one energy scale (user-led). Claims so far (user's words in CORE.md):
+  S0 the sea (static 2D information; every possible particle in every orientation, perfectly joined, no barriers; working
+  assumption ORDERED, not scrambled - scrambled bits encode a black hole, Gyre v336); S0a particles differ only by energy (dips) and
+  harmonics (full vibration pattern: mass, charge, spin, colour, handedness); S1 energy scale from the 2D sea to the 3D world; S2 dips
+  and thresholds; S3 harmonics; S4 faces of one force; S4a anatomy of a dip (depth = total energy; structure = strong force / Higgs;
+  surface = electromagnetism; retuning = weak force).
+- Gyre results the Sea picture must respect (already in CORE.md): particles need a continuous family of equivalent states, not three
+  separate ones (v345); dips attract by TOTAL energy (v346, Ti/Pt); the forces do not meet at the grain scale in the Standard Model and
+  a gauge-blind ledger cannot fix that (v348-v349); plus the fixed checklist (equal free fall 1e-15, gravity at light speed, pairs
+  above thresholds, Bell, proton > 2.4e34 yr).
+
+## Open next steps (as offered to the user)
+1. Check the "structure inside surface" ordering (S4a): mass radius vs charge radius for proton (0.76 vs 0.84 fm), pion, kaon, light
+   nuclei.
+2. Rung 1 of the ladder: how a perfectly symmetric, identity-free sea makes its first choice, which patterns that allows, what it
+   predicts.
+3. Check the particle list against S0a: every known particle = a dip + whole-number vibration pattern.
+4. Optional: refresh the summary doc and map (behind by v334-v349 + Sea).
+
+## Method (carried over from Gyre)
+Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and
+push BEFORE computing, run, record. For Sea claims keep records in sea/ (a registry can be added when the first test exists).
+Commit messages end with the Co-Authored-By and Claude-Session lines used throughout the repo.
+User's update format: results; "pause and analyse" after any failure (diagnosis, possible fixes, questions, decision); "to finish
+this thread"; numbered next steps; numbered options for what to do next.
