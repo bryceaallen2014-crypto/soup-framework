@@ -166,6 +166,25 @@ Constraint: three different "vacuum pressures" exist in nature - grain (~1e19 Ge
 spanning ~1e122. A single sea pressure can only be consistent if (as incompressibility allows) absolute values do not act and
 only local differences do.
 
+## S4g. Passing dips: the sea constantly stretches, pulls and relaxes (user, 13 Dec 15:55)
+Energy can form dips. High enough, it creates a new particle that matches the harmonics of the original. So movement in the
+universe makes dips appear as streaks and ripples - dips beginning to form and settling back down - and the sea stretches,
+pulls and relaxes constantly.
+Translation (established physics):
+- Dips that start and settle back = VIRTUAL particles (vacuum fluctuations); dips past the threshold = REAL pair creation.
+  Measured effects of the passing dips: vacuum polarisation (the electromagnetic strength rises from 1/137 to ~1/128 at
+  91 GeV), the Lamb shift, the electron's magnetic moment (agrees with theory to ~1 part in 1e12), the Casimir force.
+- "Matches the harmonics of the original" = new particles only in allowed patterns, and in particle-antiparticle pairs
+  (opposite twist), so charge and baryon number are conserved (fixed checklist: pairs above thresholds).
+- Movement making real ripples: the dynamical Casimir effect (a rapidly moving boundary turns vacuum fluctuations into real
+  photons; seen in a superconducting circuit, 2011) and the Schwinger effect (a strong enough field pulls real pairs out of the
+  sea; threshold ~1.3e18 V/m, not yet reached directly).
+Constraints:
+- The constant stretching must be quantum-field fluctuation, not jitter of positions themselves: the Fermilab Holometer (2015)
+  found no Planck-scale position noise at the level one holographic model predicted.
+- With S4f (incompressible; only differences act), the fluctuations' average energy does not gravitate - otherwise the
+  vacuum-energy problem returns.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

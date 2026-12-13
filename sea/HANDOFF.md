@@ -34,7 +34,10 @@ S4e (user, 15:01): ghost particle and dip balance; lock at the outer base; base 
 1/alpha_s(grain) = (b0/2pi) ln(R_base/l_grain) (~50-64 for R_base ~1 fm). Open: derive the sea pressure B (fixes R_base in grain units).
 S4f (user, 15:49): sea pressure = the 2D-3D transition, uniform, incompressible; dips are its only motion. Translated: p = -rho
 tension; only pressure DIFFERENCES act (unimodular-gravity analogue); no longitudinal waves (light, GWs transverse). Candidate
-standing prediction: no breathing/longitudinal GW modes. B ~ (grain x leak)^4 within 5x; not derived. Visuals: auto-turn now off by default (user).
+standing prediction: no breathing/longitudinal GW modes. B ~ (grain x leak)^4 within 5x; not derived.
+S4g (user, 15:55): energy forms passing dips (streaks, ripples) that settle back; past threshold a matching new particle forms.
+Translated: virtual vs real particles; vacuum polarisation, Lamb shift, g-2, Casimir; dynamical Casimir, Schwinger. Constraint:
+Holometer (no Planck-scale position jitter). Visuals: auto-turn now off by default (user).
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 
