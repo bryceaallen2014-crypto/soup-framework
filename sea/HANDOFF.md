@@ -25,6 +25,9 @@ distinctive); universal reading FAIL (neutron-rich nuclei). Result: sea/s4a_radi
 S4c (user, 13 Dec): the medium never moves (no spin/orientation/position, even in time); knots zip through it; space pulls
 equally on a knot from all sides; formation = impact in water. Translated in CORE.md (no rest frame -> Lorentz invariance;
 dislocation 'zipper' with Lorentz-like contraction; attraction from shared strain). Visual: sea/visuals/space_around_knot.html.
+S4d (user, 14:35): gravity = DIPS (2D sea raised into 3D, locked behind the barrier) remerging like vortices; knots don't
+attract; stateless -> equal free fall. Translated in CORE.md (equivalence principle, same-signed dips, Bjerknes/Jacobson/Verlinde
+precedents). Open: why gravity is ~1e-38 of the strong force. Visuals: auto-turn now off by default (user).
 S4b (user, 13 Dec): regolith - EM on top grading to strong force below, one thing split by an energy barrier; dips are helical
 knots; strong force = the lock at the dip wall; only activation energy moves between states. Recorded in CORE.md with translation.
 

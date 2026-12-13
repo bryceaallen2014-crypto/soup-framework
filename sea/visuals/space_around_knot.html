@@ -16,7 +16,7 @@ h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6p
 header p{margin:0;color:var(--mut);max-width:72ch}
 </style>
 <header><h1>Space around the knot</h1>
-<p>The medium never travels. Its lines are pulled in toward the knot, tighter the closer they are. Form the knot to see the impact, then send it zipping through and watch a marked point bob and return. Drag to turn, scroll or pinch to zoom.</p></header>
+<p>The medium never travels. Its lines are pulled in toward the knot, tighter the closer they are. Form the knot to see the impact, then send it zipping through and watch a marked point bob and return. Drag to turn it, scroll or pinch to zoom.</p></header>
 <style>
 main{max-width:1240px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px}
 @media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
@@ -44,7 +44,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--em);outline-off
 <div class="tg">
 <label><input type="checkbox" id="tCut">Cut-through</label>
 <label><input type="checkbox" id="tMark" checked>Marked point</label>
-<label><input type="checkbox" id="tSpin" checked>Turn</label>
+<label><input type="checkbox" id="tSpin">Turn</label>
 </div><p>Cut-through shows one slice of space, drawn as depth: the same field as the dip in the first picture.</p></div>
 <div class="ctl"><h3>Knot speed <span id="vSp"></span></h3>
 <input type="range" id="sSp" min="0" max="95" value="0">
@@ -130,7 +130,6 @@ const ro=new ResizeObserver(()=>{const w=st.clientWidth,h=st.clientHeight;R.setS
 function loop(now){const dt=Math.min(0.05,(now-last)/1000);last=now;
 if(impT<12){impT+=dt;form=Math.min(1,form+dt*1.5);if(impT>=6&&form>=1)$('pForm').textContent='Formed. The ripples have left; the crater of tension stays.'}
 if(v>0){cx+=v*dt*3;if(cx>L+2)cx=-L-2}
-knot.rotation.y+=dt*0.6;
 if($('tSpin').checked&&!drag)ry+=0.003;
 cam.position.set(dist*Math.cos(rx)*Math.sin(ry),dist*Math.sin(rx),dist*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,-0.3,0);
 update();R.render(S,cam);requestAnimationFrame(loop)}

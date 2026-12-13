@@ -104,6 +104,29 @@ Translation (established physics):
   it keeps its state of motion until pushed (inertia, momentum conservation). A push makes the distortion briefly lopsided -
   which is when ripples (radiation) leave.
 
+## S4d. Gravity is the dips remerging (user, 13 Dec 14:35; refines S4c's "shared strain")
+Gravity is a structural reaction belonging to the interaction of 2D with 3D. Knots do not attract; DIPS do. A dip is the 2D
+sea raised into 3D and locked on the other side of an energy barrier (the strong force separates 2D from 3D). Its 2D nature
+makes it want to remerge into the same stateless soup, the way vortices merge. Size does not matter because the sea is
+stateless, so in 3D this shows as an attraction that never differs in intensity: two different objects fall at the same
+rate. Gravity is a 3D manifestation of a 2D process.
+Translation (established physics):
+- Equal free fall = the equivalence principle: what pulls a body (gravitational charge) and what resists being moved (inertia)
+  are the SAME quantity, so they cancel. In the Sea: both are the dip (depth = total energy, S4a, v346). That is how general
+  relativity gets it too. Note the split: the FALLING body's size cancels, but the SOURCE's total energy and the distance still
+  set the pull (Earth pulls harder than the Moon; ~1/r^2).
+- Vortex merging: like-signed vortices in 2D fluids merge (the inverse cascade); opposite-signed ones pair up instead. Gravity
+  is always attractive, so every dip must be same-signed - antimatter included (ALPHA-g 2023: antihydrogen falls down).
+- Precedents: Bjerknes (1870s) - pulsating spheres in a fluid attract with an inverse-square force (abandoned partly because
+  that fluid had a rest frame; S4c removes it). Gravity from 2D information: Jacobson 1995 (Einstein's equations from the
+  thermodynamics of horizons), Verlinde 2010 (entropic gravity from holographic screens; contested).
+Constraints / checks:
+- Universality must include binding energy: a dip made partly of binding energy must fall the same (Nordtvedt effect - lunar
+  laser ranging ~1e-4 on gravitational self-energy; MICROSCOPE 1e-15 on composition). The picture says exact - any composition
+  dependence kills it.
+- Open (the hard one): gravity is ~1e-38 times the strong force between two protons. Why is the remerging drive so weak in 3D?
+  Candidate in the picture: it acts THROUGH the barrier, so only a leak reaches the 3D side.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
