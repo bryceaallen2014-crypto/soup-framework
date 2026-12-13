@@ -32,3 +32,20 @@ so they never join the glow and keep the mirror image of the matter excess out o
 - Combined with SEA-P1b: no neutrinoless double-beta decay; neutrinos Dirac.
 - If the CP source is the neutrino circulant's phase, leptonic CP violation should be measurable (DUNE, Hyper-K) - needs a
   derivation first.
+
+## Examination of Gyre's candidates (13 Dec 2026, 17:45 CT) - both fail; and a conflict
+- Circulant phase as the CP source: DEAD. Gyre v279-v282 showed the lepton sector is CP-free (a generalized CP symmetry); the
+  leptogenesis CP source must be an input.
+- Grain-scale mirror sector as the heavy decaying knot: DEAD. Gyre v315: it is never produced after inflation
+  (Omega h^2 < ~1e-135); DM1 closed.
+- Gyre's own CP source: the SENSE of a twist slip (a moving twist biases particles over antiparticles; v286). Its only working
+  route (B2 CLOSED 10 Dec, route B, user-adopted with principle P-light) is a WASH-IN with MAJORANA right-handed neutrinos
+  (M1 ~ 5e10-3e11 GeV, early slip at T ~ 1e10 GeV), with a failable sign rule: matter iff CMB birefringence beta > 0 (observed
+  positive).
+- CONFLICT: that route needs Majorana neutrinos and a lock at ~1e10-1e11 GeV - contradicting the Sea's H1 (grain-only locks) and
+  pre-registered SEA-P1b (Dirac). With Dirac neutrinos the slip cannot fill the hidden ledger (under P-light the twist couples to
+  light only; nu_R are neutral), and the electroweak-axiogenesis route (A) already failed (needs ~5e5 slips).
+Options: (a) revise H1 - allow a Majorana lock at ~1e10-1e11 GeV; withdraw SEA-P1b (theory revision, not a data failure) and adopt
+Gyre's route B with its birefringence sign rule (0nubb then 1.7-3.9 meV, below next-generation reach); proton prediction P1a
+unchanged. (b) keep H1 and look for a new heavy CP-violating knot (none in hand). (c) keep H1 and record the matter excess as an
+unexplained input.
