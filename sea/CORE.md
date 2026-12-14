@@ -494,6 +494,22 @@ DISCLOSED NEAR-HIT (seen while brainstorming, not a test): tilt ~ ln(heaviest de
 measured ~2.4 - but the ratio swings from ~2.2 to ~2.5 as the lock scale goes from 200 to 340 MeV. The lock scale must therefore be
 fixed by a reason from the picture BEFORE any test, with every alternative counted as a trial (SEA-T2 lesson).
 
+## S13. Is merging like a condensate? (user question, 13 Dec 22:51; reading proposed)
+Answer recorded: yes, in the sense that the SEA ITSELF behaves as the condensate and particles are excitations above it.
+- Physics' vacuum already holds condensates: the Higgs condensate (the floor, S5a/S5b) and the QCD quark condensate (the vacuum
+  filled with bound quark-antiquark pairs, <qbar q> ~ -(250 MeV)^3) - literally piece-hole pairs that stay paired and do not
+  annihilate, because that paired state IS the lowest state. The dual-superconductor picture of confinement (S12) is a condensate too.
+- Closest laboratory analogue of the whole picture: quantized VORTICES in a superfluid or Bose-Einstein condensate - stable knots
+  in a condensed medium that never moves as a whole (S4c). A vortex and an antivortex (opposite twists) attract, orbit, merge and
+  vanish, releasing their energy as sound ripples (phonons) - observed in BEC experiments on vortex dipoles and 2D quantum
+  turbulence. That is S6/S8 annihilation with phonons in place of photons.
+- Difference: annihilation REMOVES a pair and sheds its tension as ripples; a condensate is pairs (or bosons) that stay together in
+  one shared lowest state and shed nothing. Annihilation = a lifted piece returning INTO the condensate.
+- Positronium is a bound pair that could in principle condense (proposed gamma-ray laser); laser cooling of positronium was
+  demonstrated in 2024, a step toward it.
+Reading: the 2D sea (S0, static, ordered, orientation-free) is the ultimate condensate; knots are its vortices; annihilation is a
+vortex pair rejoining it.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
