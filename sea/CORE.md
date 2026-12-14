@@ -454,6 +454,24 @@ shared (orientation-free, 2D) part and a varying (oriented, 3D) part - a 45 deg 
 that equality is S4e's balance. Quarks lean toward the oriented share (up 51.2 deg, down 47.5 deg), plausibly from their colour
 lock. Details: sea/generations_brainstorm.md.
 
+## S12. Quarks and gluon tubes: the transition made visible (user, 13 Dec 20:14; pending)
+Quarks are special, more closely tied to the strong force: perhaps the 2D-3D transition showing itself in a distinct, visible way -
+we may be seeing the dip's valley. With the handedness locked in after the flash, particles stay stable once they settle on one
+side of the dip. Quark and gluon tubes may be a microscopic look into the ONGOING tension of both sides of the dip as it tries to
+remerge into 2D - the 2D-3D transition at its most potent that we can witness, strongest at its centre (like a star).
+Translation (established physics):
+- Gluon flux tubes are real: lattice QCD shows the field between a quark and an antiquark squeezed into a tube ~0.5-1 fm wide,
+  energy ~0.9-1 GeV per fm (string tension ~0.18-0.19 GeV^2), energy densest on the tube's axis - "strongest at its centre".
+- The leading picture of why (the dual superconductor, 't Hooft / Mandelstam, supported by lattice studies): the ordinary vacuum
+  is a condensate that expels colour-electric field, the way a superconductor expels magnetic field; the field survives only in
+  thin tubes where the condensate is broken - like Abrikosov vortices. Sea reading: OUTSIDE the tube the sea has settled into 3D;
+  INSIDE the tube the transition is still OPEN - a channel where both sides of the dip are still pulling. Quarks are the ends of
+  these channels.
+- Tilt toward the 3D share (S11): a quark sits at the end of an exposed, ORIENTED channel (the tube points somewhere), so more of
+  its amplitude is oriented than a lepton's. Measured tilt beyond the leptons' 45 deg: up-type +6.2 deg, down-type +2.5 deg at
+  quoted masses (+7.2 / +3.0 deg with all masses run to 91 GeV) - so the angles are scale-dependent by ~1 deg.
+Open: why up-type tilts ~2.5x more than down-type (charge 2/3 vs 1/3 gives 2x).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
