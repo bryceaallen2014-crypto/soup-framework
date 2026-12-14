@@ -42,7 +42,9 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 
 ## Brainstorms (sea/)
 barrier_brainstorm.md (three locks; H1); leak_brainstorm.md (gravity's weakness = (m_p/M_Pl)^2 = (grain x leak)^2; needs
-1/alpha_s(grain) = 52 +- 0.8); twist_colour_brainstorm.md (colour shares a twist across three directions -> thirds; partial twists close
+1/alpha_s(grain) = 52 +- 0.8); em_strong_brainstorm.md (S7 proposed: a dip = trapped wave energy; strong traps itself via self-tangling
+field, EM cannot; proton 32% quark motion / 36% gluon field / 23% anomaly / 9% Higgs; glueballs must exist; awaiting user);
+twist_colour_brainstorm.md (colour shares a twist across three directions -> thirds; partial twists close
 only inside a lock = confinement; a generation balances to zero twist; awaiting user); matter_brainstorm.md (only Dirac leptogenesis survives the Sea's choices: right-handed neutrinos grip too
 weakly to join the glow and hide the mirror lepton number; total B-L = 0; missing: heavy CP-violating knot; Gyre candidates both DEAD (lepton sector CP-free v279-282;
 mirror sector never produced v315); Gyre's working route B2 needs MAJORANA nu_R ~1e10-1e11 GeV -> CONFLICT with H1 / SEA-P1b;
