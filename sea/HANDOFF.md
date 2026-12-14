@@ -60,7 +60,8 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
    side (matter_brainstorm.md round 2: candidates A turning sea, B heavy knot, C handed flash). S8 (user, 18:41): handedness from
    the side of the barrier = CP mirror pairs; excess needs a lopsided hill (candidate D) - only rates differ, not in the strong
    lock (neutron EDM), in weak retuning. S8 CONFIRMED. SEA-T5 (2644836): no lopsided-hill option passes naturally (O3 short 11 orders,
-   O2 short 8, O1 excluded); only C12 (turning twisted frame) reaches eta with a ~3 keV turning rate = 1e8 x H (needs input).
+   O2 short 8, O1 excluded); only C12 (turning twisted frame) reaches eta with a ~3 keV turning rate = 1e8 x H (needs input). S9 (user, 18:49): the flash's original spin - a SPATIAL spin is excluded (~28 orders vs CMB isotropy;
+   rotation biases spins not matter); surviving reading: an INTERNAL twist unwinding in time (= C12, no axis). Pending.
 
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;

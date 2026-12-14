@@ -393,6 +393,19 @@ Constraints on D:
 - Size: the Standard Model's measured CP violation (Jarlskog J ~ 3e-5) gives ~1e-20 of the needed bias at high temperature; D
   must be much larger during the sphaleron era (T > ~132 GeV) and/or in leptons.
 
+## S9. The flash's original spin sets the handedness (user, 13 Dec 18:49; reading pending)
+The flash's original spin would cause it: the first real particles from the quark-gluon plasma created the dips; a single point
+expanding in space would have a single direction.
+Check (brainstorm estimate): the turning SEA-T5 requires (~3 keV at 132 GeV, 1.3e8 x the expansion rate) cannot be a SPATIAL spin of
+the patch: (1) a rotating plasma shifts spin-up vs spin-down states, but particles and antiparticles equally - it makes local
+currents (the chiral vortical effect, seen as Lambda polarisation in heavy-ion collisions) but no net matter; (2) a spatial spin
+grows relative to the expansion during the radiation era (spin ~ 1/a, expansion ~ 1/a^2): carried to today it would be ~1e18 x
+the expansion rate, while the CMB limits any universal rotation / vector anisotropy to < 4.7e-11 (Saadeh et al. 2016) - excluded by
+~28 orders; (3) a spatial spin picks an AXIS in the sky; the CMB is isotropic.
+Reading that survives: the flash's original spin is an INTERNAL twist - the sea's twist angle still unwinding in time, the same
+everywhere. That has a handedness but NO direction in space (isotropy kept), and it is exactly SEA-T5's C12. "Single direction" =
+one sense of unwinding, not one axis. Its rate (~3 keV at 132 GeV) remains an input.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
