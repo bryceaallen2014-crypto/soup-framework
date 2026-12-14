@@ -483,6 +483,17 @@ Proposed testable form (raindrop optics, stated before any fit): a smaller drop 
 window (size ~ its Compton wavelength), so heavier quarks are magnified more. ONE lens law with ONE strength for all quarks,
 applied to balanced (45 deg) true amplitudes, must reproduce BOTH families' angles - one parameter, two numbers: a real test.
 
+## S12b. The angle is set by the shape of the dip (user, 13 Dec 20:36; pending)
+Maybe the angle (S11 tilt) is set by the shape of the dip.
+Brainstorm: leptons have no lock (no base wall), so nothing distorts their balance: 45 deg. Quarks sit in dips whose BASE WIDTH is
+set by the shared strong lock (~1 fm for all of them, S4e), while their DEPTH is their mass. So a quark dip's shape = depth
+relative to the common base: heavier quark = taller, narrower dip on the same base. A family's tilt would follow its shape; the
+up-type family contains the most extreme shape (top: depth / lock scale ~ several hundred), the down-type family a milder one
+(bottom: ~ a dozen).
+DISCLOSED NEAR-HIT (seen while brainstorming, not a test): tilt ~ ln(heaviest depth / lock scale) gives an up/down ratio near the
+measured ~2.4 - but the ratio swings from ~2.2 to ~2.5 as the lock scale goes from 200 to 340 MeV. The lock scale must therefore be
+fixed by a reason from the picture BEFORE any test, with every alternative counted as a trial (SEA-T2 lesson).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
