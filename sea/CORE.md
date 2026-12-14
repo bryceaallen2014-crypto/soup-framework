@@ -370,7 +370,7 @@ moves and acts as a positive charge with positive mass (transistors run on them)
 nucleus nearby to balance momentum; two photons alone also work - Breit-Wheeler, seen at RHIC 2021); antiprotons 1.876 GeV of
 pair energy (first made 1955 at the Bevatron, 6.2 GeV beam on a fixed target).
 
-## S8. Handedness from the side of the barrier (user, 13 Dec 18:41; pending)
+## S8. Handedness from the side of the barrier (user, 13 Dec 18:41; CONFIRMED 18:44 - why the hill is lopsided still open)
 Would 3D prefer a direction because it is on one side of the barrier? A ball at the top of a hill: roll right (3D) and it spins
 clockwise; roll left (2D) and it spins counterclockwise. Handedness depends on where a particle is on the barrier. The oriented
 particles we see are 3D; perhaps a particle spins the opposite way just before annihilation, then fades into 2D where there is no
