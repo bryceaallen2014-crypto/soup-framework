@@ -65,6 +65,8 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
    bubble; its twisted wall sweeping past makes the twist unwind locally (wall-sweeping baryogenesis); needs the wall twisted
    and the excess parked in B - L. S10 CONFIRMED (19:04); S10a proposed: wall twisted by the seed knot's chance hand, copied
    by the merging cascade (one domain; no antimatter regions seen - consistent). Visual: sea/visuals/flash.html "The flash".
+   S10a CONFIRMED. SEA-T6 signrule (38e7360, postdiction): F-local (beta = 0) disfavoured 4.9 sigma; F-kick (wall kicks the
+   twist into lasting rotation) CONSISTENT, beta > 0 - kill line beta < 0 at > 5 sigma. Twist stiffness f < ~4e10 GeV (soft mode).
 
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;

@@ -9,3 +9,7 @@
 | SEA-P3 no phase-transition GW background | Pulsar timing arrays see a nanohertz background; fully consistent with supermassive-black-hole binaries; some analyses prefer a ~GeV first-order transition at 2-3 sigma (Winkler-Freese 2024), others find no decisive preference (2025). | ALIVE, AT RISK (watch PTA spectra; kill needs > 5 sigma) |
 | SEA-P4 electron Higgs grip = SM | Upper bound only, kappa_e < ~240 (ECFA 2025). Untested until FCC-ee (~1.3-1.6x reach). | ALIVE (untested) |
 | SEA-W1 constant dark energy | DESI DR2 + CMB + SNe prefer evolving dark energy at 2.8-4.2 sigma (2025). | WATCH, under pressure |
+
+## Addendum 13 Dec 2026 (19:25 CT) - new standing kill line from SEA-T6 (sea/signrule_predeclared.md, commit 38e7360)
+SEA-P5 (F-kick): the CMB polarisation rotation is POSITIVE (clockwise, Planck/ACT convention), tied to matter winning.
+KILL: beta < 0 at > 5 sigma. Today: ACT+Planck joint +0.277 +- 0.057 deg - ALIVE (postdiction).
