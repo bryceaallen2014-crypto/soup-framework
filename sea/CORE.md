@@ -1,4 +1,9 @@
-# The Sea picture: core claims (started 13 Dec 2026; user-led, built from the 2D sea upward; S0-S4h' as of 16:20)
+# The Sea picture: core claims (started 13 Dec 2026; user-led, built from the two dimensional universal condensate upward; S0-S4h' as of 16:20)
+
+Naming (user, 13 Dec 22:56): the "2D sea" is now called the TWO DIMENSIONAL UNIVERSAL CONDENSATE (S13: it behaves as a
+condensate; knots are its vortices). Pre-registered files keep the old wording (their SHA-256 hashes must not change). "The sea"
+and "Sea picture" remain as short names for the project and for the condensate in running text.
+
 
 Gyre is PAUSED at v349 and kept as a reference library (its tests and constraints are reused here; nothing in it is changed).
 Method: state the picture's claims, translate each into established-physics language, walk up the energy ladder one rung at a
@@ -26,7 +31,7 @@ turns = spin; which of three internal directions it vibrates in = colour; twist 
 Consequence (testable stance): every particle property must come from a dip plus a vibration pattern - no separate labels.
 
 ## S1. The energy scale (user, 12 Dec)
-Energy runs on one scale from the 2D sea (bottom, "negative" side) to the macroscopic 3D world (top, "positive" side). Energy
+Energy runs on one scale from the two dimensional universal condensate (bottom, "negative" side) to the macroscopic 3D world (top, "positive" side). Energy
 belongs to both sides; the flash is where they met.
 
 ## S2. Dips and thresholds (user, 12 Dec; constrained by Gyre v345-v346)
@@ -146,7 +151,7 @@ Status: not yet a prediction - R_base is put in, not derived. A prediction needs
 (R_base / l_grain ~ 3e19) from the sea's own pressure. Open: what is the inward "sea pressure" B in Sea terms?
 
 ## S4f. The sea's pressure: the 2D-3D transition, the same everywhere, incompressible (user, 13 Dec 15:49)
-The 2D sea pressure is the 2D-3D transition. It is the same everywhere and incompressible. Dips are the only way it moves, so
+The two dimensional universal condensate pressure is the 2D-3D transition. It is the same everywhere and incompressible. Dips are the only way it moves, so
 energy can cause ripples.
 Translation (established physics):
 - Same everywhere AND no rest frame (S4c) forces the form p = -rho: a TENSION, not a push (matches S4c's "pull"). This is the
@@ -188,7 +193,7 @@ Constraints:
 ## S4h. Gravity comes only from settled knots (user, 13 Dec 16:11; refines S4d, S4g)
 Passing dips do not create gravity - not even forming a dip at the Schwinger level. Only producing a particle does: once the
 ghost particle climbs the dip, crosses the threshold and relaxes in balance on the other side. That balance is what gravity
-is. The 2D sea pulls on the relaxed knot, but because it is knotted it goes nowhere: this creates TENSION. From the sea's side,
+is. The two dimensional universal condensate pulls on the relaxed knot, but because it is knotted it goes nowhere: this creates TENSION. From the sea's side,
 the tension is resolved by bringing these nucleation points of tension toward each other.
 Translation: settled knot = a real, lasting particle; sea pulling on a pinned knot = stored strain; attraction = the sea lowering
 total tension (consistent with S4d). Unpaired virtual fluctuations not gravitating = the S4f / unimodular reading.
@@ -213,7 +218,7 @@ gravity is sourced by NET TENSION in the sea, wherever it sits. Knots are the so
 - Passes the checklist items S4h's literal reading failed (light bending, radiation-era expansion, binding/kinetic energy).
 
 ## S4i. Tension is only visible around dips (user, 13 Dec 16:29; after SEA-T3)
-If the tension is in 2D and only visible around the dips, everywhere else it would be unnoticeable, because the 2D sea has no
+If the tension is in 2D and only visible around the dips, everywhere else it would be unnoticeable, because the two dimensional universal condensate has no
 characteristics or orientation. Only the layers near the top of the boundary would experience tension, and it would show as
 electromagnetic signatures rather than gravitational ones.
 Two readings (decision pending):
@@ -228,7 +233,7 @@ Two readings (decision pending):
 
 ## S4j. One tension, inside out: gravity near knots, expansion everywhere else (user, 13 Dec 16:34; settles S4i as R2+)
 The tension in 2D is felt as gravity in 3D: knots are attracted to each other. The geometry changes from 2D to 3D; in 3D the
-same tension may look like EXPANSION for everything that is not a knot - an inside-out effect. The 2D sea has no
+same tension may look like EXPANSION for everything that is not a knot - an inside-out effect. The two dimensional universal condensate has no
 characteristics or orientation of its own, but perhaps it does have them in 3D.
 Translation (established physics):
 - One geometry, two faces: around a mass in a universe with a cosmological constant (Schwarzschild-de Sitter), the pull is
@@ -244,7 +249,7 @@ Not distinctive: this is general relativity with a cosmological constant. Open: 
 standard physics does not have)? If so, that relation would be the Sea's distinctive number.
 
 ## S5. The flash (rung 1; user, 13 Dec 16:54)
-During the flash, quark-gluon plasma was the closest thing to a copy of the 2D sea on the 3D side of the threshold: a single,
+During the flash, quark-gluon plasma was the closest thing to a copy of the two dimensional universal condensate on the 3D side of the threshold: a single,
 seamless fluid. As it expanded, the Schwinger-level energy of the flash nucleated countless knots; tension was denser. As the
 plasma separated, electromagnetism and other effects were a 3D manifestation of knots trying to remerge into 2D - surface
 effects of something happening in 2D. Electromagnetism is like corona discharge from an electrode tip; the strong force is the
@@ -264,7 +269,7 @@ Translation (established physics):
 Electrons are special. If they belong to the discharge of the strong force (electromagnetism) and are ripples in that field, are
 they knots like other particles - or closer to pure energy that makes measurable dips as it moves, like vapour thrown off the
 surface of knots, gathering at the knots' dips? That they coast without stopping matches how something from the orientation-free
-2D sea would appear in 3D.
+two dimensional universal condensate would appear in 3D.
 Checks (established facts):
 - An electron can be held AT REST: single electrons sit in a Penning trap for months (Dehmelt's "geonium"). A pure ripple (light)
   can never stop - it always moves at c and has no rest mass. Electrons have rest mass 0.511 MeV -> a SETTLED dip, not a ripple.
@@ -293,7 +298,7 @@ Standard Model value; (E2) part of the electron's depth is its surface (corona) 
 E2 would be distinctive and testable at FCC-ee. Awaiting user.
 
 ## S5b. One layer: Higgs = EM surface, strong = its structure; harmonics = frequency levels (user, 13 Dec 17:15; ORDER CONFIRMED 17:20)
-Perhaps the Higgs layer is the same layer as electromagnetism - the topological surface of the 2D sea whose structure is the
+Perhaps the Higgs layer is the same layer as electromagnetism - the topological surface of the two dimensional universal condensate whose structure is the
 strong force - one structure with levels differentiated by energy. Perhaps the electron couples so well to the Higgs field
 because it is part of that field. Maybe harmonics are electrical frequency: the layers' levels are frequencies that decide which
 knot forms. The proton's frequency is closer to the bottom of the layer, in the strong-force range.
@@ -345,18 +350,18 @@ Consequences:
   exact) leaves only Dirac leptogenesis (or something new) for the matter excess. Pressure is building on Gyre problem B2.
 
 ## S6. Antiparticles: plus and minus in the sea? (user, 13 Dec 17:48; lifted-piece + hole reading CONFIRMED 17:52)
-Do antiparticles mean the 2D sea layer has plus and minus energy?
+Do antiparticles mean the two dimensional universal condensate layer has plus and minus energy?
 Checks (established facts): in 3D, antiparticles carry POSITIVE energy - the positron's mass equals the electron's (to ~1e-8);
 an electron and positron annihilate into two 511 keV photons (energy 2 m c^2, not zero); antihydrogen falls DOWN (ALPHA-g 2023,
 ~0.75 +- 0.2 g; repulsion excluded). Fixed checklist: no stable negative-energy objects.
 History: Dirac (1930) had exactly this idea - a filled SEA of negative-energy electrons; a missing one (a HOLE) behaves as a
 particle of POSITIVE energy and opposite charge: the positron, predicted then found (1932).
-Sea reading proposed: plus/minus lives in the 2D sea as above/below its level (or opposite twist orientation, S0 "every particle in
+Sea reading proposed: plus/minus lives in the two dimensional universal condensate as above/below its level (or opposite twist orientation, S0 "every particle in
 every orientation"); in 3D both sides read as positive depth. Pair creation = pulling one of each orientation out of the sea
 (net twist zero, net energy 2 m c^2 supplied). Caveats: Dirac's hole picture works only for fermions (Pauli); boson antiparticles
 (W+ / W-) are not holes - modern physics treats particle and antiparticle as two positive-energy states with opposite charges.
-Link to S1 (user, 17:49: "didn't we already describe the 2D sea as negative?" - yes: S1, 12 Dec, "from the 2D sea (bottom,
-'negative' side) to the macroscopic 3D world (top, 'positive' side)"). Combined reading, proposed: the 2D sea IS the negative side
+Link to S1 (user, 17:49: "didn't we already describe the two dimensional universal condensate as negative?" - yes: S1, 12 Dec, "from the two dimensional universal condensate (bottom,
+'negative' side) to the macroscopic 3D world (top, 'positive' side)"). Combined reading, proposed: the two dimensional universal condensate IS the negative side
 (Dirac's filled sea). Pair creation LIFTS a piece from the negative side to the positive side (the particle) and leaves a HOLE
 (the antiparticle). Seen from 3D both cost energy (2 m c^2 total), and the hole has the OPPOSITE twist automatically. Annihilation
 = the piece falls back into its hole, releasing 2 m c^2 as light. Dirac's old problem (an infinitely deep, infinitely charged sea)
@@ -408,7 +413,7 @@ one sense of unwinding, not one axis. Its rate (~3 keV at 132 GeV) remains an in
 
 ## S10. The flash as one nucleating bubble with a rolling wavefront (user, 13 Dec 18:58; CONFIRMED 19:04)
 The flash starts as a single 3D ghost particle nucleating, like a portal opening. That first dip, at those energies, makes more dips
-at an exponential rate: the calm 2D sea suddenly raised at a microscopic level releases huge energy, which makes more dips - possibly
+at an exponential rate: the calm two dimensional universal condensate suddenly raised at a microscopic level releases huge energy, which makes more dips - possibly
 so fast they merge into one thing. A circular wavefront leads the growth: a single circular dip, with every new particle rolling
 down it in one direction as it becomes 3D and stable. The handedness could only have one direction, set by the way the flash grew.
 Translation (established physics) - a strong match:
@@ -472,8 +477,8 @@ Translation (established physics):
   quoted masses (+7.2 / +3.0 deg with all masses run to 91 GeV) - so the angles are scale-dependent by ~1 deg.
 Open: why up-type tilts ~2.5x more than down-type (charge 2/3 vs 1/3 gives 2x).
 
-## S12a. Quarks as distorted windows into the 2D sea (user, 13 Dec 20:29; pending)
-If quarks are the ends of gluon tubes, they could be distorted windows directly into the 2D sea - like raindrops acting as
+## S12a. Quarks as distorted windows into the two dimensional universal condensate (user, 13 Dec 20:29; pending)
+If quarks are the ends of gluon tubes, they could be distorted windows directly into the two dimensional universal condensate - like raindrops acting as
 magnifying glasses; something close to light distortion.
 Translation: a lens magnifies the varying (3D) part of the amplitude arrow. Measured magnification of varying/shared beyond the
 leptons' 1.000: down-type 1.093, up-type 1.244 (lens strengths 0.093 / 0.244, ratio 2.6 in this measure).
@@ -507,7 +512,7 @@ Answer recorded: yes, in the sense that the SEA ITSELF behaves as the condensate
   one shared lowest state and shed nothing. Annihilation = a lifted piece returning INTO the condensate.
 - Positronium is a bound pair that could in principle condense (proposed gamma-ray laser); laser cooling of positronium was
   demonstrated in 2024, a step toward it.
-Reading: the 2D sea (S0, static, ordered, orientation-free) is the ultimate condensate; knots are its vortices; annihilation is a
+Reading: the two dimensional universal condensate (S0, static, ordered, orientation-free) is the ultimate condensate; knots are its vortices; annihilation is a
 vortex pair rejoining it.
 
 ## Fixed checklist (facts any version must pass)

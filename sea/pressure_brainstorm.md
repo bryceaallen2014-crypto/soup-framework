@@ -12,7 +12,7 @@ In standard physics B^1/4 ~ Lambda_QCD = grain x exp(-2 pi / (b0 alpha_s(grain))
 1/alpha_s(grain) ~52 (SEA-T2 failed to find it in the Sea's numbers). Nothing new to compute until the picture says what sets the
 strength at the 2D/3D boundary.
 
-## 2. Sea tension: the 2D sea gives the right SIZE (holographic)
+## 2. Sea tension: the two dimensional universal condensate gives the right SIZE (holographic)
 Sea reading: the sea is 2D information. A 3D region of size L can only hold as much tension as its boundary's grain count allows
 (area, not volume). Tension capacity: rho <= 3 c^2 M_P^2 / L^2 (reduced Planck mass; c an order-one factor). This is the
 holographic bound (Cohen-Kaplan-Nelson 1999).

@@ -1,5 +1,10 @@
 # Sea picture: handoff for a new conversation (updated 13 Dec 2026, 16:20 CT)
 
+Naming (user, 13 Dec 22:56): the "2D sea" is now called the TWO DIMENSIONAL UNIVERSAL CONDENSATE (S13: it behaves as a
+condensate; knots are its vortices). Pre-registered files keep the old wording (their SHA-256 hashes must not change). "The sea"
+and "Sea picture" remain as short names for the project and for the condensate in running text.
+
+
 ## Read in this order
 1. This file.  2. sea/CORE.md (claims S0-S4h' with translations, constraints, fixed checklist).  3. sea/LADDER.md (energy ladder).
 Then as needed: sea/*_brainstorm.md, sea/*_predeclared.md + *_result.md (tests), sea/visuals/ (3D pages).
@@ -8,8 +13,8 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 ## Status
 - GYRE IS PAUSED at v349 (user, 13 Dec 13:15): 224 registry entries, 298 passing tests, a reference library only. Summary doc and
   whiteboard map are NOT updated past ~v333 (v334-v349 and the whole Sea picture are missing from them).
-- The Sea picture (user-led, built from the 2D sea upward). All claims CONFIRMED by the user unless marked:
-  S0 static ordered 2D sea; S0a particles differ only by energy (dips) and harmonics (full vibration pattern); S1 one energy scale
+- The Sea picture (user-led, built from the two dimensional universal condensate upward). All claims CONFIRMED by the user unless marked:
+  S0 static ordered two dimensional universal condensate; S0a particles differ only by energy (dips) and harmonics (full vibration pattern); S1 one energy scale
   2D -> 3D; S2 dips and thresholds; S3 harmonics; S4 faces of one force; S4a anatomy of a dip (depth = total energy, structure =
   strong force / Higgs, surface = EM, retuning = weak) - holds PER DIP (fix (a) after SEA-T1); S4b regolith: EM on top grading to
   strong below, one thing split by a barrier; dips are helical knots; the lock is at the dip WALL (asymptotic freedom); S4c the

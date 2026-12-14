@@ -1,4 +1,4 @@
-# The energy ladder, from the 2D sea upward (rungs filled one at a time)
+# The energy ladder, from the two dimensional universal condensate upward (rungs filled one at a time)
 
 | rung | energy | standard physics | the Sea picture says | status |
 |---|---|---|---|---|

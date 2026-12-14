@@ -12,7 +12,7 @@ transmutation): Lambda_QCD = M * exp(-2 pi / (b0 alpha_s(M))). That is the form 
 Starting at the grain (5.8e18 GeV) with v348's 1/alpha_s = 52.1: one-loop running gives a QCD scale ~100 MeV (true ~200-300 MeV;
 one-loop vs two-loop mismatch). Exponent alone: exp(-2 pi x 52.1 / 7) = 5e-21.
 Reading in the Sea: the dip's depth is the grain scale times a leak factor exp(-S), with S = 2 pi / (b0 alpha_s) = the action of
-the barrier between the 2D sea and the 3D side. Gravity's weakness for protons = [leak]^2 ~ e^-94.
+the barrier between the two dimensional universal condensate and the 3D side. Gravity's weakness for protons = [leak]^2 ~ e^-94.
 
 ## Honest status
 - This is standard physics (Wilczek's "mass without mass"); the Sea adds an interpretation (exponent = barrier action), not a number.

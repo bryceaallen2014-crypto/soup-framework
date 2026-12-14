@@ -88,7 +88,7 @@ function draw(){c.fillStyle='#071020';c.fillRect(0,0,W,H);
       c.beginPath();c.moveTo(x-nx*7-tx*s,y-ny*7-ty*s);c.lineTo(x+nx*7+tx*s,y+ny*7+ty*s);c.stroke()}}
   if(t>=0&&t<0.6){c.fillStyle='#fff3b0';c.beginPath();c.arc(CX,CY,6+10*t,0,7);c.fill()}
   c.font='600 17px "Hanken Grotesk",system-ui,sans-serif';c.textAlign='left';c.fillStyle='#9fb0c6';
-  c.fillText(t<0?'the calm 2D sea':'inside: our patch, glowing then cooling',20,32);
+  c.fillText(t<0?'the calm two dimensional universal condensate':'inside: our patch, glowing then cooling',20,32);
   if(t>DUR){c.fillStyle='rgba(255,154,116,0.9)';c.fillText('faint spokes: the locked twist, still turning, slower and slower',20,H-20)}
   if(r>40&&t<DUR){c.fillStyle='#ff9a74';c.textAlign='center';c.fillText('twisted wall',CX,CY-r-14)}
   $('nP').textContent=nP;$('nH').textContent=nH;$('nA').textContent=nA}
