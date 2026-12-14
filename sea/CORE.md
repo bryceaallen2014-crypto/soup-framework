@@ -515,6 +515,31 @@ Answer recorded: yes, in the sense that the SEA ITSELF behaves as the condensate
 Reading: the two dimensional universal condensate (S0, static, ordered, orientation-free) is the ultimate condensate; knots are its vortices; annihilation is a
 vortex pair rejoining it.
 
+## S14. Heart of the knot (user, 13 Dec 23:19; CONFIRMED 23:58)
+A ghost particle's INTERNAL ENERGY is what makes its dip; the dip's depth equals that energy content (E = mc^2; consistent with
+S4h' and the Rainville E=mc^2 check). The condensate's uniform pull presses in; the trapped energy pushes out (squeezing a trapped
+wave raises its energy ~ 1/size - the uncertainty-principle push, as in the MIT bag model and the quantum-fluctuation push in real
+supersolids); electric self-repulsion adds to it for charged knots (Poincaré-stress balance at the classical electron radius,
+2.8 fm). A particle sits where pull and push balance (S4c/S4e). An accelerating particle raises the medium slightly: passing dips =
+radiation (bremsstrahlung).
+
+## S14a. Creation by shear (user, 13 Dec 23:19; CONFIRMED 23:58)
+In a collision the colliding dips merge into one large dip. If the EXTRA energy exceeds 2mc^2 (collision's own frame), shear
+breaks the merged dip and a piece and its hole (S6) form and fly apart with equal and opposite momentum; everything balances
+(energy, momentum, twist/charge conserved). Below threshold the merged dip relaxes as ripples (light). The originals usually
+survive; only the extra energy becomes new dips. Repeated breaking gives jets. Real-physics match: string breaking in QCD (Lund
+string model; tube tension ~1 GeV/fm). Consistent, NOT distinctive.
+
+## S14b. The bridge: a driven lattice of near-threshold dips (user, 13 Dec 23:00-23:12; CONFIRMED 23:58)
+A lattice of dips held just below the shear point of S14a, joined into one piece, between the condensate and 3D space. NOT
+self-supporting (user): it must be fed, like Atlas holding the boulder at the top of the hill - Kapitza's pendulum (a driven drive
+makes the top stable); each dip sits at the sphaleron ('ready to fall') state. A collision passes through this state for an instant;
+the bridge holds it. Real-physics matches: supersolids (roton softening; dipolar Dy/Er gases 2019, spin-orbit BEC 2017); near-
+Schwinger vacuum behaves as a medium (vacuum birefringence); E144 (SLAC 1997) pairs from light in a strong laser field. Vacuum
+version needs ~1.3e18 V/m; record laser 1.1e23 W/cm^2 (CoReLS 2021) is ~2e6 short in intensity (~1.4e3 in field).
+OPEN fork: does a driven bridge gravitate through its carried energy (a, standard, fits S4h') or not (b, distinctive, conflicts
+with the E=mc^2 check)? Undecided.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
