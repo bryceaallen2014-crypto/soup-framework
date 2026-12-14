@@ -370,6 +370,29 @@ moves and acts as a positive charge with positive mass (transistors run on them)
 nucleus nearby to balance momentum; two photons alone also work - Breit-Wheeler, seen at RHIC 2021); antiprotons 1.876 GeV of
 pair energy (first made 1955 at the Bevatron, 6.2 GeV beam on a fixed target).
 
+## S8. Handedness from the side of the barrier (user, 13 Dec 18:41; pending)
+Would 3D prefer a direction because it is on one side of the barrier? A ball at the top of a hill: roll right (3D) and it spins
+clockwise; roll left (2D) and it spins counterclockwise. Handedness depends on where a particle is on the barrier. The oriented
+particles we see are 3D; perhaps a particle spins the opposite way just before annihilation, then fades into 2D where there is no
+orientation at all. Particles and antiparticles might differ in handedness.
+Translation (established physics):
+- MATCHES the weak-force pattern exactly: it acts on LEFT-handed particles and RIGHT-handed antiparticles (Goldhaber 1958:
+  neutrinos left-handed; antineutrinos right-handed). With S6 (antiparticle = hole on the sea side), "piece on the 3D side spins
+  one way, hole on the 2D side the other" IS the CP mirror pair.
+- Annihilation and spin: positronium (electron + positron bound) with OPPOSITE spins annihilates in 0.125 ns into 2 photons;
+  with ALIGNED spins it takes 142 ns and needs 3 photons. The quick refill happens when the spins are opposite - consistent with
+  the reading.
+- But a perfectly symmetric hill gives NO matter excess (CP symmetry). The excess needs the hill to be slightly LOPSIDED:
+  candidate D - the 2D and 3D sides of the barrier are not mirror images (2D has no orientation, 3D has), so rolling down one
+  side differs slightly from rolling down the other.
+Constraints on D:
+- Only RATES may differ, not depths: proton/antiproton charge-to-mass equal to 16 ppt (BASE) - in standard physics CPT keeps masses
+  and lifetimes equal while CP violation appears in partial decay rates (kaons 1964; Lambda_b 2.45%, LHCb 2025).
+- NOT in the strong lock: the strong force shows NO CP violation (neutron electric dipole moment < 1.8e-26 e cm, 2020 ->
+  theta_QCD < ~1e-10, the "strong CP puzzle"). So the lopsidedness must sit in the weak retuning, not in the lock (S4b/S4e).
+- Size: the Standard Model's measured CP violation (Jarlskog J ~ 3e-5) gives ~1e-20 of the needed bias at high temperature; D
+  must be much larger during the sphaleron era (T > ~132 GeV) and/or in leptons.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

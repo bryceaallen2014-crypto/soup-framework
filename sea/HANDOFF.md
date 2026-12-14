@@ -57,7 +57,9 @@ knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd ; pair_creation.html "A 
 electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs 1.022 MeV)
 
 ## PINNED (user, 17:39): Gyre (not used as a source until unpinned). Matter excess UNPINNED 18:30 - being worked from the Sea
-   side (matter_brainstorm.md round 2: candidates A turning sea, B heavy knot, C handed flash; awaiting user).
+   side (matter_brainstorm.md round 2: candidates A turning sea, B heavy knot, C handed flash). S8 (user, 18:41): handedness from
+   the side of the barrier = CP mirror pairs; excess needs a lopsided hill (candidate D) - only rates differ, not in the strong
+   lock (neutron EDM), in weak retuning. Pending.
 
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;
