@@ -476,7 +476,7 @@ Open: why up-type tilts ~2.5x more than down-type (charge 2/3 vs 1/3 gives 2x).
 If quarks are the ends of gluon tubes, they could be distorted windows directly into the 2D sea - like raindrops acting as
 magnifying glasses; something close to light distortion.
 Translation: a lens magnifies the varying (3D) part of the amplitude arrow. Measured magnification of varying/shared beyond the
-leptons' 1.000: down-type 1.091, up-type 1.244 (lens strengths 0.091 / 0.244, ratio 2.7 in this measure).
+leptons' 1.000: down-type 1.093, up-type 1.244 (lens strengths 0.093 / 0.244, ratio 2.6 in this measure).
 Established counterpart: quarks really are seen "through" their gluon cloud - a light quark's bare mass (~2-5 MeV) looks like
 ~300 MeV inside a proton (constituent mass): the cloud distorts what we see enormously, most for the lightest quarks.
 Proposed testable form (raindrop optics, stated before any fit): a smaller drop is a stronger lens; a heavier quark is a smaller
