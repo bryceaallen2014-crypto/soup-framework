@@ -447,7 +447,7 @@ axiogenesis model has exactly this: the rotation charge and the entropy both dil
 patch expands - like a figure skater opening her arms: same spin, slower turning. It keeps the same sense through the
 electroweak era (making the matter) and past recombination (rotating the CMB, SEA-P5). F-kick ADOPTED.
 
-## S11. Three generations as three corners; Koide 2/3 as a 2D/3D balance (reading B confirmed by user 19:41; S11 proposed)
+## S11. Three generations as three corners; Koide 2/3 as a 2D/3D balance (reading B confirmed 19:41; S11 CONFIRMED 20:00)
 Generations = one knot pattern settling at one of three corners of a three-fold cycle (the three internal directions, S0a).
 Koide's relation for charged leptons, Q = 2/3 to 1e-5, holds for ANY phase iff the square-root masses split EQUALLY between a
 shared (orientation-free, 2D) part and a varying (oriented, 3D) part - a 45 deg angle (computed: leptons 45.000 deg). Proposed:
