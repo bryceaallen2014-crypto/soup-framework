@@ -16,7 +16,7 @@ h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6p
 header p{margin:0;color:var(--mut);max-width:72ch}
 </style>
 <header><h1>The flash</h1>
-<p>One ghost particle nucleates, and the dips it triggers merge into one bubble. Its twisted wall sweeps outward. Behind it, pairs form and mostly refill, but the twist tips each lift slightly, so a few more pieces than holes are left. Our matter is that leftover.</p></header>
+<p>One ghost particle nucleates, and the dips it triggers merge into one bubble. Its twisted wall sweeps outward and kicks the sea's twist into turning. Behind it, pairs form and mostly refill, but the turning twist tips each lift slightly, so a few more pieces than holes are left. Our matter is that leftover.</p></header>
 <style>
 main{max-width:1240px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
 @media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
@@ -56,19 +56,20 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--em);outline-off
 </style>
 <section class="notes">
 <div style="border-color:var(--st)"><h2>One seed, one hand</h2><p>The first knot had a hand. The dips it set off formed so fast they merged, each wrapping like its neighbour, so the whole wall carries one twist.</p></div>
-<div style="border-color:var(--st)"><h2>The wall unwinds as it passes</h2><p>Where the wall goes by, the twist angle turns for a moment. That brief turning is what tips each lift toward a piece.</p></div>
+<div style="border-color:var(--st)"><h2>The spin is locked in</h2><p>The passing wall kicks the twist into turning, and the 2D-to-3D transition locks that spin. It keeps turning the same way, slowing as the patch grows, and tips each lift toward a piece.</p></div>
 <div style="border-color:var(--em)"><h2>Mostly refilled</h2><p>Nearly every piece finds its hole again and leaves as light. The tiny surplus of pieces is all the matter we see.</p></div>
-<div style="border-color:var(--pr)"><h2>Kept safe</h2><p>The opposite share has to hide in the right-handed neutrinos, or later sphalerons would erase it. One bubble also means no antimatter regions inside, and none are seen.</p></div>
+<div style="border-color:var(--pr)"><h2>Frozen in</h2><p>The twist is still turning when the sphalerons switch off, so the excess freezes in with B - L exactly zero: as many leptons as baryons. One bubble also means no antimatter regions inside, and none are seen.</p></div>
 </section>
-<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S8-S10a), not a simulation. Counts and bias are illustrative, not physical.</p>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S8-S10b), not a simulation. Counts and bias are illustrative, not physical.</p>
 <script>
 {
 const cv=document.getElementById('cv'),c=cv.getContext('2d'),$=id=>document.getElementById(id);
 const W=1000,H=620,CX=500,CY=310,RMAX=285,DUR=9;
-let t=-1,run=false,last=0,bias=0.12,hand=1,parts=[],sparks=[],nP=0,nH=0,nA=0,acc=0,seed=1;
+let t=-1,run=false,last=0,bias=0.12,hand=1,parts=[],sparks=[],nP=0,nH=0,nA=0,acc=0,seed=1,phi=0;
 const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
 const R=()=>t<0?0:RMAX*Math.min(1,Math.pow(t/DUR,0.6));
-function reset(){parts=[];sparks=[];nP=nH=nA=0;acc=0;seed=12345}
+function reset(){parts=[];sparks=[];nP=nH=nA=0;acc=0;seed=12345;phi=0}
+function spokes(r){if(r<30)return;c.save();c.strokeStyle='rgba(255,122,77,0.35)';c.lineWidth=1.6;for(let y=CY-r+30;y<CY+r;y+=46)for(let x=CX-r+30;x<CX+r;x+=46){if((x-CX)**2+(y-CY)**2>(r-14)**2)continue;const dx=Math.cos(phi)*11,dy=Math.sin(phi)*11;c.beginPath();c.moveTo(x-dx,y-dy);c.lineTo(x+dx,y+dy);c.stroke()}c.restore()}
 function spawn(r){const a=rnd()*Math.PI*2,rr=r-6-rnd()*18,x=CX+Math.cos(a)*rr,y=CY+Math.sin(a)*rr;
   if(rnd()<0.82){sparks.push({x,y,life:0.6});nA++;return}
   const piece=rnd()<0.5+bias/2;const isMatter=hand>0?piece:!piece;
@@ -78,6 +79,7 @@ function draw(){c.fillStyle='#071020';c.fillRect(0,0,W,H);
   if(r>0){const cool=Math.min(1,t/DUR);
     const g=c.createRadialGradient(CX,CY,0,CX,CY,r);g.addColorStop(0,`rgba(255,${Math.round(200-120*cool)},${Math.round(120-80*cool)},${0.35-0.25*cool})`);g.addColorStop(1,'rgba(255,122,77,0.04)');
     c.fillStyle=g;c.beginPath();c.arc(CX,CY,r,0,7);c.fill();}
+  spokes(r);
   for(const p of parts){c.beginPath();c.arc(p.x,p.y,4,0,7);if(p.m){c.fillStyle='#6ec3ff';c.fill()}else{c.strokeStyle='#ffc24a';c.lineWidth=1.6;c.stroke()}}
   for(const s of sparks){c.fillStyle=`rgba(255,243,176,${s.life/0.6})`;c.beginPath();c.arc(s.x,s.y,2+3*(1-s.life/0.6),0,7);c.fill()}
   if(r>0&&t<DUR+0.2){c.strokeStyle='#ff7a4d';c.lineWidth=3;c.beginPath();c.arc(CX,CY,r,0,7);c.stroke();
@@ -87,15 +89,17 @@ function draw(){c.fillStyle='#071020';c.fillRect(0,0,W,H);
   if(t>=0&&t<0.6){c.fillStyle='#fff3b0';c.beginPath();c.arc(CX,CY,6+10*t,0,7);c.fill()}
   c.font='600 17px "Hanken Grotesk",system-ui,sans-serif';c.textAlign='left';c.fillStyle='#9fb0c6';
   c.fillText(t<0?'the calm 2D sea':'inside: our patch, glowing then cooling',20,32);
+  if(t>DUR){c.fillStyle='rgba(255,154,116,0.9)';c.fillText('faint spokes: the locked twist, still turning, slower and slower',20,H-20)}
   if(r>40&&t<DUR){c.fillStyle='#ff9a74';c.textAlign='center';c.fillText('twisted wall',CX,CY-r-14)}
   $('nP').textContent=nP;$('nH').textContent=nH;$('nA').textContent=nA}
-const ST=[[0,'A single ghost particle nucleates: the portal opens.'],[0.6,'Each dip sets off more dips. They merge into one bubble with one twisted wall.'],[2.5,'Behind the wall, pairs form. Most refill and leave as light (sparks).'],[5,'The wall\'s passing twist tips each lift slightly: a few more pieces than holes stay.'],[DUR,'The wall has swept past. The remaining pieces and holes find each other and refill.'],[DUR+3.5,'Only the surplus is left: that is our matter. Its mirror share hides in the right-handed neutrinos.']];
+const ST=[[0,'A single ghost particle nucleates: the portal opens.'],[0.6,'Each dip sets off more dips. They merge into one bubble with one twisted wall.'],[2.5,'Behind the wall, pairs form. Most refill and leave as light (sparks).'],[5,'The wall\'s passing twist tips each lift slightly: a few more pieces than holes stay.'],[DUR,'The wall has swept past. The remaining pieces and holes find each other and refill.'],[DUR+3.5,'Only the surplus is left: that is our matter, matched by an equal lepton excess (B - L stays zero).'],[DUR+6,'The locked twist keeps turning, slower and slower, like a skater opening her arms. It still rotates the CMB clockwise today.']];
 function stage(){let s=ST[0][1];for(const[a,b]of ST)if(t>=a)s=b;$('stage').textContent=s}
 function frame(now){if(!run)return;const dt=Math.min(0.05,(now-last)/1000);last=now;t+=dt;
   if(t>0.6&&t<DUR){acc+=dt*(40+R()*0.5);while(acc>=1){spawn(R());acc--}}
   if(t>=DUR+0.5){acc+=dt*60;while(acc>=1&&parts.some(q=>!q.m)&&parts.some(q=>q.m)){const hi=parts.findIndex(q=>!q.m),h=parts[hi];parts.splice(hi,1);const pi=parts.findIndex(q=>q.m);parts.splice(pi,1);sparks.push({x:h.x,y:h.y,life:0.6});nA++;nP--;nH--;acc--}}
   sparks.forEach(s=>s.life-=dt);sparks=sparks.filter(s=>s.life>0);
-  if(t>=DUR+5){run=false;$('play').textContent='Play again'}
+  if(t>0.6)phi+=dt*hand*3.2/(1+0.45*t);
+  if(t>=DUR+9){run=false;$('play').textContent='Play again'}
   draw();stage();if(run)requestAnimationFrame(frame)}
 $('play').addEventListener('click',()=>{reset();t=0;run=true;last=performance.now();$('play').textContent='Playing…';requestAnimationFrame(frame)});
 $('sB').addEventListener('input',e=>{bias=+e.target.value/100;$('vB').textContent=`${(bias*100).toFixed(0)}% (exaggerated)`});
