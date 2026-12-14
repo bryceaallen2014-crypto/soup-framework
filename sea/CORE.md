@@ -437,6 +437,16 @@ regions - matter-antimatter boundaries would shine in annihilation gamma rays; n
 as large as the observable universe (Cohen, De Rujula, Glashow 1998). Consistent: one bubble, one hand. Coexists with the small
 CP violation measured in the lab (that one IS written into the laws).
 
+## S10b. Why the twist keeps turning: the transition locks the spin (user, 13 Dec 19:20; settles SEA-T6's F-kick)
+If the wavefront is the merger of 2D and 3D and the ball is pushed toward its base, the dip is locked as the transition into 3D,
+so the 3D spin continues even though it is mainly a 2D process.
+Translation: this is the reason the twist's rotation is CONSERVED. A turning twist carries a charge (angular momentum in the
+twist's own direction); changing it would need a barrier crossing (S4b: locked states need only a starting energy to change,
+none to stay). Once the wall has passed, the spin is locked in: its COUNT per unit of entropy stays fixed (the published
+axiogenesis model has exactly this: the rotation charge and the entropy both dilute as 1/volume). Its RATE still slows as the
+patch expands - like a figure skater opening her arms: same spin, slower turning. It keeps the same sense through the
+electroweak era (making the matter) and past recombination (rotating the CMB, SEA-P5). F-kick ADOPTED.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

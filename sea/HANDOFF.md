@@ -67,6 +67,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
    by the merging cascade (one domain; no antimatter regions seen - consistent). Visual: sea/visuals/flash.html "The flash".
    S10a CONFIRMED. SEA-T6 signrule (38e7360, postdiction): F-local (beta = 0) disfavoured 4.9 sigma; F-kick (wall kicks the
    twist into lasting rotation) CONSISTENT, beta > 0 - kill line beta < 0 at > 5 sigma. Twist stiffness f < ~4e10 GeV (soft mode).
+   S10b (user, 19:20): the transition dip LOCKS the spin -> conserved twist charge; F-kick ADOPTED.
 
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;
