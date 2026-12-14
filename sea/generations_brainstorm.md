@@ -27,3 +27,17 @@ B is the only reading that explains BOTH "exactly three" and a measured number (
 established literature; what the Sea adds is a reason for the triangle (three internal directions). Testable content: no fourth
 generation (already confirmed); the charged-lepton relation must keep holding as the tau mass sharpens (Koide predicts
 m_tau = 1776.97 MeV from e and mu; measured 1776.93 +- 0.09). Not yet distinctive.
+
+## Why 2/3 (13 Dec 2026, 19:45 CT) - reading B CONFIRMED by user (option 2). Algebra verified in sympy.
+- With sqrt(m_k) = M (1 + a cos(delta + 2 pi k/3)): Q = 1/3 + a^2/6, so Q = 2/3 <=> a = sqrt2, for any phase delta.
+- Geometric meaning: put the three square-root masses in a vector. It splits into a SHARED part (the same for all three corners,
+  along (1,1,1)) and a VARYING part (the part that rotates around the triangle). Q = 2/3 <=> the vector sits at EXACTLY 45 deg to
+  (1,1,1) <=> the shared part and the varying part are EQUAL in size.
+- Computed: charged leptons 45.000 deg (shared/varying = 1.0000); up quarks 51.2 deg (0.80); down quarks 47.5 deg (0.92).
+Sea reading (proposed S11): the shared part is the orientation-free share (the 2D side - the same in every direction); the varying
+part is the oriented share (the 3D side - it depends on which corner of the triangle). Koide's 2/3 = a settled knot holds its
+amplitude EQUALLY between its 2D share and its 3D share: S4e's balance ("ghost particle and dip matched, pushing equally")
+applied to the three generations. Quarks are off-balance toward the oriented (3D) share - consistent with their extra colour lock
+adding oriented structure (caveat: quark masses depend on the energy scale they are quoted at, so their angles are approximate).
+Testable next: if neutrinos are settled knots balanced the same way, their Q is also 2/3 - which fixes the lightest neutrino mass
+from the measured mass splittings (a prediction to pre-register).
