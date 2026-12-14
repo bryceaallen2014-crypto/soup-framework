@@ -454,7 +454,7 @@ shared (orientation-free, 2D) part and a varying (oriented, 3D) part - a 45 deg 
 that equality is S4e's balance. Quarks lean toward the oriented share (up 51.2 deg, down 47.5 deg), plausibly from their colour
 lock. Details: sea/generations_brainstorm.md.
 
-## S12. Quarks and gluon tubes: the transition made visible (user, 13 Dec 20:14; pending)
+## S12. Quarks and gluon tubes: the transition made visible (user, 13 Dec 20:14; CONFIRMED 20:17)
 Quarks are special, more closely tied to the strong force: perhaps the 2D-3D transition showing itself in a distinct, visible way -
 we may be seeing the dip's valley. With the handedness locked in after the flash, particles stay stable once they settle on one
 side of the dip. Quark and gluon tubes may be a microscopic look into the ONGOING tension of both sides of the dip as it tries to
