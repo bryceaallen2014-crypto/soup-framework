@@ -73,3 +73,16 @@ C. The flash had a handedness: the first choice (rung 1) picked one twist direct
    later biases every lift. Established counterparts: a parity-odd early universe (helical magnetic fields, cosmic birefringence
    hints of ~0.3 deg). Needs a channel from that handedness into lepton/baryon number.
 Question for the user: where does the sea's handedness come from - a turning sea (A), a heavy knot (B), or the flash (C)?
+
+## Round 3 (13 Dec 2026, 19:30 CT) - B - L consistency check of the turning-twist route (S10-S10b, F-kick). Code: sea/code/bminusl.py
+Standard-Model chemical equilibrium at ~130 GeV (3 generations, one Higgs, all Yukawas and both sphalerons in equilibrium,
+hypercharge zero), with the weak sphaleron DRIVEN by the turning twist (source S):
+- With B - L = 0 exactly (H1): B = L = (72/79) S - NOT zero. The sphaleron trap (B = 28/79 (B - L), reproduced as a check when
+  S = 0) only applies when nothing drives the sphalerons; a twist still turning when sphalerons switch off leaves B frozen in.
+- Result: PASS. The turning twist needs NO hidden right-handed-neutrino ledger. Dirac neutrinos (SEA-P1b) and exact B - L (H1)
+  stay intact; the right-handed neutrinos carry nothing.
+- Consequence: the universe's lepton number EQUALS its baryon number (B - L = 0). Electrons match protons (neutral universe), so
+  the relic neutrinos must carry the rest: about the neutrons' share (helium mass fraction 0.245 -> ~12% of baryons) ~ 7e-11 per
+  photon - far below any foreseeable measurement and well inside big-bang-nucleosynthesis limits on a neutrino excess.
+Matter-excess chain now: chance-handed seed -> one twisted wall -> locked, turning twist (soft, f < ~4e10 GeV) -> drives sphalerons
+until ~130 GeV -> B = L (B - L = 0) -> same turning rotates the CMB clockwise (SEA-P5). Size: input (3.5 keV at 130 GeV).
