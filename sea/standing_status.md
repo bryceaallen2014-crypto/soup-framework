@@ -13,3 +13,8 @@
 ## Addendum 13 Dec 2026 (19:25 CT) - new standing kill line from SEA-T6 (sea/signrule_predeclared.md, commit 38e7360)
 SEA-P5 (F-kick): the CMB polarisation rotation is POSITIVE (clockwise, Planck/ACT convention), tied to matter winning.
 KILL: beta < 0 at > 5 sigma. Today: ACT+Planck joint +0.277 +- 0.057 deg - ALIVE (postdiction).
+
+## Addendum 13 Dec 2026 (20:12 CT) - SEA-P6 from SEA-T7 (sea/nukoide_predeclared.md, commit 6965732)
+SEA-P6: neutrinos in NORMAL ordering with sum = 0.0593 +- 0.0002 eV (lightest ~0.36 meV, m_beta ~8.9 meV).
+KILL: inverted ordering established at > 5 sigma, OR a cosmology-independent sum inconsistent with 0.0593 eV at > 5 sigma, OR a
+LambdaCDM-robust upper limit below 0.0587 eV (which would also exclude every normal-ordering spectrum). Today: ALIVE.
