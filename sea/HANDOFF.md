@@ -56,7 +56,8 @@ knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB
 knot" https://claude.ai/artifact/4rouMyAzyEQ6aBy3XuWwUd ; pair_creation.html "A piece and its hole" (S6: lifted piece =
 electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs 1.022 MeV)
 
-## PINNED (user, 17:39): Gyre (not used as a source until unpinned) and the matter-excess decision (a/b/c).
+## PINNED (user, 17:39): Gyre (not used as a source until unpinned). Matter excess UNPINNED 18:30 - being worked from the Sea
+   side (matter_brainstorm.md round 2: candidates A turning sea, B heavy knot, C handed flash; awaiting user).
 
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;

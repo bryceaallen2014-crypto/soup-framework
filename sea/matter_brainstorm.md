@@ -49,3 +49,27 @@ Options: (a) revise H1 - allow a Majorana lock at ~1e10-1e11 GeV; withdraw SEA-P
 Gyre's route B with its birefringence sign rule (0nubb then 1.7-3.9 meV, below next-generation reach); proton prediction P1a
 unchanged. (b) keep H1 and look for a new heavy CP-violating knot (none in hand). (c) keep H1 and record the matter excess as an
 unexplained input.
+
+## Round 2 (13 Dec 2026, 18:33 CT) - UNPINNED by the user; Gyre stays pinned. Sea + established physics only.
+### Sakharov's three conditions in Sea terms
+1. Untying must be possible: YES - the ~9 TeV sphaleron lock re-ties three knots at once (B and L change together, B - L kept).
+   Open only while the glow is hotter than ~132 GeV.
+2. Pieces and holes must behave differently (C and CP violation): PARTLY - the weak force retunes only left-handed knots (maximal
+   P violation), and CP violation is measured in mesons (kaons 1964, B mesons 2001, charm 2019) and now baryons (LHCb, Lambda_b,
+   2.45% +- 0.47%, 5.2 sigma; Nature 643, 1223, 2025). But the Standard Model amount is ~1e10 too small.
+3. The sea must be out of balance: YES - the expanding, cooling glow (S5d) and the flash (S5).
+Pieces and holes are otherwise exact mirrors: proton vs antiproton charge-to-mass equal to 16 parts per trillion (BASE 2022);
+antihydrogen falls down. So the bias must come from a HANDEDNESS in how pieces are lifted, not from different piece sizes.
+### The missing ingredient
+A handedness bias strong enough, acting while sphalerons ran (T > ~132 GeV), AND a place to park the opposite B - L share (with
+H1: the hidden right-handed neutrinos), or else sphalerons erase it (B = 28/79 (B - L)).
+### Three Sea-native candidates (each has an established counterpart)
+A. The unwinding sea (spontaneous baryogenesis, Cohen-Kaplan 1987): if the sea's twist was still turning in one direction while
+   the glow cooled, lifting a piece WITH the turn costs slightly less than lifting its hole -> more pieces. Needs the turning to
+   last through sphaleron switch-off (literature: a sustained rotation, not a single slip).
+B. Heavy knots decaying lopsidedly (Dirac leptogenesis): a heavy knot species made in the flash decays slightly more often into
+   left-handed leptons than antileptons, parking the opposite share in right-handed neutrinos. Needs a new heavy, CP-violating knot.
+C. The flash had a handedness: the first choice (rung 1) picked one twist direction for our whole patch - a cosmic handedness that
+   later biases every lift. Established counterparts: a parity-odd early universe (helical magnetic fields, cosmic birefringence
+   hints of ~0.3 deg). Needs a channel from that handedness into lepton/baryon number.
+Question for the user: where does the sea's handedness come from - a turning sea (A), a heavy knot (B), or the flash (C)?
