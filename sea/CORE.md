@@ -406,6 +406,29 @@ Reading that survives: the flash's original spin is an INTERNAL twist - the sea'
 everywhere. That has a handedness but NO direction in space (isotropy kept), and it is exactly SEA-T5's C12. "Single direction" =
 one sense of unwinding, not one axis. Its rate (~3 keV at 132 GeV) remains an input.
 
+## S10. The flash as one nucleating bubble with a rolling wavefront (user, 13 Dec 18:58; pending)
+The flash starts as a single 3D ghost particle nucleating, like a portal opening. That first dip, at those energies, makes more dips
+at an exponential rate: the calm 2D sea suddenly raised at a microscopic level releases huge energy, which makes more dips - possibly
+so fast they merge into one thing. A circular wavefront leads the growth: a single circular dip, with every new particle rolling
+down it in one direction as it becomes 3D and stable. The handedness could only have one direction, set by the way the flash grew.
+Translation (established physics) - a strong match:
+- One nucleating bubble = vacuum decay by bubble nucleation (Coleman 1977; Coleman-De Luccia 1980): a bubble of the new state
+  forms at a point and its wall races outward near light speed; the released energy heats everything (reheating). Our patch as the
+  inside of ONE bubble is a known cosmology (open-universe bubble nucleation).
+- Particles crossing the wall in one direction and picking up a handedness = WALL-SWEEPING baryogenesis (Cohen-Kaplan-Nelson
+  1991): as the wall passes, left- and right-handed particles cross it differently, building an excess that the wall leaves
+  behind. Key link: if the wall carries a TWIST across it, then at any fixed place the twist angle changes in time as the wall
+  passes - a local version of the "unwinding" SEA-T5 needs (C12 / S9), produced by the growth itself, with no spin in space.
+Caveats / constraints:
+- Direction alone is not handedness: the wall's motion gives a direction (out of balance, an arrow); a HAND needs the wall to carry
+  a twist across it (a CP-odd phase). The picture must say why the wall is twisted (S8 lopsided hill).
+- Timing: an excess made at the flash must survive later sphalerons (active until ~132 GeV): it has to be made in B - L (the hidden
+  right-handed-neutrino ledger, H1) or it is erased.
+- S5d's smooth glow applies to the later electroweak and QCD changes; the flash itself would be a SHARP (first-order) event.
+- Observable traces: one bubble -> no bubble-collision marks in the CMB (searched; none found - consistent); gravitational waves
+  from the flash's wall (frequency set by the flash's energy - likely far above current detectors); CMB rotation sign tied to
+  matter winning.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
