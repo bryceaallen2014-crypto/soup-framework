@@ -428,7 +428,7 @@ Caveats / constraints:
 - Observable traces: one bubble -> no bubble-collision marks in the CMB (searched; none found - consistent); gravitational waves
   from the flash's wall (frequency set by the flash's energy - likely far above current detectors); CMB rotation sign tied to
   matter winning.
-S10a - why the wall is twisted (brainstorm 19:05, proposed): the seed ghost particle was a helical knot (S4b) with one hand, chosen
+S10a - why the wall is twisted (brainstorm 19:05; CONFIRMED by user 19:08): the seed ghost particle was a helical knot (S4b) with one hand, chosen
 by chance. The dips it triggered formed so fast they merged into one thing (S10), so they all wrapped the SAME way as their
 neighbours - one coherent twist for the whole wall, like a magnet's domain aligning to its first grain. The hand is a chance choice
 at nucleation (spontaneous), not written into the laws: another bubble could have chosen the other hand and filled with antimatter.
