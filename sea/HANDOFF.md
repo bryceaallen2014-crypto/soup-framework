@@ -63,7 +63,8 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
    O2 short 8, O1 excluded); only C12 (turning twisted frame) reaches eta with a ~3 keV turning rate = 1e8 x H (needs input). S9 (user, 18:49): the flash's original spin - a SPATIAL spin is excluded (~28 orders vs CMB isotropy;
    rotation biases spins not matter); surviving reading: an INTERNAL twist unwinding in time (= C12, no axis). S10 (user, 18:58): flash = one nucleating
    bubble; its twisted wall sweeping past makes the twist unwind locally (wall-sweeping baryogenesis); needs the wall twisted
-   and the excess parked in B - L. Pending.
+   and the excess parked in B - L. S10 CONFIRMED (19:04); S10a proposed: wall twisted by the seed knot's chance hand, copied
+   by the merging cascade (one domain; no antimatter regions seen - consistent). Visual: sea/visuals/flash.html "The flash".
 
 ## Open questions / next steps
 1. Pressure thread CLOSED via S4j (user, 16:34): one 2D tension = gravity near knots + expansion elsewhere (inside out;

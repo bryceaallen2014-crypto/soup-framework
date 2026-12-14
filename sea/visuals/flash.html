@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The flash</title>
+<meta name="claude:search" content="An animated top-down view of one bubble growing from a single point: a twisted wavefront sweeps outward, the space behind it glows and cools, and pieces and holes settle behind the wall, with pairs annihilating in small sparks and slightly more pieces than holes surviving. Sliders set the size of the bias (exaggerated) and the seed's hand. Dark night-blue scene with a coral twisted ring, blue pieces and amber holes. Also a speculative cosmology model, a bubble-nucleation and baryogenesis illustration.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--pr:#ffc24a;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{max-width:1240px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:72ch}
+</style>
+<header><h1>The flash</h1>
+<p>One ghost particle nucleates, and the dips it triggers merge into one bubble. Its twisted wall sweeps outward. Behind it, pairs form and mostly refill, but the twist tips each lift slightly, so a few more pieces than holes are left. Our matter is that leftover.</p></header>
+<style>
+main{max-width:1240px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+#wrap{border-radius:12px;overflow:hidden;background:#071020}
+canvas{display:block;width:100%;height:auto}
+aside{display:flex;flex-direction:column;gap:14px}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ctl h3{margin:0 0 4px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.ctl h3 span{font-weight:400;color:var(--mut)}
+.ctl p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+input[type=range]{width:100%;height:32px;accent-color:var(--pr)}
+button{font:inherit;font-weight:600;color:#1a1200;background:var(--pr);border:0;border-radius:8px;min-height:44px;padding:0 16px;cursor:pointer;width:100%}
+.seg{display:flex;gap:8px}.seg button{background:#16263f;color:var(--ink);border:1px solid var(--line)}.seg button[aria-pressed=true]{background:var(--st);color:#1a0a04;border-color:var(--st)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+#stage{font-size:15px;color:var(--ink);min-height:3.2em}
+.cnt{display:flex;gap:16px;font-size:15px;margin-top:6px}.cnt b{font-weight:600}
+</style>
+<main>
+<div id="wrap"><canvas id="cv" width="1000" height="620" aria-label="Top-down view of a bubble growing from a point with a twisted wall; pieces and holes settle behind it"></canvas></div>
+<aside>
+<div class="ctl"><button id="play">Play the flash</button><p id="stage">Press Play to nucleate the first ghost particle.</p>
+<div class="cnt"><span>Pieces <b id="nP" style="color:var(--em)">0</b></span><span>Holes <b id="nH" style="color:var(--pr)">0</b></span><span>Refilled <b id="nA">0</b></span></div></div>
+<div class="ctl"><h3>Bias per lift <span id="vB"></span></h3>
+<input type="range" id="sB" min="0" max="30" value="12">
+<p>Shown exaggerated so you can see it. The real bias is about 1 extra piece per billion lifts.</p></div>
+<div class="ctl"><h3>Seed's hand</h3>
+<div class="seg"><button id="hL" aria-pressed="true">Left</button><button id="hR" aria-pressed="false">Right</button></div>
+<p>A chance choice at nucleation. The other hand gives a bubble that fills with antimatter.</p></div>
+</aside>
+</main>
+<style>
+.notes{max-width:1240px;margin:0 auto;padding:8px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h2{font-size:17px;font-weight:600;margin:0 0 4px}
+.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1240px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style>
+<section class="notes">
+<div style="border-color:var(--st)"><h2>One seed, one hand</h2><p>The first knot had a hand. The dips it set off formed so fast they merged, each wrapping like its neighbour, so the whole wall carries one twist.</p></div>
+<div style="border-color:var(--st)"><h2>The wall unwinds as it passes</h2><p>Where the wall goes by, the twist angle turns for a moment. That brief turning is what tips each lift toward a piece.</p></div>
+<div style="border-color:var(--em)"><h2>Mostly refilled</h2><p>Nearly every piece finds its hole again and leaves as light. The tiny surplus of pieces is all the matter we see.</p></div>
+<div style="border-color:var(--pr)"><h2>Kept safe</h2><p>The opposite share has to hide in the right-handed neutrinos, or later sphalerons would erase it. One bubble also means no antimatter regions inside, and none are seen.</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S8-S10a), not a simulation. Counts and bias are illustrative, not physical.</p>
+<script>
+{
+const cv=document.getElementById('cv'),c=cv.getContext('2d'),$=id=>document.getElementById(id);
+const W=1000,H=620,CX=500,CY=310,RMAX=285,DUR=9;
+let t=-1,run=false,last=0,bias=0.12,hand=1,parts=[],sparks=[],nP=0,nH=0,nA=0,acc=0,seed=1;
+const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const R=()=>t<0?0:RMAX*Math.min(1,Math.pow(t/DUR,0.6));
+function reset(){parts=[];sparks=[];nP=nH=nA=0;acc=0;seed=12345}
+function spawn(r){const a=rnd()*Math.PI*2,rr=r-6-rnd()*18,x=CX+Math.cos(a)*rr,y=CY+Math.sin(a)*rr;
+  if(rnd()<0.82){sparks.push({x,y,life:0.6});nA++;return}
+  const piece=rnd()<0.5+bias/2;const isMatter=hand>0?piece:!piece;
+  parts.push({x,y,m:isMatter});isMatter?nP++:nH++}
+function draw(){c.fillStyle='#071020';c.fillRect(0,0,W,H);
+  const r=R();
+  if(r>0){const cool=Math.min(1,t/DUR);
+    const g=c.createRadialGradient(CX,CY,0,CX,CY,r);g.addColorStop(0,`rgba(255,${Math.round(200-120*cool)},${Math.round(120-80*cool)},${0.35-0.25*cool})`);g.addColorStop(1,'rgba(255,122,77,0.04)');
+    c.fillStyle=g;c.beginPath();c.arc(CX,CY,r,0,7);c.fill();}
+  for(const p of parts){c.beginPath();c.arc(p.x,p.y,4,0,7);if(p.m){c.fillStyle='#6ec3ff';c.fill()}else{c.strokeStyle='#ffc24a';c.lineWidth=1.6;c.stroke()}}
+  for(const s of sparks){c.fillStyle=`rgba(255,243,176,${s.life/0.6})`;c.beginPath();c.arc(s.x,s.y,2+3*(1-s.life/0.6),0,7);c.fill()}
+  if(r>0&&t<DUR+0.2){c.strokeStyle='#ff7a4d';c.lineWidth=3;c.beginPath();c.arc(CX,CY,r,0,7);c.stroke();
+    const n=Math.max(8,Math.round(r/9)),ph=t*2.2*hand;c.lineWidth=2;
+    for(let k=0;k<n;k++){const a=k/n*Math.PI*2+ph*0.15,x=CX+Math.cos(a)*r,y=CY+Math.sin(a)*r,tx=-Math.sin(a),ty=Math.cos(a),nx=Math.cos(a),ny=Math.sin(a),s=hand*6;
+      c.beginPath();c.moveTo(x-nx*7-tx*s,y-ny*7-ty*s);c.lineTo(x+nx*7+tx*s,y+ny*7+ty*s);c.stroke()}}
+  if(t>=0&&t<0.6){c.fillStyle='#fff3b0';c.beginPath();c.arc(CX,CY,6+10*t,0,7);c.fill()}
+  c.font='600 17px "Hanken Grotesk",system-ui,sans-serif';c.textAlign='left';c.fillStyle='#9fb0c6';
+  c.fillText(t<0?'the calm 2D sea':'inside: our patch, glowing then cooling',20,32);
+  if(r>40&&t<DUR){c.fillStyle='#ff9a74';c.textAlign='center';c.fillText('twisted wall',CX,CY-r-14)}
+  $('nP').textContent=nP;$('nH').textContent=nH;$('nA').textContent=nA}
+const ST=[[0,'A single ghost particle nucleates: the portal opens.'],[0.6,'Each dip sets off more dips. They merge into one bubble with one twisted wall.'],[2.5,'Behind the wall, pairs form. Most refill and leave as light (sparks).'],[5,'The wall\'s passing twist tips each lift slightly: a few more pieces than holes stay.'],[DUR,'The wall has swept past. The remaining pieces and holes find each other and refill.'],[DUR+3.5,'Only the surplus is left: that is our matter. Its mirror share hides in the right-handed neutrinos.']];
+function stage(){let s=ST[0][1];for(const[a,b]of ST)if(t>=a)s=b;$('stage').textContent=s}
+function frame(now){if(!run)return;const dt=Math.min(0.05,(now-last)/1000);last=now;t+=dt;
+  if(t>0.6&&t<DUR){acc+=dt*(40+R()*0.5);while(acc>=1){spawn(R());acc--}}
+  if(t>=DUR+0.5){acc+=dt*60;while(acc>=1&&parts.some(q=>!q.m)&&parts.some(q=>q.m)){const hi=parts.findIndex(q=>!q.m),h=parts[hi];parts.splice(hi,1);const pi=parts.findIndex(q=>q.m);parts.splice(pi,1);sparks.push({x:h.x,y:h.y,life:0.6});nA++;nP--;nH--;acc--}}
+  sparks.forEach(s=>s.life-=dt);sparks=sparks.filter(s=>s.life>0);
+  if(t>=DUR+5){run=false;$('play').textContent='Play again'}
+  draw();stage();if(run)requestAnimationFrame(frame)}
+$('play').addEventListener('click',()=>{reset();t=0;run=true;last=performance.now();$('play').textContent='Playing…';requestAnimationFrame(frame)});
+$('sB').addEventListener('input',e=>{bias=+e.target.value/100;$('vB').textContent=`${(bias*100).toFixed(0)}% (exaggerated)`});
+function setHand(h){hand=h;$('hL').setAttribute('aria-pressed',h>0);$('hR').setAttribute('aria-pressed',h<0)}
+$('hL').addEventListener('click',()=>setHand(1));$('hR').addEventListener('click',()=>setHand(-1));
+$('vB').textContent=`${(bias*100).toFixed(0)}% (exaggerated)`;draw();
+}
+</script>
+</body></html>
