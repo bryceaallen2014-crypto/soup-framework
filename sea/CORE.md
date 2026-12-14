@@ -406,7 +406,7 @@ Reading that survives: the flash's original spin is an INTERNAL twist - the sea'
 everywhere. That has a handedness but NO direction in space (isotropy kept), and it is exactly SEA-T5's C12. "Single direction" =
 one sense of unwinding, not one axis. Its rate (~3 keV at 132 GeV) remains an input.
 
-## S10. The flash as one nucleating bubble with a rolling wavefront (user, 13 Dec 18:58; pending)
+## S10. The flash as one nucleating bubble with a rolling wavefront (user, 13 Dec 18:58; CONFIRMED 19:04)
 The flash starts as a single 3D ghost particle nucleating, like a portal opening. That first dip, at those energies, makes more dips
 at an exponential rate: the calm 2D sea suddenly raised at a microscopic level releases huge energy, which makes more dips - possibly
 so fast they merge into one thing. A circular wavefront leads the growth: a single circular dip, with every new particle rolling
@@ -428,6 +428,14 @@ Caveats / constraints:
 - Observable traces: one bubble -> no bubble-collision marks in the CMB (searched; none found - consistent); gravitational waves
   from the flash's wall (frequency set by the flash's energy - likely far above current detectors); CMB rotation sign tied to
   matter winning.
+S10a - why the wall is twisted (brainstorm 19:05, proposed): the seed ghost particle was a helical knot (S4b) with one hand, chosen
+by chance. The dips it triggered formed so fast they merged into one thing (S10), so they all wrapped the SAME way as their
+neighbours - one coherent twist for the whole wall, like a magnet's domain aligning to its first grain. The hand is a chance choice
+at nucleation (spontaneous), not written into the laws: another bubble could have chosen the other hand and filled with antimatter.
+Established counterpart: spontaneous symmetry breaking / domain formation. Check: within our bubble there must be NO antimatter
+regions - matter-antimatter boundaries would shine in annihilation gamma rays; none are seen, so any such domains must be at least
+as large as the observable universe (Cohen, De Rujula, Glashow 1998). Consistent: one bubble, one hand. Coexists with the small
+CP violation measured in the lab (that one IS written into the laws).
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
