@@ -45,7 +45,8 @@ barrier_brainstorm.md (three locks; H1); leak_brainstorm.md (gravity's weakness 
 1/alpha_s(grain) = 52 +- 0.8); generations_brainstorm.md (readings A overtones FAIL, C knot types FAIL, B three-fold cycle CONFIRMED - S11 proposed: Koide 2/3 =
 equal 2D (shared) and 3D (varying) shares of the square-root masses, 45 deg; leptons 45.000, up quarks 51.2, down 47.5) - S11 CONFIRMED; SEA-T7 nukoide PASS: normal ordering, sum
 0.0593 eV, lightest 0.36 meV (inverted 0.103 eV excluded by DESI); standing SEA-P6. S12 (user, 20:14): quarks = ends of open-transition channels (gluon tubes = dual-
-superconductor flux tubes); tilt +6.2 / +2.5 deg (scale-dependent ~1 deg). Pending.; em_strong_brainstorm.md (S7 proposed: a dip = trapped wave energy; strong traps itself via self-tangling
+superconductor flux tubes); tilt +6.2 / +2.5 deg (scale-dependent ~1 deg). S12 CONFIRMED. SEA-T8 tilt (fe1caf7): FAIL - tilt ratio up/down =
+   2.41-2.45 (+-3%, robust across scales) rules out charge (2), charge^2 (4), colour (1). Needs a reasoned rule for ~2.4.; em_strong_brainstorm.md (S7 proposed: a dip = trapped wave energy; strong traps itself via self-tangling
 field, EM cannot; proton 32% quark motion / 36% gluon field / 23% anomaly / 9% Higgs; glueballs must exist; awaiting user);
 twist_colour_brainstorm.md (colour shares a twist across three directions -> thirds; partial twists close
 only inside a lock = confinement; a generation balances to zero twist; awaiting user); matter_brainstorm.md (only Dirac leptogenesis survives the Sea's choices: right-handed neutrinos grip too
