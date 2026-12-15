@@ -540,7 +540,7 @@ version needs ~1.3e18 V/m; record laser 1.1e23 W/cm^2 (CoReLS 2021) is ~2e6 shor
 [CLOSED 14 Dec 18:36 as (a) via S15] fork: does a driven bridge gravitate through its carried energy (a, standard, fits S4h') or not (b, distinctive, conflicts
 with the E=mc^2 check)? Undecided.
 
-## S14b REVISED. The bridge rests in its own valley; the hill holds it (user 14 Dec 20:44; supersedes "must be fed")
+## S14b REVISED. The bridge rests in its own valley; the hill holds it (user 14 Dec 20:44; CONFIRMED 20:54; supersedes "must be fed")
 Not fed. Like rolling a ball up a hill and letting it come to rest in the valley on the other side: the bridge is a separate
 valley (a metastable state) between the calm condensate and real knots, and the barrier is what keeps it there. Energy is paid
 ONCE, to push it over; none is needed to keep it. This restores the original S4b idea (starting energy only, no constant energy).

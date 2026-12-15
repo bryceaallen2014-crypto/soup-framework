@@ -1,6 +1,6 @@
 # Bridge brainstorm (13 Dec 2026, 23:00-23:58; user-led)
 
-Status: S14, S14a, S14b CONFIRMED by the user at 23:58 (recorded in CORE.md). Gravity fork CLOSED 14 Dec 18:36 as (a) via S15 (sea/vacuum_brainstorm.md). Thread complete. REVISED 14 Dec 20:44: not fed - see section 8.
+Status: S14, S14a, S14b CONFIRMED by the user at 23:58 (recorded in CORE.md). Gravity fork CLOSED 14 Dec 18:36 as (a) via S15 (sea/vacuum_brainstorm.md). Thread complete. REVISED 14 Dec 20:44, CONFIRMED 20:54: not fed - see section 8. Open: hill height and valley depth.
 
 ## 1. The question (user, 23:00)
 Could there be a condensate made only of dips approaching the height where particles form - dips that have not taken on their
