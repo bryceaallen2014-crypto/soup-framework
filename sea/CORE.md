@@ -556,7 +556,7 @@ Landscape: calm condensate (valley) - hill - bridge (valley) - hill - real knots
   neutron-star radius measurements test the stellar version.
 - S15 unaffected: held by the barrier, the bridge is still a held difference and has weight.
 
-## S14c. Inside the condensate: the mirrored atmosphere (user 14 Dec 21:10; answers 21:17; reading PROPOSED)
+## S14c. Inside the condensate: the mirrored atmosphere (user 14 Dec 21:10; answers 21:17; CONFIRMED 21:27)
 User: the ghost is "frequencies clearing out and a single frequency beginning to twist"; knot creation is when the twist CLOSES
 THE LOOP. The bridge is part of the condensate itself. The condensate is like a mirrored atmosphere: both sides get thicker and
 stronger toward the middle before the release; like a train through the centre of the Earth, things roughly balance in the

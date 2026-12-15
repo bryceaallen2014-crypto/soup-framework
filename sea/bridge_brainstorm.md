@@ -95,3 +95,5 @@ strange quark matter: YES. Open: absolutely stable (Bodmer-Witten) or metastable
 
 ## 12. Choice (14 Dec 21:25)
 User: strange matter might be the true ground state -> option (a); watch SEA-W5 pre-registered (sea/strange_predeclared.md).
+
+## 13. S14c CONFIRMED (14 Dec 21:27); visual sea/visuals/mirrored_atmosphere.html. Bridge thread complete; optional: hill and valley estimate (would turn W5 into a prediction).

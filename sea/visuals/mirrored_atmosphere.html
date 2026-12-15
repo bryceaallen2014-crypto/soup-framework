@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the condensate</title>
+<meta name="claude:search" content="An animated cross-section through the thickness of the two dimensional universal condensate in the Sea picture: a mirrored atmosphere that thickens toward its midplane from both faces, the 3D side and the negative side. Energy pushes a dip into the layer, over a hill, and it settles at the midplane where the pulls balance like a train through the centre of the Earth; the condensate's frequencies clear out to one twisting mode (the ghost), and with a final push the twist closes into a loop and releases a piece to the 3D side and its hole to the negative side. Choose how hard to push. Side plots show the frequency spectrum, the pull that reverses at the midplane, and the hill-and-valley landscape. Also a speculative physics model.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--hg:#ffc24a;--pc:#efe9de;--ho:#b9a7ff;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{max-width:1280px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:78ch}
+.wrap{max-width:1280px;margin:0 auto;padding:8px 16px 0;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.panel{background:#071020;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.panel h2{margin:0;padding:10px 14px 4px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.panel h2 span{font-weight:400;color:var(--mut)}
+#main{height:min(66vh,600px);min-height:380px}
+.side{display:flex;flex-direction:column;gap:16px}
+.mini{height:150px}
+canvas{display:block;width:100%;height:100%}
+.bar{max-width:1280px;margin:14px auto 0;padding:0 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+@media(max-width:820px){.bar{grid-template-columns:minmax(0,1fr)}}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;color:var(--ink);background:#13233c;border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+button:hover{background:#1a2e4d}
+button[aria-pressed=true]{border-color:var(--hg);background:#2a2410}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:8px 14px}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-size:14px;font-weight:600}
+.ctl label span{font-weight:400;color:var(--mut)}
+input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
+.cap{max-width:1280px;margin:12px auto 0;padding:0 16px}
+.cap div{background:#0e1b30;border:1px solid var(--line);border-left:4px solid var(--hg);border-radius:10px;padding:12px 16px}
+.cap b{display:block;font-size:17px;margin-bottom:2px}
+.cap p{margin:0;color:var(--mut)}
+.notes{max-width:1280px;margin:0 auto;padding:20px 16px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h3{font-size:16px;font-weight:600;margin:0 0 4px}
+.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style></head><body>
+<header><h1>Inside the condensate</h1>
+<p>A cut through the thickness of the two dimensional universal condensate. It is a mirrored atmosphere: it thickens toward the middle from both faces, the 3D side above and the negative side below. Push energy in and follow it over the hill, to the balance point in the middle, and out again as a piece and its hole.</p></header>
+
+<section class="wrap">
+<div class="panel"><h2>Through the thickness <span id="stg"></span></h2><div id="main"><canvas id="cm"></canvas></div></div>
+<div class="side">
+<div class="panel"><h2>Frequencies <span>the ghost clears to one</span></h2><div class="mini"><canvas id="cs"></canvas></div></div>
+<div class="panel"><h2>Pull across the layer <span>reverses at the middle</span></h2><div class="mini"><canvas id="cf"></canvas></div></div>
+<div class="panel"><h2>Hill and valley <span>where the event sits</span></h2><div class="mini"><canvas id="cl"></canvas></div></div>
+</div>
+</section>
+
+<div class="bar">
+<div class="btns" role="group" aria-label="How hard to push"><button data-m="0">Too little</button><button data-m="1">Over the first hill</button><button data-m="2">All the way</button></div>
+<div class="ctl"><label for="sT">Timeline <span id="vT"></span></label><input type="range" id="sT" min="0" max="1000" value="0"></div>
+<div class="btns"><button id="bPlay">Play</button></div>
+</div>
+
+<div class="cap"><div><b id="cT"></b><p id="cP"></p></div></div>
+
+<section class="notes">
+<div style="border-color:var(--em)"><h3>A mirrored atmosphere</h3><p>Both faces are thin and calm; the layer gets thicker and stronger toward the middle. The 3D side (where pieces live) and the negative side (where holes live, S6) mirror each other (S14c).</p></div>
+<div style="border-color:var(--hg)"><h3>The balance in the middle</h3><p>Like a train through the centre of the Earth, the pull points toward the middle from both sides and reverses there. Something pushed over the first hill settles at the midplane and stays, with no energy going in: the bridge (S14b).</p></div>
+<div style="border-color:var(--st)"><h3>Ghost: one frequency twisting</h3><p>As the event deepens, the condensate's many frequencies clear out to one, and that one starts to twist. The twist is open: not yet a particle (S14c).</p></div>
+<div style="border-color:var(--pc)"><h3>Closing the loop</h3><p>A final push closes the twist into a loop: a real knot. Because the layer is mirrored, the release goes both ways at once: a piece out to the 3D side, its hole out to the negative side (S14a, S6).</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S14b revised, S14c), not a simulation. The thickness profile, hill heights and timings are drawn for clarity; the picture does not yet give their values. At the strong level the bridge is identified with strange / colour-superconducting quark matter (watch SEA-W5).</p>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let M=2,u=0,playing=!red,last=performance.now();
+const DUR=13;
+const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
+const lerp=(a,b,t)=>a+(b-a)*t;
+// path coordinate s: 0 calm, 1 first hill, 2 bridge valley (midplane), 3 second hill, 4 released
+function sOf(u){
+  if(M===0)return 0.75*sm(0.1,0.36,u)*(1-sm(0.4,0.62,u));
+  const toV=2*sm(0.1,0.5,u);
+  if(M===1)return toV+(u>0.5?0.04*Math.sin((u-0.5)*40):0);
+  return toV+sm(0.6,0.72,u)+sm(0.72,0.84,u);}
+function stage(s){if(M===0&&u>0.4)return u<0.62?'falling back':'calm';
+  if(s<0.05)return'calm';if(s<1)return'climbing the first hill';if(s<1.9)return'over the hill';if(s<2.1)return M===1?'resting at the midplane':'balanced at the midplane';if(s<3)return'final push';if(s<3.9)return'closing the loop';return'released';}
+function caption(s){
+  if(M===0){if(u<0.1)return['Calm','The condensate is even. Both faces are thin and quiet; the middle is thick. Energy is about to arrive on the 3D face.'];
+    if(u<0.4)return['Pushing in',"Energy presses a dip into the 3D face. It climbs the first hill, the thickening layer resisting it, but this push isn't enough to get over."];
+    return['Falling back','It never crossed the hill, so it springs back out. The energy leaves as ripples, which is light, and the frequencies return to their usual mix. Nothing is made.'];}
+  if(s<0.05)return['Calm','The condensate is even. Both faces are thin and quiet; the middle is thick. Energy is about to arrive on the 3D face.'];
+  if(s<1)return['Climbing the first hill','Energy presses a dip into the 3D face and drives it inward against the thickening layer. The frequencies start to thin out.'];
+  if(s<1.9)return['Over the hill','Past the top, the pull now points toward the middle. It rolls inward on its own, like a train dropping toward the centre of the Earth.'];
+  if(M===1)return['Resting at the midplane','It settles where the pulls from both faces balance. One frequency remains, twisting, but the twist is open: a ghost. No energy is going in, and it stays: the bridge (S14b).'];
+  if(s<2.1)return['Balanced at the midplane','The pulls from both faces cancel. One frequency remains and is twisting, but its twist is still open: the ghost, the bridge state.'];
+  if(s<3.9)return['The final push closes the loop','More energy drives it over the second hill: the open twist closes into a loop. That closing is the moment a real knot exists.'];
+  return['Released both ways','The closed loop splits along the mirror: a piece leaves through the 3D face into space, its hole leaves through the negative face. Both faces snap back and ring with ripples.'];}
+
+function fit(c){const W=c.clientWidth,H=c.clientHeight,d=Math.min(devicePixelRatio||1,2);if(c.width!==Math.round(W*d)||c.height!==Math.round(H*d)){c.width=Math.round(W*d);c.height=Math.round(H*d);}const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return[x,W,H];}
+const rho=z=>0.18+0.82*Math.pow(Math.max(0,1-z*z),1.4);
+function bandCol(z){const a=Math.abs(z),B=[110,195,255],C=[255,122,77],A=[255,194,74];// faces blue, then coral, middle amber
+  const mix=(p,q,t)=>p.map((v,i)=>v+(q[i]-v)*t);
+  if(a>0.62)return mix(C,B,sm(0.62,0.85,a));if(a>0.25)return mix(A,C,sm(0.25,0.45,a));return A;}
+function knot2(cx,x,y,r,frac,phase,col,alpha,lw,dash){
+  cx.save();cx.globalAlpha=alpha;cx.strokeStyle=col;cx.lineWidth=lw;if(dash)cx.setLineDash(dash);
+  cx.beginPath();const N=180;for(let i=0;i<=N*frac;i++){const a=i/N*Math.PI*2;const rr=2+Math.cos(3*a);const X=rr*Math.cos(2*a),Z=rr*Math.sin(2*a),Y=Math.sin(3*a);
+    const xr=X*Math.cos(phase)+Z*Math.sin(phase);const px=x+xr*r,py=y-Y*r*0.9+(-X*Math.sin(phase)+Z*Math.cos(phase))*r*0.18;i?cx.lineTo(px,py):cx.moveTo(px,py);}
+  cx.stroke();cx.restore();}
+const spec=[...Array(26)].map((_,i)=>0.35+0.6*Math.abs(Math.sin(i*2.3+1.1)*Math.cos(i*0.7)));
+
+function drawMain(s,t){const[cx,W,H]=fit($('cm'));
+  const top=H*0.22,bot=H*0.78,mid=(top+bot)/2,half=(bot-top)/2,zY=z=>mid-z*half;
+  // backgrounds
+  cx.fillStyle='#071020';cx.fillRect(0,0,W,H);cx.fillStyle='#120a20';cx.fillRect(0,bot,W,H-bot);
+  // event depth and pinch
+  const pre=Math.min(s,2),ze=1-pre/2;const pinch=M===0?s/0.75*0.35:Math.min(1,s/2);
+  const rel=Math.max(0,s-3);const relax=s>=3.9?Math.min(1,(u-0.84)/0.16):0;
+  const ex=W/2;
+  // condensate body: vertical slices coloured by density
+  const N=Math.ceil(H/3);
+  for(let i=0;i<N;i++){const y0=Math.floor(top+i*(bot-top)/N),y1=Math.floor(top+(i+1)*(bot-top)/N);const z=(mid-(y0+y1)/2)/half;const r=rho(z),c=bandCol(z);
+    cx.fillStyle=`rgba(${c[0]|0},${c[1]|0},${c[2]|0},${0.07+0.38*r})`;cx.fillRect(0,y0,W,y1-y0);}
+  // strata lines, pulled toward the event
+  const L=11;
+  for(let k=0;k<=L;k++){const z0=-1+2*k/L;const y0=zY(z0);
+    cx.beginPath();
+    for(let i=0;i<=160;i++){const x=W*i/160,dx=(x-ex)/(W*0.11);const g=Math.exp(-dx*dx);
+      let y=y0;
+      if(s<3){// toward the event depth; faces pulled inward symmetrically
+        const zEv=s<=2?ze:0;const toward=(zY(zEv)-y0)*0.32*pinch*Math.exp(-((z0-zEv)**2)/0.6);
+        const faceTop=(k===L)?half*0.5*Math.min(1,s/2)*(M===0?0.55:1):0,faceBot=(k===0&&s>=1)?-half*0.42*Math.min(1,(s-1)):0;
+        y+=g*(toward+faceTop+faceBot);}
+      else{const ring=Math.sin((Math.abs(x-ex)/(W*0.05))-u*40)*Math.exp(-Math.abs(x-ex)/(W*0.3))*(1-relax)*6*(k===0||k===L?1:0.3);y+=ring;}
+      i?cx.lineTo(x,y):cx.moveTo(x,y);}
+    cx.strokeStyle=(k===0||k===L)?'rgba(207,233,255,0.95)':'rgba(207,233,255,0.18)';cx.lineWidth=(k===0||k===L)?2:1;cx.stroke();}
+  // falling back: ripples on the 3D face
+  if(M===0&&u>0.4&&u<0.9){const a=(u-0.4)*3;for(let j=0;j<3;j++){const r=(a-j*0.15)*W*0.35;if(r>0){cx.strokeStyle=`rgba(110,195,255,${0.5*(1-a/1.6)})`;cx.beginPath();cx.ellipse(ex,top,r,8,0,Math.PI,0);cx.stroke();}}}
+  // balance arrows near the midplane
+  if(M>0&&s>1.6&&s<2.9){const a=Math.min(1,(s-1.6)/0.3);cx.strokeStyle=cx.fillStyle=`rgba(110,195,255,${0.9*a})`;cx.lineWidth=2.4;
+    for(const sg of[1,-1]){const y0=mid-sg*half*0.62,y1=mid-sg*half*0.22;cx.beginPath();cx.moveTo(ex+48,y0);cx.lineTo(ex+48,y1);cx.stroke();cx.beginPath();cx.moveTo(ex+48,y1);cx.lineTo(ex+43,y1+sg*-9);cx.lineTo(ex+53,y1+sg*-9);cx.closePath();cx.fill();}
+    cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.fillText('pulls balance',ex+58,mid+4);}
+  // ghost / knot
+  const R=Math.min(W,H)*0.042;
+  if(s<3&&s>0.05){const y=s<=2?zY(ze):mid;const frac=M===0?0.25*Math.min(1,s/0.75):lerp(0.2,0.78,Math.min(1,s/2))+(s>2?0.22*Math.min(1,s-2):0);
+    const a=M===0?0.6*Math.min(1,s/0.5):Math.min(1,s);
+    knot2(cx,ex,y,R,frac,t*1.5,'#eaf2ff',a,2.2,[5,4]);
+    if(s>2.5){knot2(cx,ex,y,R,frac,t*1.5,'#ffc24a',Math.min(1,(s-2.5)*2),2.6);}}
+  if(s>=3){const up=zY(lerp(0,1.42,Math.min(1,rel)))-0,dn=zY(-lerp(0,1.42,Math.min(1,rel)));
+    const a=1;knot2(cx,ex,up,R,1,t*1.6,'#efe9de',a,3);knot2(cx,ex,dn,R,1,-t*1.6,'#b9a7ff',a,3);
+    cx.font='600 13px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';
+    if(rel>0.3){cx.fillStyle='#efe9de';cx.fillText('piece +',ex,up-R*3.2);cx.fillStyle='#b9a7ff';cx.fillText('hole −',ex,dn+R*3.2+10);}cx.textAlign='left';}
+  // labels
+  cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.fillStyle='#9fb0c6';
+  cx.fillText('3D side',10,18);cx.fillText('negative side (holes)',10,H-10);
+  cx.fillText('face',10,top-6);cx.fillText('face',10,bot+16);cx.fillText('midplane: thickest',10,mid-6);
+  cx.setLineDash([4,6]);cx.strokeStyle='rgba(255,194,74,0.35)';cx.beginPath();cx.moveTo(0,mid);cx.lineTo(W,mid);cx.stroke();cx.setLineDash([]);
+  // incoming energy
+  if(u<0.22&&M>=0){const a=1-u/0.22;for(const sg of[-1,1]){const x=ex+sg*W*0.38*(1-u/0.22);cx.fillStyle=`rgba(255,194,74,${0.85*a})`;cx.beginPath();cx.arc(x,top-14,5,0,Math.PI*2);cx.fill();}}
+}
+function drawSpec(s){const[cx,W,H]=fit($('cs'));cx.fillStyle='#071020';cx.fillRect(0,0,W,H);
+  const n=spec.length,bw=(W-24)/n,clear=M===0?Math.min(0.35,s*0.45):(s<3.9?Math.min(1,s/2):Math.max(0,1-(u-0.84)/0.12));
+  for(let i=0;i<n;i++){const c=i===13;let h=spec[i]*(1-clear*(c?0:0.92));if(c)h=lerp(spec[i],1,clear);
+    cx.fillStyle=c&&clear>0.3?'#ffc24a':'rgba(110,195,255,0.75)';const bh=h*(H-34);cx.fillRect(12+i*bw+1,H-18-bh,bw-2,bh);}
+  cx.fillStyle='#9fb0c6';cx.font='11px "Hanken Grotesk",system-ui,sans-serif';cx.fillText('low',12,H-4);cx.textAlign='right';cx.fillText('high',W-12,H-4);cx.textAlign='left';}
+function drawForce(s){const[cx,W,H]=fit($('cf'));cx.fillStyle='#071020';cx.fillRect(0,0,W,H);
+  const x0=16,x1=W-16,ym=H/2-6,amp=H*0.3,X=z=>lerp(x0,x1,(1-z)/2);// left = 3D face, right = negative face
+  cx.strokeStyle='#22324a';cx.beginPath();cx.moveTo(x0,ym);cx.lineTo(x1,ym);cx.stroke();
+  cx.beginPath();for(let i=0;i<=100;i++){const z=1-2*i/100,F=-z*rho(z)*1.25;const y=ym+F*amp;i?cx.lineTo(X(z),y):cx.moveTo(X(z),y);}cx.strokeStyle='#6ec3ff';cx.lineWidth=2;cx.stroke();
+  cx.fillStyle='#9fb0c6';cx.font='11px "Hanken Grotesk",system-ui,sans-serif';cx.fillText('3D face',x0,H-6);cx.textAlign='center';cx.fillText('middle',(x0+x1)/2,H-6);cx.textAlign='right';cx.fillText('negative face',x1,H-6);cx.textAlign='left';
+  cx.fillText('pulls inward ↓',x0+2,ym+amp+2);cx.textAlign='right';cx.fillText('pulls inward ↑',x1-2,ym-amp+6);cx.textAlign='left';
+  if(s>0.05&&s<3){const z=s<=2?1-Math.min(s,2)/2:0;const F=-z*rho(z)*1.25;cx.fillStyle='#ffc24a';cx.beginPath();cx.arc(X(z),ym+F*amp,5,0,Math.PI*2);cx.fill();}}
+function drawLand(s){const[cx,W,H]=fit($('cl'));cx.fillStyle='#071020';cx.fillRect(0,0,W,H);
+  const V=x=>0.12+0.2*sm(0.8,1.3,x)-0.75*sm(3.1,3.9,x)+0.72*Math.exp(-(((x-1)/0.28)**2))+0.7*Math.exp(-(((x-3)/0.28)**2));
+  const lx=x=>16+(W-32)*x/4,ly=v=>H-26-v*(H-50);
+  cx.beginPath();for(let i=0;i<=160;i++){const x=4*i/160;i?cx.lineTo(lx(x),ly(V(x))):cx.moveTo(lx(x),ly(V(x)));}cx.strokeStyle='#cfe9ff';cx.lineWidth=1.8;cx.stroke();
+  cx.fillStyle='#ffc24a';cx.beginPath();cx.arc(lx(s),ly(V(s))-6,6,0,Math.PI*2);cx.fill();
+  cx.fillStyle='#9fb0c6';cx.font='11px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';
+  [['calm',0.15],['hill',1],['bridge (midplane)',2],['hill',3],['released',3.85]].forEach(([l,x])=>cx.fillText(l,lx(x),H-8));cx.textAlign='left';}
+
+document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{M=+b.dataset.m;u=0;playing=true;$('bPlay').textContent='Pause';sync();}));
+function sync(){document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.m===M)));}
+sync();
+$('bPlay').addEventListener('click',()=>{playing=!playing;if(playing&&u>=1)u=0;$('bPlay').textContent=playing?'Pause':'Play'});
+$('bPlay').textContent=playing?'Pause':'Play';
+$('sT').addEventListener('input',e=>{u=+e.target.value/1000;playing=false;$('bPlay').textContent='Play'});
+let lastCap='';
+function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;
+  if(playing){u+=dt/DUR;if(u>=1){u=1;playing=false;$('bPlay').textContent='Play'}$('sT').value=Math.round(u*1000);}
+  const t=red?0:now/1000,s=sOf(u);
+  drawMain(s,t);drawSpec(s);drawForce(s);drawLand(s);
+  const st=stage(s);$('stg').textContent=st;$('vT').textContent=st;
+  const[ct,cp]=caption(s);if(ct+cp!==lastCap){$('cT').textContent=ct;$('cP').textContent=cp;lastCap=ct+cp;}
+  requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+}
+</script>
+</body></html>
