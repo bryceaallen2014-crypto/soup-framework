@@ -623,6 +623,15 @@ zero (S16) and horizons give no thermal radiation on our side (SEA-P8) - a consi
 direction: selection favours abundant small primordial black holes (they never evaporate here) -> watch SEA-W4: a large share of
 dark matter is primordial black holes, most plausibly below ~1e17 g. Amount not estimated. See sea/selection_brainstorm.md.
 
+## S18. Sharing: plain loops share a dip, flipped loops can't (proposed 14 Dec 21:34; AWAITING USER)
+A knot is made when its open twist closes into a loop (S14c). A plain closure (frame unchanged after one turn) = whole spin =
+boson: identical knots can merge into one dip (condensates, lasers). A closure with a half flip, like a Moebius strip (frame needs
+two turns to return) = half spin = fermion: two identical ones in one dip cancel (swap = 360 deg turn = sign flip), so each needs
+its own dip (Pauli; atomic shells). Spin (how the loop closes) is separate from charge (how far the tube is wound, S6): neutrons
+and neutrinos are uncharged fermions. Flipped + flipped = plain: pairs of fermions act as bosons (Cooper pairs; helium-4 vs
+helium-3). Real match: Dirac belt trick; Finkelstein-Rubinstein (1968) topological spin-statistics. Consistent, not distinctive.
+See sea/sharing_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
