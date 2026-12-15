@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which ones hold tension?</title>
+<meta name="claude:search" content="Four side-by-side animations from the Sea picture comparing what holds tension in the condensate's EM band: a charged capacitor (taut field between moved charges, plates pulled together), a rubbed balloon (friction scrapes electrons across and builds static tension), the Casimir effect (still plates limit which passing dips fit between them: a tiny held pressure) and quantum friction (sliding plates drag the flickering dips out of step: no held tension, only drag and heat). Each has a held-tension meter. Dark night-blue style. Also physics education, static electricity, vacuum fluctuations.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--hg:#ffc24a;--el:#efe9de;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{max-width:1280px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:80ch}
+.grid{max-width:1280px;margin:0 auto;padding:12px 16px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:#071020;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card h2{margin:0;padding:10px 14px 0;font-size:17px;font-weight:600}
+.card .c{height:250px}
+canvas{display:block;width:100%;height:100%}
+.meta{padding:6px 14px 12px}
+.meta p{margin:0 0 8px;color:var(--mut);font-size:14px}
+.m{display:grid;grid-template-columns:100px 1fr 170px;gap:8px;align-items:center;font-size:13px;color:var(--mut);margin-top:4px}
+.m .b{height:10px;background:#13233c;border-radius:5px;position:relative;overflow:hidden}
+.m .b i{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
+.m output{text-align:right;color:var(--ink)}
+.sum{max-width:1280px;margin:16px auto 0;padding:0 16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:600}
+.foot{max-width:1280px;margin:0 auto;padding:12px 16px 32px;font-size:13px;color:var(--mut)}
+</style></head><body>
+<header><h1>Which ones hold tension?</h1>
+<p>The condensate's EM band only stays stretched when something holds it: fixed charges or fixed boundaries. Flickering on its own, or flickering dragged by motion, drains energy away instead of storing it.</p></header>
+<section class="grid">
+<div class="card"><h2>1. Capacitor</h2><div class="c"><canvas id="c1"></canvas></div><div class="meta">
+<p>Charges moved and held apart. The band is pulled taut between them and pulls the plates together.</p>
+<div class="m">Held tension<div class="b"><i id="h1" style="background:var(--hg)"></i></div><output>large (~10⁶ Pa)</output></div></div></div>
+<div class="card"><h2>2. Rubbed balloon (static electricity)</h2><div class="c"><canvas id="c2"></canvas></div><div class="meta">
+<p>Ordinary friction scrapes electron knots from cloth to balloon. Separated charge builds a stretch, until it sparks.</p>
+<div class="m">Held tension<div class="b"><i id="h2" style="background:var(--hg)"></i></div><output id="o2"></output></div></div></div>
+<div class="card"><h2>3. Casimir plates (still)</h2><div class="c"><canvas id="c3"></canvas></div><div class="meta">
+<p>No charge. The plates limit which passing dips fit between them, so outside pushes harder than inside: a tiny held pressure.</p>
+<div class="m">Held tension<div class="b"><i id="h3" style="background:var(--hg)"></i></div><output>tiny (~10⁻³ Pa at 1 µm)</output></div></div></div>
+<div class="card"><h2>4. Sliding plates (quantum friction)</h2><div class="c"><canvas id="c4"></canvas></div><div class="meta">
+<p>No charge, plates moving. The flickering dips in the gap are dragged out of step, so motion leaks away as heat. Nothing builds up.</p>
+<div class="m">Held tension<div class="b"><i id="h4" style="background:var(--hg)"></i></div><output>none</output></div>
+<div class="m">Drag → heat<div class="b"><i id="d4" style="background:var(--st)"></i></div><output>predicted, unmeasured</output></div></div></div>
+</section>
+<section class="sum"><table>
+<tr><th>Case</th><th>What holds the stretch</th><th>Held tension?</th><th>Sea terms</th></tr>
+<tr><td>Capacitor</td><td>Moved charges, kept apart</td><td>Yes, large</td><td>EM band pulled taut between fixed knots</td></tr>
+<tr><td>Rubbed balloon</td><td>Charges scraped across by friction</td><td>Yes, until it sparks</td><td>Knots moved by rubbing, then the band pulls taut</td></tr>
+<tr><td>Casimir plates</td><td>Fixed boundaries</td><td>Yes, tiny</td><td>Passing dips restricted: a held difference (S15)</td></tr>
+<tr><td>Quantum friction</td><td>Nothing</td><td>No: drag only</td><td>Passing dips dragged out of step; motion shed as heat</td></tr>
+</table></section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S15, S22). Sizes are not to scale: the capacitor's pull is about a billion times the Casimir pressure at the same spacing. Quantum friction between surfaces across a vacuum gap (Pendry 1997) is predicted but not yet directly measured.</p>
+<script>
+{
+const $=id=>document.getElementById(id);
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fit(c){const W=c.clientWidth,H=c.clientHeight,d=Math.min(devicePixelRatio||1,2);if(c.width!==Math.round(W*d)||c.height!==Math.round(H*d)){c.width=Math.round(W*d);c.height=Math.round(H*d);}const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);x.fillStyle='#071020';x.fillRect(0,0,W,H);return[x,W,H];}
+function knot(x,X,Y,r,ph,col,a){x.save();x.globalAlpha=a;x.strokeStyle=col;x.lineWidth=1.4;x.beginPath();for(let i=0;i<=50;i++){const t=i/50*Math.PI*2,rr=2+Math.cos(3*t),Xx=rr*Math.cos(2*t),Z=rr*Math.sin(2*t),Yy=Math.sin(3*t),xr=Xx*Math.cos(ph)+Z*Math.sin(ph);i?x.lineTo(X+xr*r,Y-Yy*r):x.moveTo(X+xr*r,Y-Yy*r);}x.stroke();x.restore();}
+function arrow(x,x0,y0,x1,y1,col){x.strokeStyle=col;x.fillStyle=col;x.lineWidth=2;x.beginPath();x.moveTo(x0,y0);x.lineTo(x1,y1);x.stroke();const a=Math.atan2(y1-y0,x1-x0);x.beginPath();x.moveTo(x1,y1);x.lineTo(x1-7*Math.cos(a-0.5),y1-7*Math.sin(a-0.5));x.lineTo(x1-7*Math.cos(a+0.5),y1-7*Math.sin(a+0.5));x.closePath();x.fill();}
+// passing dips: little rings that appear and fade
+function dips(state,x,region,maxR,dt,rate,drift){state.acc=(state.acc||0)+dt*rate;state.list=state.list||[];
+  while(state.acc>1){state.acc-=1;const r=1+Math.random()*maxR;state.list.push({x:region.x0+Math.random()*(region.x1-region.x0),y:region.y0+Math.random()*(region.y1-region.y0),r,age:0,life:0.5+Math.random()*0.6});}
+  x.save();x.beginPath();x.rect(region.x0-2,region.y0-2,region.x1-region.x0+4,region.y1-region.y0+4);x.clip();
+  for(const d of state.list){d.age+=dt;if(drift)d.x+=drift(d)*dt;const a=Math.sin(Math.PI*Math.min(1,d.age/d.life));
+    x.strokeStyle=`rgba(110,195,255,${0.55*a})`;x.lineWidth=1.2;x.beginPath();
+    if(drift){x.ellipse(d.x,d.y,d.r*(1.6),d.r*0.7,0.5,0,Math.PI*2);}else x.arc(d.x,d.y,d.r,0,Math.PI*2);x.stroke();}
+  x.restore();state.list=state.list.filter(d=>d.age<d.life);}
+// ---------- 1 capacitor ----------
+function p1(t){const[x,W,H]=fit($('c1'));const xl=W*0.34,xr=W*0.66,yt=H*0.15,yb=H*0.85;
+  x.fillStyle='rgba(110,195,255,0.12)';x.fillRect(xl,yt,xr-xl,yb-yt);
+  for(let k=0;k<7;k++){const y=yt+(yb-yt)*(k+0.5)/7;arrow(x,xr-4,y,xl+8,y,'rgba(110,195,255,0.85)');}
+  x.fillStyle='#8fa3bf';x.fillRect(xl-6,yt,6,yb-yt);x.fillRect(xr,yt,6,yb-yt);
+  for(let k=0;k<7;k++){const y=yt+(yb-yt)*(k+0.5)/7;knot(x,xl-16,y,2.6,t*2+k,'#efe9de',0.95);x.fillStyle='#ff7a4d';x.font='600 13px "Hanken Grotesk",system-ui';x.textAlign='center';x.fillText('+',xr+16,y+5);}
+  const s=1+0.08*Math.sin(t*2);for(const y of[H*0.3,H*0.7]){arrow(x,xl-60*s,y,xl-30,y,'#ffc24a');arrow(x,xr+60*s,y,xr+34,y,'#ffc24a');}
+  x.fillStyle='#9fb0c6';x.font='12px "Hanken Grotesk",system-ui';x.textAlign='center';x.fillText('EM band pulled taut',W/2,H-8);
+  $('h1').style.width='100%';}
+// ---------- 2 balloon ----------
+const B2={q:0,t:0,spark:0};
+function p2(t,dt){const[x,W,H]=fit($('c2'));B2.t+=dt;const cyc=9,ph=B2.t%cyc;
+  const rubbing=ph<5,apart=ph>=5;if(ph<dt*1.5)B2.q=0;
+  if(rubbing)B2.q=Math.min(1,B2.q+dt*0.2);
+  if(ph>8.2&&ph<8.2+dt*1.5)B2.spark=0.4;
+  if(B2.spark>0){B2.spark-=dt;if(B2.spark<=0)B2.q=0;}
+  const clothY=H*0.8,bx=W*0.5+(rubbing?Math.sin(B2.t*7)*W*0.15:0),by=apart?H*0.8-60-Math.min(1,(ph-5))*40:H*0.8-56;
+  // cloth
+  x.fillStyle='#2b3b55';x.fillRect(W*0.12,clothY,W*0.76,16);
+  const nPlus=Math.round(B2.q*10);x.fillStyle='#ff7a4d';x.font='600 12px "Hanken Grotesk",system-ui';x.textAlign='center';
+  for(let k=0;k<nPlus;k++)x.fillText('+',W*0.2+k*W*0.06,clothY+12);
+  // field lines balloon -> cloth
+  if(B2.q>0.05&&B2.spark<=0){const n=Math.round(B2.q*7);for(let k=0;k<n;k++){const xx=bx-40+80*(k+0.5)/n;x.strokeStyle=`rgba(110,195,255,${0.3+0.6*B2.q})`;x.lineWidth=1.3;x.beginPath();x.moveTo(xx,clothY);x.quadraticCurveTo(xx,(by+clothY)/2,bx+(xx-bx)*0.5,by+34);x.stroke();}}
+  // balloon
+  x.fillStyle='rgba(255,122,77,0.25)';x.strokeStyle='#ff7a4d';x.lineWidth=2;x.beginPath();x.ellipse(bx,by,42,36,0,0,Math.PI*2);x.fill();x.stroke();
+  x.beginPath();x.moveTo(bx,by+36);x.lineTo(bx-4,by+44);x.lineTo(bx+4,by+44);x.closePath();x.fillStyle='#ff7a4d';x.fill();
+  for(let k=0;k<nPlus;k++){const a=k/Math.max(1,nPlus)*Math.PI*2;knot(x,bx+28*Math.cos(a),by+24*Math.sin(a),2.2,t*2+k,'#efe9de',0.95);}
+  if(apart&&B2.q>0.3&&B2.spark<=0){arrow(x,bx,by+60,bx,by+42,'#ffc24a');x.fillStyle='#ffc24a';x.font='12px "Hanken Grotesk",system-ui';x.fillText('pulled back down',bx+70,by+56);}
+  if(B2.spark>0){x.strokeStyle='#fff';x.lineWidth=2;x.beginPath();let yy=by+36,xx=bx;x.moveTo(xx,yy);while(yy<clothY){yy+=8;xx+=(Math.random()-0.5)*14;x.lineTo(xx,yy);}x.stroke();x.fillStyle='#fff';x.fillText('spark',bx+50,by+60);}
+  x.fillStyle='#9fb0c6';x.font='12px "Hanken Grotesk",system-ui';x.fillText(rubbing?'rubbing: electron knots scraped onto the balloon':B2.spark>0?'the stretch lets go':'lifted: the field pulls them together',W/2,18);
+  $('h2').style.width=`${(B2.spark>0?0:B2.q)*70}%`;$('o2').textContent=B2.spark>0?'released':B2.q<0.05?'none yet':'building';}
+// ---------- 3 Casimir ----------
+const S3={},S3b={};
+function p3(t,dt){const[x,W,H]=fit($('c3'));const yt=H*0.12,yb=H*0.88,xl=W*0.47,xr=W*0.53,gap=xr-xl;
+  dips(S3,x,{x0:8,x1:xl-7,y0:yt,y1:yb},18,dt,red?0:40);dips(S3b,x,{x0:xr+7,x1:W-8,y0:yt,y1:yb},18,dt,red?0:40);
+  const S3c=S3.c||(S3.c={});dips(S3c,x,{x0:xl+2,x1:xr-2,y0:yt,y1:yb},gap*0.16,dt,red?0:18);
+  x.fillStyle='#8fa3bf';x.fillRect(xl-6,yt,6,yb-yt);x.fillRect(xr,yt,6,yb-yt);
+  for(const y of[H*0.35,H*0.65]){arrow(x,xl-40,y,xl-12,y,'#ffc24a');arrow(x,xr+46,y,xr+12,y,'#ffc24a');}
+  x.fillStyle='#9fb0c6';x.font='12px "Hanken Grotesk",system-ui';x.textAlign='center';
+  x.fillText('all sizes of dip outside',W*0.22,H-8);x.fillText('only small ones fit between',W/2,14);x.fillText('all sizes of dip outside',W*0.78,H-8);
+  $('h3').style.width='6%';}
+// ---------- 4 quantum friction ----------
+const S4={},HEAT=[];let heat=0;
+function p4(t,dt){const[x,W,H]=fit($('c4'));const yt=H*0.4,yb=H*0.6,mv=red?0:60;
+  // top plate moving right (texture moves), bottom still
+  x.fillStyle='#8fa3bf';x.fillRect(W*0.08,yt-10,W*0.84,10);x.fillRect(W*0.08,yb,W*0.84,10);
+  x.strokeStyle='#5b6f8c';x.lineWidth=1;for(let i=0;i<16;i++){const xx=W*0.08+((i*40+t*mv)%(W*0.84));x.beginPath();x.moveTo(xx,yt-10);x.lineTo(xx+6,yt);x.stroke();}
+  arrow(x,W*0.4,yt-26,W*0.6,yt-26,'#cfe9ff');x.fillStyle='#cfe9ff';x.font='12px "Hanken Grotesk",system-ui';x.textAlign='center';x.fillText('top plate sliding',W/2,yt-34);
+  dips(S4,x,{x0:W*0.1,x1:W*0.9,y0:yt+4,y1:yb-4},(yb-yt)*0.35,dt,red?0:30,d=>(d.y-yb)/(yt-yb)*mv*0.6);
+  arrow(x,W*0.62,yt-46,W*0.42,yt-46,'#ff7a4d');x.fillStyle='#ff7a4d';x.fillText('drag',W*0.52,yt-52);
+  if(!red&&Math.random()<dt*10)HEAT.push({x:W*0.1+Math.random()*W*0.8,y:yb+10,a:1});
+  for(const h of HEAT){h.y+=dt*30;h.x+=Math.sin(h.y*0.2)*0.4;h.a-=dt*0.7;x.fillStyle=`rgba(255,122,77,${Math.max(0,h.a)})`;x.beginPath();x.arc(h.x,h.y,2,0,7);x.fill();}
+  while(HEAT.length&&HEAT[0].a<=0)HEAT.shift();
+  x.fillStyle='#9fb0c6';x.fillText('dips dragged out of step → heat',W/2,H-8);
+  $('h4').style.width='0%';$('d4').style.width='35%';}
+let last=performance.now();
+function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;const t=red?0:now/1000;
+  p1(t);p2(t,red?0:dt);p3(t,dt);p4(t,dt);requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+}
+</script>
+</body></html>
