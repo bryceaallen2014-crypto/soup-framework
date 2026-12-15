@@ -556,6 +556,30 @@ Landscape: calm condensate (valley) - hill - bridge (valley) - hill - real knots
   neutron-star radius measurements test the stellar version.
 - S15 unaffected: held by the barrier, the bridge is still a held difference and has weight.
 
+## S14c. Inside the condensate: the mirrored atmosphere (user 14 Dec 21:10; reading PROPOSED)
+User: the ghost is "frequencies clearing out and a single frequency beginning to twist"; knot creation is when the twist CLOSES
+THE LOOP. The bridge is part of the condensate itself. The condensate is like a mirrored atmosphere: both sides get thicker and
+stronger toward the middle before the release; like a train through the centre of the Earth, things roughly balance in the
+middle (the pull reverses there) before the final push into 3D.
+Reading:
+- Thickness profile: mirror-symmetric, denser toward the midplane from both faces (3D side and the negative side, S6).
+- Landscape (S14b): calm surface -> hill (pushing into the thickening layer) -> MIDPLANE = the bridge valley, where the pulls from
+  both sides balance (the Earth's-centre point) -> second hill (final push) -> release.
+- Ghost = the spectrum narrowing to one mode that starts to twist; its twist is OPEN (partial). Release = the twist closes into a
+  loop = a real knot. Mirror symmetry suggests the release goes both ways at once: a piece to the 3D side and its hole to the
+  negative side (= S14a pair creation, S6, S8 handedness by side).
+- Why the bridge can hold (Derrick, bridge_brainstorm sec. 9): open partial twists cannot close or leave alone (as partial twists
+  close only inside a lock, twist_colour_brainstorm) - the total twist is conserved and locked in the layer: conserved charge +
+  topology. At the strong level, shared open twists = deconfined quarks paired across the medium: a colour superconductor (its
+  crystalline form is a lattice) - candidate identification bridge = strange/colour-superconducting quark matter (awaiting user).
+- Real-physics echoes: a state exactly mid-gap between particle side and hole side is a "zero mode" (Jackiw-Rebbi; Majorana
+  modes - half particle, half hole - claimed in vortex cores of some superconductors, still debated). Gravity train: the force
+  reverses at the centre and the trip time is the same for any straight tunnel.
+- "Abrupt" (user): the flash wavefront met nothing to slow it. The flash is a single nucleating bubble (S10) - abrupt by nature,
+  and with ONE bubble there are no bubble collisions, so still no phase-transition GW background (SEA-P3 safe). OPEN: does "abrupt"
+  also apply to the later electroweak and QCD steps? S5d (confirmed) and lattice QCD say those are smooth crossovers; making them
+  abrupt would put SEA-P3 at risk and would allow Witten's primordial quark nuggets.
+
 ## S15. Empty-space ripples don't weigh; held differences do (proposed 14 Dec 18:30; CONFIRMED 18:36; SEA-P7 pre-registered)
 The uniform background of passing dips in empty space pins no tension and carries no weight (S4h' passing-dip rule = S4f "only
 differences act" applied to gravity). This is the Sea's answer to why vacuum fluctuations don't curve space by ~1e120 (the

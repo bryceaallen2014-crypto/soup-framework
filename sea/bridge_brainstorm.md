@@ -83,3 +83,8 @@ Mapping to the Sea:
 
 Questions for the user: (1) does the bridge carry anything conserved (net twist, baryon number), or is it pure ghosts? (2) is the
 bridge the same thing as strange matter (QCD level), or a separate pure-condensate lump?
+
+## 10. User answers (14 Dec 21:10) -> S14c proposed in CORE
+Abrupt flash; ghost = one frequency starting to twist, knot = loop closed; bridge is part of the condensate; mirrored atmosphere
+thickening toward the middle; gravity-train balance at the midplane before the final push into 3D. Reading in CORE S14c. Open:
+(1) abrupt = flash only, or also the EW/QCD steps? (2) bridge at the strong level = colour-superconducting / strange quark matter?
