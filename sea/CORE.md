@@ -540,6 +540,14 @@ version needs ~1.3e18 V/m; record laser 1.1e23 W/cm^2 (CoReLS 2021) is ~2e6 shor
 OPEN fork: does a driven bridge gravitate through its carried energy (a, standard, fits S4h') or not (b, distinctive, conflicts
 with the E=mc^2 check)? Undecided.
 
+## S15. Empty-space ripples don't weigh; held differences do (proposed 14 Dec 18:30; AWAITING USER)
+The uniform background of passing dips in empty space pins no tension and carries no weight (S4h' passing-dip rule = S4f "only
+differences act" applied to gravity). This is the Sea's answer to why vacuum fluctuations don't curve space by ~1e120 (the
+cosmological constant problem). A vacuum DIFFERENCE held in place - by a knot (virtual energy inside matter, tested to ~1e-15),
+by plates (Casimir), or by a drive (the bridge, S14b) - gravitates normally. Standard equivalent: unimodular gravity. Removes the
+giant number; does NOT size the leftover (that stays N_edge, rung 1). Kill test: Archimedes (INFN, Sardinia) weighing held vacuum
+energy - S15 predicts the standard weight. If adopted, the bridge gravity fork closes as (a). See sea/vacuum_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

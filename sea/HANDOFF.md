@@ -60,7 +60,7 @@ only inside a lock = confinement; a generation balances to zero twist; awaiting 
 weakly to join the glow and hide the mirror lepton number; total B-L = 0; missing: heavy CP-violating knot; Gyre candidates both DEAD (lepton sector CP-free v279-282;
 mirror sector never produced v315); Gyre's working route B2 needs MAJORANA nu_R ~1e10-1e11 GeV -> CONFLICT with H1 / SEA-P1b;
 options (a) revise H1 + withdraw P1b, (b) new knot, (c) input. PINNED by user 17:39 -
-decision deferred; Gyre set aside as a source for now); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); bridge_brainstorm.md (S14/S14a/S14b CONFIRMED 23:58: internal energy makes the dip; creation by shear = string breaking; the bridge = driven supersolid-like lattice of near-threshold dips; gravity fork open); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
+decision deferred; Gyre set aside as a source for now); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); bridge_brainstorm.md (S14/S14a/S14b CONFIRMED 23:58: internal energy makes the dip; creation by shear = string breaking; the bridge = driven supersolid-like lattice of near-threshold dips; gravity fork open); vacuum_brainstorm.md (S15 PROPOSED: empty-space ripples don't weigh, held vacuum differences do = unimodular gravity; answers 'why not 1e120', not the leftover's size; kill test Archimedes; candidate SEA-P7); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
 
 ## Visuals (sea/visuals/, published as artifacts; auto-turn off by default per user)
 knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB ; space_around_knot.html "Space around the
