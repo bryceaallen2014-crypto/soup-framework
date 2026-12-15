@@ -639,6 +639,21 @@ Held or lingering dips keep their pull. Clause tested: "collectively the passing
 the grain as cutoff and Standard Model fields: SEA-T10 FAIL - bosons and fermions nearly cancel (N_eff = 4 vs 166 needed), G
 predicted ~40x too strong. That clause is demoted to an open idea pending the user (sea/inducedG_result.md).
 
+## S22. The lifted sheet and its signature (user 15 Dec 15:41-16:18; CONFIRMED 16:18)
+Below threshold, a field lifts ALL the passing dips in a region together: their bases overlap, so the region is one connected,
+lifted sheet of ghosts (the EM band strained). The overlapping ghosts interact - the vacuum becomes nonlinear (Euler-Heisenberg
+1936): light scatters off light (seen: ATLAS/CMS, 2017-19), the strained region acts as a faint lens, and it becomes BIREFRINGENT:
+light wiggling along the field and across it travel at slightly different speeds (ratio 7:4 in the standard theory), the
+difference growing as field squared (Delta n ~ 4e-23 at 1e9 V/m or 2.5 T). This is the measurable signature of the lifted sheet.
+Tests: PVLAS (lab, ~20 yr, reached within ~7-10x of the predicted value, not yet detected); neutron-star / magnetar polarization
+(RX J1856.5-3754 optical, 2016; IXPE 4U 0142+61, 2022) consistent with it. The interaction adds only ~1e-4 (E/E_c)^2 to the field
+energy, so the weight stays the held field energy (P7). A knot forms only when a region L = 2mc^2/(eE) clears to one twisting
+frequency (S14c): ~2 dip-widths at threshold, ~100 at 2%, ~2e9 (0.8 mm) in a real capacitor - why the Schwinger rate
+e^(-pi E_c/E) is exponential. The Sea currently takes the standard Euler-Heisenberg amount; a Sea-specific deviation would be a test.
+Worked example: a capacitor at the material limit (~1e9 V/m, ~1e-9 of threshold): plates pulled together at ~44 atm (field-line
+tension = energy density), field emission and X-rays from the plates' own shallow-hill knots, vacuum birefringence at PVLAS level,
+no vacuum pairs. Visual: sea/visuals/capacitor.html.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
