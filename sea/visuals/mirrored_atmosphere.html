@@ -65,6 +65,7 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 <div style="border-color:var(--em)"><h3>A mirrored atmosphere</h3><p>Both faces are thin and calm; the layer gets thicker and stronger toward the middle. The 3D side (where pieces live) and the negative side (where holes live, S6) mirror each other (S14c).</p></div>
 <div style="border-color:var(--hg)"><h3>The balance in the middle</h3><p>Like a train through the centre of the Earth, the pull points toward the middle from both sides and reverses there. Something pushed over the first hill settles at the midplane and stays, with no energy going in: the bridge (S14b).</p></div>
 <div style="border-color:var(--st)"><h3>Ghost: one frequency twisting</h3><p>As the event deepens, the condensate's many frequencies clear out to one, and that one starts to twist. The twist is open: not yet a particle (S14c).</p></div>
+<div style="border-color:var(--ho)"><h3>Rooted below, seen here</h3><p>The negative side is filled and lies under all of 3D space. A hole is a missing piece in it; as neighbours shift in, the gap travels, and we see it in 3D as the antiparticle, moving on its own, not trailing the particle. Semiconductor holes work the same way.</p></div>
 <div style="border-color:var(--pc)"><h3>Closing the loop</h3><p>A final push closes the twist into a loop: a real knot. Because the layer is mirrored, the release goes both ways at once: a piece out to the 3D side, its hole out to the negative side (S14a, S6).</p></div>
 </section>
 <p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S14b revised, S14c), not a simulation. The thickness profile, hill heights and timings are drawn for clarity; the picture does not yet give their values. At the strong level the bridge is identified with strange / colour-superconducting quark matter (watch SEA-W5).</p>
@@ -74,7 +75,7 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 const $=id=>document.getElementById(id);
 const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let M=2,u=0,playing=!red,last=performance.now();
-const DUR=13;
+const DUR=16;
 const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
 const lerp=(a,b,t)=>a+(b-a)*t;
 // path coordinate s: 0 calm, 1 first hill, 2 bridge valley (midplane), 3 second hill, 4 released
@@ -95,7 +96,8 @@ function caption(s){
   if(M===1)return['Resting at the midplane','It settles where the pulls from both faces balance. One frequency remains, twisting, but the twist is open: a ghost. No energy is going in, and it stays: the bridge (S14b).'];
   if(s<2.1)return['Balanced at the midplane','The pulls from both faces cancel. One frequency remains and is twisting, but its twist is still open: the ghost, the bridge state.'];
   if(s<3.9)return['The final push closes the loop','More energy drives it over the second hill: the open twist closes into a loop. That closing is the moment a real knot exists.'];
-  return['Released both ways','The closed loop splits along the mirror: a piece leaves through the 3D face into space, its hole leaves through the negative face. Both faces snap back and ring with ripples.'];}
+  if(u<0.86)return['Released both ways','The closed loop splits along the mirror: a piece leaves through the 3D face into space, its hole leaves through the negative face into the filled side. Both faces snap back and ring with ripples.'];
+  return['Going their own ways','The electron flies off through 3D space. The hole travels through the filled negative side, which lies under all of space, as neighbouring pieces shift into the gap. We see that moving gap here in 3D as a positron, heading the opposite way. Neither follows the other.'];}
 
 function fit(c){const W=c.clientWidth,H=c.clientHeight,d=Math.min(devicePixelRatio||1,2);if(c.width!==Math.round(W*d)||c.height!==Math.round(H*d)){c.width=Math.round(W*d);c.height=Math.round(H*d);}const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return[x,W,H];}
 const rho=z=>0.18+0.82*Math.pow(Math.max(0,1-z*z),1.4);
@@ -146,10 +148,28 @@ function drawMain(s,t){const[cx,W,H]=fit($('cm'));
     const a=M===0?0.6*Math.min(1,s/0.5):Math.min(1,s);
     knot2(cx,ex,y,R,frac,t*1.5,'#eaf2ff',a,2.2,[5,4]);
     if(s>2.5){knot2(cx,ex,y,R,frac,t*1.5,'#ffc24a',Math.min(1,(s-2.5)*2),2.6);}}
-  if(s>=3){const up=zY(lerp(0,1.42,Math.min(1,rel)))-0,dn=zY(-lerp(0,1.42,Math.min(1,rel)));
-    const a=1;knot2(cx,ex,up,R,1,t*1.6,'#efe9de',a,3);knot2(cx,ex,dn,R,1,-t*1.6,'#b9a7ff',a,3);
+  // the filled negative side: a row of pieces with (after release) one moving gap
+  const seaY=bot+(H-bot)*0.5,sp=16,trav=M===2?sm(0.84,0.98,u):0,gapOn=M===2&&s>=3.9;
+  const gapX=ex-trav*W*0.32;
+  for(let x=sp/2;x<W;x+=sp){if(gapOn&&Math.abs(x-gapX)<sp/2)continue;cx.fillStyle='rgba(185,167,255,0.35)';cx.beginPath();cx.arc(x,seaY,3,0,Math.PI*2);cx.fill();}
+  if(gapOn){cx.strokeStyle='rgba(185,167,255,0.9)';cx.lineWidth=1.5;cx.beginPath();cx.arc(Math.round((gapX-sp/2)/sp)*sp+sp/2,seaY,5,0,Math.PI*2);cx.stroke();}
+  if(s>=3){const k=Math.min(1,rel),up=zY(lerp(0,1.5,k)),dn=zY(-lerp(0,1.0,k));
+    const exUp=ex+trav*W*0.32;
+    knot2(cx,exUp,up,R,1,t*1.6,'#efe9de',1,3);
+    // the hole knot sinks into the filled side and becomes the gap
+    const holeA=1-sm(0.84,0.88,u);if(holeA>0.01)knot2(cx,ex,lerp(dn,seaY,sm(0.8,0.86,u)),R,1,-t*1.6,'#b9a7ff',holeA,3);
     cx.font='600 13px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';
-    if(rel>0.3){cx.fillStyle='#efe9de';cx.fillText('piece +',ex,up-R*3.2);cx.fillStyle='#b9a7ff';cx.fillText('hole −',ex,dn+R*3.2+10);}cx.textAlign='left';}
+    if(rel>0.3){cx.fillStyle='#efe9de';cx.fillText(trav>0.05?'electron (piece)':'piece +',exUp,up+R*2.4+14);
+      if(holeA>0.3){cx.fillStyle='#b9a7ff';cx.fillText('hole −',ex,dn+R*3.2+10);}}
+    if(trav>0.02){const a=Math.min(1,trav*4);
+      // what we see in 3D: the positron, above the travelling gap
+      knot2(cx,gapX,up,R,1,-t*1.6,'#b9a7ff',a,3);
+      cx.fillStyle=`rgba(185,167,255,${a})`;cx.fillText('positron: the hole, seen in 3D',gapX,up+R*2.4+14);
+      cx.setLineDash([3,5]);cx.strokeStyle=`rgba(185,167,255,${0.55*a})`;cx.lineWidth=1.2;cx.beginPath();cx.moveTo(gapX,up+R*2.4+22);cx.lineTo(gapX,seaY-8);cx.stroke();cx.setLineDash([]);
+      cx.fillStyle=`rgba(185,167,255,${0.9*a})`;cx.fillText('the gap travels: neighbours shift in',gapX,seaY+22);
+      // direction arrows
+      cx.fillStyle=`rgba(239,233,222,${a})`;cx.fillText('→',exUp+R*3.4,up+5);cx.fillStyle=`rgba(185,167,255,${a})`;cx.fillText('←',gapX-R*3.4,up+5);}
+    cx.textAlign='left';}
   // labels
   cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.fillStyle='#9fb0c6';
   cx.fillText('3D side',10,18);cx.fillText('negative side (holes)',10,H-10);
