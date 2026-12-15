@@ -37,6 +37,7 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 .notes{max-width:1280px;margin:0 auto;padding:20px 16px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
 .notes div{border-top:3px solid var(--line);padding-top:10px}
 .notes h3{font-size:16px;font-weight:600;margin:0 0 4px}.notes p{margin:0;font-size:15px;color:var(--mut)}
+.ro{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0 0;font-size:13px}.ro dt{color:var(--mut)}.ro dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
 .foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
 </style></head><body>
 <header><h1>Climbing the hill and clicking into place</h1>
@@ -71,13 +72,26 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 </aside></div>
 </section>
 
+<section class="sec">
+<h2>3. AC near threshold: noticeable pull before knots</h2>
+<p>A capacitor gap driven with AC, in a perfect vacuum. The held field energy weighs (E = mc²), rising as the field squared; the rate of knots popping out rises exponentially. Between them is a window where the gap pulls measurably but almost no knots form.</p>
+<div class="grid">
+<div class="panel" id="cC" style="height:min(48vh,400px);min-height:300px"><canvas id="cc"></canvas></div>
+<aside>
+<div class="ctl"><h3>Peak field <span id="vF"></span></h3><input type="range" id="sF" min="0" max="1000" value="200">
+<div class="panel" style="height:130px;margin-top:8px"><canvas id="cg"></canvas></div>
+<dl class="ro"><dt>Field</dt><dd id="oF"></dd><dt>Energy / cm³</dt><dd id="oU"></dd><dt>Weight / cm³</dt><dd id="oW"></dd><dt>Knots / mm³·s</dt><dd id="oR"></dd></dl>
+<p id="pF"></p></div>
+</aside></div>
+</section>
+
 <section class="notes">
 <div style="border-color:var(--mg)"><h3>The pull follows the energy</h3><p>Every bit of held energy weighs (E = mc², S4h′). Climbing adds energy, so the pull rises; it peaks at the top; after the click the extra leaves as light, so the knot settles lighter. The settle is what the Sea's E = mc² check measured (Rainville 2005).</p></div>
 <div style="border-color:var(--hg)"><h3>What is exponential</h3><p>Not the pull, but the chance of getting over. Below the top, a dip almost never completes; near it, completions suddenly become common, and occasionally a dip tunnels through early. The rate goes like e^(−π × threshold ÷ drive), as in Schwinger pair creation.</p></div>
 <div style="border-color:var(--em)"><h3>Passing dips</h3><p>A dip that falls back returns its energy, so over time its pull averages out (S15, S21). Only held energy counts.</p></div>
 <div style="border-color:var(--st)"><h3>Why gravity hides</h3><p>Between two electrons, gravity is about 2×10⁻⁴³ of the electric force. It only matches it for knots near 10¹⁸ GeV, around the Sea's grain. Below that, the attraction of any single knot is unnoticeable; it shows only when huge numbers of knots add up, as in planets and stars.</p></div>
 </section>
-<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S4h′, S14a, S14c, S15, S21). In panel 1 the hill's height (15% above the knot's rest energy) is illustrative; the exponential completion rate uses the Schwinger form. Panel 2 uses real constants: ratio = (m / M_Planck)² / α, with M_Planck = 1.22×10¹⁹ GeV and α = 1/137.</p>
+<p class="foot">Panel 3: Schwinger rate (m⁴c⁵/4π³ħ⁴)·f²·e^(−π/f) per volume per time, leading term; energy density ½ε₀E², threshold 1.32×10¹⁸ V/m (85.8 g per mm³ at threshold). A perfect vacuum is assumed: any stray fast particle would start a cascade at far weaker fields. A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S4h′, S14a, S14c, S15, S21). In panel 1 the hill's height (15% above the knot's rest energy) is illustrative; the exponential completion rate uses the Schwinger form. Panel 2 uses real constants: ratio = (m / M_Planck)² / α, with M_Planck = 1.22×10¹⁹ GeV and α = 1/137.</p>
 
 <script>
 {
@@ -176,9 +190,56 @@ function drawB(){const W=cb.clientWidth,H=cb.clientHeight,d=Math.min(devicePixel
   // current
   const lr=Math.log10(ratio(10**logM));cy.fillStyle='#ffc24a';cy.beginPath();cy.arc(X(logM),Y(lr),7,0,Math.PI*2);cy.fill();}
 function sup(e){return String(e).split('').map(c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]).join('')}
+
+// ---------- ----------
+const EC=1.32e18,UC=7.71e24,AS=4.70e54;// V/m, J/m3, pairs per m3 per s at threshold
+const rate=f=>f<=0?0:AS*f*f*Math.exp(-Math.PI/f);
+const wcm3=f=>UC*f*f/8.988e16*1e-6*1e3;// grams per cm3
+let F=0.02;const FMAX=0.1;
+function lg(v){return v>0?Math.log10(v):-999}
+function fmtSci(v,u){if(v===0)return'0 '+u;if(v<1e-3||v>=1e4){const[m,e]=v.toExponential(1).split('e');return `${m}×10${sup(+e)} ${u}`.trim();}return `${v.toPrecision(3)} ${u}`.trim()}
+function setF(){F=FMAX*(+$('sF').value/1000);$('vF').textContent=`${(F*100).toFixed(2)}% of threshold`;
+  const r=rate(F)*1e-9,u=UC*F*F*1e-6,w=wcm3(F);
+  $('oF').textContent=fmtSci(F*EC,'V/m');$('oU').textContent=`${fmtSci(u,'J')} ≈ ${fmtSci(u/4.184e15,'Mt TNT')}`;$('oW').textContent=fmtSci(w,'g');
+  $('oR').textContent=r<1e-30?'essentially none':fmtSci(r,'');
+  $('pF').textContent=w<0.09?'Below lab-measurable pull (smallest measured: ~90 mg), and no knots: the gap just holds strained field.':r<1e-3?'In the window: the gap pulls like a measurable weight, yet essentially no knots form.':r<1e6?'First knots: pairs begin to pop out, switching on exponentially.':'Explosive: the gap fills with pairs and boils into pair plasma.';}
+$('sF').addEventListener('input',setF);setF();
+const cc=$('cc'),cz=cc.getContext('2d');
+function drawC(){const W=cc.clientWidth,H=cc.clientHeight,d=Math.min(devicePixelRatio||1,2);if(cc.width!==Math.round(W*d)||cc.height!==Math.round(H*d)){cc.width=Math.round(W*d);cc.height=Math.round(H*d);}
+  cz.setTransform(d,0,0,d,0,0);cz.fillStyle='#071020';cz.fillRect(0,0,W,H);
+  const L=58,R=W-20,T=20,B=H-44,ylo=-20,yhi=35,X=f=>L+(R-L)*f/FMAX,Y=v=>B-(B-T)*(Math.max(ylo,Math.min(yhi,v))-ylo)/(yhi-ylo);
+  // window: from measurable weight to first knots
+  const fw=Math.sqrt(0.09/wcm3(1)),fk=(()=>{let lo=0.005,hi=0.1;for(let i=0;i<60;i++){const m=(lo+hi)/2;if(rate(m)*1e-9<1)lo=m;else hi=m;}return(lo+hi)/2})();
+  cz.fillStyle='rgba(255,194,74,0.13)';cz.fillRect(X(fw),T,X(fk)-X(fw),B-T);
+  cz.fillStyle='#ffc24a';cz.font='12px "Hanken Grotesk",system-ui,sans-serif';cz.textAlign='center';cz.fillText('the window',(X(fw)+X(fk))/2,T+14);
+  cz.strokeStyle='#22324a';cz.lineWidth=1;cz.fillStyle='#9fb0c6';cz.font='11px "Hanken Grotesk",system-ui,sans-serif';
+  for(let e=-20;e<=35;e+=10){cz.beginPath();cz.moveTo(L,Y(e));cz.lineTo(R,Y(e));cz.stroke();cz.textAlign='right';cz.fillText(`10${sup(e)}`,L-6,Y(e)+4);}
+  for(let k=0;k<=10;k+=2){cz.textAlign='center';cz.fillText(`${k}%`,X(k/100),B+16);}
+  cz.fillText('peak field, % of threshold',(L+R)/2,B+34);
+  // curves
+  const curve=(fn,col,lab,lx)=>{cz.strokeStyle=col;cz.lineWidth=2.2;cz.beginPath();let st=false;for(let i=1;i<=300;i++){const f=FMAX*i/300,v=lg(fn(f));if(v<ylo){st=false;continue;}const x=X(f),y=Y(v);st?cz.lineTo(x,y):cz.moveTo(x,y);st=true;}cz.stroke();
+    cz.fillStyle=col;cz.textAlign='left';const v=lg(fn(lx));cz.fillText(lab,X(lx)+6,Y(v)-8);};
+  curve(f=>rate(f)*1e-9,'#efe9de','knots per mm³ per second',0.045);
+  curve(f=>wcm3(f),'#c08bff','weight of 1 cm³ of gap (grams)',0.07);
+  cz.strokeStyle='rgba(255,122,77,0.6)';cz.setLineDash([4,5]);cz.beginPath();cz.moveTo(L,Y(lg(0.09)));cz.lineTo(R,Y(lg(0.09)));cz.stroke();cz.setLineDash([]);
+  cz.fillStyle='#ff7a4d';cz.textAlign='right';cz.fillText('smallest weight whose pull has been measured (~90 mg)',R-4,Y(lg(0.09))+14);
+  // marker
+  cz.strokeStyle='#ffc24a';cz.lineWidth=1.5;cz.beginPath();cz.moveTo(X(F),T);cz.lineTo(X(F),B);cz.stroke();}
+const cg=$('cg'),cq=cg.getContext('2d');let sparks=[],sAcc=0;
+function drawG(t,dt){const W=cg.clientWidth,H=cg.clientHeight,d=Math.min(devicePixelRatio||1,2);if(cg.width!==Math.round(W*d)||cg.height!==Math.round(H*d)){cg.width=Math.round(W*d);cg.height=Math.round(H*d);}
+  cq.setTransform(d,0,0,d,0,0);cq.fillStyle='#071020';cq.fillRect(0,0,W,H);const ph=Math.sin(t*2*Math.PI*0.6),e2=ph*ph;// energy pulses at twice the AC frequency
+  const lev=Math.min(1,F/0.05);cq.fillStyle=`rgba(110,195,255,${0.05+0.5*lev*e2})`;cq.fillRect(0,0,W,H);
+  cq.fillStyle='#8fa3bf';cq.fillRect(4,8,5,H-16);cq.fillRect(W-9,8,5,H-16);
+  cq.strokeStyle='rgba(207,233,255,0.8)';cq.lineWidth=1.2;
+  for(let k=0;k<6;k++){const cx0=20+(W-40)*(k+0.5)/6,amp=Math.min(H*0.35,lev*H*0.4)*Math.abs(ph);cq.beginPath();for(let i=0;i<=20;i++){const xx=cx0-14+i*1.4,yy=H/2+amp*Math.exp(-(((i-10)/4)**2));i?cq.lineTo(xx,yy):cq.moveTo(xx,yy);}cq.stroke();}
+  const r=rate(F)*1e-9;const vis=r<1e-3?0:Math.min(40,3*Math.log10(r*1e3));sAcc+=vis*dt*Math.abs(ph);
+  while(sAcc>1){sAcc-=1;sparks.push({x:14+Math.random()*(W-28),y:10+Math.random()*(H-20),a:1});}
+  for(const sp of sparks){sp.a-=dt*2.5;cq.fillStyle=`rgba(239,233,222,${Math.max(0,sp.a)})`;cq.beginPath();cq.arc(sp.x-3,sp.y,2,0,7);cq.fill();cq.fillStyle=`rgba(185,167,255,${Math.max(0,sp.a)})`;cq.beginPath();cq.arc(sp.x+3,sp.y,2,0,7);cq.fill();}
+  sparks=sparks.filter(sp=>sp.a>0);
+  cq.fillStyle='#9fb0c6';cq.font='11px "Hanken Grotesk",system-ui,sans-serif';cq.fillText('gap: glow pulses at 2× the AC frequency',12,H-4);}
 // ---------- loop ----------
 function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;const t=red?0:now/1000;
-  step(dt);drawA(t);drawB();
+  step(dt);drawA(t);drawB();drawC();drawG(red?0:t,dt);
   const E=V(x);bar('mE',E,1.2);$('oE').textContent=E.toFixed(2);bar('mP',E,1.2);$('oP').textContent=E.toFixed(2);
   const L=phase==='click'?HILL*Math.min(1,tt*3):0;bar('mL',L,0.2);$('oL').textContent=(phase==='click'||phase==='settled')?HILL.toFixed(2):'0.00';
   bar('mK',made,Math.max(10,made));$('oK').textContent=made;
