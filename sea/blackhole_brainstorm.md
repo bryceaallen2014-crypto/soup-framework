@@ -1,6 +1,6 @@
 # Black hole brainstorm: vortex shafts and new bubbles (14 Dec 2026, 19:02-19:13; user-led; on paper)
 
-Status: S17 PROPOSED; user answered Q1 (beam drains the hole) and Q2 (Hawking radiation only at the tip, after nucleation) at 19:19. Timing answered 19:29 (random, set by frequency matching; small holes too). Awaiting confirmation; candidate SEA-P8 / SEA-W3.
+Status: S17 PROPOSED; user answered Q1 (beam drains the hole) and Q2 (Hawking radiation only at the tip, after nucleation) at 19:19. Timing answered 19:29 (random, set by frequency matching; small holes too). S17 CONFIRMED 19:30; SEA-P8 and SEA-W3 pre-registered (sea/blackhole_predeclared.md). Thread complete.
 
 ## User's picture
 - 19:02: a black hole is a region whose tension grows beyond what the condensate's 2D ledger can account for. The dip grows so

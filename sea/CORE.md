@@ -557,7 +557,7 @@ wanders over cosmic time (mean zero, size ~ critical density), uniform across th
 as LCDM (Zwane-Afshordi-Sorkin 2018). Costs: free order-one amplitude; one random history; replaces watch W1. See
 sea/rung1_brainstorm.md.
 
-## S17. Black holes are vortex shafts out of the bubble; new universes inherit with small changes (user 14 Dec 19:02-19:13; PROPOSED)
+## S17. Black holes are vortex shafts out of the bubble; new universes inherit with small changes (user 14 Dec 19:02-19:29; CONFIRMED 19:30; SEA-P8 + SEA-W3 pre-registered)
 A black hole is a region whose tension exceeds the condensate's 2D ledger (holographic bound; area never shrinks, GW250114). The
 dip becomes a vortex shaft so tight that ghost particles form but cannot fit inside (an empty vortex core), and a beam of energy
 and information tunnels straight out of the bubble, unseen from inside. Where the beam's tip meets 2D information at a matching

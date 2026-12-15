@@ -31,3 +31,8 @@ SEA-W2 (watch): dark energy WANDERS over cosmic time - mean zero over long times
 can change - and is the SAME across the sky (no direction dependence; CMB isotropy). Watch, not a kill line, until the order-one
 amplitude is fixed from the picture. Would strain W2: a dark energy shown to be exactly constant to high precision over a wide
 redshift range, or dark energy that differs by direction on the sky.
+
+## Addendum 14 Dec 2026 (19:30 CT) - SEA-P8 and SEA-W3 from S17 (sea/blackhole_predeclared.md)
+SEA-P8: no Hawking evaporation into our bubble (kill: >= 5 sigma primordial-hole final burst or Hawking radiation from a real
+hole). Status: ALIVE (no burst detected in searches to date; no real-hole Hawking radiation detected).
+SEA-W3 (watch): black holes vanish at random, mass-independent, silently, mean time >> 10 Gyr. Status: WATCH (no vanishing seen).
