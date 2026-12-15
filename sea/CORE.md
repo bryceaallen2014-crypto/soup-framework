@@ -556,7 +556,7 @@ Landscape: calm condensate (valley) - hill - bridge (valley) - hill - real knots
   neutron-star radius measurements test the stellar version.
 - S15 unaffected: held by the barrier, the bridge is still a held difference and has weight.
 
-## S14c. Inside the condensate: the mirrored atmosphere (user 14 Dec 21:10; reading PROPOSED)
+## S14c. Inside the condensate: the mirrored atmosphere (user 14 Dec 21:10; answers 21:17; reading PROPOSED)
 User: the ghost is "frequencies clearing out and a single frequency beginning to twist"; knot creation is when the twist CLOSES
 THE LOOP. The bridge is part of the condensate itself. The condensate is like a mirrored atmosphere: both sides get thicker and
 stronger toward the middle before the release; like a train through the centre of the Earth, things roughly balance in the
@@ -579,6 +579,13 @@ Reading:
   and with ONE bubble there are no bubble collisions, so still no phase-transition GW background (SEA-P3 safe). OPEN: does "abrupt"
   also apply to the later electroweak and QCD steps? S5d (confirmed) and lattice QCD say those are smooth crossovers; making them
   abrupt would put SEA-P3 at risk and would allow Witten's primordial quark nuggets.
+
+ANSWERS (user 14 Dec 21:17): (1) Only the FLASH was abrupt; electroweak interactions are surface-level 3D effects (S5d smooth
+crossovers stand; QCD step unchanged) -> one bubble, no collisions, SEA-P3 safe; no primordial quark nuggets. (2) YES: at the
+strong level the bridge IS colour-superconducting / strange quark matter. The Sea therefore inherits strange matter's tests:
+compact-star masses and radii (HESS J1731-347 candidate, NICER), strangelets in cosmic rays (AMS-02) and from mergers (CTA gamma
+rays). Lumps can form only in stars and mergers (no nuggets from the early universe). Open: is it the TRUE ground state of
+baryonic matter (lower than iron per baryon; Bodmer-Witten) or only metastable (held by its hill, found in star cores)?
 
 ## S15. Empty-space ripples don't weigh; held differences do (proposed 14 Dec 18:30; CONFIRMED 18:36; SEA-P7 pre-registered)
 The uniform background of passing dips in empty space pins no tension and carries no weight (S4h' passing-dip rule = S4f "only

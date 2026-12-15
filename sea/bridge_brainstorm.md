@@ -88,3 +88,7 @@ bridge the same thing as strange matter (QCD level), or a separate pure-condensa
 Abrupt flash; ghost = one frequency starting to twist, knot = loop closed; bridge is part of the condensate; mirrored atmosphere
 thickening toward the middle; gravity-train balance at the midplane before the final push into 3D. Reading in CORE S14c. Open:
 (1) abrupt = flash only, or also the EW/QCD steps? (2) bridge at the strong level = colour-superconducting / strange quark matter?
+
+## 11. Answers (14 Dec 21:17)
+Flash abrupt only (EW = surface 3D effects; crossovers stand; SEA-P3 safe). Bridge at the strong level = colour-superconducting /
+strange quark matter: YES. Open: absolutely stable (Bodmer-Witten) or metastable? -> decides the standing watch's form.
