@@ -17,3 +17,4 @@ Layer order (S5b, confirmed): EM / atoms on top (rung 6) -> strong lock (rung 4)
 Reading of the ladder so far: going up from the sea is a sequence of symmetry breakings, each at a threshold, each splitting off new
 faces (forces) and new dips (particles). This matches the user's "pole through the water": one thing, different faces on each side.
 Next: rung 1 - what makes a perfectly symmetric sea pick one state, and what does that choice predict?
+Rung 1 progress (14 Dec 18:50): the patch's size N_edge is explained to an order-one factor by S16 (dark energy = the grains' everpresent fluctuation, ~1/(age in Planck times)^2); S15 explains the zero. Open: the order-one factor, and what picked the state.

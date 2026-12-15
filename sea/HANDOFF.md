@@ -39,7 +39,7 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 - STANDING PREDICTIONS pre-registered (sea/standing_predictions.md): SEA-P1 (no proton decay; Dirac neutrinos / no 0nubb),
   SEA-P2 (transverse-only GWs), SEA-P3 (no phase-transition GW background), SEA-P4 (electron Higgs grip = SM), watch SEA-W1
   (constant dark energy vs DESI). Status log: sea/standing_status.md (check 1, 13 Dec: all ALIVE; P3 at risk from
-  PTA phase-transition fits at 2-3 sigma; W1 under pressure from DESI 2.8-4.2 sigma).
+  PTA phase-transition fits at 2-3 sigma; W1 under pressure from DESI 2.8-4.2 sigma). UPDATE 14 Dec: SEA-P7 added (held vacuum energy weighs normally, Archimedes); W1 RETIRED 18:50 -> watch SEA-W2 (dark energy wanders, uniform across the sky; S16).
 - (earlier note) Candidate standing predictions: SEA-P1 (barrier H1, sea/barrier_brainstorm.md): no proton decay
   (tau ~1e43-1e48 yr) and Dirac neutrinos (no neutrinoless double-beta decay). SEA-P2 (S4f): no breathing / longitudinal
   gravitational-wave modes.
@@ -97,7 +97,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).
-5. Rung 1: the sea's first choice - rung1_brainstorm.md (14 Dec 18:39): Volovik condensate route gives the ZERO and Lambda ~ H^2 (small because old) but pure form ruled out; N_edge = (age in Planck times)^2 x O(1); user 18:45: settled after the flash + rare large fluctuations -> S16 PROPOSED: leftover = grains' everpresent fluctuation (Sorkin), right size 1/(t0/t_P)^2 with O(1) factor; dark energy wanders; replaces W1 if adopted. 5a. Bridge gravity fork CLOSED (a) via S15. Possible test: string-breaking tension (~1 GeV/fm) from the lock wall (pre-register first). 6. Particle list vs S0a. 7. Refresh summary doc and map.
+5. Rung 1: the sea's first choice - rung1_brainstorm.md (14 Dec 18:39): Volovik condensate route gives the ZERO and Lambda ~ H^2 (small because old) but pure form ruled out; N_edge = (age in Planck times)^2 x O(1); user 18:45: settled after the flash + rare large fluctuations -> S16 CONFIRMED 18:50: leftover = grains' everpresent fluctuation (Sorkin), right size 1/(t0/t_P)^2 with O(1) factor; dark energy wanders; W1 RETIRED -> watch SEA-W2 (wandering, uniform dark energy). Open: fix the order-one factor from the grain. 5a. Bridge gravity fork CLOSED (a) via S15. Possible test: string-breaking tension (~1 GeV/fm) from the lock wall (pre-register first). 6. Particle list vs S0a. 7. Refresh summary doc and map.
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and

@@ -22,3 +22,12 @@ LambdaCDM-robust upper limit below 0.0587 eV (which would also exclude every nor
 ## Addendum 14 Dec 2026 (18:36 CT) - SEA-P7 from S15 (sea/vacuumweight_predeclared.md)
 SEA-P7: a held vacuum-energy difference weighs normally, kappa_vac = 1 (Archimedes, INFN). Kill: kappa_vac ~ 0, excluded from 1 at
 >= 5 sigma. Not distinctive (standard expectation identical). Status: PENDING (no result published).
+
+## Addendum 14 Dec 2026 (18:50 CT) - W1 RETIRED, replaced by SEA-W2 (from S16, CONFIRMED 18:50)
+SEA-W1 (constant dark energy) is RETIRED: S16 says the leftover wanders. The original W1 text stays unchanged in
+standing_predictions.md (hashed). It was a watch, not a kill line, and it was already under pressure (DESI DR2 + CMB + SNe 2.8-4.2
+sigma for evolving dark energy) - recorded honestly as a change of picture, not as a pass.
+SEA-W2 (watch): dark energy WANDERS over cosmic time - mean zero over long times, size ~ the critical density at each epoch, sign
+can change - and is the SAME across the sky (no direction dependence; CMB isotropy). Watch, not a kill line, until the order-one
+amplitude is fixed from the picture. Would strain W2: a dark energy shown to be exactly constant to high precision over a wide
+redshift range, or dark energy that differs by direction on the sky.

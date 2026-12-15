@@ -548,7 +548,7 @@ by plates (Casimir), or by a drive (the bridge, S14b) - gravitates normally. Sta
 giant number; does NOT size the leftover (that stays N_edge, rung 1). Kill test: Archimedes (INFN, Sardinia) weighing held vacuum
 energy - S15 predicts the standard weight. Bridge gravity fork CLOSED as (a) (14 Dec 18:36): a driven bridge is a held difference and has weight. See sea/vacuum_brainstorm.md.
 
-## S16. The leftover is the grains' everpresent fluctuation (user answer 14 Dec 18:45; reading proposed; AWAITING USER)
+## S16. The leftover is the grains' everpresent fluctuation (user answer 14 Dec 18:45; CONFIRMED 18:50; W1 retired -> SEA-W2)
 After the flash the condensate settled (mean vacuum energy zero, S15; Volovik), the main change being creation at the wave front;
 rare large fluctuations across the whole structure continue. Reading: dark energy = the residual fluctuation of the condensate's
 discrete grains, Lambda ~ +-1/sqrt(N4) (N4 = grains in the past 4-volume) ~ (t_P/t)^2 ~ H^2 - the right size today (1.5e-122 vs

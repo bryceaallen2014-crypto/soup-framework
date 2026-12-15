@@ -64,4 +64,5 @@ many flashes: not answered.
 - Costs: (1) the order-one amplitude is a free parameter unless the Sea fixes it (grain count / grain size); (2) we see only one
   random history, so tests are statistical; (3) conflicts with standing watch W1 (constant dark energy) - W1 is a watch, not a
   kill line, and would be replaced; DESI DR2's hint of evolving dark energy points the same way, but that hint is not settled.
-- Proposed S16 (awaiting user).
+- S16 CONFIRMED by the user 14 Dec 18:50. W1 retired, replaced by watch SEA-W2 (wandering, uniform dark energy).
+- Rung 1 status: zero explained (S15); size today explained to an order-one factor (~1.9). Open: fix the factor from the grain.
