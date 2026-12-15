@@ -1,6 +1,6 @@
 # Black hole brainstorm: vortex shafts and new bubbles (14 Dec 2026, 19:02-19:13; user-led; on paper)
 
-Status: S17 PROPOSED (awaiting user). Two questions open (beam energy source; Hawking radiation). No test yet.
+Status: S17 PROPOSED; user answered Q1 (beam drains the hole) and Q2 (Hawking radiation only at the tip, after nucleation) at 19:19. Open: nucleation timing. No test yet.
 
 ## User's picture
 - 19:02: a black hole is a region whose tension grows beyond what the condensate's 2D ledger can account for. The dip grows so
@@ -39,3 +39,29 @@ Status: S17 PROPOSED (awaiting user). Two questions open (beam energy source; Ha
 - Drain rate (if (b)) vs A0620-00 / XTE J1118+480.
 - Selection: are our constants near a maximum of black-hole production? Needs the Sea's own reason for which changes matter
   (e.g. heaviest neutron star, star-formation efficiency). Fix the rule before looking (SEA-T2 lesson).
+
+## User answers (14 Dec 19:19)
+"The beam's energy would come from the black hole's mass. As the joined dip diameter spreads out, the inside dip grows deeper until
+it becomes infinitely long and narrow. Hawking radiation would spill out of the tip once nucleation happened, nothing before. The
+energy in the shaft would roughly equal the black hole's mass, concentrated to a single almost infinitely small point. Because the
+frequencies of that region would be slightly different, the radiation would be slightly different - fairly incomprehensible to us."
+-> Q1 = (b): the beam drains the hole. Q2: Hawking radiation comes out at the TIP (new bubble side), only after nucleation.
+
+## Matches
+- Ever-lengthening shaft: the inside of a black hole keeps getting longer - its interior volume grows steadily with time
+  (Christodoulou & Rovelli 2015). The central point = the singularity.
+- All the mass reaching the tip then crossing into a new bubble = "Planck star" / black-to-white-hole bounce (Rovelli & Vidotto
+  2014), but with the bounce opening into a new bubble instead of back into ours.
+
+## The conflict this creates
+If the shaft holds ~ the hole's whole mass and that mass leaves at nucleation, the hole disappears from our bubble at that moment.
+Black holes are observed with their full mass (orbits, LIGO), so for every hole we see nucleation has NOT happened yet. Needs:
+nucleation time >> age of the universe (13.8 Gyr) for stellar and larger holes. Options: (i) a slow build-up (e.g. scaling like
+M^2 in Planck times as in the Planck-star bounce, ~1e24 yr for a solar mass, or the Hawking time M^3, ~1e67 yr); (ii) the mass
+stays counted here while the shaft is attached, and leaves all at once at nucleation. Either way: the hole vanishes suddenly at the
+end, with its radiation going to the new bubble, not ours.
+
+## Possible distinctive signature
+Standard physics: small primordial black holes (~5e14 g) should be finishing Hawking evaporation now, ending in a gamma-ray burst
+(searched for; none seen). Sea (S17): their radiation spills into the new bubble -> they would vanish SILENTLY. Weak test alone
+(no bursts is also what you get if no primordial holes exist), but a clear difference of principle.

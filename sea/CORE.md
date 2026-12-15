@@ -563,8 +563,9 @@ dip becomes a vortex shaft so tight that ghost particles form but cannot fit ins
 and information tunnels straight out of the bubble, unseen from inside. Where the beam's tip meets 2D information at a matching
 frequency, a new bubble nucleates; the match is imperfect, so the new universe's matter and physics differ slightly (Smolin's
 cosmological natural selection; draining-bathtub vortex analogue). Our own flash (S10) would then be seeded by a parent's beam:
-inherited state, with the mismatch as the chance part (S10a reread). OPEN: does the beam's energy come out of the hole's mass
-(testable: A0620-00, XTE J1118+480) or is it new? Does the hole also give off Hawking radiation? See sea/blackhole_brainstorm.md.
+inherited state, with the mismatch as the chance part (S10a reread). ANSWERED 19:19: the beam's energy comes from the hole's mass (shaft holds ~ the whole mass at its tip); Hawking radiation spills
+out of the tip into the new bubble only after nucleation. Needs nucleation time >> 13.8 Gyr for observed holes. OPEN: timing. See
+sea/blackhole_brainstorm.md.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
