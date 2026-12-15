@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What a knot really looks like</title>
+<meta name="claude:search" content="A more realistic 3D picture of a particle-knot in the Sea picture: not a rope but a texture, where every point of space holds a direction on a 2D sphere and the knot is the way 3D space wraps around that sphere (a hopfion, from the Hopf map). Thousands of small arrows coloured by direction, linked loops of same-direction points that cannot be pulled apart, presets from the simplest wrap to a trefoil-type knot, a quantum shimmer, a slice view, and a probe-resolution slider that shrinks it to the point-like particle colliders actually see. Dark night-blue scene. Also a speculative physics model, topology, skyrmion, Hopf fibration.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--hg:#ffc24a;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{max-width:1280px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:78ch}
+main{max-width:1280px;margin:0 auto;padding:8px 16px 0;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px}
+@media(max-width:880px){main{grid-template-columns:minmax(0,1fr)}}
+#stage{position:relative;height:min(72vh,680px);min-height:380px;border-radius:12px;overflow:hidden;background:#050b16;touch-action:none;cursor:grab;border:1px solid var(--line)}
+#stage canvas{display:block;width:100%;height:100%}
+#hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--mut);pointer-events:none}
+#read{position:absolute;left:12px;top:10px;font-size:13px;color:var(--ink);background:rgba(14,27,48,.85);border:1px solid var(--line);border-radius:8px;padding:6px 10px;max-width:70%;pointer-events:none}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut)}
+aside{display:flex;flex-direction:column;gap:12px}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.ctl h3{margin:0 0 4px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.ctl h3 span{font-weight:400;color:var(--mut)}
+.ctl p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.tg label{font:inherit;font-size:14px;color:var(--ink);background:#13233c;border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:40px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.seg button[aria-pressed=true]{border-color:var(--hg);background:#2a2410}
+.tg{display:flex;flex-wrap:wrap;gap:6px}
+#dir{width:100%;height:150px;display:block}
+.notes{max-width:1280px;margin:0 auto;padding:20px 16px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h3{font-size:16px;font-weight:600;margin:0 0 4px}
+.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style></head><body>
+<header><h1>What a knot really looks like</h1>
+<p>Not a rope. At every point of space the condensate holds one direction, a point on a 2D sphere. A knot is the way 3D space wraps around that 2D sphere so that it can't be unwrapped. Arrows show the direction at each point; the coloured loops join points that share a direction, and every pair is linked.</p></header>
+<main>
+<div id="stage"><div id="read"></div><div id="hint">drag to turn, scroll or pinch to zoom</div><div id="load">Loading the 3D scene…</div></div>
+<aside>
+<div class="ctl"><h3>Knot type</h3>
+<div class="seg" id="kt"><button data-p="1" data-q="1">Simplest wrap</button><button data-p="2" data-q="1">Doubled</button><button data-p="3" data-q="2">Trefoil-type</button></div>
+<p id="pKt"></p></div>
+<div class="ctl"><h3>Probe resolution <span id="vRes"></span></h3>
+<input type="range" id="sRes" min="0" max="100" value="100"><p id="pRes"></p></div>
+<div class="ctl"><h3>Show</h3>
+<div class="tg">
+<label><input type="checkbox" id="tArr" checked>Arrows</label>
+<label><input type="checkbox" id="tLoops" checked>Linked loops</label>
+<label><input type="checkbox" id="tSlice">Slice only</label>
+<label><input type="checkbox" id="tShim">Quantum shimmer</label>
+</div></div>
+<div class="ctl"><h3>The 2D sphere of directions</h3><canvas id="dir"></canvas>
+<p>Centre: pointing up (the knot's core). Edge: pointing down (calm condensate far away). Around the ring: the colours of the loops.</p></div>
+</aside>
+</main>
+<section class="notes">
+<div style="border-color:var(--hg)"><h3>2D information in 3D</h3><p>Each point of 3D space carries a value from a 2D surface, a direction on a sphere. Hopf (1931) found that 3D space can wrap onto a 2D sphere in a way that cannot be undone; the number of times the loops link is the knot's unchangeable charge. Physicists call such a texture a hopfion.</p></div>
+<div style="border-color:var(--em)"><h3>Why it isn't a rope</h3><p>Nothing in the picture is a tube. The "knot" lives in how the direction turns from place to place. Its loops are like contour lines on a map: they mark where the field points one way, and those contours are what knot and link.</p></div>
+<div style="border-color:var(--st)"><h3>What colliders see</h3><p>Turn the probe resolution down. Below the knot's size it shrinks to a point carrying only its charge and spin. Real electrons look exactly like that down to about 10⁻¹⁸ m, so a Sea electron's texture must be smaller still.</p></div>
+<div style="border-color:var(--mut)"><h3>Not a fixed shape</h3><p>Quantum mechanics means the texture is not one definite arrangement but a spread of them. The shimmer gives a flavour of that: the wrapping and its linking number stay fixed while the details jitter.</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S0a, S6, S13, S14c), built from the Hopf map and its rational generalisations (hopfions; Faddeev–Niemi knot solitons; Skyrme's twisted-field model of the proton). Not a solution of any particular field equation; sizes are not to scale.</p>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let P=1,Q=1,res=1,shim=false;
+const RK=1.6; // knot scale
+// field direction n(r) from the rational Hopf map (Z1^P, Z2^Q)
+function field(x,y,z,out){x/=RK;y/=RK;z/=RK;const r2=x*x+y*y+z*z,d=1+r2;
+  const a1=2*x/d,b1=2*y/d,a2=2*z/d,b2=(r2-1)/d; // Z1=a1+ib1, Z2=a2+ib2
+  let w1r=1,w1i=0,w2r=1,w2i=0;
+  for(let i=0;i<P;i++){const t=w1r*a1-w1i*b1;w1i=w1r*b1+w1i*a1;w1r=t;}
+  for(let i=0;i<Q;i++){const t=w2r*a2-w2i*b2;w2i=w2r*b2+w2i*a2;w2r=t;}
+  const m1=w1r*w1r+w1i*w1i,m2=w2r*w2r+w2i*w2i,N=m1+m2||1e-12;
+  // W1*conj(W2)
+  const cr=w1r*w2r+w1i*w2i,ci=w1i*w2r-w1r*w2i;
+  out[0]=2*cr/N;out[1]=2*ci/N;out[2]=(m1-m2)/N;return out;}
+// colour for a direction: hue = azimuth, centre (up) amber, edge (down) dark blue
+const tmpC={r:0,g:0,b:0};
+function dirCol(n){const az=Math.atan2(n[1],n[0]),h=(az/(2*Math.PI)+1)%1,up=(n[2]+1)/2;
+  const c=hsl(h,0.75,0.5);const lo=[0.06,0.12,0.25],hi=[1,0.76,0.29];
+  const eq=1-Math.abs(n[2]);// equator gets the hue
+  for(const[i,k]of[[0,'r'],[1,'g'],[2,'b']]){const base=lo[i]+(hi[i]-lo[i])*up;tmpC[k]=base*(1-eq)+c[i]*eq;}return tmpC;}
+function hsl(h,s,l){const f=n=>{const k=(n+h*12)%12,a=s*Math.min(l,1-l);return l-a*Math.max(-1,Math.min(k-3,9-k,1))};return[f(0),f(8),f(4)]}
+function pKt(){$('pKt').textContent=P===1&&Q===1?'Every pair of same-direction loops links once. Linking number 1: the simplest knot.':P===2?'The wrap goes round twice: loops wind round each other twice. Linking number 2.':'Each same-direction loop is itself a trefoil knot, and they all link. Linking number 6.';}
+function setRes(){res=+$('sRes').value/100;const E=0.2*Math.pow(10,res*4);// 0.2 to 2000 GeV
+  const fm=0.1973/E;$('vRes').textContent=E<1?`${(E*1000).toFixed(0)} MeV`:E<1000?`${E.toPrecision(3)} GeV`:`${(E/1000).toFixed(1)} TeV`;
+  $('pRes').textContent=res<0.35?`Resolves ~${fm.toPrecision(2)} fm: far bigger than the knot. You see a point with only its charge and spin, which is what real colliders see of an electron.`:res<0.75?`Resolves ~${fm.toPrecision(2)} fm: structure starting to show through the blur.`:'Hypothetical full resolution, far beyond any collider: the texture itself.';}
+// direction-sphere legend
+function drawDir(){const c=$('dir'),W=c.clientWidth,H=c.clientHeight,d=Math.min(devicePixelRatio||1,2);c.width=W*d;c.height=H*d;const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);
+  const R=Math.min(W,H)/2-8,cx=W/2,cy=H/2,img=x.createImageData(Math.ceil(2*R*d),Math.ceil(2*R*d));
+  for(let j=0;j<img.height;j++)for(let i=0;i<img.width;i++){const u=(i/img.width)*2-1,v=(j/img.height)*2-1,rr=Math.hypot(u,v);if(rr>1)continue;
+    const th=rr*Math.PI,az=Math.atan2(v,u),n=[Math.sin(th)*Math.cos(az),Math.sin(th)*Math.sin(az),Math.cos(th)];const col=dirCol(n),k=(j*img.width+i)*4;
+    img.data[k]=col.r*255;img.data[k+1]=col.g*255;img.data[k+2]=col.b*255;img.data[k+3]=255;}
+  x.putImageData(img,(cx-R)*d,(cy-R)*d);x.setTransform(d,0,0,d,0,0);
+  x.strokeStyle='#22324a';x.beginPath();x.arc(cx,cy,R,0,Math.PI*2);x.stroke();
+  x.fillStyle='#e9eef6';x.font='11px "Hanken Grotesk",system-ui,sans-serif';x.textAlign='center';x.fillText('up',cx,cy+4);x.fillStyle='#9fb0c6';x.fillText('down',cx,cy+R+8>H?cy+R-4:cy+R+8);}
+
+const st=$('stage');let three=null;
+if(!window.THREE){$('load').textContent='The 3D library could not load.';}
+else{$('load').remove();
+  const R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));st.appendChild(R.domElement);
+  const S=new THREE.Scene();S.background=new THREE.Color(0x050b16);
+  S.add(new THREE.AmbientLight(0xffffff,0.65));const dl=new THREE.DirectionalLight(0xffffff,0.7);dl.position.set(3,6,5);S.add(dl);
+  const cam=new THREE.PerspectiveCamera(40,1,0.05,100);
+  // arrows
+  const L=2.6*RK,NG=15,sp=2*L/(NG-1),pts=[];
+  for(let i=0;i<NG;i++)for(let j=0;j<NG;j++)for(let k=0;k<NG;k++){const x=-L+i*sp,y=-L+j*sp,z=-L+k*sp;if(x*x+y*y+z*z<L*L*1.02)pts.push([x,y,z]);}
+  const cone=new THREE.ConeGeometry(0.06,0.24,8);cone.translate(0,0.06,0);
+  const arrows=new THREE.InstancedMesh(cone,new THREE.MeshLambertMaterial(),pts.length);S.add(arrows);
+  const M4=new THREE.Matrix4(),Qt=new THREE.Quaternion(),UP=new THREE.Vector3(0,1,0),V=new THREE.Vector3(),SC=new THREE.Vector3(),POS=new THREE.Vector3(),COL=new THREE.Color();
+  const n=[0,0,0];
+  // loops (preimages)
+  const loopGroup=new THREE.Group();S.add(loopGroup);
+  const NL=6,LP=900,loops=[];
+  for(let k=0;k<NL+1;k++){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(LP*6),3));
+    const m=new THREE.LineBasicMaterial({color:0xffffff,transparent:true,opacity:0.95,depthWrite:false});const line=new THREE.LineSegments(g,m);loopGroup.add(line);loops.push(line);}
+  // fuzzy point (what a probe sees)
+  const blobTex=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,230,180,1)');g.addColorStop(0.25,'rgba(255,194,74,0.7)');g.addColorStop(1,'rgba(110,195,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c)})();
+  const blob=new THREE.Sprite(new THREE.SpriteMaterial({map:blobTex,transparent:true,depthWrite:false}));S.add(blob);
+  function solveBeta(c){// a^(2P)/(a^(2P)+b^(2Q)) = c, a=cos beta, b=sin beta
+    let lo=0,hi=Math.PI/2;for(let i=0;i<50;i++){const m=(lo+hi)/2,a=Math.cos(m),b=Math.sin(m),f=Math.pow(a,2*P)/(Math.pow(a,2*P)+Math.pow(b,2*Q));if(f>c)lo=m;else hi=m;}return(lo+hi)/2;}
+  function buildLoops(jit){
+    const targets=[];for(let k=0;k<NL;k++)targets.push([0,k*2*Math.PI/NL]);targets.push([0.8,0]);// equator ring + one near the core
+    targets.forEach(([nz,phi],k)=>{const c=(1+nz)/2,beta=solveBeta(c),a=Math.cos(beta),b=Math.sin(beta);
+      const arr=loops[k].geometry.attributes.position.array;let cnt=0;const span=2*Math.PI*P,Rmax=2.9*RK;let prev=null;
+      for(let i=0;i<LP;i++){const u=span*i/(LP-1),psi2=u,psi1=(phi+Q*u)/P;
+        const X1=a*Math.cos(psi1),X2=a*Math.sin(psi1),X3=b*Math.cos(psi2),X4=b*Math.sin(psi2);
+        const den=1-X4;let x=X1/den*RK,y=X2/den*RK,z=X3/den*RK;
+        if(jit){x+=jit*Math.sin(i*0.05+k+performance.now()/400);y+=jit*Math.cos(i*0.07+k*2+performance.now()/530);}
+        const cur=[x,z,y],ok=Math.hypot(x,y,z)<Rmax;
+        if(prev&&ok&&prev.ok){arr.set(prev.p,cnt*3);arr.set(cur,cnt*3+3);cnt+=2;}
+        prev={p:cur,ok};}
+      loops[k].geometry.setDrawRange(0,cnt);
+      loops[k].geometry.attributes.position.needsUpdate=true;loops[k].geometry.computeBoundingSphere();
+      const col=k<NL?dirCol([Math.cos(phi),Math.sin(phi),0]):dirCol([0.6,0,0.8]);loops[k].material.color.setRGB(col.r,col.g,col.b);});}
+  let rx=0.45,ry=0.6,dist=11,drag=null,pinch=null;
+  st.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};st.setPointerCapture(e.pointerId);st.style.cursor='grabbing'});
+  st.addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-drag.x)*0.008;rx=Math.max(-1.45,Math.min(1.45,rx+(e.clientY-drag.y)*0.006));drag={x:e.clientX,y:e.clientY}});
+  st.addEventListener('pointerup',()=>{drag=null;st.style.cursor='grab'});
+  st.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(4,Math.min(24,dist*(1+e.deltaY*0.001)))},{passive:false});
+  st.addEventListener('touchmove',e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)dist=Math.max(4,Math.min(24,dist*pinch/d));pinch=d;drag=null}},{passive:true});
+  st.addEventListener('touchend',()=>{pinch=null});
+  const ro=new ResizeObserver(()=>{const w=st.clientWidth,h=st.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(st);
+  function updateArrows(t){
+    const slice=$('tSlice').checked,vis=Math.min(1,Math.max(0,(res-0.3)/0.45));
+    pts.forEach((p,i)=>{field(p[0],p[2],p[1],n);// world y is the field's z axis
+      let nx=n[0],ny=n[1],nz=n[2];
+      if(shim){const a=0.35*(0.5+0.5*nz);nx+=a*Math.sin(t*3.1+i*1.7);ny+=a*Math.cos(t*2.7+i*2.3);nz+=a*0.5*Math.sin(t*2.3+i*0.9);const m=Math.hypot(nx,ny,nz);nx/=m;ny/=m;nz/=m;}
+      V.set(nx,nz,ny).normalize();Qt.setFromUnitVectors(UP,V);
+      const up=(nz+1)/2,inSlice=!slice||Math.abs(p[1])<sp*0.6;
+      const s=inSlice?(slice?(0.35+1.1*Math.pow(up,0.7))*1.3:(0.18+1.05*Math.pow(up,1.6)))*vis:0;SC.set(s,s,s);POS.set(p[0],p[1],p[2]);M4.compose(POS,Qt,SC);arrows.setMatrixAt(i,M4);
+      const c=dirCol([nx,ny,nz]),dim=slice?1:0.35+0.65*up;COL.setRGB(c.r*dim,c.g*dim,c.b*dim);arrows.setColorAt(i,COL);});
+    arrows.instanceMatrix.needsUpdate=true;if(arrows.instanceColor)arrows.instanceColor.needsUpdate=true;}
+  let built='';
+  three={frame(t){
+    const key=P+','+Q+(shim?'s':'');if(shim||key!==built){buildLoops(shim?0.05:0);built=key;}
+    arrows.visible=$('tArr').checked;loopGroup.visible=$('tLoops').checked&&!$('tSlice').checked;
+    const vis=Math.min(1,Math.max(0,(res-0.3)/0.45));loops.forEach(l=>{l.material.opacity=0.95*vis;l.visible=vis>0.02;});
+    updateArrows(t);
+    const bv=1-vis;blob.visible=bv>0.01;blob.material.opacity=bv;const bs=0.6+2.5*(1-res);blob.scale.set(bs,bs,1);
+    $('read').textContent=res<0.35?'At this resolution: a point-like particle. Only charge and spin show.':res<0.75?'Blurred: the wrapping starts to show.':`Linking number ${P*Q}: ${P===1&&Q===1?'every pair of coloured loops links once':P===2?'loops wind round each other twice':'each loop is a trefoil, and all of them link'}.`;
+    cam.position.set(dist*Math.cos(rx)*Math.sin(ry),dist*Math.sin(rx),dist*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,0,0);
+    R.render(S,cam);}};
+}
+document.querySelectorAll('#kt button').forEach(b=>b.addEventListener('click',()=>{P=+b.dataset.p;Q=+b.dataset.q;sync();}));
+function sync(){document.querySelectorAll('#kt button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.p===P&&+b.dataset.q===Q)));pKt();}
+$('sRes').addEventListener('input',setRes);$('tShim').addEventListener('change',e=>{shim=e.target.checked});
+sync();setRes();drawDir();addEventListener('resize',drawDir);
+function loop(now){const t=red?0:now/1000;if(three)three.frame(t);requestAnimationFrame(loop);}
+requestAnimationFrame(loop);
+}
+</script>
+</body></html>
