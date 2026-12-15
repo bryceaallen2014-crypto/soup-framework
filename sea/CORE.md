@@ -564,8 +564,9 @@ and information tunnels straight out of the bubble, unseen from inside. Where th
 frequency, a new bubble nucleates; the match is imperfect, so the new universe's matter and physics differ slightly (Smolin's
 cosmological natural selection; draining-bathtub vortex analogue). Our own flash (S10) would then be seeded by a parent's beam:
 inherited state, with the mismatch as the chance part (S10a reread). ANSWERED 19:19: the beam's energy comes from the hole's mass (shaft holds ~ the whole mass at its tip); Hawking radiation spills
-out of the tip into the new bubble only after nucleation. Needs nucleation time >> 13.8 Gyr for observed holes. OPEN: timing. See
-sea/blackhole_brainstorm.md.
+out of the tip into the new bubble only after nucleation. Timing (19:29): beam moves at gravity's speed; nucleation happens when frequencies outside the
+bubble match - random to us, any mass (small holes vanish silently too). Reading: no Hawking evaporation into our bubble; holes
+vanish at random with mean time >> 10 Gyr. Candidates SEA-P8 / SEA-W3. See sea/blackhole_brainstorm.md.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
