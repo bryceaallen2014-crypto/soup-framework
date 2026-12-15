@@ -55,3 +55,31 @@ what keeps it there." -> S14b REVISED in CORE: the bridge is its own valley (met
 - Consequence for the costs: the energy per mm^3 is a one-time creation cost stored in the lump, not a running cost.
 - Loopholes discussed 14 Dec (lower thresholds in graphene/semiconductors, dynamically assisted pair creation, speed via crystals
   and laser collisions, resonant cavities, supercritical Z>173 nuclei) remain ways to REACH the hill more cheaply.
+
+## 9. Strange-matter comparison (14 Dec 20:56; on paper, nothing pre-registered)
+Strange quark matter (SQM; Bodmer 1971, Witten 1984, Farhi-Jaffe 1984): roughly equal up, down and strange quarks in one bag, with
+possibly lower energy per baryon than iron -> it could be the true ground state of baryonic matter; ordinary nuclei survive only
+because converting needs many simultaneous weak decays (a hill). Status: open after ~40 years.
+- Evidence: HESS J1731-347's central object, M = 0.77 (+0.20/-0.17) solar masses, R = 10.4 km (Doroshenko et al. 2022) - lighter
+  than supernova models allow for a neutron star (~1.17), proposed as a strange star; contested (the mass depends on atmosphere and
+  distance modelling). AMS-01 had one Z=2, 16.5 GeV candidate event; no confirmed strangelet in cosmic rays, moon soil or colliders.
+  Future: CTA gamma rays from HESS J1731-347; AMS-02.
+- Strangelets have also been revived as dark matter (Di Clemente et al. 2025).
+
+Mapping to the Sea:
+- SQM is MERGED REAL KNOTS (real quarks, carries baryon number): the bag = one merged dip. The bridge (S14b) is conjoined GHOSTS.
+  Same key property (a self-held valley behind a hill), different content.
+- Bookkeeping point: a lump of pure ghosts carries no conserved charge. Derrick's theorem: a static lump made only of a field, with
+  no conserved charge and no topology, cannot be stable in 3D - it shrinks or spreads. Real self-held lumps escape it by (i) a
+  conserved charge (Q-balls; SQM via baryon number), (ii) topology (skyrmions, hopfions - twisted field knots), or (iii) breathing
+  (oscillons - long-lived, but they leak). The Sea's hill needs one of these:
+    (i) the bridge carries something conserved (net twist or baryon number) -> it joins the SQM / Q-ball family;
+    (ii) the bridge's twists lock it topologically (Sea-native: twist = charge, S6) -> skyrmion/hopfion-like;
+    (iii) it breathes -> it is long-lived but not permanent (slow ripple leak).
+- Early-universe consequence (from S5d, decided before any data): Witten's quark nuggets needed a FIRST-ORDER QCD transition; the
+  Sea's transitions are smooth crossovers, so no primordial nuggets. Bridge/SQM lumps could form only later, in stars and mergers.
+  -> In the Sea, dark matter is not primordial quark nuggets (consistent with watch SEA-W4, primordial black holes).
+- If the bridge = SQM: its tests become SQM's (strange-star radii and masses, HESS J1731-347, strangelets in cosmic rays).
+
+Questions for the user: (1) does the bridge carry anything conserved (net twist, baryon number), or is it pure ghosts? (2) is the
+bridge the same thing as strange matter (QCD level), or a separate pure-condensate lump?
