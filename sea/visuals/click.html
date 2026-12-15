@@ -85,6 +85,20 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 </aside></div>
 </section>
 
+<section class="sec">
+<h2>4. The same gap as voltage and current</h2>
+<p>A real parallel-plate capacitor set to the peak field above. Voltage and current swing a quarter-cycle apart: the voltage peaks when the field (and the dips) are highest, the current peaks when the field is changing fastest. The stored energy, and so the pull, pulses at twice the frequency, and any knots appear in bursts at the voltage peaks.</p>
+<div class="grid">
+<div class="panel" id="cD" style="height:min(52vh,430px);min-height:320px"><canvas id="cd"></canvas></div>
+<aside>
+<div class="ctl"><h3>Gap <span id="vGap"></span></h3><input type="range" id="sGap" min="0" max="1000" value="429">
+<h3>Plate area <span id="vA"></span></h3><input type="range" id="sA" min="0" max="1000" value="334">
+<h3>Frequency <span id="vHz"></span></h3><input type="range" id="sHz" min="0" max="1000" value="500">
+<dl class="ro"><dt>Peak voltage</dt><dd id="oV"></dd><dt>Peak current</dt><dd id="oI"></dd><dt>Capacitance</dt><dd id="oC"></dd><dt>Stored energy (peak)</dt><dd id="oUp"></dd><dt>Weight of that energy</dt><dd id="oM"></dd><dt>Knots per cycle</dt><dd id="oKc"></dd><dt>Real breakdown at</dt><dd id="oBd"></dd></dl>
+<p>Peak field is set by the slider in panel 3.</p></div>
+</aside></div>
+</section>
+
 <section class="notes">
 <div style="border-color:var(--mg)"><h3>The pull follows the energy</h3><p>Every bit of held energy weighs (E = mc², S4h′). Climbing adds energy, so the pull rises; it peaks at the top; after the click the extra leaves as light, so the knot settles lighter. The settle is what the Sea's E = mc² check measured (Rainville 2005).</p></div>
 <div style="border-color:var(--hg)"><h3>What is exponential</h3><p>Not the pull, but the chance of getting over. Below the top, a dip almost never completes; near it, completions suddenly become common, and occasionally a dip tunnels through early. The rate goes like e^(−π × threshold ÷ drive), as in Schwinger pair creation.</p></div>
@@ -197,7 +211,7 @@ const rate=f=>f<=0?0:AS*f*f*Math.exp(-Math.PI/f);
 const wcm3=f=>UC*f*f/8.988e16*1e-6*1e3;// grams per cm3
 let F=0.02;const FMAX=0.1;
 function lg(v){return v>0?Math.log10(v):-999}
-function fmtSci(v,u){if(v===0)return'0 '+u;if(v<1e-3||v>=1e4){const[m,e]=v.toExponential(1).split('e');return `${m}×10${sup(+e)} ${u}`.trim();}return `${v.toPrecision(3)} ${u}`.trim()}
+function fmtSci(v,u){if(v===0)return'0 '+u;if(v<1e-3||v>=1e4){const[m,e]=v.toExponential(1).split('e');return `${m}×10${sup(+e)} ${u}`.trim();}return (v>=100?`${Math.round(v).toLocaleString('en-US')} ${u}`:`${v.toPrecision(3)} ${u}`).trim()}
 function setF(){F=FMAX*(+$('sF').value/1000);$('vF').textContent=`${(F*100).toFixed(2)}% of threshold`;
   const r=rate(F)*1e-9,u=UC*F*F*1e-6,w=wcm3(F);
   $('oF').textContent=fmtSci(F*EC,'V/m');$('oU').textContent=`${fmtSci(u,'J')} ≈ ${fmtSci(u/4.184e15,'Mt TNT')}`;$('oW').textContent=fmtSci(w,'g');
@@ -237,9 +251,47 @@ function drawG(t,dt){const W=cg.clientWidth,H=cg.clientHeight,d=Math.min(deviceP
   for(const sp of sparks){sp.a-=dt*2.5;cq.fillStyle=`rgba(239,233,222,${Math.max(0,sp.a)})`;cq.beginPath();cq.arc(sp.x-3,sp.y,2,0,7);cq.fill();cq.fillStyle=`rgba(185,167,255,${Math.max(0,sp.a)})`;cq.beginPath();cq.arc(sp.x+3,sp.y,2,0,7);cq.fill();}
   sparks=sparks.filter(sp=>sp.a>0);
   cq.fillStyle='#9fb0c6';cq.font='11px "Hanken Grotesk",system-ui,sans-serif';cq.fillText('gap: glow pulses at 2× the AC frequency',12,H-4);}
+
+// ---------- panel 4 ----------
+const EPS0=8.854e-12;let GAP=1e-6,AREA=1e-4,HZ=1e6;
+const logmap=(v,lo,hi)=>10**(lo+(hi-lo)*v/1000);
+function fmtLen(m){return m<1e-6?`${(m*1e9).toPrecision(3)} nm`:m<1e-3?`${(m*1e6).toPrecision(3)} µm`:m<1e-2?`${(m*1e3).toPrecision(3)} mm`:`${(m*100).toPrecision(3)} cm`}
+function fmtArea(a){return a<1e-4?`${(a*1e6).toPrecision(3)} mm²`:a<1?`${(a*1e4).toPrecision(3)} cm²`:`${a.toPrecision(3)} m²`}
+function fmtHz(h){return h<1e3?`${h.toPrecision(3)} Hz`:h<1e6?`${(h/1e3).toPrecision(3)} kHz`:h<1e9?`${(h/1e6).toPrecision(3)} MHz`:h<1e12?`${(h/1e9).toPrecision(3)} GHz`:`${(h/1e12).toPrecision(3)} THz`}
+function knotsPerCycle(){const vol=AREA*GAP,T=1/HZ;let n=0;for(let i=0;i<400;i++){const th=(i+0.5)/400*2*Math.PI;n+=rate(F*Math.abs(Math.sin(th)))*vol*T/400;}return n}
+function setGeom(){GAP=logmap(+$('sGap').value,-9,-2);AREA=logmap(+$('sA').value,-6,0);HZ=logmap(+$('sHz').value,0,12);
+  $('vGap').textContent=fmtLen(GAP);$('vA').textContent=fmtArea(AREA);$('vHz').textContent=fmtHz(HZ);
+  const V=F*EC*GAP,C=EPS0*AREA/GAP,I=C*2*Math.PI*HZ*V,U=0.5*C*V*V,M=U/8.988e16,K=knotsPerCycle();
+  $('oV').textContent=fmtSci(V,'V');$('oI').textContent=fmtSci(I,'A');$('oC').textContent=fmtSci(C,'F');
+  $('oUp').textContent=`${fmtSci(U,'J')}`;$('oM').textContent=M<1e-3?fmtSci(M*1e3,'g'):fmtSci(M,'kg');
+  $('oKc').textContent=K<1e-6?'essentially none':fmtSci(K,'');$('oBd').textContent=`~${fmtSci(1e9*GAP,'V')} (about 10⁹ V/m)`;}
+['sGap','sA','sHz'].forEach(id=>$(id).addEventListener('input',setGeom));$('sF').addEventListener('input',setGeom);setGeom();
+const cdv=$('cd'),cw=cdv.getContext('2d');
+function drawD(t){const W=cdv.clientWidth,H=cdv.clientHeight,d=Math.min(devicePixelRatio||1,2);if(cdv.width!==Math.round(W*d)||cdv.height!==Math.round(H*d)){cdv.width=Math.round(W*d);cdv.height=Math.round(H*d);}
+  cw.setTransform(d,0,0,d,0,0);cw.fillStyle='#071020';cw.fillRect(0,0,W,H);
+  const L=50,R=W-16,T=24,B=H*0.68,K0=H*0.74,K1=H-30,mid=(T+B)/2,amp=(B-T)/2*0.9,cyc=2,sh=red?0:t*0.35;
+  const X=ph=>L+(R-L)*ph/(2*Math.PI*cyc);
+  cw.strokeStyle='#22324a';cw.lineWidth=1;cw.beginPath();cw.moveTo(L,mid);cw.lineTo(R,mid);cw.stroke();
+  for(let k=0;k<=cyc*4;k++){const x=X(k*Math.PI/2);cw.beginPath();cw.moveTo(x,T);cw.lineTo(x,K1);cw.stroke();}
+  const plot=(fn,col,w)=>{cw.strokeStyle=col;cw.lineWidth=w;cw.beginPath();for(let i=0;i<=400;i++){const ph=2*Math.PI*cyc*i/400,y=mid-fn(ph+sh)*amp;i?cw.lineTo(X(ph),y):cw.moveTo(X(ph),y);}cw.stroke();};
+  plot(ph=>Math.sin(ph)**2*2-1,'rgba(192,139,255,0.55)',1.5);// energy/weight (offset to fill range)
+  plot(ph=>Math.sin(ph),'#ffc24a',2.4);
+  plot(ph=>Math.cos(ph),'#6ec3ff',2.4);
+  cw.font='12px "Hanken Grotesk",system-ui,sans-serif';cw.textAlign='left';
+  cw.fillStyle='#ffc24a';cw.fillText('voltage (field, dip height)',L+4,T-8);
+  cw.fillStyle='#6ec3ff';cw.fillText('current (rate of change: magnetic rings)',L+180,T-8);
+  cw.fillStyle='#c08bff';cw.fillText('stored energy = pull, at 2× frequency',L+430,T-8);
+  // knot strip: instantaneous rate on a log scale
+  cw.fillStyle='#9fb0c6';cw.fillText('knots forming (log scale)',L+4,K0-4);
+  cw.strokeStyle='#22324a';cw.strokeRect(L,K0,R-L,K1-K0);
+  const vol=AREA*GAP;cw.fillStyle='rgba(239,233,222,0.85)';
+  for(let i=0;i<400;i++){const ph=2*Math.PI*cyc*i/400,r=rate(F*Math.abs(Math.sin(ph+sh)))*vol/HZ/400*400;// per cycle-equivalent
+    const lr=Math.log10(r||1e-300);const h=Math.max(0,Math.min(1,(lr+6)/12));if(h>0)cw.fillRect(X(ph),K1-h*(K1-K0),(R-L)/400+0.5,h*(K1-K0));}
+  cw.fillStyle='#9fb0c6';cw.textAlign='center';
+  for(let k=0;k<=cyc;k++){cw.textAlign=k===0?'left':k===cyc?'right':'center';cw.fillText(`${k} cycle${k===1?'':'s'}`,X(k*2*Math.PI),H-10);}cw.textAlign='left';}
 // ---------- loop ----------
 function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;const t=red?0:now/1000;
-  step(dt);drawA(t);drawB();drawC();drawG(red?0:t,dt);
+  step(dt);drawA(t);drawB();drawC();drawG(red?0:t,dt);drawD(t);
   const E=V(x);bar('mE',E,1.2);$('oE').textContent=E.toFixed(2);bar('mP',E,1.2);$('oP').textContent=E.toFixed(2);
   const L=phase==='click'?HILL*Math.min(1,tt*3):0;bar('mL',L,0.2);$('oL').textContent=(phase==='click'||phase==='settled')?HILL.toFixed(2):'0.00';
   bar('mK',made,Math.max(10,made));$('oK').textContent=made;
