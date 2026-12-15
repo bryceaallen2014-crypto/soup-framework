@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knot formation</title>
+<meta name="claude:search" content="An animated two-view picture of the two dimensional universal condensate in the Sea picture: a side cross-section showing the graded layers (electromagnetic on top, strong lock, Higgs floor) and a 3D view of the same sheet. Two incoming dips merge, a ghost particle forms inside the merged dip, and above the 2mc² threshold the dip shears into a piece and its hole that become real, twisted knots and fly apart, shedding ripples; below threshold the dip relaxes and nothing forms. Play, scrub and set the energy. Dark night-blue scene with blue, coral and amber layers. Also a speculative physics model, pair creation, virtual particles.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--hg:#ffc24a;--pc:#efe9de;--ho:#b9a7ff;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{max-width:1280px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:76ch}
+.views{max-width:1280px;margin:0 auto;padding:8px 16px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.views{grid-template-columns:minmax(0,1fr)}}
+.panel{background:#071020;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.panel h2{margin:0;padding:10px 14px 6px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.panel h2 span{font-weight:400;color:var(--mut)}
+#side,#stage{position:relative;height:min(52vh,460px);min-height:300px}
+#side canvas{display:block;width:100%;height:100%}
+#stage{touch-action:none;cursor:grab}
+#stage canvas{display:block;width:100%;height:100%}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut)}
+.bar{max-width:1280px;margin:14px auto 0;padding:0 16px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,300px);gap:14px;align-items:center}
+@media(max-width:760px){.bar{grid-template-columns:minmax(0,1fr)}}
+.btns{display:flex;gap:8px}
+button{font:inherit;font-size:15px;color:var(--ink);background:#13233c;border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+button:hover{background:#1a2e4d}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:8px 14px}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-size:14px;font-weight:600}
+.ctl label span{font-weight:400;color:var(--mut)}
+input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
+.cap{max-width:1280px;margin:12px auto 0;padding:0 16px}
+.cap div{background:#0e1b30;border:1px solid var(--line);border-left:4px solid var(--hg);border-radius:10px;padding:12px 16px}
+.cap b{display:block;font-size:17px;margin-bottom:2px}
+.cap p{margin:0;color:var(--mut)}
+.legend{max-width:1280px;margin:12px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mut)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.notes{max-width:1280px;margin:0 auto;padding:20px 16px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h3{font-size:16px;font-weight:600;margin:0 0 4px}
+.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style></head><body>
+<header><h1>Knot formation</h1>
+<p>The two dimensional universal condensate, seen two ways at once: a side cut through the sheet and its graded layers, and the same sheet in 3D. Two dips meet, a ghost particle forms in the merged dip, and if the energy clears the threshold the dip shears into a piece and its hole that become real knots.</p></header>
+
+<section class="views">
+<div class="panel"><h2>Side view <span>cut through the sheet</span></h2><div id="side"><canvas id="sc"></canvas></div></div>
+<div class="panel"><h2>3D view <span>drag to turn, scroll or pinch to zoom</span></h2><div id="stage"><div id="load">Loading the 3D scene…</div></div></div>
+</section>
+
+<div class="bar">
+<div class="btns"><button id="bPlay">Play</button><button id="bRe">Restart</button></div>
+<div class="ctl"><label for="sT">Timeline <span id="vT"></span></label><input type="range" id="sT" min="0" max="1000" value="0"></div>
+<div class="ctl"><label for="sE">Collision energy <span id="vE"></span></label><input type="range" id="sE" min="50" max="200" value="140"></div>
+</div>
+
+<div class="cap"><div><b id="cT"></b><p id="cP"></p></div></div>
+
+<div class="legend">
+<span><i style="background:var(--em)"></i>EM layer (surface)</span>
+<span><i style="background:var(--st)"></i>Strong layer (the lock)</span>
+<span><i style="background:var(--hg)"></i>Higgs floor</span>
+<span><i style="background:var(--pc)"></i>Piece (particle)</span>
+<span><i style="background:var(--ho)"></i>Hole (antiparticle)</span>
+<span><i style="border:1.5px dashed var(--mut)"></i>Ghost (not yet real)</span>
+</div>
+
+<section class="notes">
+<div style="border-color:var(--em)"><h3>Passing dips</h3><p>Every dip in the sheet costs energy. One that rises and falls back is a virtual particle: it leaves nothing behind and does not weigh (S4g, S15). Set the energy below 1× to see this.</p></div>
+<div style="border-color:var(--hg)"><h3>The ghost and the balance</h3><p>The ghost's trapped energy is what deepens the dip (S14). The sheet's even pull presses in, the trapped energy pushes out; where they balance, the dip can hold a knot (S4c, S4e).</p></div>
+<div style="border-color:var(--st)"><h3>Shear at threshold</h3><p>Past 2mc² of extra energy the merged dip shears into two equal dips, a piece and its hole, with opposite twist and opposite momentum. Below it, the dip relaxes as ripples (S14a, S6).</p></div>
+<div style="border-color:var(--pc)"><h3>Real knots</h3><p>Once settled, each knot locks at its dip wall and keeps its twist (charge) without needing more energy. The leftover energy flies off as their motion and as ripples, which is light (S4b, S4h′).</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S4–S17), not a simulation. Depths, widths and speeds are drawn for clarity, not to scale.</p>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let u=0,playing=!red,E=1.4,last=performance.now();
+const DUR=14;
+const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
+const lerp=(a,b,t)=>a+(b-a)*t;
+
+// ---------- shared model: dips, knots, ripples as functions of time u ----------
+function state(u){
+  const above=E>=1, s={dips:[],knots:[],ring:null,balance:0,ghostDepth:0};
+  // incoming pair
+  if(u<0.26){const k=sm(0,0.26,u),x=lerp(5.2,0.35,k);
+    s.dips.push({x:-x,z:0,d:0.55,w:0.55},{x:x,z:0,d:0.55,w:0.55});}
+  // merge and deepen
+  if(u>=0.2&&u<0.62){const g=sm(0.2,0.42,u);let dep=lerp(0.9,above?2.0:lerp(1.0,1.9,(E-0.5)/0.5),g);
+    let fade=above?1-sm(0.48,0.6,u):1-sm(0.46,0.62,u);
+    s.dips.push({x:0,z:0,d:dep*fade,w:lerp(0.7,1.15,g)});
+    s.ghostDepth=dep*fade;
+    const gk=sm(0.26,0.42,u)*(above?1:(1-sm(0.44,0.58,u)));
+    s.knots.push({x:0,y:0,kind:'ghost',a:gk*0.85,spin:1,sc:lerp(0.45,0.9,g)});
+    s.balance=sm(0.28,0.46,u)*(above?1:Math.min(1,E)*(1-sm(0.42,0.47,u)));}
+  if(u>=0.6&&!above){/* nothing remains */}
+  // shear into piece and hole
+  if(above&&u>=0.46){const k=sm(0.46,1,u),v=0.9+1.6*Math.sqrt(E-1),sep=lerp(0,1,sm(0.46,0.62,u))*0.9+v*Math.max(0,u-0.56)*4.2;
+    const d=lerp(0.6,1.55,sm(0.46,0.62,u)),w=0.78;
+    const real=sm(0.5,0.68,u);
+    s.dips.push({x:-sep,z:0,d,w},{x:sep,z:0,d,w});
+    s.knots.push({x:-sep,kind:'piece',a:1,real,spin:1,sc:0.62},{x:sep,kind:'hole',a:1,real,spin:-1,sc:0.62});
+    s.lock=sm(0.58,0.72,u);}
+  // ripple ring
+  const t0=above?0.5:0.5;
+  if(u>t0){const age=u-t0;s.ring={r:age*22,amp:(above?0.14+0.08*(E-1):0.34*Math.min(1,E))*Math.exp(-age*2.4)};}
+  // calm background passing dips (virtual), always present and tiny
+  s.virt=[[-6.5,2.6,0.0],[5.8,-2.9,0.33],[3.2,3.6,0.62],[-3.4,-3.3,0.85]].map(([x,z,ph])=>{const p=((u*3+ph)%1);return {x,z,d:0.28*Math.sin(Math.PI*p)**2,w:0.4}});
+  return s;
+}
+function height(s,x,z){
+  let y=0;
+  for(const d of s.dips){const r2=(x-d.x)**2+(z-d.z)**2;y-=d.d*Math.exp(-r2/(2*d.w*d.w));}
+  for(const d of s.virt){const r2=(x-d.x)**2+(z-d.z)**2;y-=d.d*Math.exp(-r2/(2*d.w*d.w));}
+  if(s.ring){const r=Math.hypot(x,z),q=r-s.ring.r;y+=s.ring.amp*Math.cos(q*3.2)*Math.exp(-q*q/1.6);}
+  return y;
+}
+function caption(u){
+  const above=E>=1;
+  if(u<0.2)return['Two dips come in','Two moving particles each carry a shallow dip across the calm sheet. Elsewhere, tiny passing dips rise and fall back: virtual particles that leave nothing behind.'];
+  if(u<0.44)return['The dips merge; a ghost forms','On impact the two dips join into one deeper dip. The energy now trapped in it is a ghost particle (dashed): not yet real. Blue arrows: the sheet pulls in. Amber arrows: the trapped energy pushes out (S14).'];
+  if(!above){if(u<0.66)return['Below threshold: it falls back',`At ${E.toFixed(2)}× the threshold the merged dip can't reach 2mc². The ghost never balances; the dip relaxes and its energy leaves as ripples, which is light. No particle forms.`];
+    return['Calm again','The sheet is back where it started, apart from the ripples spreading out. This is every passing dip: borrowed, then returned.'];}
+  if(u<0.6)return['Shear: one dip becomes two',`At ${E.toFixed(2)}× the threshold the merged dip is too high and wide to stand. Shear splits it into two equal dips: a piece and its hole, with opposite twist (S14a, S6).`];
+  if(u<0.78)return['Ghosts become real knots','Each new dip matches its knot: the pull in and the push out balance, the lock forms at the dip wall (coral), and the twist is fixed. The ghosts are now real particles.'];
+  return['Settled and moving apart',`The piece and its hole fly off with equal and opposite momentum; the energy above threshold (${(E-1).toFixed(2)}× of it) is their motion plus the ripples. Staying real now costs nothing.`];
+}
+function phaseLabel(u){return u<0.2?'arrival':u<0.44?'merge':E<1?(u<0.66?'relax':'calm'):u<0.6?'shear':u<0.78?'becoming real':'settled'}
+
+// ---------- side view ----------
+const sc=$('sc'),cx=sc.getContext('2d');
+const X0=-8,X1=8;
+function knot3(a){const r=2+Math.cos(3*a);return [r*Math.cos(2*a),Math.sin(3*a),r*Math.sin(2*a)]}
+function drawSide(s,t){
+  const W=sc.clientWidth,H=sc.clientHeight,dpr=Math.min(devicePixelRatio||1,2);
+  if(sc.width!==Math.round(W*dpr)||sc.height!==Math.round(H*dpr)){sc.width=Math.round(W*dpr);sc.height=Math.round(H*dpr);}
+  cx.setTransform(dpr,0,0,dpr,0,0);
+  const top=H*0.34,unit=H*0.17,px=x=>(x-X0)/(X1-X0)*W,py=y=>top-y*unit;
+  cx.fillStyle='#071020';cx.fillRect(0,0,W,H);
+  // layers (fixed depths) clipped below the surface
+  const N=240,pts=[];for(let i=0;i<=N;i++){const x=X0+(X1-X0)*i/N;pts.push([px(x),py(height(s,x,0))]);}
+  cx.save();cx.beginPath();cx.moveTo(0,H);pts.forEach(p=>cx.lineTo(p[0],p[1]));cx.lineTo(W,H);cx.closePath();cx.clip();
+  const g=cx.createLinearGradient(0,top,0,H);
+  g.addColorStop(0,'rgba(110,195,255,0.55)');g.addColorStop(0.16,'rgba(110,195,255,0.28)');
+  g.addColorStop(0.3,'rgba(255,122,77,0.42)');g.addColorStop(0.58,'rgba(255,122,77,0.30)');
+  g.addColorStop(0.7,'rgba(255,194,74,0.32)');g.addColorStop(1,'rgba(255,194,74,0.12)');
+  cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  cx.restore();
+  // layer labels
+  cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.fillStyle='#9fb0c6';
+  cx.fillText('3D space',10,18);
+  cx.fillText('EM layer',10,py(-0.25)+4);cx.fillText('strong layer',10,py(-1.25)+4);cx.fillText('Higgs floor',10,py(-2.35)+4);
+  // surface line
+  cx.beginPath();pts.forEach((p,i)=>i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1]));cx.strokeStyle='#cfe9ff';cx.lineWidth=2;cx.stroke();
+  // lock walls
+  if(s.lock>0){for(const k of s.knots){if(k.kind==='ghost')continue;const bx=k.x,d=height(s,bx,0);
+    cx.strokeStyle=`rgba(255,122,77,${0.85*s.lock})`;cx.lineWidth=4;
+    for(const sgn of[-1,1]){cx.beginPath();for(let j=0;j<=12;j++){const xx=bx+sgn*(0.45+0.5*j/12);const yy=height(s,xx,0);j?cx.lineTo(px(xx),py(yy)):cx.moveTo(px(xx),py(yy));}cx.stroke();}}}
+  // balance arrows
+  if(s.balance>0&&s.ghostDepth>0.2){const by=height(s,0,0);const cxp=px(0),cyp=py(by)-unit*0.55;
+    const inL=26,outL=6+20*s.balance;
+    arrow(cxp-62,cyp,cxp-62+inL,cyp,'#6ec3ff');arrow(cxp+62,cyp,cxp+62-inL,cyp,'#6ec3ff');
+    arrow(cxp-14,cyp,cxp-14-outL,cyp,'#ffc24a');arrow(cxp+14,cyp,cxp+14+outL,cyp,'#ffc24a');}
+  // knots
+  for(const k of s.knots){const by=height(s,k.x,0);const r=unit*0.2*k.sc*(k.kind==='ghost'?1.25:1);
+    const kx=px(k.x),ky=py(by)-r*1.25;const ph=t*1.6*k.spin;
+    const col=k.kind==='hole'?'185,167,255':k.kind==='piece'?'239,233,222':'200,215,235';
+    const real=k.kind==='ghost'?0:(k.real??1);
+    cx.beginPath();for(let i=0;i<=200;i++){const a=i/200*Math.PI*2;const[X,Y,Z]=knot3(a);const xr=X*Math.cos(ph)+Z*Math.sin(ph);const p=[kx+xr*r,ky-Y*r*0.9];i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1]);}
+    if(real<1){cx.setLineDash([5,5]);cx.strokeStyle=`rgba(${col},${k.a*(1-real)*0.9})`;cx.lineWidth=1.6;cx.stroke();}
+    if(real>0){cx.setLineDash([]);cx.strokeStyle=`rgba(${col},${real})`;cx.lineWidth=3;cx.shadowColor=`rgba(${col},0.7)`;cx.shadowBlur=10*real;cx.stroke();cx.shadowBlur=0;
+      cx.fillStyle=`rgba(${col},${real})`;cx.font='600 13px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';
+      cx.fillText(k.kind==='hole'?'hole  −':'piece  +',kx,py(by)+18);cx.textAlign='left';}
+    cx.setLineDash([]);}
+  cx.fillStyle='#9fb0c6';cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='right';cx.fillText(phaseLabel(u),W-10,18);cx.textAlign='left';
+}
+function arrow(x0,y0,x1,y1,c){cx.strokeStyle=c;cx.fillStyle=c;cx.lineWidth=2.2;cx.beginPath();cx.moveTo(x0,y0);cx.lineTo(x1,y1);cx.stroke();
+  const a=Math.atan2(y1-y0,x1-x0);cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(x1-8*Math.cos(a-0.45),y1-8*Math.sin(a-0.45));cx.lineTo(x1-8*Math.cos(a+0.45),y1-8*Math.sin(a+0.45));cx.closePath();cx.fill();}
+
+// ---------- 3D view ----------
+let three=null;
+const st=$('stage');
+if(!window.THREE){$('load').textContent='The 3D library could not load. The side view still works.';}
+else{$('load').remove();
+  const R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));st.appendChild(R.domElement);
+  const S=new THREE.Scene();S.background=new THREE.Color(0x071020);
+  const cam=new THREE.PerspectiveCamera(42,1,0.1,100);
+  S.add(new THREE.AmbientLight(0xffffff,0.5));const dl=new THREE.DirectionalLight(0xffffff,0.9);dl.position.set(4,8,5);S.add(dl);
+  const NX=110,NZ=80,SX=16,SZ=11;
+  const sg=new THREE.PlaneGeometry(SX,SZ,NX,NZ);sg.rotateX(-Math.PI/2);
+  const pos=sg.attributes.position;const col=new Float32Array(pos.count*3);sg.setAttribute('color',new THREE.BufferAttribute(col,3));
+  const sheet=new THREE.Mesh(sg,new THREE.MeshBasicMaterial({vertexColors:true,wireframe:true,transparent:true,opacity:0.42}));S.add(sheet);
+  const cE=new THREE.Color(0x6ec3ff),cS=new THREE.Color(0xff7a4d),cH=new THREE.Color(0xffc24a),tmp=new THREE.Color();
+  const kg=new THREE.TorusKnotGeometry(0.5,0.13,160,14,2,3);
+  function mk(c){const ghost=new THREE.Mesh(kg,new THREE.MeshBasicMaterial({color:0x9fc4ff,wireframe:true,transparent:true,opacity:0,depthWrite:false}));
+    const real=new THREE.Mesh(kg,new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:0.18,roughness:0.45,transparent:true,opacity:0}));
+    const lock=new THREE.Mesh(new THREE.TorusGeometry(1.05,0.035,8,48),new THREE.MeshBasicMaterial({color:0xff7a4d,transparent:true,opacity:0}));lock.rotation.x=Math.PI/2;
+    S.add(ghost,real,lock);return{ghost,real,lock}}
+  const K=[mk(0xefe9de),mk(0xb9a7ff),mk(0xc8d7eb)];
+  let rx=0.62,ry=0.35,dist=13,drag=null,pinch=null;
+  st.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};st.setPointerCapture(e.pointerId);st.style.cursor='grabbing'});
+  st.addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-drag.x)*0.008;rx=Math.max(0.05,Math.min(1.45,rx+(e.clientY-drag.y)*0.006));drag={x:e.clientX,y:e.clientY}});
+  st.addEventListener('pointerup',()=>{drag=null;st.style.cursor='grab'});
+  st.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(5,Math.min(24,dist*(1+e.deltaY*0.001)))},{passive:false});
+  st.addEventListener('touchmove',e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)dist=Math.max(5,Math.min(24,dist*pinch/d));pinch=d;drag=null}},{passive:true});
+  st.addEventListener('touchend',()=>{pinch=null});
+  const ro=new ResizeObserver(()=>{const w=st.clientWidth,h=st.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(st);
+  three={render(s,t){
+    for(let i=0;i<pos.count;i++){const x=pos.getX(i),z=pos.getZ(i),y=height(s,x,z);pos.setY(i,y);
+      const d=-y;if(d<0.6)tmp.copy(cE).lerp(cS,Math.max(0,d)/0.6);else tmp.copy(cS).lerp(cH,Math.min(1,(d-0.6)/1.2));
+      col[i*3]=tmp.r;col[i*3+1]=tmp.g;col[i*3+2]=tmp.b;}
+    pos.needsUpdate=true;sg.attributes.color.needsUpdate=true;
+    const ks=s.knots;const byKind={piece:K[0],hole:K[1],ghost:K[2]};
+    for(const k of K){k.ghost.material.opacity=0;k.real.material.opacity=0;k.lock.material.opacity=0;k.ghost.visible=k.real.visible=k.lock.visible=false;}
+    for(const k of ks){const o=byKind[k.kind];const y=height(s,k.x,0);const real=k.kind==='ghost'?0:(k.real??1);
+      const sc=k.sc*(k.kind==='ghost'?1.25:1);
+      for(const m of[o.ghost,o.real]){m.position.set(k.x,y+0.62*sc,0);m.scale.setScalar(sc);m.rotation.set(Math.PI/2,0,t*1.6*k.spin);}
+      o.ghost.visible=o.real.visible=true;
+      o.ghost.material.opacity=k.a*(1-real)*0.28;o.real.material.opacity=real;
+      if(k.kind!=='ghost'&&s.lock){o.lock.visible=true;o.lock.position.set(k.x,height(s,k.x+0.95,0),0);o.lock.material.opacity=0.85*s.lock;}}
+    cam.position.set(dist*Math.cos(rx)*Math.sin(ry),dist*Math.sin(rx),dist*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,-0.7,0);
+    R.render(S,cam);}};
+}
+
+// ---------- controls and loop ----------
+function setE(){E=+$('sE').value/100;$('vE').textContent=`${E.toFixed(2)} × 2mc²`;}
+function setTimeLabel(){$('vT').textContent=phaseLabel(u);}
+$('sE').addEventListener('input',setE);
+$('sT').addEventListener('input',e=>{u=+e.target.value/1000;});
+$('sT').addEventListener('pointerdown',()=>{playing=false;$('bPlay').textContent='Play'});
+$('bPlay').addEventListener('click',()=>{playing=!playing;if(playing&&u>=1)u=0;$('bPlay').textContent=playing?'Pause':'Play'});
+$('bRe').addEventListener('click',()=>{u=0;playing=true;$('bPlay').textContent='Pause'});
+$('bPlay').textContent=playing?'Pause':'Play';
+setE();
+let lastCap='';
+function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;
+  if(playing){u+=dt/DUR;if(u>=1){u=1;playing=false;$('bPlay').textContent='Play'}$('sT').value=Math.round(u*1000);}
+  const t=now/1000*(red?0:1);const s=state(u);
+  drawSide(s,t);if(three)three.render(s,t);
+  const [ct,cp]=caption(u);if(ct+cp!==lastCap){$('cT').textContent=ct;$('cP').textContent=cp;lastCap=ct+cp;}
+  setTimeLabel();
+  requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+}
+</script>
+</body></html>
