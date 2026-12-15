@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Climbing the hill and clicking into place</title>
+<meta name="claude:search" content="An interactive picture from the Sea picture of a forming particle (a dip in the two dimensional universal condensate) climbing an energy hill, peaking at the top and clicking into place as a knot, shedding light and settling lighter. Meters show held energy and gravitational pull, which follow E = mc² and peak at the top. A drive slider shows the chance of making it over the hill rising exponentially, with occasional tunnelling. A second panel tracks energy scales: how strong gravity is compared with the electric force between two knots of a given mass, from the electron to the grain and Planck scale, where attraction finally becomes comparable. Dark night-blue style.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--hg:#ffc24a;--mg:#c08bff;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{max-width:1280px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+h2{font-weight:600;font-size:20px;margin:26px 0 6px}
+header p,.sec>p{margin:0;color:var(--mut);max-width:80ch}
+.sec{max-width:1280px;margin:0 auto;padding:0 16px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;margin-top:8px}
+@media(max-width:880px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#071020}
+#cA{height:min(56vh,460px);min-height:320px}#cB{height:min(48vh,400px);min-height:300px}
+canvas{display:block;width:100%;height:100%}
+aside{display:flex;flex-direction:column;gap:12px}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.ctl h3{margin:0 0 4px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.ctl h3 span{font-weight:400;color:var(--mut);font-variant-numeric:tabular-nums}
+.ctl p{margin:4px 0 0;font-size:14px;color:var(--mut)}
+input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:inherit;font-size:14px;color:var(--ink);background:#13233c;border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:40px;cursor:pointer}
+.seg button:hover{background:#1a2e4d}
+.m{display:grid;grid-template-columns:92px 1fr 54px;gap:8px;align-items:center;font-size:13px;color:var(--mut);margin-top:6px}
+.m .b{height:10px;background:#13233c;border-radius:5px;position:relative;overflow:hidden}
+.m .b i{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
+.m output{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.cap{margin-top:12px;background:#0e1b30;border:1px solid var(--line);border-left:4px solid var(--hg);border-radius:10px;padding:12px 16px}
+.cap b{display:block;font-size:17px;margin-bottom:2px}.cap p{margin:0;color:var(--mut)}
+.notes{max-width:1280px;margin:0 auto;padding:20px 16px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h3{font-size:16px;font-weight:600;margin:0 0 4px}.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style></head><body>
+<header><h1>Climbing the hill and clicking into place</h1>
+<p>A forming dip climbs its energy hill, peaks at the top, and clicks into place as a knot, shedding light and settling slightly lighter. Its pull follows the energy it holds. What rises exponentially near the top is the chance of making it over. Below, the energy ladder shows how heavy a knot must be before its attraction becomes noticeable at all.</p></header>
+
+<section class="sec">
+<h2>1. One knot, climbing and clicking</h2>
+<div class="grid">
+<div class="panel" id="cA"><canvas id="ca"></canvas></div>
+<aside>
+<div class="ctl"><h3>Drive <span id="vD"></span></h3><input type="range" id="sD" min="10" max="130" value="70">
+<p id="pD"></p></div>
+<div class="ctl"><h3>Meters</h3>
+<div class="m">Held energy<div class="b"><i id="mE" style="background:var(--hg)"></i></div><output id="oE"></output></div>
+<div class="m">Pull (∝ E/c²)<div class="b"><i id="mP" style="background:var(--mg)"></i></div><output id="oP"></output></div>
+<div class="m">Light shed<div class="b"><i id="mL" style="background:var(--em)"></i></div><output id="oL"></output></div>
+<div class="m">Knots made<div class="b"><i id="mK" style="background:#efe9de"></i></div><output id="oK"></output></div>
+<p>Energies in units of the settled knot's rest energy, mc².</p></div>
+</aside></div>
+<div class="cap"><b id="cT"></b><p id="cP"></p></div>
+</section>
+
+<section class="sec">
+<h2>2. When does the attraction become noticeable?</h2>
+<p>Gravity between two knots compared with the electric force between them, by the knots' energy (mass). The ratio grows as the mass squared, so it is a straight line on this log–log chart. It only reaches 1 near the grain and Planck scale.</p>
+<div class="grid">
+<div class="panel" id="cB"><canvas id="cb"></canvas></div>
+<aside>
+<div class="ctl"><h3>Knot energy <span id="vM"></span></h3><input type="range" id="sM" min="0" max="1000" value="250">
+<div class="seg" id="pre" style="margin-top:6px"></div>
+<p id="pM"></p></div>
+</aside></div>
+</section>
+
+<section class="notes">
+<div style="border-color:var(--mg)"><h3>The pull follows the energy</h3><p>Every bit of held energy weighs (E = mc², S4h′). Climbing adds energy, so the pull rises; it peaks at the top; after the click the extra leaves as light, so the knot settles lighter. The settle is what the Sea's E = mc² check measured (Rainville 2005).</p></div>
+<div style="border-color:var(--hg)"><h3>What is exponential</h3><p>Not the pull, but the chance of getting over. Below the top, a dip almost never completes; near it, completions suddenly become common, and occasionally a dip tunnels through early. The rate goes like e^(−π × threshold ÷ drive), as in Schwinger pair creation.</p></div>
+<div style="border-color:var(--em)"><h3>Passing dips</h3><p>A dip that falls back returns its energy, so over time its pull averages out (S15, S21). Only held energy counts.</p></div>
+<div style="border-color:var(--st)"><h3>Why gravity hides</h3><p>Between two electrons, gravity is about 2×10⁻⁴³ of the electric force. It only matches it for knots near 10¹⁸ GeV, around the Sea's grain. Below that, the attraction of any single knot is unnoticeable; it shows only when huge numbers of knots add up, as in planets and stars.</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S4h′, S14a, S14c, S15, S21). In panel 1 the hill's height (15% above the knot's rest energy) is illustrative; the exponential completion rate uses the Schwinger form. Panel 2 uses real constants: ratio = (m / M_Planck)² / α, with M_Planck = 1.22×10¹⁹ GeV and α = 1/137.</p>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
+const HILL=0.15;// top = 1+HILL in units of mc2
+// ---------- panel 1 ----------
+let drive=0.7,phase='climb',tt=0,x=0,made=0,shed=0,peakX=0,tunnel=false,ripples=[],lastCap='';
+function setD(){drive=+$('sD').value/100;$('vD').textContent=`${Math.round(drive*100)}% of threshold`;
+  const p=pOver();$('pD').textContent=`Chance a given attempt makes it over: ${p>=0.999?'certain':p<1e-6?p.toExponential(1):(p*100).toPrecision(2)+'%'}.`;}
+function pOver(){return drive>=1?1:Math.exp(-Math.PI*(1/drive-1))}
+$('sD').addEventListener('input',setD);setD();
+// landscape: position x from 0 (calm) to 1 (top) to 1.6 (settled valley)
+function V(x){// energy along the path, in mc2 units
+  if(x<=1)return(1+HILL)*sm(0,1,x);
+  return 1+HILL*(1-sm(1,1.35,x));}
+function startAttempt(){tt=0;phase='climb';tunnel=false;const p=pOver();
+  if(drive<1&&Math.random()<p)tunnel=true;peakX=drive>=1||tunnel?1:Math.min(0.97,drive);}
+startAttempt();
+const ca=$('ca'),cx=ca.getContext('2d');
+function knot(X,Y,r,ph,col,a,frac,dash){cx.save();cx.globalAlpha=a;cx.strokeStyle=col;cx.lineWidth=2;if(dash)cx.setLineDash(dash);cx.beginPath();
+  for(let i=0;i<=120*frac;i++){const t=i/120*Math.PI*2,rr=2+Math.cos(3*t),Xx=rr*Math.cos(2*t),Z=rr*Math.sin(2*t),Yy=Math.sin(3*t),xr=Xx*Math.cos(ph)+Z*Math.sin(ph);
+    i?cx.lineTo(X+xr*r,Y-Yy*r):cx.moveTo(X+xr*r,Y-Yy*r);}cx.stroke();cx.restore();}
+function drawA(t){const W=ca.clientWidth,H=ca.clientHeight,d=Math.min(devicePixelRatio||1,2);if(ca.width!==Math.round(W*d)||ca.height!==Math.round(H*d)){ca.width=Math.round(W*d);ca.height=Math.round(H*d);}
+  cx.setTransform(d,0,0,d,0,0);cx.fillStyle='#071020';cx.fillRect(0,0,W,H);
+  // left: the sheet with the dip; right: the hill
+  const splitY=H*0.42;
+  // sheet
+  const E=V(x),depth=Math.min(1.2,E)*H*0.16,mid=W/2,sy=H*0.13;
+  cx.strokeStyle='#cfe9ff';cx.lineWidth=2;cx.beginPath();for(let i=0;i<=200;i++){const X=W*i/200,dx=(X-mid)/(W*0.07);const y=sy+depth*Math.exp(-dx*dx);i?cx.lineTo(X,y):cx.moveTo(X,y);}cx.stroke();
+  cx.fillStyle='#9fb0c6';cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.fillText('the sheet: the dip deepens as it holds more energy',12,18);
+  const closed=x>1.0,frac=closed?1:0.25+0.7*Math.min(1,x);
+  if(E>0.03)knot(mid,sy+depth-18,8,t*2,closed?'#efe9de':'#c8d7eb',closed?1:Math.min(0.9,E),frac,closed?null:[5,4]);
+  for(const r of ripples){cx.strokeStyle=`rgba(110,195,255,${r.a})`;cx.lineWidth=1.5;cx.beginPath();cx.ellipse(mid,sy+depth*0.4,r.r,r.r*0.28,0,0,Math.PI*2);cx.stroke();}
+  // hill
+  const x0=40,x1=W-30,yb=H-34,yt=splitY+10,X=v=>x0+(x1-x0)*v/1.6,Y=e=>yb-(yb-yt)*e/(1+HILL)*0.92;
+  cx.strokeStyle='#22324a';cx.beginPath();cx.moveTo(x0,Y(1));cx.lineTo(x1,Y(1));cx.stroke();
+  cx.fillStyle='#9fb0c6';cx.fillText('rest energy mc²',x0+4,Y(1)-6);
+  cx.beginPath();for(let i=0;i<=200;i++){const v=1.6*i/200;i?cx.lineTo(X(v),Y(V(v))):cx.moveTo(X(v),Y(V(v)));}cx.strokeStyle='#cfe9ff';cx.lineWidth=2;cx.stroke();
+  // drive reach marker
+  if(drive<1){const rx=X(Math.min(0.97,drive));cx.setLineDash([3,5]);cx.strokeStyle='rgba(255,194,74,0.6)';cx.beginPath();cx.moveTo(rx,yt-6);cx.lineTo(rx,yb);cx.stroke();cx.setLineDash([]);cx.fillStyle='#ffc24a';cx.textAlign='center';cx.fillText('drive reaches here',rx,yt-10);cx.textAlign='left';}
+  cx.fillStyle='#9fb0c6';cx.textAlign='center';cx.fillText('calm',X(0.02),yb+18);cx.fillText('top of the hill',X(1),Y(1+HILL)-10);cx.fillText('settled knot',X(1.5),yb+18);cx.textAlign='left';
+  // ball
+  const bx=X(x),by=Y(V(x))-9;
+  if(tunnel&&phase==='climb'&&x>drive*0.9){cx.setLineDash([2,4]);cx.strokeStyle='rgba(255,194,74,0.7)';cx.beginPath();cx.moveTo(X(drive),Y(V(drive))-9);cx.lineTo(X(1.05),Y(V(1.05))-9);cx.stroke();cx.setLineDash([]);}
+  cx.fillStyle=x>1?'#efe9de':'#ffc24a';cx.beginPath();cx.arc(bx,by,8,0,Math.PI*2);cx.fill();
+  if(phase==='click'&&tt<0.35){cx.fillStyle=`rgba(255,255,255,${1-tt/0.35})`;cx.font='600 15px "Hanken Grotesk",system-ui,sans-serif';cx.fillText('click',bx+12,by-10);}
+}
+function bar(id,v,max){$(id).style.width=`${Math.min(100,100*v/max)}%`}
+let last=performance.now();
+function step(dt){tt+=dt;
+  if(phase==='climb'){const target=peakX;x=Math.min(target,x+dt*0.55);
+    if(tunnel&&x>=drive*0.95){x=1.02;phase='click';tt=0;made++;shed+=HILL;ripples.push({r:6,a:0.9});}
+    else if(x>=target-1e-3){if(target>=1){x=1.02;phase='click';tt=0;made++;shed+=HILL;ripples.push({r:6,a:0.9});}else{phase='fall';tt=0;}}}
+  else if(phase==='fall'){x=Math.max(0,x-dt*0.7);if(x<=0){ripples.push({r:6,a:0.5});phase='rest';tt=0;}}
+  else if(phase==='click'){x=Math.min(1.5,1.02+tt*0.9);if(x>=1.5){phase='settled';tt=0;}}
+  else if(phase==='settled'){if(tt>1.2){x=0;startAttempt();}}
+  else if(phase==='rest'){if(tt>0.5)startAttempt();}
+  for(const r of ripples){r.r+=dt*160;r.a*=Math.exp(-dt*1.6);}while(ripples.length&&ripples[0].a<0.03)ripples.shift();}
+function capA(){const E=V(x);
+  if(phase==='climb'&&!tunnel)return['Climbing',`The drive pushes the dip up the hill. It holds ${E.toFixed(2)} mc² and its pull rises with it. ${drive<1?'This drive is below the top: almost every attempt will fall back.':'This drive clears the top.'}`];
+  if(phase==='climb'&&tunnel)return['Tunnelling','This attempt slips through the hill before reaching the top: rare, and exponentially rarer the weaker the drive.'];
+  if(phase==='fall'||phase==='rest')return['Falling back','It never reached the top, so it falls back and returns its energy as a ripple. Over time a passing dip adds no net pull.'];
+  if(phase==='click')return['Click','At the top the twist closes into a loop: a real knot. It drops into its valley and sheds the extra as light, so it now pulls slightly less than it did at the top.'];
+  return['Settled','A real knot at rest energy mc². It stays with no energy going in; its pull is now its rest energy, the most-studied "settle" in physics (mass defect).'];}
+// ---------- panel 2 ----------
+const MP=1.22e19,ALPHA=1/137.036;
+const marks=[['electron',0.000511,'r'],['proton',0.938,'r'],['Higgs',125,'l'],['top quark',173,'r'],['grain',5.8e18,'l'],['Planck',1.22e19,'lb']];
+const lo=-4,hi=19.5;// log10 GeV range
+let logM=lo+(hi-lo)*0.25;
+const pre=$('pre');marks.forEach(([n,m])=>{const b=document.createElement('button');b.textContent=n;b.addEventListener('click',()=>{logM=Math.log10(m);$('sM').value=Math.round((logM-lo)/(hi-lo)*1000);setM();});pre.appendChild(b);});
+function ratio(mGeV){return (mGeV/MP)**2/ALPHA}
+function fmtE(g){return g<1e-3?`${(g*1e6).toPrecision(3)} keV`:g<1?`${(g*1e3).toPrecision(3)} MeV`:g<1e3?`${g.toPrecision(3)} GeV`:`${g.toExponential(1)} GeV`}
+function setM(){logM=lo+(hi-lo)*(+$('sM').value/1000);const m=10**logM,r=ratio(m);$('vM').textContent=fmtE(m);
+  $('pM').textContent=`Between two knots this heavy, gravity is ${r<1e-3?r.toExponential(1):r.toPrecision(2)} × the electric force. ${r<1e-6?'Utterly unnoticeable for a single knot.':r<1?'Still weaker than electricity.':'Gravity wins: the attraction dominates.'}`;}
+$('sM').addEventListener('input',setM);setM();
+const cb=$('cb'),cy=cb.getContext('2d');
+function drawB(){const W=cb.clientWidth,H=cb.clientHeight,d=Math.min(devicePixelRatio||1,2);if(cb.width!==Math.round(W*d)||cb.height!==Math.round(H*d)){cb.width=Math.round(W*d);cb.height=Math.round(H*d);}
+  cy.setTransform(d,0,0,d,0,0);cy.fillStyle='#071020';cy.fillRect(0,0,W,H);
+  const L=58,R=W-20,T=20,B=H-44,ylo=-50,yhi=5;
+  const X=lm=>L+(R-L)*(lm-lo)/(hi-lo),Y=lr=>B-(B-T)*(lr-ylo)/(yhi-ylo);
+  cy.strokeStyle='#22324a';cy.lineWidth=1;cy.fillStyle='#9fb0c6';cy.font='11px "Hanken Grotesk",system-ui,sans-serif';
+  for(let e=-50;e<=5;e+=10){cy.beginPath();cy.moveTo(L,Y(e));cy.lineTo(R,Y(e));cy.stroke();cy.textAlign='right';cy.fillText(`10${sup(e)}`,L-6,Y(e)+4);}
+  for(let e=-3;e<=19;e+=3){cy.textAlign='center';cy.fillText(`10${sup(e)}`,X(e),B+16);}
+  cy.fillText('knot energy (GeV)',(L+R)/2,B+34);
+  cy.save();cy.translate(14,(T+B)/2);cy.rotate(-Math.PI/2);cy.fillText('gravity ÷ electric force',0,0);cy.restore();
+  // ratio = 1 line
+  cy.strokeStyle='rgba(255,122,77,0.7)';cy.setLineDash([5,5]);cy.beginPath();cy.moveTo(L,Y(0));cy.lineTo(R,Y(0));cy.stroke();cy.setLineDash([]);
+  cy.fillStyle='#ff7a4d';cy.textAlign='left';cy.fillText('equal strength',L+6,Y(0)-6);
+  // line
+  cy.strokeStyle='#c08bff';cy.lineWidth=2.4;cy.beginPath();cy.moveTo(X(lo),Y(Math.log10(ratio(10**lo))));cy.lineTo(X(hi),Y(Math.log10(ratio(10**hi))));cy.stroke();
+  // marks
+  marks.forEach(([n,m,sd])=>{const lm=Math.log10(m),lr=Math.log10(ratio(m));cy.fillStyle='#efe9de';cy.beginPath();cy.arc(X(lm),Y(lr),4,0,Math.PI*2);cy.fill();
+    const right=sd==='r';cy.textAlign=right?'left':'right';cy.fillStyle='#cfe9ff';cy.fillText(n,X(lm)+(right?8:-8),Y(lr)+(right||sd==='lb'?14:-6));});
+  // current
+  const lr=Math.log10(ratio(10**logM));cy.fillStyle='#ffc24a';cy.beginPath();cy.arc(X(logM),Y(lr),7,0,Math.PI*2);cy.fill();}
+function sup(e){return String(e).split('').map(c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]).join('')}
+// ---------- loop ----------
+function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;const t=red?0:now/1000;
+  step(dt);drawA(t);drawB();
+  const E=V(x);bar('mE',E,1.2);$('oE').textContent=E.toFixed(2);bar('mP',E,1.2);$('oP').textContent=E.toFixed(2);
+  const L=phase==='click'?HILL*Math.min(1,tt*3):0;bar('mL',L,0.2);$('oL').textContent=(phase==='click'||phase==='settled')?HILL.toFixed(2):'0.00';
+  bar('mK',made,Math.max(10,made));$('oK').textContent=made;
+  const[ct,cp]=capA();if(ct+cp!==lastCap){$('cT').textContent=ct;$('cP').textContent=cp;lastCap=ct+cp;}
+  requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+}
+</script>
+</body></html>
