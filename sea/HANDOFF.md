@@ -97,7 +97,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).
-5. Rung 1: the sea's first choice - rung1_brainstorm.md (14 Dec 18:39): Volovik condensate route gives the ZERO and Lambda ~ H^2 (small because old) but pure form ruled out; N_edge = (age in Planck times)^2 x O(1); awaiting user (settling now vs settled once; one vs many flashes). 5a. Bridge gravity fork CLOSED (a) via S15. Possible test: string-breaking tension (~1 GeV/fm) from the lock wall (pre-register first). 6. Particle list vs S0a. 7. Refresh summary doc and map.
+5. Rung 1: the sea's first choice - rung1_brainstorm.md (14 Dec 18:39): Volovik condensate route gives the ZERO and Lambda ~ H^2 (small because old) but pure form ruled out; N_edge = (age in Planck times)^2 x O(1); user 18:45: settled after the flash + rare large fluctuations -> S16 PROPOSED: leftover = grains' everpresent fluctuation (Sorkin), right size 1/(t0/t_P)^2 with O(1) factor; dark energy wanders; replaces W1 if adopted. 5a. Bridge gravity fork CLOSED (a) via S15. Possible test: string-breaking tension (~1 GeV/fm) from the lock wall (pre-register first). 6. Particle list vs S0a. 7. Refresh summary doc and map.
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and

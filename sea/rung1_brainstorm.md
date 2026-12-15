@@ -44,3 +44,24 @@ units. S15 already says why it is not ~1 (the background doesn't weigh). Rung 1 
 ## Questions for the user
 1. Is the condensate still settling today after the flash (Route A), or did it settle once and stop (constant leftover)?
 2. One flash (our patch alone) or many flashes (Route C)?
+
+## User answer (14 Dec 18:45)
+"The condensate would have had fluctuations after the flash. The main change would have been creation at the wave front. There
+may still be some fluctuations, events large enough to cause near translation events across the structure."
+-> Mostly settled after the flash (Route A's zero), plus ongoing rare large fluctuations across the whole structure. One vs
+many flashes: not answered.
+
+## Route E - everpresent fluctuations of the grains (Sorkin; causal sets) - matches the answer
+- Mean leftover ZERO (settled condensate, S15 / Route A). What remains is a FLUCTUATION: a medium made of discrete grains has a
+  count that wanders by ~sqrt(N); conjugate to the volume, Lambda wanders by ~1/sqrt(N4), N4 = grains in the past 4-volume.
+- Size (arithmetic, not a test): N4 ~ (t0/t_P)^4, t0/t_P = 8.1e60 -> Lambda l_P^2 ~ 1/(t0/t_P)^2 = 1.5e-122; observed 2.89e-122
+  -> right size with an order-one factor ~1.9. Rung 1 is answered at the ORDER-OF-MAGNITUDE level with no tuning.
+- Sorkin made this argument in 1987-1991, before dark energy was discovered (1998) - one of the earliest predictions of its size.
+- Signature: Lambda is NOT constant - it wanders epoch to epoch, can be positive or negative, mean zero, size ~ the critical
+  density at each epoch. Zwane, Afshordi & Sorkin (2018): realizations fit the data as well as LCDM and can ease the H0 and
+  Ly-alpha BAO tensions. Barrow (2006): if the fluctuations vary from PLACE to place, CMB isotropy rules them out -> they must be
+  uniform across the patch ("across the structure", as the user put it).
+- Costs: (1) the order-one amplitude is a free parameter unless the Sea fixes it (grain count / grain size); (2) we see only one
+  random history, so tests are statistical; (3) conflicts with standing watch W1 (constant dark energy) - W1 is a watch, not a
+  kill line, and would be replaced; DESI DR2's hint of evolving dark energy points the same way, but that hint is not settled.
+- Proposed S16 (awaiting user).
