@@ -531,14 +531,30 @@ survive; only the extra energy becomes new dips. Repeated breaking gives jets. R
 string model; tube tension ~1 GeV/fm). Consistent, NOT distinctive.
 
 ## S14b. The bridge: a driven lattice of near-threshold dips (user, 13 Dec 23:00-23:12; CONFIRMED 23:58)
-A lattice of dips held just below the shear point of S14a, joined into one piece, between the condensate and 3D space. NOT
-self-supporting (user): it must be fed, like Atlas holding the boulder at the top of the hill - Kapitza's pendulum (a driven drive
+[SUPERSEDED 14 Dec 20:44 - see S14b REVISED: held by the hill, not fed.] A lattice of dips held just below the shear point of S14a, joined into one piece, between the condensate and 3D space. NOT
+self-supporting (user, 13 Dec): it must be fed, like Atlas holding the boulder at the top of the hill - Kapitza's pendulum (a driven drive
 makes the top stable); each dip sits at the sphaleron ('ready to fall') state. A collision passes through this state for an instant;
 the bridge holds it. Real-physics matches: supersolids (roton softening; dipolar Dy/Er gases 2019, spin-orbit BEC 2017); near-
 Schwinger vacuum behaves as a medium (vacuum birefringence); E144 (SLAC 1997) pairs from light in a strong laser field. Vacuum
 version needs ~1.3e18 V/m; record laser 1.1e23 W/cm^2 (CoReLS 2021) is ~2e6 short in intensity (~1.4e3 in field).
 [CLOSED 14 Dec 18:36 as (a) via S15] fork: does a driven bridge gravitate through its carried energy (a, standard, fits S4h') or not (b, distinctive, conflicts
 with the E=mc^2 check)? Undecided.
+
+## S14b REVISED. The bridge rests in its own valley; the hill holds it (user 14 Dec 20:44; supersedes "must be fed")
+Not fed. Like rolling a ball up a hill and letting it come to rest in the valley on the other side: the bridge is a separate
+valley (a metastable state) between the calm condensate and real knots, and the barrier is what keeps it there. Energy is paid
+ONCE, to push it over; none is needed to keep it. This restores the original S4b idea (starting energy only, no constant energy).
+Landscape: calm condensate (valley) - hill - bridge (valley) - hill - real knots (S14a threshold).
+- Why a valley can exist now: the 13 Dec gap ("only a pull, no short-range push") is closed by S14 - dips pull on each other
+  (remerging, S4d) and each dip's trapped energy pushes out (S14); balanced at one spacing they make a lattice minimum, as in real
+  supersolids (dipole pull + quantum-fluctuation push).
+- Requirements: (1) the bridge valley must sit ABOVE the calm condensate, or any seed would convert its surroundings (vacuum-decay /
+  strangelet worry) - it can persist but not spread; (2) it can end only by being knocked back over the hill or by tunnelling
+  (finite lifetime).
+- Real-physics match: Bodmer-Witten strange quark matter (lumps of merged quark dips that would hold themselves together at zero
+  pressure; 1971/1984) and Lee-Wick abnormal matter. Searches (cosmic rays, lunar soil, colliders) have found none; strange-star vs
+  neutron-star radius measurements test the stellar version.
+- S15 unaffected: held by the barrier, the bridge is still a held difference and has weight.
 
 ## S15. Empty-space ripples don't weigh; held differences do (proposed 14 Dec 18:30; CONFIRMED 18:36; SEA-P7 pre-registered)
 The uniform background of passing dips in empty space pins no tension and carries no weight (S4h' passing-dip rule = S4f "only

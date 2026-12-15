@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A sphere of conjoined dips</title>
-<meta name="claude:search" content="An interactive picture from the Sea picture: a sphere of near-threshold dips in the two dimensional universal condensate, joined into one lattice and held up by a drive, seen from inside our bubble in 3D and as a side cut. Set the drive: below threshold the lattice is held, cut the drive and it relaxes as a spherical ripple, push past threshold and dips tip over into pairs of knots. Shows what it would cost. Dark night-blue scene with blue, coral and amber glow. Also a speculative physics model, a supersolid, a driven bridge.">
+<meta name="claude:search" content="An interactive picture from the Sea picture: a sphere of near-threshold dips in the two dimensional universal condensate, joined into one lattice and held up by a drive, seen from inside our bubble in 3D and as a side cut. Push it over a hill and it rests in its own valley with the drive off; push it only halfway and it falls back as a spherical ripple; push past threshold and dips tip over into pairs of knots. Shows what it would cost. Dark night-blue scene with blue, coral and amber glow. Also a speculative physics model, a supersolid, a driven bridge.">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--st:#ff7a4d;--hg:#ffc24a;--pc:#efe9de;--ho:#b9a7ff;--line:#22324a}
@@ -47,7 +47,7 @@ button:hover{background:#1a2e4d}
 .foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
 </style></head><body>
 <header><h1>A sphere of conjoined dips</h1>
-<p>A ball of dips held just below the point where particles form, overlapping into one lattice: the bridge (S14b) shaped as a sphere. Every ghost is almost real, none quite is. A drive from outside holds it there. Set the drive and see what it does.</p></header>
+<p>A ball of dips raised to just below the point where particles form, overlapping into one lattice: the bridge (S14b) shaped as a sphere. Every ghost is almost real, none quite is. Push it over the hill and it comes to rest in its own valley: cut the drive and the hill holds it there. The inset in the side view shows where the ball sits on the hill.</p></header>
 
 <section class="views">
 <div class="panel"><h2>Inside the bubble <label><input type="checkbox" id="tCut" checked> cut it open</label></h2><div id="stage"><div id="hint">drag to turn, scroll or pinch to zoom</div><div id="load">Loading the 3D scene…</div></div></div>
@@ -56,22 +56,23 @@ button:hover{background:#1a2e4d}
 
 <div class="bar">
 <div class="ctl"><label for="sD">Drive <span id="vD"></span></label><input type="range" id="sD" min="0" max="130" value="96"></div>
-<div class="btns"><button id="bHold">Hold at 96%</button><button id="bCut">Cut the drive</button><button id="bTip">Push past threshold</button></div>
+<div class="btns"><button id="bHalf">Push halfway</button><button id="bHold">Push over the hill</button><button id="bCut">Cut the drive</button><button id="bKnock">Knock it back</button><button id="bTip">Push past threshold</button></div>
 </div>
 
 <div class="cap">
 <div><b id="cT"></b><p id="cP"></p></div>
-<div class="cost"><b>What it would cost to hold</b><p>Energy stored per cubic millimetre, for as long as the drive holds it:</p>
+<div class="cost"><b>What it costs to make</b><p>Energy stored per cubic millimetre. Paid once to push it over the hill; after that the hill keeps it, so it is stored, not spent:</p>
 <dl><dt>At the EM level (Schwinger field)</dt><dd id="kE"></dd><dt>At the strong level (the lock)</dt><dd id="kS"></dd></dl></div>
 </div>
 
 <section class="notes">
-<div style="border-color:var(--hg)"><h3>Could it exist?</h3><p>Only while something feeds it. Each dip sits at the top of its barrier (a sphaleron), so the ball is balanced on a knife-edge: let go and it relaxes, push and it tips into particles. It cannot hold itself up (S14b).</p></div>
+<div style="border-color:var(--hg)"><h3>Held by the hill</h3><p>Pushed over the hill, the ball settles in its own valley and stays with no drive (S14b, revised). The pull between dips and the push of each dip’s trapped energy balance at one spacing, which makes the valley. It ends only if something knocks it back over, or it tunnels through. Push it halfway and cut the drive, and it falls back.</p></div>
+<div style="border-color:var(--pc)"><h3>Closest real idea</h3><p>Strange quark matter (Bodmer 1971, Witten 1984): lumps of merged quark dips that would hold themselves together with no outside pressure. Searches in cosmic rays, moon soil and colliders have found none so far. The valley must sit above the calm condensate, or a lump would convert everything around it.</p></div>
 <div style="border-color:var(--st)"><h3>Made briefly in colliders</h3><p>Heavy-ion collisions make balls about 10 fm across where the condensate is pushed past this point and melts (quark–gluon plasma). They last about 10⁻²³ s, then tip into a spray of particles.</p></div>
 <div style="border-color:var(--em)"><h3>Held by gravity in stars</h3><p>In a neutron star, gravity is the drive: it squeezes the dips together without stopping, and massive ones may hold cores where the dips have fully merged into quark matter. That is the only big, long-lived version known.</p></div>
 <div style="border-color:var(--ho)"><h3>Driven by lasers?</h3><p>Converging beams could be a spherical Atlas, like laser fusion. But reaching the EM threshold needs about 2×10²⁹ W/cm²; the record is 1.1×10²³ W/cm² (2021), lasting femtoseconds.</p></div>
 </section>
-<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S14b, S15, S17), not a simulation. Costs use the Schwinger field energy (~8×10²⁴ J/m³) and the bag constant (~145 MeV, ~9×10³³ J/m³); world energy use ~6×10²⁰ J per year; 1 Mt TNT = 4.2×10¹⁵ J.</p>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S14b revised 14 Dec, S14, S15), not a simulation. The hill's height and the valley's depth are drawn for clarity; the picture does not yet give their values. Costs use the Schwinger field energy (~8×10²⁴ J/m³) and the bag constant (~145 MeV, ~9×10³³ J/m³); world energy use ~6×10²⁰ J per year; 1 Mt TNT = 4.2×10¹⁵ J.</p>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -79,30 +80,33 @@ button:hover{background:#1a2e4d}
 const $=id=>document.getElementById(id);
 const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const A=0.95,RS=3.1;           // lattice spacing, sphere radius
-let g=0.96,h=0,ripple=null,tipLog=0;
+let g=0.96,h=0,ripple=null,tipLog=0;const HILL=0.6,VAL=0.85;
 const pairs=[];
 const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
 const env=r=>1-sm(RS-0.5,RS+0.3,r);
 function latt(x,y,z){return ((Math.cos(2*Math.PI*x/A)+Math.cos(2*Math.PI*y/A)+Math.cos(2*Math.PI*z/A))/3+1)/2}
 function setD(){g=+$('sD').value/100;
   $('vD').textContent=`${Math.round(g*100)}% of threshold`;
-  const EM=8e24*1e-9*g*g,ST=9e33*1e-9*g*g;
+  const L=Math.max(g,h,0),EM=8e24*1e-9*L*L,ST=9e33*1e-9*L*L;
   const f=x=>x.toExponential(1).replace('e+','×10^').replace(/\^(\d+)/,(m,p)=>sup(p));
-  $('kE').textContent=g<0.01?'nothing':`${f(EM)} J ≈ ${(EM/4.2e15).toPrecision(2)} Mt TNT`;
-  $('kS').textContent=g<0.01?'nothing':`${f(ST)} J ≈ ${Math.round(ST/6e20).toLocaleString()} years of world energy use`;}
+  $('kE').textContent=L<0.01?'nothing':`${f(EM)} J ≈ ${(EM/4.2e15).toPrecision(2)} Mt TNT`;
+  $('kS').textContent=L<0.01?'nothing':`${f(ST)} J ≈ ${Math.round(ST/6e20).toLocaleString()} years of world energy use`;}
 function sup(p){return p.split('').map(c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]).join('')}
 $('sD').addEventListener('input',setD);
 $('bHold').addEventListener('click',()=>{$('sD').value=96;setD()});
+$('bHalf').addEventListener('click',()=>{$('sD').value=45;setD()});
+$('bKnock').addEventListener('click',()=>{$('sD').value=0;setD();if(h>HILL)h=HILL-0.08;});
 $('bCut').addEventListener('click',()=>{$('sD').value=0;setD()});
 $('bTip').addEventListener('click',()=>{$('sD').value=112;setD()});
 setD();
 function caption(){
-  if(g<0.05&&h<0.08)return['Calm','No drive: the condensate is even and still. Nothing is held up.'];
-  if(g<0.05)return['Drive cut: it relaxes','Without Atlas the ghosts fade and every dip falls back at once. The stored energy leaves as a spherical ripple, which is light. Nothing is left behind.'];
-  if(g<0.85)return['Held, but loosely',`At ${Math.round(g*100)}% the dips are raised and overlapping, but the ghosts are faint. The drive keeps paying to hold them.`];
-  if(g<1)return['Held at the edge',`At ${Math.round(g*100)}% every dip is almost a particle and they are joined into one lattice: the bridge as a sphere. It glows and breathes with the drive. Let go and it relaxes; push and it tips.`];
-  return['Past threshold: it tips',`At ${Math.round(g*100)}% dips can't stay ghosts. One after another they shear into a piece and its hole that fly out of the ball (S14a). Keep pushing and the whole ball turns into a shower of particles.`];}
-
+  const off=g<0.05;
+  if(off&&h<0.06)return['Calm','No drive and nothing raised: the condensate is even and still. To make the bridge, push it over the hill.'];
+  if(off&&h>HILL)return['Resting in its own valley','The drive is off, and the ball stays: it went over the hill and settled on the other side, at about 85% of threshold. The hill keeps it there with no energy going in. Knock it back to undo it.'];
+  if(off)return['Fell back','It never got over the hill (or was knocked back), so with the drive off every dip falls back at once and the stored energy leaves as a spherical ripple, which is light.'];
+  if(g<HILL)return['Climbing',`At ${Math.round(g*100)}% the dips are raised and overlapping, but the ball is still on the near side of the hill. Cut the drive now and it falls back.`];
+  if(g<=1)return['Over the hill',`At ${Math.round(g*100)}% the ball is past the top. Cut the drive and it will roll down into the bridge valley and stay there.`];
+  return['Past threshold: it tips',`At ${Math.round(g*100)}% it is pushed over the second hill too: dips shear into a piece and its hole that fly out of the ball (S14a).`];}
 // ---------- side view ----------
 const sc=$('sc'),cx=sc.getContext('2d');
 function sideHeight(x){let y=-h*1.3*env(Math.abs(x))*(0.35+0.65*((Math.cos(2*Math.PI*x/A)+1)/2));
@@ -128,6 +132,16 @@ function drawSide(t){
     if(g>0.05){const ay=py(y)-unit*1.25-6*Math.sin(t*6+k);cx.strokeStyle='rgba(255,194,74,0.8)';cx.fillStyle='rgba(255,194,74,0.8)';cx.lineWidth=2;
       cx.beginPath();cx.moveTo(px(x),ay-22);cx.lineTo(px(x),ay);cx.stroke();cx.beginPath();cx.moveTo(px(x),ay+6);cx.lineTo(px(x)-5,ay-2);cx.lineTo(px(x)+5,ay-2);cx.closePath();cx.fill();}}
   if(g>0.05){cx.fillStyle='#ffc24a';cx.font='600 12px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';cx.fillText('drive (Atlas) holding each dip up',W/2,top-unit*1.45-30);cx.textAlign='left';}
+  // inset: the hill landscape and the ball
+  {const iw=Math.min(190,W*0.42),ih=86,ix=W-iw-10,iy=H-ih-12;
+   cx.fillStyle='rgba(14,27,48,0.92)';cx.strokeStyle='#22324a';cx.lineWidth=1;cx.beginPath();cx.roundRect?cx.roundRect(ix,iy,iw,ih,8):cx.rect(ix,iy,iw,ih);cx.fill();cx.stroke();
+   const V=x=>0.0+1.0*Math.exp(-(((x-0.6)/0.13)**2))+0.32*sm(0.55,0.85,x)+0.75*Math.exp(-(((x-1.02)/0.07)**2))-0.9*sm(1.05,1.25,x);
+   const lx=x=>ix+10+(iw-20)*x/1.25,ly=v=>iy+ih-16-v*44;
+   cx.save();cx.beginPath();cx.rect(ix+1,iy+1,iw-2,ih-14);cx.clip();
+   cx.beginPath();for(let i=0;i<=120;i++){const x=1.25*i/120;i?cx.lineTo(lx(x),ly(V(x))):cx.moveTo(lx(x),ly(V(x)));}cx.strokeStyle='#cfe9ff';cx.lineWidth=1.6;cx.stroke();cx.restore();
+   const bx=Math.min(1.2,h+(g>1?0.15:0));cx.fillStyle='#ffc24a';cx.beginPath();cx.arc(lx(bx),ly(V(bx))-5,5,0,Math.PI*2);cx.fill();
+   cx.fillStyle='#9fb0c6';cx.font='11px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';
+   cx.fillText('calm',lx(0.02),iy+ih-3);cx.fillText('hill',lx(0.6),iy+12);cx.fillText('bridge',lx(0.85),iy+ih-3);cx.fillText('knots',lx(1.16),iy+ih-3);cx.textAlign='left';}
   // tipped pairs in the side view
   for(const p of pairs){if(Math.abs(p.z)>0.9)continue;const a=Math.max(0,1-p.age/2.2);cx.fillStyle=p.hole?`rgba(185,167,255,${a})`:`rgba(239,233,222,${a})`;
     cx.beginPath();cx.arc(px(p.x),py(Math.max(sideHeight(p.x),-0.1)+p.y*0.25+0.1),4,0,Math.PI*2);cx.fill();}
@@ -203,8 +217,8 @@ else{$('load').remove();
 // ---------- loop ----------
 let last=performance.now(),lastCap='',prevH=0;
 function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;const t=red?0:now/1000;
-  const target=Math.min(1,g);const rate=g<0.05?1.6:0.9;h+=(target-h)*Math.min(1,dt*rate);
-  if(prevH-h>0.004&&g<0.05&&!ripple)ripple={r:RS*0.6,amp:0.5*prevH};
+  const off=g<0.05;const target=off?(h>HILL?VAL:0):Math.min(1,g);const rate=off?(h>HILL?1.2:1.6):0.9;h+=(target-h)*Math.min(1,dt*rate);
+  if(prevH-h>0.004&&off&&h<HILL&&!ripple)ripple={r:RS*0.6,amp:0.5*Math.max(prevH,0.3)};
   prevH=h;
   if(ripple){ripple.r+=dt*4.5;ripple.amp*=Math.exp(-dt*0.9);if(ripple.r>9||ripple.amp<0.01)ripple=null;}
   if(g>1&&h>0.94){tipLog+=dt*(g-1)*60;while(tipLog>1){tipLog-=1;const th=Math.random()*6.283,ph=Math.acos(2*Math.random()-1),r=Math.cbrt(Math.random())*(RS-0.4);

@@ -1,6 +1,6 @@
 # Bridge brainstorm (13 Dec 2026, 23:00-23:58; user-led)
 
-Status: S14, S14a, S14b CONFIRMED by the user at 23:58 (recorded in CORE.md). Gravity fork CLOSED 14 Dec 18:36 as (a) via S15 (sea/vacuum_brainstorm.md). Thread complete.
+Status: S14, S14a, S14b CONFIRMED by the user at 23:58 (recorded in CORE.md). Gravity fork CLOSED 14 Dec 18:36 as (a) via S15 (sea/vacuum_brainstorm.md). Thread complete. REVISED 14 Dec 20:44: not fed - see section 8.
 
 ## 1. The question (user, 23:00)
 Could there be a condensate made only of dips approaching the height where particles form - dips that have not taken on their
@@ -45,3 +45,13 @@ driven bridge holds it.
 - Possible test (not pre-registered): derive the string-breaking tension (~1 GeV/fm) from the lock-wall strength (S4c/S4e).
 - Possible distinctive question: could a bridge lattice left over from the flash act as dark energy (uniform) or dark-matter-like
   (patchy)? Big claim; test only, do not adopt.
+
+## 8. Revision (user, 14 Dec 20:44): the hill holds it
+"The threshold is reached like rolling a ball up a hill then resting once it reaches the bottom on the other side. The hill is
+what keeps it there." -> S14b REVISED in CORE: the bridge is its own valley (metastable), paid for once.
+- Mechanism for the valley: pull between dips (S4d) + push from each dip's trapped energy (S14) -> lattice minimum.
+- Must sit above the calm condensate (else it spreads); ends by knock-back or tunnelling.
+- Match: strange quark matter (Bodmer 1971, Witten 1984), Lee-Wick abnormal matter; not found in searches so far.
+- Consequence for the costs: the energy per mm^3 is a one-time creation cost stored in the lump, not a running cost.
+- Loopholes discussed 14 Dec (lower thresholds in graphene/semiconductors, dynamically assisted pair creation, speed via crystals
+  and laser collisions, resonant cavities, supercritical Z>173 nuclei) remain ways to REACH the hill more cheaply.
