@@ -21,6 +21,8 @@ header p{margin:0;color:var(--mut);max-width:76ch}
 #side canvas{display:block;width:100%;height:100%}
 #stage{touch-action:none;cursor:grab}
 #stage canvas{display:block;width:100%;height:100%}
+.modes{display:flex;flex-wrap:wrap;gap:4px 14px}.modes label[hidden]{display:none}.modes label{cursor:pointer;display:flex;align-items:center;gap:5px;min-height:28px}
+#hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--mut);pointer-events:none}
 #load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut)}
 .bar{max-width:1280px;margin:14px auto 0;padding:0 16px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,300px);gap:14px;align-items:center}
 @media(max-width:760px){.bar{grid-template-columns:minmax(0,1fr)}}
@@ -44,11 +46,11 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 .foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
 </style></head><body>
 <header><h1>Knot formation</h1>
-<p>The two dimensional universal condensate, seen two ways at once: a side cut through the sheet and its graded layers, and the same condensate as a 3D block, cut open along the knots' path so its layers show. Two dips meet, a ghost particle forms in the merged dip, and if the energy clears the threshold the dip shears into a piece and its hole that become real knots.</p></header>
+<p>The two dimensional universal condensate, seen two ways at once: a side cut through the sheet and its graded layers, and in 3D, either from inside our bubble, where the condensate fills all of space and a dip is a well drawn in from every direction, or as a block cut open along the knots' path. Two dips meet, a ghost particle forms in the merged dip, and if the energy clears the threshold the dip shears into a piece and its hole that become real knots.</p></header>
 
 <section class="views">
 <div class="panel"><h2>Side view <span>cut through the sheet</span></h2><div id="side"><canvas id="sc"></canvas></div></div>
-<div class="panel"><h2>3D view <span>drag to turn, scroll or pinch to zoom · <label style="cursor:pointer"><input type="checkbox" id="tCut" checked style="vertical-align:-2px"> cut away the front</label></span></h2><div id="stage"><div id="load">Loading the 3D scene…</div></div></div>
+<div class="panel"><h2>3D view <span class="modes"><label><input type="radio" name="vm" value="bubble" checked> inside the bubble</label><label><input type="radio" name="vm" value="block"> the block</label><label id="cutL" hidden><input type="checkbox" id="tCut" checked> cut away the front</label></span></h2><div id="stage"><div id="hint">drag to turn, scroll or pinch to zoom</div><div id="load">Loading the 3D scene…</div></div></div>
 </section>
 
 <div class="bar">
@@ -72,6 +74,7 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 <div style="border-color:var(--em)"><h3>Passing dips</h3><p>Every dip in the sheet costs energy. One that rises and falls back is a virtual particle: it leaves nothing behind and does not weigh (S4g, S15). Set the energy below 1× to see this.</p></div>
 <div style="border-color:var(--hg)"><h3>The ghost and the balance</h3><p>The ghost's trapped energy is what deepens the dip (S14). The sheet's even pull presses in, the trapped energy pushes out; where they balance, the dip can hold a knot (S4c, S4e).</p></div>
 <div style="border-color:var(--st)"><h3>Shear at threshold</h3><p>Past 2mc² of extra energy the merged dip shears into two equal dips, a piece and its hole, with opposite twist and opposite momentum. Below it, the dip relaxes as ripples (S14a, S6).</p></div>
+<div style="border-color:var(--em)"><h3>Seen from inside the bubble</h3><p>From 3D the condensate is everywhere, filling the bubble. A dip becomes a well: the medium is drawn in toward the knot from all directions, and the side view’s layers become shells around it, blue outside, coral lock, amber core. Ripples spread out as spherical shells.</p></div>
 <div style="border-color:var(--pc)"><h3>Real knots</h3><p>Once settled, each knot locks at its dip wall and keeps its twist (charge) without needing more energy. The leftover energy flies off as their motion and as ripples, which is light (S4b, S4h′).</p></div>
 </section>
 <p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S4–S17), not a simulation. Depths, widths and speeds are drawn for clarity, not to scale.</p>
@@ -237,16 +240,57 @@ else{$('load').remove();
     const lock=new THREE.Mesh(new THREE.TorusGeometry(1.05,0.05,8,48),new THREE.MeshBasicMaterial({color:0xff7a4d,transparent:true,opacity:0,clippingPlanes:clipFront}));lock.rotation.x=Math.PI/2;
     S.add(ghost,real,lock);return{ghost,real,lock}}
   const K=[mk(0xefe9de),mk(0xb9a7ff),mk(0xc8d7eb)];
-  let rx=0.52,ry=0.3,dist=15.5,drag=null,pinch=null;
+  let rx=0.32,ry=0.3,dist=15.5,drag=null,pinch=null;
   st.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};st.setPointerCapture(e.pointerId);st.style.cursor='grabbing'});
-  st.addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-drag.x)*0.008;rx=Math.max(0.05,Math.min(1.45,rx+(e.clientY-drag.y)*0.006));drag={x:e.clientX,y:e.clientY}});
+  st.addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-drag.x)*0.008;rx=Math.max(-1.4,Math.min(1.45,rx+(e.clientY-drag.y)*0.006));drag={x:e.clientX,y:e.clientY}});
   st.addEventListener('pointerup',()=>{drag=null;st.style.cursor='grab'});
   st.addEventListener('wheel',e=>{e.preventDefault();dist=Math.max(5,Math.min(24,dist*(1+e.deltaY*0.001)))},{passive:false});
   st.addEventListener('touchmove',e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)dist=Math.max(5,Math.min(24,dist*pinch/d));pinch=d;drag=null}},{passive:true});
   st.addEventListener('touchend',()=>{pinch=null});
   const ro=new ResizeObserver(()=>{const w=st.clientWidth,h=st.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(st);
   $('tCut').addEventListener('change',e=>setCut(e.target.checked));
+  // ---------- inside-the-bubble view: the condensate fills 3D space ----------
+  const B=new THREE.Scene();B.background=new THREE.Color(0x050b16);
+  B.add(new THREE.AmbientLight(0xffffff,0.55));const dl2=new THREE.DirectionalLight(0xffffff,0.9);dl2.position.set(4,8,5);B.add(dl2);
+  const RB=6.8,SP=0.46,base=[];
+  for(let x=-RB;x<=RB;x+=SP)for(let y=-RB;y<=RB;y+=SP)for(let z=-RB;z<=RB;z+=SP){
+    const X=x+(Math.random()-0.5)*SP*0.6,Y=y+(Math.random()-0.5)*SP*0.6,Z=z+(Math.random()-0.5)*SP*0.6;if(X*X+Y*Y+Z*Z<RB*RB)base.push(X,Y,Z);}
+  const NP=base.length/3,bp=new Float32Array(base),pp=new Float32Array(base.length),pc=new Float32Array(base.length);
+  const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pp,3));pg.setAttribute('color',new THREE.BufferAttribute(pc,3));
+  const cloud=new THREE.Points(pg,new THREE.PointsMaterial({size:0.17,vertexColors:true,transparent:true,opacity:0.9,depthWrite:false,blending:THREE.AdditiveBlending}));B.add(cloud);
+  B.add(new THREE.Mesh(new THREE.SphereGeometry(RB+0.35,48,32),new THREE.MeshBasicMaterial({color:0x6ec3ff,transparent:true,opacity:0.05,side:THREE.BackSide,depthWrite:false})));
+  B.add(new THREE.Mesh(new THREE.SphereGeometry(RB+0.35,32,20),new THREE.MeshBasicMaterial({color:0x6ec3ff,wireframe:true,transparent:true,opacity:0.025,depthWrite:false})));
+  function mk2(c){const ghost=new THREE.Mesh(kg,new THREE.MeshBasicMaterial({color:0x9fc4ff,wireframe:true,transparent:true,opacity:0,depthWrite:false}));
+    const real=new THREE.Mesh(kg,new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:0.25,roughness:0.45,transparent:true,opacity:0}));
+    const lock=new THREE.Mesh(new THREE.SphereGeometry(1,24,16),new THREE.MeshBasicMaterial({color:0xff7a4d,wireframe:true,transparent:true,opacity:0,depthWrite:false}));
+    B.add(ghost,real,lock);return{ghost,real,lock}}
+  const K2={piece:mk2(0xefe9de),hole:mk2(0xb9a7ff),ghost:mk2(0xc8d7eb)};
+  const vpos=[[0.8,0.6,-0.5],[0.8,0.8,0.4],[0.8,-0.7,0.6],[0.8,-0.5,-0.8]];
+  function wells(s){const L=s.dips.map(d=>[d.x,0,d.z,d.d,d.w]);
+    s.virt.forEach((d,i)=>L.push([d.x*0.8,d.z*vpos[i][1],d.z*vpos[i][2],d.d,d.w]));return L;}
+  function renderBubble(s,t){
+    const L=wells(s),ring=s.ring;
+    for(let i=0;i<NP;i++){const X=bp[i*3],Y=bp[i*3+1],Z=bp[i*3+2];let dx=0,dy=0,dz=0,D=0;
+      for(const w of L){if(w[3]<0.01)continue;const ax=X-w[0],ay=Y-w[1],az=Z-w[2],r2=ax*ax+ay*ay+az*az,ww=w[4]*1.25;
+        const e=Math.exp(-r2/(2*ww*ww));D+=w[3]*e;const k=-0.55*w[3]*e;dx+=ax*k;dy+=ay*k;dz+=az*k;}
+      let glow=0;
+      if(ring&&ring.amp>0.005){const r=Math.sqrt(X*X+Y*Y+Z*Z)||1e-6,q=r-ring.r*0.62,f=ring.amp*Math.cos(q*3.2)*Math.exp(-q*q/1.6);
+        dx+=X/r*f*1.6;dy+=Y/r*f*1.6;dz+=Z/r*f*1.6;glow=Math.abs(f)*2.2;}
+      pp[i*3]=X+dx;pp[i*3+1]=Y+dy;pp[i*3+2]=Z+dz;
+      depthCol(Math.min(2.6,D*1.15));const b=0.2+Math.min(0.8,D*1.1+glow);
+      pc[i*3]=tmp.r*b;pc[i*3+1]=tmp.g*b;pc[i*3+2]=tmp.b*b;}
+    pg.attributes.position.needsUpdate=true;pg.attributes.color.needsUpdate=true;
+    for(const k of Object.values(K2)){k.ghost.visible=k.real.visible=k.lock.visible=false;}
+    for(const k of s.knots){const o=K2[k.kind],real=k.kind==='ghost'?0:(k.real??1),sc=k.sc*(k.kind==='ghost'?1.25:1);
+      for(const m of[o.ghost,o.real]){m.position.set(k.x,0,0);m.scale.setScalar(sc);m.rotation.set(Math.PI/2,0,t*1.6*k.spin);}
+      o.ghost.visible=o.real.visible=true;o.ghost.material.opacity=k.a*(1-real)*0.5;o.real.material.opacity=real;
+      if(k.kind!=='ghost'&&s.lock){o.lock.visible=true;o.lock.position.set(k.x,0,0);o.lock.scale.setScalar(1.05);o.lock.material.opacity=0.18*s.lock;}}
+    const dd=dist*1.25;cam.position.set(dd*Math.cos(rx)*Math.sin(ry),dd*Math.sin(rx),dd*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,0,0);
+    R.render(B,cam);}
+  let mode='bubble';
+  document.querySelectorAll('input[name=vm]').forEach(r=>r.addEventListener('change',e=>{mode=e.target.value;$('cutL').hidden=mode!=='block';}));
   three={render(s,t){
+    if(mode==='bubble'){renderBubble(s,t);return;}
     const tp=topG.attributes.position,tc=topG.attributes.color;
     for(let i=0;i<tp.count;i++){const x=tp.getX(i),z=tp.getZ(i),y=height(s,x,z);tp.setY(i,y);depthCol(-y);tc.setXYZ(i,tmp.r*0.62,tmp.g*0.62,tmp.b*0.62);}
     tp.needsUpdate=true;tc.needsUpdate=true;topG.computeVertexNormals();
@@ -263,7 +307,7 @@ else{$('load').remove();
       o.ghost.visible=o.real.visible=true;
       o.ghost.material.opacity=k.a*(1-real)*0.45;o.real.material.opacity=real;
       if(k.kind!=='ghost'&&s.lock){o.lock.visible=true;o.lock.position.set(k.x,height(s,k.x+0.95,0),0);o.lock.material.opacity=0.85*s.lock;}}
-    cam.position.set(dist*Math.cos(rx)*Math.sin(ry),dist*Math.sin(rx),dist*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,-1.3,ZF-2.75);
+    const bx=Math.max(0.05,Math.min(1.45,rx+0.2));cam.position.set(dist*Math.cos(bx)*Math.sin(ry),dist*Math.sin(bx),dist*Math.cos(bx)*Math.cos(ry));cam.lookAt(0,-1.3,ZF-2.75);
     R.render(S,cam);}};
 }
 
