@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A capacitor in the dips model</title>
+<meta name="claude:search" content="An animated side view of a parallel-plate capacitor in a circuit, drawn for the Sea picture: electron knots travel around the wire from one plate to the other while the electric field in the gap (the condensate's EM band held stretched) grows, and magnetic field rings circle both the wires and the empty gap (displacement current). Modes: charge from a battery, hold with the switch open, discharge, and alternating current. Optional dielectric slab whose molecules lean. Readouts of charge, current, electric field, magnetic field and stored energy. Dark night-blue style. Also physics education, electromagnetism, Maxwell.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1424;--ink:#e9eef6;--mut:#9fb0c6;--em:#6ec3ff;--mg:#c08bff;--el:#efe9de;--pos:#ff7a4d;--hg:#ffc24a;--line:#22324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{max-width:1280px;margin:0 auto;padding:20px 16px 8px}
+h1{font-weight:300;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:78ch}
+main{max-width:1280px;margin:0 auto;padding:8px 16px 0;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+@media(max-width:880px){main{grid-template-columns:minmax(0,1fr)}}
+#wrap{position:relative;height:min(68vh,620px);min-height:380px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#071020}
+canvas{display:block;width:100%;height:100%}
+aside{display:flex;flex-direction:column;gap:12px}
+.ctl{background:#0e1b30;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.ctl h3{margin:0 0 6px;font-size:15px;font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.tg label{font:inherit;font-size:14px;color:var(--ink);background:#13233c;border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:42px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.seg button[aria-pressed=true]{border-color:var(--hg);background:#2a2410}
+.meters{display:grid;gap:6px;font-size:13px}
+.m{display:grid;grid-template-columns:88px 1fr;gap:8px;align-items:center;color:var(--mut)}
+.m .b{height:10px;background:#13233c;border-radius:5px;position:relative;overflow:hidden}
+.m .b i{position:absolute;top:0;bottom:0;left:50%;width:0;border-radius:5px}
+.cap{max-width:1280px;margin:12px auto 0;padding:0 16px}
+.cap div{background:#0e1b30;border:1px solid var(--line);border-left:4px solid var(--hg);border-radius:10px;padding:12px 16px}
+.cap b{display:block;font-size:17px;margin-bottom:2px}
+.cap p{margin:0;color:var(--mut)}
+.legend{max-width:1280px;margin:12px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mut)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.notes{max-width:1280px;margin:0 auto;padding:20px 16px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.notes div{border-top:3px solid var(--line);padding-top:10px}
+.notes h3{font-size:16px;font-weight:600;margin:0 0 4px}
+.notes p{margin:0;font-size:15px;color:var(--mut)}
+.foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
+</style></head><body>
+<header><h1>A capacitor in the dips model</h1>
+<p>No knots are made or destroyed: electron knots are moved around the wire from one plate to the other. The electric field in the gap is the condensate's EM band held stretched; magnetic field circles wherever that pattern is changing, around the wire and across the empty gap alike.</p></header>
+<main>
+<div id="wrap"><canvas id="c"></canvas></div>
+<aside>
+<div class="ctl"><h3>Mode</h3><div class="seg" id="modes">
+<button data-m="charge">Charge</button><button data-m="hold">Hold (switch open)</button><button data-m="discharge">Discharge</button><button data-m="ac">AC</button></div></div>
+<div class="ctl"><h3>Gap</h3><div class="tg"><label><input type="checkbox" id="tDi"> Dielectric slab</label></div></div>
+<div class="ctl"><h3>Readouts</h3><div class="meters">
+<div class="m">Charge<div class="b"><i id="mQ" style="background:var(--el)"></i></div></div>
+<div class="m">Current<div class="b"><i id="mI" style="background:var(--hg)"></i></div></div>
+<div class="m">E field (gap)<div class="b"><i id="mE" style="background:var(--em)"></i></div></div>
+<div class="m">B field<div class="b"><i id="mB" style="background:var(--mg)"></i></div></div>
+<div class="m">Stored energy<div class="b"><i id="mU" style="background:var(--pos)"></i></div></div>
+</div></div>
+</aside>
+</main>
+<div class="cap"><div><b id="cT"></b><p id="cP"></p></div></div>
+<div class="legend">
+<span><i style="background:var(--el)"></i>Electron knot (−)</span>
+<span><i style="background:var(--pos)"></i>Uncovered nucleus (+)</span>
+<span><i style="background:var(--em)"></i>Electric field: EM band held stretched</span>
+<span><i style="background:var(--mg)"></i>Magnetic field rings (arrows show which way round)</span>
+</div>
+<section class="notes">
+<div style="border-color:var(--el)"><h3>Moved, not made</h3><p>Charging pulls electron knots off one plate and piles them on the other. The positive plate is just atoms whose knots were taken away. Charge is conserved because no knot is ever created.</p></div>
+<div style="border-color:var(--em)"><h3>A held difference</h3><p>Open the switch and the field stays: the gap is the hill that holds it, no energy going in. The stored energy, ½CV², is a held difference in the EM band, so by S15 it has weight (50 J adds about 6×10⁻¹⁶ kg).</p></div>
+<div style="border-color:var(--mg)"><h3>Magnetism across an empty gap</h3><p>No knot crosses the gap, yet the magnetic rings continue through it. A changing electric field makes magnetism just like a current does (Maxwell's displacement current). With AC this is how current "flows through" a capacitor, and it is the same thing that lets light travel.</p></div>
+<div style="border-color:var(--hg)"><h3>Dielectric</h3><p>The material's bound knots lean in the field, each adding a small counter-stretch. The field in the gap is partly cancelled, so the plates hold more charge at the same voltage.</p></div>
+</section>
+<p class="foot">A visual metaphor for the Sea picture (soup-framework repo, sea/CORE.md S6, S15, S20), drawn with standard circuit physics: charge and discharge follow e^(−t/RC), AC is sinusoidal, and electron drift is hugely exaggerated (real drift is a fraction of a millimetre per second).</p>
+<script>
+{
+const $=id=>document.getElementById(id);
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv=$('c'),cx=cv.getContext('2d');
+let mode='charge',tm=0,q=0,I=0,q0=0,last=performance.now();
+const TAU=1.6,OM=2*Math.PI/5;
+const tokens=[];let spawnAcc=0;
+function setMode(m){mode=m;tm=0;q0=q;document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===m)));}
+document.querySelectorAll('#modes button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+setMode('charge');
+function geo(W,H){const yc=H*0.4,yt=H*0.2,yb=H*0.6,xL=W*0.43,xR=W*0.57,xo=W*0.1,xo2=W*0.9,ybot=H*0.86;
+  // path for electrons: from right plate -> right -> down -> bottom -> left -> up -> left plate
+  const P=[[xR,yc],[xo2,yc],[xo2,ybot],[xo,ybot],[xo,yc],[xL,yc]];
+  const segs=[];let L=0;for(let i=0;i<P.length-1;i++){const a=P[i],b=P[i+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]);segs.push({a,b,l,s0:L});L+=l;}
+  return{yc,yt,yb,xL,xR,xo,xo2,ybot,P,segs,L};}
+function at(g,s){for(const sg of g.segs){if(s<=sg.s0+sg.l){const t=(s-sg.s0)/sg.l;return[sg.a[0]+(sg.b[0]-sg.a[0])*t,sg.a[1]+(sg.b[1]-sg.a[1])*t];}}return g.P[g.P.length-1];}
+function knot(x,y,r,ph,col,a){cx.save();cx.globalAlpha=a;cx.strokeStyle=col;cx.lineWidth=1.6;cx.beginPath();
+  for(let i=0;i<=60;i++){const t=i/60*Math.PI*2,rr=2+Math.cos(3*t),X=rr*Math.cos(2*t),Z=rr*Math.sin(2*t),Y=Math.sin(3*t),xr=X*Math.cos(ph)+Z*Math.sin(ph);
+    const px=x+xr*r,py=y-Y*r;i?cx.lineTo(px,py):cx.moveTo(px,py);}cx.stroke();cx.restore();}
+function ring(x,y,rx,ry,dir,a,t,vertical){// magnetic loop seen in perspective; dir sign = which way round
+  if(a<0.02)return;cx.save();cx.strokeStyle=`rgba(192,139,255,${a})`;cx.lineWidth=1.6;
+  cx.beginPath();cx.ellipse(x,y,rx,ry,0,0,Math.PI*2);cx.stroke();
+  // moving arrowheads
+  for(let k=0;k<2;k++){const th=(dir*t*1.6+k*Math.PI)%(2*Math.PI);const px=x+rx*Math.cos(th),py=y+ry*Math.sin(th);
+    const tx=-rx*Math.sin(th)*dir,ty=ry*Math.cos(th)*dir,n=Math.hypot(tx,ty)||1,ux=tx/n,uy=ty/n;
+    cx.fillStyle=`rgba(192,139,255,${a})`;cx.beginPath();cx.moveTo(px+ux*6,py+uy*6);cx.lineTo(px-ux*3-uy*4,py-uy*3+ux*4);cx.lineTo(px-ux*3+uy*4,py-uy*3-ux*4);cx.closePath();cx.fill();}
+  cx.restore();}
+function draw(t,di){
+  const W=cv.clientWidth,H=cv.clientHeight,d=Math.min(devicePixelRatio||1,2);if(cv.width!==Math.round(W*d)||cv.height!==Math.round(H*d)){cv.width=Math.round(W*d);cv.height=Math.round(H*d);}
+  cx.setTransform(d,0,0,d,0,0);cx.fillStyle='#071020';cx.fillRect(0,0,W,H);
+  const g=geo(W,H),kap=di?2.5:1,Qp=q*kap;// plate charge (dielectric holds more)
+  // EM band held stretched (energy density) in the gap
+  const u=q*q;cx.fillStyle=`rgba(110,195,255,${0.05+0.22*u})`;cx.fillRect(g.xL,g.yt,g.xR-g.xL,g.yb-g.yt);
+  // dielectric slab with leaning dipoles
+  if(di){const sx0=g.xL+8,sx1=g.xR-8;cx.fillStyle='rgba(255,194,74,0.08)';cx.fillRect(sx0,g.yt+4,sx1-sx0,g.yb-g.yt-8);
+    const lean=-q*0.9;// E points from + (right) to - (left) when q>0
+    for(let yy=g.yt+18;yy<g.yb-10;yy+=22)for(let xx=sx0+10;xx<sx1-6;xx+=16){cx.save();cx.translate(xx,yy);cx.rotate(Math.PI/2+lean*1.2);
+      cx.fillStyle='rgba(239,233,222,0.7)';cx.beginPath();cx.arc(0,-5,2.4,0,Math.PI*2);cx.fill();cx.fillStyle='rgba(255,122,77,0.8)';cx.beginPath();cx.arc(0,5,2.4,0,Math.PI*2);cx.fill();cx.restore();}}
+  // E field lines (from + plate to - plate)
+  const nE=Math.round(Math.abs(q)*9);
+  for(let k=0;k<nE;k++){const y=g.yt+(g.yb-g.yt)*(k+0.5)/nE;const s=Math.sign(q);const xa=s>0?g.xR-4:g.xL+4,xb=s>0?g.xL+4:g.xR-4;
+    cx.strokeStyle='rgba(110,195,255,0.85)';cx.lineWidth=1.4;cx.beginPath();cx.moveTo(xa,y);cx.lineTo(xb,y);cx.stroke();
+    const mx=(xa+xb)/2,dir=Math.sign(xb-xa);cx.fillStyle='rgba(110,195,255,0.95)';cx.beginPath();cx.moveTo(mx+dir*6,y);cx.lineTo(mx-dir*4,y-4);cx.lineTo(mx-dir*4,y+4);cx.closePath();cx.fill();}
+  // fringe field
+  if(Math.abs(q)>0.3){cx.strokeStyle=`rgba(110,195,255,${0.35*Math.abs(q)})`;cx.lineWidth=1.2;for(const [yy,sg] of [[g.yt,-1],[g.yb,1]]){cx.beginPath();cx.moveTo(g.xR,yy);cx.quadraticCurveTo((g.xL+g.xR)/2,yy+sg*40,g.xL,yy);cx.stroke();}}
+  // wires
+  cx.strokeStyle='#5b6f8c';cx.lineWidth=3;cx.beginPath();g.P.forEach((p,i)=>i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1]));cx.stroke();
+  // source / switch at the bottom
+  const sx=(g.xo+g.xo2)/2,sy=g.ybot;cx.fillStyle='#071020';cx.fillRect(sx-34,sy-24,68,48);
+  cx.strokeStyle='#cfe9ff';cx.lineWidth=2;cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.fillStyle='#9fb0c6';cx.textAlign='center';
+  if(mode==='charge'||mode==='hold'){cx.beginPath();cx.moveTo(sx-6,sy-16);cx.lineTo(sx-6,sy+16);cx.stroke();cx.lineWidth=4;cx.beginPath();cx.moveTo(sx+6,sy-9);cx.lineTo(sx+6,sy+9);cx.stroke();cx.fillText('battery',sx,sy+40);
+    cx.lineWidth=2;cx.beginPath();cx.moveTo(sx-34,sy);cx.lineTo(sx-6,sy);cx.moveTo(sx+6,sy);cx.lineTo(sx+34,sy);cx.stroke();
+    if(mode==='hold'){cx.fillStyle='#071020';cx.fillRect(g.xo2-6,sy-60,12,36);cx.strokeStyle='#cfe9ff';cx.beginPath();cx.moveTo(g.xo2,sy-24);cx.lineTo(g.xo2+18,sy-56);cx.stroke();cx.fillStyle='#9fb0c6';cx.textAlign='left';cx.fillText('switch open',g.xo2+12,sy-26);cx.textAlign='center';}}
+  else if(mode==='ac'){cx.beginPath();cx.arc(sx,sy,18,0,Math.PI*2);cx.stroke();cx.beginPath();for(let i=0;i<=20;i++){const x=sx-10+i,y=sy-6*Math.sin(i/20*2*Math.PI);i?cx.lineTo(x,y):cx.moveTo(x,y);}cx.stroke();
+    cx.beginPath();cx.moveTo(sx-34,sy);cx.lineTo(sx-18,sy);cx.moveTo(sx+18,sy);cx.lineTo(sx+34,sy);cx.stroke();cx.fillText('AC source',sx,sy+40);}
+  else{cx.beginPath();cx.moveTo(sx-34,sy);cx.lineTo(sx+34,sy);cx.stroke();cx.fillText('plates joined',sx,sy+40);}
+  cx.textAlign='left';
+  // plates
+  cx.fillStyle='#8fa3bf';cx.fillRect(g.xL-6,g.yt,6,g.yb-g.yt);cx.fillRect(g.xR,g.yt,6,g.yb-g.yt);
+  // plate charges
+  const n=Math.round(Math.abs(Qp)*12);
+  for(let k=0;k<n;k++){const y=g.yt+(g.yb-g.yt)*(k+0.5)/Math.max(n,1);
+    const negX=q>0?g.xL-16:g.xR+16,posX=q>0?g.xR+16:g.xL-16;
+    knot(negX,y,2.6,t*2+k,'#efe9de',0.95);
+    cx.fillStyle='#ff7a4d';cx.font='600 14px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';cx.fillText('+',posX,y+5);cx.textAlign='left';}
+  // moving electron knots
+  const ta=Math.min(0.9,0.15+Math.abs(I)*2.5);for(const tk of tokens){const p=at(g,tk.s);knot(p[0],p[1],2.4,t*2+tk.ph,'#efe9de',ta);}
+  // magnetic rings: around the wire stretches near the plates and the bottom, and across the gap (displacement current)
+  const a=Math.min(1,Math.abs(I)*1.2),dirB=Math.sign(I)||1;
+  for(const xr of [g.xo+ (g.xL-g.xo)*0.35,g.xo+(g.xL-g.xo)*0.7,g.xR+(g.xo2-g.xR)*0.3,g.xR+(g.xo2-g.xR)*0.65])ring(xr,g.yc,7,22,dirB,a,t);
+  for(const xr of [g.xo+(g.xo2-g.xo)*0.2,g.xo+(g.xo2-g.xo)*0.8])ring(xr,g.ybot,7,22,-dirB,a,t);
+  for(const rr of [18,34])ring((g.xL+g.xR)/2,g.yc,rr*0.32,rr*1.6,dirB,a*0.9,t);
+  // labels
+  cx.fillStyle='#9fb0c6';cx.font='12px "Hanken Grotesk",system-ui,sans-serif';cx.textAlign='center';
+  cx.fillText('gap: no knot crosses',(g.xL+g.xR)/2,g.yt-12);
+  if(Math.abs(q)>0.15)cx.fillText('EM band held stretched',(g.xL+g.xR)/2,g.yb+18);
+  cx.fillText(q>=0?'− plate':'+ plate',g.xL-14,g.yb+34);cx.fillText(q>=0?'+ plate':'− plate',g.xR+16,g.yb+34);cx.textAlign='left';
+}
+function meter(id,v,signed){const el=$(id);const w=Math.min(1,Math.abs(v));if(signed){el.style.left=v>=0?'50%':`${50-w*50}%`;el.style.width=`${w*50}%`;}else{el.style.left='0';el.style.width=`${w*100}%`;}}
+function caption(){
+  if(mode==='charge')return q<0.95?['Charging','The battery pulls electron knots off the right plate and pushes them round the wire onto the left. As they pile up, the EM band in the gap stretches, the field lines multiply, and magnetic rings circle the wire and the empty gap while the current flows.']:['Fully charged','The plates are full for this voltage, so the knots stop moving and the magnetic rings fade. The field stays: the EM band is held stretched across the gap.'];
+  if(mode==='hold')return['Held (switch open)','No current, so no magnetism, but the electric field stays. The gap is the hill: knots cannot cross it, so the stretch is held with no energy going in. That stored energy is a held difference (S15).'];
+  if(mode==='discharge')return Math.abs(q)>0.05?['Discharging','With the plates joined, the surplus knots flow back round to fill the deficit. The stretch relaxes, its energy leaves as current and heat, and the magnetic rings circle the other way.']:['Empty again','Every knot is back where it started. Nothing was made or destroyed.'];
+  return['Alternating current','The source keeps reversing, so knots slosh back and forth and the plates swap charge. Watch the magnetic rings in the gap: no knot crosses it, yet the changing field there makes magnetism exactly like the current in the wire. That is displacement current.'];}
+let lastCap='';
+function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;tm+=dt;
+  if(mode==='charge'){q=1-(1-q0)*Math.exp(-tm/TAU);I=(1-q0)*Math.exp(-tm/TAU);}
+  else if(mode==='hold'){I=0;}
+  else if(mode==='discharge'){q=q0*Math.exp(-tm/TAU);I=-q0*Math.exp(-tm/TAU);}
+  else{q=Math.sin(OM*tm);I=Math.cos(OM*tm);}
+  const W=cv.clientWidth,H=cv.clientHeight,g=geo(W,H);
+  // spawn and move knots in the wire (I>0: from right plate toward left plate)
+  spawnAcc+=Math.abs(I)*dt*14;while(spawnAcc>1){spawnAcc-=1;tokens.push({s:I>0?0:g.L,ph:Math.random()*6});}
+  const v=I*g.L*0.32;for(const tk of tokens)tk.s+=v*dt;
+  for(let i=tokens.length-1;i>=0;i--)if(tokens[i].s<0||tokens[i].s>g.L||(Math.abs(I)<0.03&&Math.random()<dt*3))tokens.splice(i,1);
+  const t=red?0:now/1000,di=$('tDi').checked;
+  draw(t,di);
+  meter('mQ',q*(di?1:1),true);meter('mI',I,true);meter('mE',q,true);meter('mB',I,true);meter('mU',q*q*(di?1:1),false);
+  const[ct,cp]=caption();if(ct+cp!==lastCap){$('cT').textContent=ct;$('cP').textContent=cp;lastCap=ct+cp;}
+  requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+}
+</script>
+</body></html>
