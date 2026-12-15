@@ -44,11 +44,11 @@ input[type=range]{width:100%;height:32px;accent-color:var(--hg)}
 .foot{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--mut)}
 </style></head><body>
 <header><h1>Knot formation</h1>
-<p>The two dimensional universal condensate, seen two ways at once: a side cut through the sheet and its graded layers, and the same sheet in 3D. Two dips meet, a ghost particle forms in the merged dip, and if the energy clears the threshold the dip shears into a piece and its hole that become real knots.</p></header>
+<p>The two dimensional universal condensate, seen two ways at once: a side cut through the sheet and its graded layers, and the same condensate as a 3D block, cut open along the knots' path so its layers show. Two dips meet, a ghost particle forms in the merged dip, and if the energy clears the threshold the dip shears into a piece and its hole that become real knots.</p></header>
 
 <section class="views">
 <div class="panel"><h2>Side view <span>cut through the sheet</span></h2><div id="side"><canvas id="sc"></canvas></div></div>
-<div class="panel"><h2>3D view <span>drag to turn, scroll or pinch to zoom</span></h2><div id="stage"><div id="load">Loading the 3D scene…</div></div></div>
+<div class="panel"><h2>3D view <span>drag to turn, scroll or pinch to zoom · <label style="cursor:pointer"><input type="checkbox" id="tCut" checked style="vertical-align:-2px"> cut away the front</label></span></h2><div id="stage"><div id="load">Loading the 3D scene…</div></div></div>
 </section>
 
 <div class="bar">
@@ -193,18 +193,51 @@ else{$('load').remove();
   const S=new THREE.Scene();S.background=new THREE.Color(0x071020);
   const cam=new THREE.PerspectiveCamera(42,1,0.1,100);
   S.add(new THREE.AmbientLight(0xffffff,0.5));const dl=new THREE.DirectionalLight(0xffffff,0.9);dl.position.set(4,8,5);S.add(dl);
-  const NX=110,NZ=80,SX=16,SZ=11;
-  const sg=new THREE.PlaneGeometry(SX,SZ,NX,NZ);sg.rotateX(-Math.PI/2);
-  const pos=sg.attributes.position;const col=new Float32Array(pos.count*3);sg.setAttribute('color',new THREE.BufferAttribute(col,3));
-  const sheet=new THREE.Mesh(sg,new THREE.MeshBasicMaterial({vertexColors:true,wireframe:true,transparent:true,opacity:0.42}));S.add(sheet);
+  R.localClippingEnabled=true;
+  const SX=16,ZB=-5.5,BOT=-3.2,NX=120,RR=26;
+  let cut=true,ZF=0;
   const cE=new THREE.Color(0x6ec3ff),cS=new THREE.Color(0xff7a4d),cH=new THREE.Color(0xffc24a),tmp=new THREE.Color();
+  function depthCol(d){
+    if(d<0.45)tmp.copy(cE).multiplyScalar(1-0.25*Math.max(0,d)/0.45);
+    else if(d<0.8)tmp.copy(cE).multiplyScalar(0.75).lerp(cS,(d-0.45)/0.35);
+    else if(d<1.7)tmp.copy(cS).multiplyScalar(1-0.2*(d-0.8)/0.9);
+    else if(d<2.05)tmp.copy(cS).multiplyScalar(0.8).lerp(cH,(d-1.7)/0.35);
+    else tmp.copy(cH).multiplyScalar(1-0.45*Math.min(1,(d-2.05)/1.15));
+    return tmp;}
+  const solidM=new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide});
+  // top surface of the condensate
+  let top,topWire,topG;
+  function buildTop(){
+    if(top){S.remove(top,topWire);topG.dispose();}
+    const SZ=ZF-ZB,NZ=Math.round(SZ*7);
+    topG=new THREE.PlaneGeometry(SX,SZ,NX,NZ);topG.rotateX(-Math.PI/2);topG.translate(0,0,(ZF+ZB)/2);
+    topG.setAttribute('color',new THREE.BufferAttribute(new Float32Array(topG.attributes.position.count*3),3));
+    top=new THREE.Mesh(topG,solidM);
+    topWire=new THREE.Mesh(topG,new THREE.MeshBasicMaterial({color:0xffffff,wireframe:true,transparent:true,opacity:0.1,depthWrite:false}));
+    S.add(top,topWire);}
+  // walls: the body of the condensate, coloured by depth (the layers)
+  function wall(path,n){
+    const g=new THREE.BufferGeometry(),P=new Float32Array((n+1)*(RR+1)*3),C=new Float32Array(P.length),I=[];
+    for(let i=0;i<n;i++)for(let j=0;j<RR;j++){const a=i*(RR+1)+j,b=a+RR+1;I.push(a,b,a+1,b,b+1,a+1);}
+    g.setIndex(I);g.setAttribute('position',new THREE.BufferAttribute(P,3));g.setAttribute('color',new THREE.BufferAttribute(C,3));
+    const m=new THREE.Mesh(g,solidM);S.add(m);return{g,path,n};}
+  const walls=[
+    wall(t=>[-SX/2+SX*t,()=>ZF],NX),
+    wall(t=>[-SX/2+SX*t,()=>ZB],NX),
+    wall(t=>[-SX/2,()=>ZB+(ZF-ZB)*t],60),
+    wall(t=>[SX/2,()=>ZB+(ZF-ZB)*t],60)];
+  const bottom=new THREE.Mesh(new THREE.PlaneGeometry(SX,11),new THREE.MeshBasicMaterial({color:0x2a2210,side:THREE.DoubleSide}));
+  bottom.rotation.x=-Math.PI/2;S.add(bottom);
+  function setCut(c){cut=c;ZF=c?0:5.5;buildTop();bottom.scale.set(1,(ZF-ZB)/11,1);bottom.position.set(0,BOT,(ZF+ZB)/2);}
+  setCut(true);
+  const clipFront=[new THREE.Plane(new THREE.Vector3(0,0,-1),0)];
   const kg=new THREE.TorusKnotGeometry(0.5,0.13,160,14,2,3);
   function mk(c){const ghost=new THREE.Mesh(kg,new THREE.MeshBasicMaterial({color:0x9fc4ff,wireframe:true,transparent:true,opacity:0,depthWrite:false}));
     const real=new THREE.Mesh(kg,new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:0.18,roughness:0.45,transparent:true,opacity:0}));
-    const lock=new THREE.Mesh(new THREE.TorusGeometry(1.05,0.035,8,48),new THREE.MeshBasicMaterial({color:0xff7a4d,transparent:true,opacity:0}));lock.rotation.x=Math.PI/2;
+    const lock=new THREE.Mesh(new THREE.TorusGeometry(1.05,0.05,8,48),new THREE.MeshBasicMaterial({color:0xff7a4d,transparent:true,opacity:0,clippingPlanes:clipFront}));lock.rotation.x=Math.PI/2;
     S.add(ghost,real,lock);return{ghost,real,lock}}
   const K=[mk(0xefe9de),mk(0xb9a7ff),mk(0xc8d7eb)];
-  let rx=0.62,ry=0.35,dist=13,drag=null,pinch=null;
+  let rx=0.52,ry=0.3,dist=15.5,drag=null,pinch=null;
   st.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};st.setPointerCapture(e.pointerId);st.style.cursor='grabbing'});
   st.addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-drag.x)*0.008;rx=Math.max(0.05,Math.min(1.45,rx+(e.clientY-drag.y)*0.006));drag={x:e.clientX,y:e.clientY}});
   st.addEventListener('pointerup',()=>{drag=null;st.style.cursor='grab'});
@@ -212,20 +245,25 @@ else{$('load').remove();
   st.addEventListener('touchmove',e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)dist=Math.max(5,Math.min(24,dist*pinch/d));pinch=d;drag=null}},{passive:true});
   st.addEventListener('touchend',()=>{pinch=null});
   const ro=new ResizeObserver(()=>{const w=st.clientWidth,h=st.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(st);
+  $('tCut').addEventListener('change',e=>setCut(e.target.checked));
   three={render(s,t){
-    for(let i=0;i<pos.count;i++){const x=pos.getX(i),z=pos.getZ(i),y=height(s,x,z);pos.setY(i,y);
-      const d=-y;if(d<0.6)tmp.copy(cE).lerp(cS,Math.max(0,d)/0.6);else tmp.copy(cS).lerp(cH,Math.min(1,(d-0.6)/1.2));
-      col[i*3]=tmp.r;col[i*3+1]=tmp.g;col[i*3+2]=tmp.b;}
-    pos.needsUpdate=true;sg.attributes.color.needsUpdate=true;
+    const tp=topG.attributes.position,tc=topG.attributes.color;
+    for(let i=0;i<tp.count;i++){const x=tp.getX(i),z=tp.getZ(i),y=height(s,x,z);tp.setY(i,y);depthCol(-y);tc.setXYZ(i,tmp.r*0.62,tmp.g*0.62,tmp.b*0.62);}
+    tp.needsUpdate=true;tc.needsUpdate=true;topG.computeVertexNormals();
+    for(const w of walls){const P=w.g.attributes.position,C=w.g.attributes.color;
+      for(let i=0;i<=w.n;i++){const[x,zf]=w.path(i/w.n),z=zf(),ys=height(s,x,z);
+        for(let j=0;j<=RR;j++){const y=ys+(BOT-ys)*j/RR,k=i*(RR+1)+j;P.setXYZ(k,x,y,z);depthCol(-y);C.setXYZ(k,tmp.r*0.85,tmp.g*0.85,tmp.b*0.85);}}
+      P.needsUpdate=true;C.needsUpdate=true;w.g.computeVertexNormals();w.g.computeBoundingSphere();}
+    clipFront[0].constant=ZF;
     const ks=s.knots;const byKind={piece:K[0],hole:K[1],ghost:K[2]};
     for(const k of K){k.ghost.material.opacity=0;k.real.material.opacity=0;k.lock.material.opacity=0;k.ghost.visible=k.real.visible=k.lock.visible=false;}
     for(const k of ks){const o=byKind[k.kind];const y=height(s,k.x,0);const real=k.kind==='ghost'?0:(k.real??1);
       const sc=k.sc*(k.kind==='ghost'?1.25:1);
       for(const m of[o.ghost,o.real]){m.position.set(k.x,y+0.62*sc,0);m.scale.setScalar(sc);m.rotation.set(Math.PI/2,0,t*1.6*k.spin);}
       o.ghost.visible=o.real.visible=true;
-      o.ghost.material.opacity=k.a*(1-real)*0.28;o.real.material.opacity=real;
+      o.ghost.material.opacity=k.a*(1-real)*0.45;o.real.material.opacity=real;
       if(k.kind!=='ghost'&&s.lock){o.lock.visible=true;o.lock.position.set(k.x,height(s,k.x+0.95,0),0);o.lock.material.opacity=0.85*s.lock;}}
-    cam.position.set(dist*Math.cos(rx)*Math.sin(ry),dist*Math.sin(rx),dist*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,-0.7,0);
+    cam.position.set(dist*Math.cos(rx)*Math.sin(ry),dist*Math.sin(rx),dist*Math.cos(rx)*Math.cos(ry));cam.lookAt(0,-1.3,ZF-2.75);
     R.render(S,cam);}};
 }
 
