@@ -632,6 +632,13 @@ and neutrinos are uncharged fermions. Flipped + flipped = plain: pairs of fermio
 helium-3). Real match: Dirac belt trick; Finkelstein-Rubinstein (1968) topological spin-statistics. Consistent, not distinctive.
 See sea/sharing_brainstorm.md.
 
+## S21. Dips pull below the knot threshold (user 15 Dec 12:24; CONFIRMED 12:25; SEA-T10 FAIL on the induced-gravity clause)
+Dips begin to pull on each other before any knot forms (S4d's pull acts on dips, not knots) - the pull that conjoins near-threshold
+dips into the bridge (S14b). A passing dip pulls only while it exists; its energy is returned, so its net pull averages out (S15).
+Held or lingering dips keep their pull. Clause tested: "collectively the passing dips ARE gravity" (Sakharov induced gravity) with
+the grain as cutoff and Standard Model fields: SEA-T10 FAIL - bosons and fermions nearly cancel (N_eff = 4 vs 166 needed), G
+predicted ~40x too strong. That clause is demoted to an open idea pending the user (sea/inducedG_result.md).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

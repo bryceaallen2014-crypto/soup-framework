@@ -52,7 +52,7 @@ equal 2D (shared) and 3D (varying) shares of the square-root masses, 45 deg; lep
 0.0593 eV, lightest 0.36 meV (inverted 0.103 eV excluded by DESI); standing SEA-P6. S12 (user, 20:14): quarks = ends of open-transition channels (gluon tubes = dual-
 superconductor flux tubes); tilt +6.2 / +2.5 deg (scale-dependent ~1 deg). S12 CONFIRMED. SEA-T8 tilt (fe1caf7): FAIL - tilt ratio up/down =
    2.41-2.45 (+-3%, robust across scales) rules out charge (2), charge^2 (4), colour (1). Needs a reasoned rule for ~2.4. S12a (user, 20:29): quarks as distorted
-   windows (lens). SEA-T9 lens (44b37e4): all laws FAIL - no single mass-only lens balances both families (power p_up 0.20 vs
+   windows (lens). SEA-T10 inducedG (89a0105): FAIL - Sakharov induced gravity with grain cutoff + SM fields gives N_eff = 4 vs 166 needed, G ~40x too strong (S21 clause demoted); SEA-T9 lens (44b37e4): all laws FAIL - no single mass-only lens balances both families (power p_up 0.20 vs
    p_down 0.07); inverse lens has no solution. Distortion depends on the family, not just window size.; em_strong_brainstorm.md (S7 proposed: a dip = trapped wave energy; strong traps itself via self-tangling
 field, EM cannot; proton 32% quark motion / 36% gluon field / 23% anomaly / 9% Higgs; glueballs must exist; awaiting user);
 twist_colour_brainstorm.md (colour shares a twist across three directions -> thirds; partial twists close
