@@ -36,3 +36,7 @@ redshift range, or dark energy that differs by direction on the sky.
 SEA-P8: no Hawking evaporation into our bubble (kill: >= 5 sigma primordial-hole final burst or Hawking radiation from a real
 hole). Status: ALIVE (no burst detected in searches to date; no real-hole Hawking radiation detected).
 SEA-W3 (watch): black holes vanish at random, mass-independent, silently, mean time >> 10 Gyr. Status: WATCH (no vanishing seen).
+
+## Addendum 14 Dec 2026 (19:53 CT) - SEA-W4 from S17a (sea/pbhdm_predeclared.md)
+SEA-W4 (watch): a large share of dark matter is primordial black holes, most plausibly below ~1e17 g. Status: WATCH (no
+primordial-hole detection; dark matter unidentified).

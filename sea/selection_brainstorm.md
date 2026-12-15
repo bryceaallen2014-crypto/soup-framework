@@ -1,4 +1,6 @@
-# Selection brainstorm: are our constants tuned to make black holes? (14 Dec 2026, 19:33; on paper, nothing pre-registered)
+# Selection brainstorm: are our constants tuned to make black holes? (14 Dec 2026, 19:33; on paper)
+
+Status: R1 CONFIRMED 19:53; candidate made watch SEA-W4 (sea/pbhdm_predeclared.md). Open: the stopping-point estimate.
 
 Source: S17 (black holes seed new bubbles that inherit our physics with small changes). If universes reproduce this way, most
 universes are descendants of prolific parents -> our constants should sit near a peak of the number of offspring.

@@ -568,6 +568,14 @@ out of the tip into the new bubble only after nucleation. Timing (19:29): beam m
 bubble match - random to us, any mass (small holes vanish silently too). Reading: no Hawking evaporation into our bubble; holes
 vanish at random with mean time >> 10 Gyr. Candidates SEA-P8 / SEA-W3. See sea/blackhole_brainstorm.md.
 
+## S17a. Selection (rule R1 CONFIRMED 14 Dec 19:53; watch SEA-W4)
+R1: a universe's offspring = number of black holes it ever forms, each counted once (nucleation is mass-independent, S17).
+Smolin's neutron-star test failed on his added microphysics (kaon condensation) - not reused. Vilenkin's (2006) objection (a larger
+fixed Lambda nucleates infinitely many black holes from de Sitter heat) does not apply to the Sea: dark energy wanders with mean
+zero (S16) and horizons give no thermal radiation on our side (SEA-P8) - a consistency gain decided from existing rules. Sea-specific
+direction: selection favours abundant small primordial black holes (they never evaporate here) -> watch SEA-W4: a large share of
+dark matter is primordial black holes, most plausibly below ~1e17 g. Amount not estimated. See sea/selection_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
