@@ -40,3 +40,7 @@ SEA-W3 (watch): black holes vanish at random, mass-independent, silently, mean t
 ## Addendum 14 Dec 2026 (19:53 CT) - SEA-W4 from S17a (sea/pbhdm_predeclared.md)
 SEA-W4 (watch): a large share of dark matter is primordial black holes, most plausibly below ~1e17 g. Status: WATCH (no
 primordial-hole detection; dark matter unidentified).
+
+## Addendum 14 Dec 2026 (21:25 CT) - SEA-W5 from S14b/S14c (sea/strange_predeclared.md)
+SEA-W5 (watch): strange quark matter is the true ground state; formed only in stars and mergers (no primordial nuggets). Status:
+WATCH (HESS J1731-347 candidate contested; no confirmed strangelet).

@@ -92,3 +92,6 @@ thickening toward the middle; gravity-train balance at the midplane before the f
 ## 11. Answers (14 Dec 21:17)
 Flash abrupt only (EW = surface 3D effects; crossovers stand; SEA-P3 safe). Bridge at the strong level = colour-superconducting /
 strange quark matter: YES. Open: absolutely stable (Bodmer-Witten) or metastable? -> decides the standing watch's form.
+
+## 12. Choice (14 Dec 21:25)
+User: strange matter might be the true ground state -> option (a); watch SEA-W5 pre-registered (sea/strange_predeclared.md).

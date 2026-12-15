@@ -584,8 +584,8 @@ ANSWERS (user 14 Dec 21:17): (1) Only the FLASH was abrupt; electroweak interact
 crossovers stand; QCD step unchanged) -> one bubble, no collisions, SEA-P3 safe; no primordial quark nuggets. (2) YES: at the
 strong level the bridge IS colour-superconducting / strange quark matter. The Sea therefore inherits strange matter's tests:
 compact-star masses and radii (HESS J1731-347 candidate, NICER), strangelets in cosmic rays (AMS-02) and from mergers (CTA gamma
-rays). Lumps can form only in stars and mergers (no nuggets from the early universe). Open: is it the TRUE ground state of
-baryonic matter (lower than iron per baryon; Bodmer-Witten) or only metastable (held by its hill, found in star cores)?
+rays). Lumps can form only in stars and mergers (no nuggets from the early universe). CHOSEN (user 21:25): (a) the TRUE ground state of baryonic matter (Bodmer-Witten),
+"might" -> watch SEA-W5 pre-registered (sea/strange_predeclared.md).
 
 ## S15. Empty-space ripples don't weigh; held differences do (proposed 14 Dec 18:30; CONFIRMED 18:36; SEA-P7 pre-registered)
 The uniform background of passing dips in empty space pins no tension and carries no weight (S4h' passing-dip rule = S4f "only
