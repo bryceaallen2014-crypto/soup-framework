@@ -60,7 +60,7 @@ only inside a lock = confinement; a generation balances to zero twist; awaiting 
 weakly to join the glow and hide the mirror lepton number; total B-L = 0; missing: heavy CP-violating knot; Gyre candidates both DEAD (lepton sector CP-free v279-282;
 mirror sector never produced v315); Gyre's working route B2 needs MAJORANA nu_R ~1e10-1e11 GeV -> CONFLICT with H1 / SEA-P1b;
 options (a) revise H1 + withdraw P1b, (b) new knot, (c) input. PINNED by user 17:39 -
-decision deferred; Gyre set aside as a source for now); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); bridge_brainstorm.md (S14/S14a/S14b CONFIRMED 23:58: internal energy makes the dip; creation by shear = string breaking; the bridge = driven supersolid-like lattice of near-threshold dips; gravity fork open); vacuum_brainstorm.md (S15 PROPOSED: empty-space ripples don't weigh, held vacuum differences do = unimodular gravity; answers 'why not 1e120', not the leftover's size; kill test Archimedes; candidate SEA-P7); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
+decision deferred; Gyre set aside as a source for now); one_tension_brainstorm.md (G-Lambda link -> N_edge -> rung 1); bridge_brainstorm.md (S14/S14a/S14b CONFIRMED 23:58: internal energy makes the dip; creation by shear = string breaking; the bridge = driven supersolid-like lattice of near-threshold dips; gravity fork open); vacuum_brainstorm.md (S15 CONFIRMED 18:36, bridge fork closed (a), SEA-P7 pre-registered: empty-space ripples don't weigh, held vacuum differences do = unimodular gravity; answers 'why not 1e120', not the leftover's size; kill test Archimedes; candidate SEA-P7); pressure_brainstorm.md (wall pressure = same unknown as 52; sea tension SIZE holographic; behaviour: SEA-T3 failed).
 
 ## Visuals (sea/visuals/, published as artifacts; auto-turn off by default per user)
 knot_3d.html "Knot in the sea" https://claude.ai/artifact/WUd9zscXCUdRZHLtqARWFB ; space_around_knot.html "Space around the
@@ -97,7 +97,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 2. Pre-register SEA-P1 and SEA-P2.
 3. Why is the knot invariant B - L (sphalerons change B)?
 4. Electron / Higgs-built dips: the hierarchy (v / M_Pl ~ 2e-17).
-5. Rung 1: the sea's first choice. 5a. Bridge gravity fork (S14b); possible test: string-breaking tension (~1 GeV/fm) from the lock wall (pre-register first). 6. Particle list vs S0a. 7. Refresh summary doc and map.
+5. Rung 1: the sea's first choice. 5a. Bridge gravity fork CLOSED (a) via S15. Possible test: string-breaking tension (~1 GeV/fm) from the lock wall (pre-register first). 6. Particle list vs S0a. 7. Refresh summary doc and map.
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and

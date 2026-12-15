@@ -18,3 +18,7 @@ KILL: beta < 0 at > 5 sigma. Today: ACT+Planck joint +0.277 +- 0.057 deg - ALIVE
 SEA-P6: neutrinos in NORMAL ordering with sum = 0.0593 +- 0.0002 eV (lightest ~0.36 meV, m_beta ~8.9 meV).
 KILL: inverted ordering established at > 5 sigma, OR a cosmology-independent sum inconsistent with 0.0593 eV at > 5 sigma, OR a
 LambdaCDM-robust upper limit below 0.0587 eV (which would also exclude every normal-ordering spectrum). Today: ALIVE.
+
+## Addendum 14 Dec 2026 (18:36 CT) - SEA-P7 from S15 (sea/vacuumweight_predeclared.md)
+SEA-P7: a held vacuum-energy difference weighs normally, kappa_vac = 1 (Archimedes, INFN). Kill: kappa_vac ~ 0, excluded from 1 at
+>= 5 sigma. Not distinctive (standard expectation identical). Status: PENDING (no result published).

@@ -1,6 +1,6 @@
 # Vacuum brainstorm: why empty space's ripples don't weigh (14 Dec 2026, 18:24-18:30; user chose option 2)
 
-Status: S15 PROPOSED (awaiting user). No test yet.
+Status: S15 CONFIRMED by the user 14 Dec 18:36; SEA-P7 pre-registered (sea/vacuumweight_predeclared.md). Bridge fork closed (a).
 
 ## 1. Where the rule came from
 User (13 Dec): "passing dips dont create gravity. Reaching the schwinger level and creating a particle with mass does this."

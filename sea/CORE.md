@@ -537,16 +537,16 @@ makes the top stable); each dip sits at the sphaleron ('ready to fall') state. A
 the bridge holds it. Real-physics matches: supersolids (roton softening; dipolar Dy/Er gases 2019, spin-orbit BEC 2017); near-
 Schwinger vacuum behaves as a medium (vacuum birefringence); E144 (SLAC 1997) pairs from light in a strong laser field. Vacuum
 version needs ~1.3e18 V/m; record laser 1.1e23 W/cm^2 (CoReLS 2021) is ~2e6 short in intensity (~1.4e3 in field).
-OPEN fork: does a driven bridge gravitate through its carried energy (a, standard, fits S4h') or not (b, distinctive, conflicts
+[CLOSED 14 Dec 18:36 as (a) via S15] fork: does a driven bridge gravitate through its carried energy (a, standard, fits S4h') or not (b, distinctive, conflicts
 with the E=mc^2 check)? Undecided.
 
-## S15. Empty-space ripples don't weigh; held differences do (proposed 14 Dec 18:30; AWAITING USER)
+## S15. Empty-space ripples don't weigh; held differences do (proposed 14 Dec 18:30; CONFIRMED 18:36; SEA-P7 pre-registered)
 The uniform background of passing dips in empty space pins no tension and carries no weight (S4h' passing-dip rule = S4f "only
 differences act" applied to gravity). This is the Sea's answer to why vacuum fluctuations don't curve space by ~1e120 (the
 cosmological constant problem). A vacuum DIFFERENCE held in place - by a knot (virtual energy inside matter, tested to ~1e-15),
 by plates (Casimir), or by a drive (the bridge, S14b) - gravitates normally. Standard equivalent: unimodular gravity. Removes the
 giant number; does NOT size the leftover (that stays N_edge, rung 1). Kill test: Archimedes (INFN, Sardinia) weighing held vacuum
-energy - S15 predicts the standard weight. If adopted, the bridge gravity fork closes as (a). See sea/vacuum_brainstorm.md.
+energy - S15 predicts the standard weight. Bridge gravity fork CLOSED as (a) (14 Dec 18:36): a driven bridge is a held difference and has weight. See sea/vacuum_brainstorm.md.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
