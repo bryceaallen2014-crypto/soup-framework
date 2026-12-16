@@ -49,3 +49,9 @@ WATCH (HESS J1731-347 candidate contested; no confirmed strangelet).
 SEA-P9: any preferred-frame (Lorentz-violating) effect, if found, has the CMB rest frame as its frame. Kill: such an effect at
 >= 5 sigma in a frame inconsistent with the CMB frame at >= 5 sigma. Status: ALIVE (none detected).
 SEA-T11 (disclosed non-blind): grain at 0.477 E_Pl. Linear: FAIL (LHAASO GRB 221009A, x21). Quadratic: PASS. Leakage: OPEN.
+
+## Addendum 15 Dec 2026 (22:45 CT) - SEA-T11 rerun, SEA-T12, SEA-P10 (sea/throatcheck_predeclared.md, commit 82ad347)
+SEA-T11 rerun after fix (a) (mirror/CPT-symmetric calm condensate, post-hoc) and S25: SURVIVES conditionally.
+SEA-T12 (blind): order-one quadratic violation at the grain FAILS for flavour-dependent neutrinos (IceCube 2022), superluminal
+hadrons and subluminal photons (Auger 2022); PASSES for flavour-universal superluminal neutrinos. Pending user decision.
+SEA-P10: Higgs standoff = Standard Model amount (isotope shifts, light-fermion Higgs couplings). Status: ALIVE.

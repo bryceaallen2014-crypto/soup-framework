@@ -674,6 +674,26 @@ Consequences:
   threshold reactions change above sqrt(m E_grain): neutrinos ~2e4 GeV, electrons ~5e7 GeV, protons ~2e9 GeV (next checks:
   IceCube neutrinos, highest-energy cosmic rays).
 
+S24 clause (fix (a), adopted 15 Dec 22:26 on the user's "do all"; FLAGGED - reverse if not meant): the calm condensate is mirror/CPT
+symmetric; handedness lives only in the knots (S8). This forbids the linear (CPT-odd) speed change; T11 rerun: SURVIVES
+conditionally (post-hoc fix; protection named by S25, not derived).
+
+## S25. The standoff layer is frictionless below the grain (user 15 Dec 21:57-22:23; CONFIRMED 22:26)
+A knot's throat has a boundary layer: the other frequencies flow around its base at a standoff distance, in a bridge between 2D
+and 3D that neither side sees. Below the grain this flow is perfect (Landau criterion with critical speed c): no drag, no wake,
+and merged (not yet separated) bulges move WITH their dip - so the condensate's rest frame stays hidden. The frame would show only
+where the flow tears (vacuum Cherenkov / forbidden decays in flight), near the grain. This is the Sea's protection mechanism for
+low-energy Lorentz invariance (named, not derived).
+Per-band clause: every dip clears every band around it, but only over that band's reach (EM unlimited, strong ~1e-15 m, Higgs
+~1.6e-18 m) and with strength set by the knot's grip on that band. Matter walls are transparent to the Higgs band; a Higgs cage
+needs ~125 GeV knots within ~1e-18 m (colliders only). Analogue: superconductors build their own Higgs layer (meV) - cageable,
+tests mechanisms. Partial natural cage: the nucleus, read by isotope shifts. Standoff s << 1.6e-18 m (else no electron Higgs grip)
+-> Higgs standoff = Standard Model amount: SEA-P10 pre-registered (sea/throatcheck_predeclared.md).
+SEA-T12 (blind, sea/throatcheck_result.md): an order-one QUADRATIC effect at the grain FAILS in three sectors - flavour-dependent
+neutrinos (IceCube 2022, |xi| < 1e-4), superluminal hadrons (Auger 2022, < 0.03), subluminal photons (Auger 2022, < 0.003);
+passes for flavour-universal superluminal neutrinos. Open decision: is the standoff flow PERFECT below the grain (xi ~ 0, no
+dispersion at all), which the data now favour? Brainstorm: sea/throat_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

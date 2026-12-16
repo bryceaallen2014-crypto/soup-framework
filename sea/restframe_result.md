@@ -24,3 +24,11 @@ Energies at which knots could sense the frame (if the effect is quadratic, order
 - frame direction: our speed vs the CMB is beta = 1.23e-3, so first-order effects carry a sidereal/annual signal of that size.
 
 SEA-P9 (preferred frame = CMB frame): ALIVE (no preferred-frame effect detected).
+
+## T11 verdict rerun (15 Dec 22:45, after fix (a) and S25; POST-HOC fix disclosed)
+Fix (a) (adopted on the user's "do all", 22:26): the calm condensate is mirror/CPT symmetric; handedness lives only in the knots
+(S8). The linear (n=1) speed change is CPT-odd (dimension-5) and is therefore forbidden -> rule (a) no longer applies.
+(b) quadratic: PASS (unchanged). (c) leakage: S25 names a mechanism (frictionless standoff flow below the grain, one shared
+speed limit for every band) -> PASS by the letter of the rule, but NAMED, NOT DERIVED.
+T11 rerun: SURVIVES, conditionally (post-hoc fix; protection not derived). See SEA-T12 (throatcheck_result.md): the surviving
+quadratic order is itself pushed to |xi| << 1 in three sectors.
