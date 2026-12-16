@@ -44,3 +44,8 @@ primordial-hole detection; dark matter unidentified).
 ## Addendum 14 Dec 2026 (21:25 CT) - SEA-W5 from S14b/S14c (sea/strange_predeclared.md)
 SEA-W5 (watch): strange quark matter is the true ground state; formed only in stars and mergers (no primordial nuggets). Status:
 WATCH (HESS J1731-347 candidate contested; no confirmed strangelet).
+
+## Addendum 15 Dec 2026 (21:58 CT) - SEA-P9 and SEA-T11 from S24 (sea/restframe_predeclared.md, commit 01f4a27)
+SEA-P9: any preferred-frame (Lorentz-violating) effect, if found, has the CMB rest frame as its frame. Kill: such an effect at
+>= 5 sigma in a frame inconsistent with the CMB frame at >= 5 sigma. Status: ALIVE (none detected).
+SEA-T11 (disclosed non-blind): grain at 0.477 E_Pl. Linear: FAIL (LHAASO GRB 221009A, x21). Quadratic: PASS. Leakage: OPEN.

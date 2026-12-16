@@ -96,6 +96,8 @@ Translation (established physics):
 - No position even in time = no rest frame: the medium must look the same to every uniformly moving observer (Lorentz
   invariant), like the Higgs condensate. A medium WITH a rest frame is ruled out (Michelson-Morley; modern Lorentz-violation
   bounds ~1e-17 and tighter). This claim is what keeps the sea from being an old-style ether.
+  CORRECTED 15 Dec (S24): the zipper picture means the medium IS at rest - it has a rest frame. What the bounds rule out is a
+  rest frame knots can DETECT at accessible energies. See S24 ("hidden rest frame").
 - Equal pressure/pull from all sides: a lone knot feels no net force and coasts (Newton's first law). Attraction must come from
   the strain energy around each dip: two dips lower their total strain by moving together (the "Cheerios effect" of floating
   objects on water is the surface version). Strain energy falls off with distance -> for a 3D dip ~1/r potential, 1/r^2 force,
@@ -653,6 +655,24 @@ e^(-pi E_c/E) is exponential. The Sea currently takes the standard Euler-Heisenb
 Worked example: a capacitor at the material limit (~1e9 V/m, ~1e-9 of threshold): plates pulled together at ~44 atm (field-line
 tension = energy density), field emission and X-rays from the plates' own shallow-hill knots, vacuum birefringence at PVLAS level,
 no vacuum pairs. Visual: sea/visuals/capacitor.html.
+
+## S24. A hidden rest frame (user 15 Dec 21:36; CONFIRMED 21:41; corrects S4c's "no rest frame")
+If knots move through the condensate like a zipper, the condensate is at rest and everything else moves: there IS a rest frame.
+Knots cannot find it at ordinary energies because rulers and clocks are knots too: a zipper pattern contracts and its internal
+rhythm slows by exactly the Lorentz amounts as it nears the medium's wave speed (dislocations, Frank 1949; sine-Gordon kinks), so
+every measurement comes out the same in any uniform motion (Lorentz-Poincare ether; Bell; Volovik's superfluid analogue, where the
+disguise slips only near the liquid's atom scale). The frame was set by the flash, so it should be the CMB rest frame.
+Consequences:
+- Vacuum-thrust null (asymmetric capacitors) restated: the calm condensate looks the same in every direction to knots, so there is
+  nothing to brace against; any real push must throw something out (a rocket). Not from "no rest frame".
+- SEA-P9 pre-registered (sea/restframe_predeclared.md): any preferred-frame effect found points along our motion vs the CMB.
+- SEA-T11 (disclosed non-blind, sea/restframe_result.md): grain at 0.477 E_Pl - linear (n=1) speed change FAILS LHAASO GRB 221009A
+  (x21); quadratic (n=2) PASSES (x8e6); low-energy leakage (Collins et al. 2004) OPEN - an unprotected grain-scale violation leaks
+  as ~alpha/pi ~2e-3, excluded by ~1e15. The picture must (1) forbid the linear order and (2) name what protects low-energy
+  Lorentz invariance. Both open, awaiting the user.
+- Where knots could see the frame (if quadratic): speed differences only near 6e18 GeV; 1 s delay over 1 Gpc at ~2e10 GeV;
+  threshold reactions change above sqrt(m E_grain): neutrinos ~2e4 GeV, electrons ~5e7 GeV, protons ~2e9 GeV (next checks:
+  IceCube neutrinos, highest-energy cosmic rays).
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
