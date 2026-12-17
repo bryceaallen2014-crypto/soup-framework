@@ -729,7 +729,7 @@ S26d (user 17 Dec 00:08; CONFIRMED 00:11): nonlocality = a shared link through t
 (Gao-Wald; Bell tests). The stem holds the condensate's possibilities as ghosts (sum over paths); a definite outcome = a twist
 closing at the cap; closing rule = DECOHERENCE (user choice). Time in the stem: clocks vary with depth; for an expanding universe
 the holographic direction is time (dS/CFT) - down the stem points back toward the flash. Kill: a verified faster-than-light signal.
-S26e (PROPOSED 00:11; stem_brainstorm.md sec. 13): attraction in the stem - gravity 5D-like (~1/r^3) below the stem's curvature
+S26e (proposed 00:11; CONFIRMED 17 Dec 12:04; stem_brainstorm.md sec. 13): attraction in the stem - gravity 5D-like (~1/r^3) below the stem's curvature
 radius, 1/r^2 above (Eot-Wash: radius < ~50 um); the warp pulls things toward low energy (the cap); the strong pull = a gluon
 channel hanging into the stem - Coulomb-like when short, lying flat on the strong-lock wall when long (linear confinement, then
 string breaking); merging dips = stems joining deeper.

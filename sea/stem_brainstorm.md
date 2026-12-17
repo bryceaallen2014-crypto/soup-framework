@@ -116,7 +116,7 @@ O(1) and gravity's weakness as its square.
   (dS/CFT, Strominger 2001; less developed than AdS/CFT) -> going down the stem points back toward the flash.
 - Kill: any verified faster-than-light signal.
 
-## 13. Attraction between dips in the stem (user 00:11; brainstorm, S26e proposed)
+## 13. Attraction between dips in the stem (user 00:11; S26e CONFIRMED 17 Dec 12:04)
 1. Gravity (dips remerging, S4d): shorter than the stem's curvature radius, attraction would spread into 5D and fall faster
    (force ~1/r^3); longer, it is the usual 1/r^2 (Randall-Sundrum 2: V = G m1 m2 / r (1 + 2/(3 k^2 r^2))). Eot-Wash torsion
    balances see 1/r^2 down to ~50 um -> the stem's curvature radius is below that (grain-scale in the Sea: fine).
