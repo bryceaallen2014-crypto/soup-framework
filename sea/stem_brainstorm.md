@@ -77,3 +77,30 @@ User: does the fifth dimension have a rest frame - something easier to grab onto
   expansion frame differing from the matter frame -> a CMB-dipole vs matter-dipole mismatch. Such a mismatch is reported
   (radio-galaxy / quasar counts, Ellis-Baldwin test, dipole ~2x expected at ~4-5 sigma, debated) - status NOT yet checked here;
   look up before any pre-registration.
+
+## 10. S26c - the stem is the ghosts' home (user 23:51; CONFIRMED 23:54)
+Each passing dip lives at the depth matching its size/energy (holography: boundary fluctuations of scale L <-> bulk at depth L).
+Ghosts pass through but never settle (a settled bulk particle = an extra heavy Kaluza-Klein copy; none seen) = S14c: open twists
+never close; only a twist closing at the cap is a real knot. Ghosts do not weigh (S15); only the stem's tension imbalance does
+(S26a). Stronger form: the stem's SHAPE is set by how strongly ghosts link regions of the condensate (entanglement -> geometry:
+Ryu-Takayanagi; Van Raamsdonk 2010 - remove entanglement and the bulk pulls apart).
+
+## 11. Does the ghost count fix the band depths? (brainstorm 23:54, on paper)
+Rule tried: the warp at each depth is set by how many ghost types (bands) are active there (holographic RG flows: the warp rate
+~ (active degrees of freedom)^(-1/3); a band drops out below its own mass, changing the warp).
+- STRONG LOCK: YES, this is dimensional transmutation. The lock depth = 2 pi / (b0 alpha_s(grain)), and b0 = 11 - 2 n_f/3 literally
+  counts the active ghost types (gluon ghosts screen-anti, quark ghosts screen). With 1/alpha_s(grain) = 52.1, b0 = 7: depth 46.8
+  (S4e). So the ghost count fixes the strong-lock depth GIVEN the strength at the grain.
+- GRAVITY'S WEAKNESS follows as its square (Wilczek's argument: the proton is light because the strong coupling runs slowly, so
+  gravity between protons is weak). Check: (m_p / M_Pl)^2 = 246 x leak^2, i.e. the warp agrees to a factor ~16 (m_p = 33 x grain x
+  leak, the usual O(10) between the lock scale and hadron masses). Structural match; O(1) factors not derived.
+- HIGGS FLOOR: NO. In the Standard Model the Higgs depth is not set by running (no dimensional transmutation) - this is the
+  hierarchy problem. Options for the Sea (user to choose): (i) a second lock (composite Higgs: the Higgs as a bound state of a new
+  strong band) - LHC limits push its scale above ~1-2 TeV; (ii) radiative (Coleman-Weinberg: a coupling running negative sets
+  the floor) - needs an extra scalar band in its simplest forms; (iii) the floor is set by a leak through the strong lock (a
+  "second leak"); (iv) leave open.
+- CIRCULARITY WARNING: 52.1 was obtained by running the MEASURED alpha_s up to the grain (S4e). So the strong-lock depth is
+  not a test until 52 is derived from the picture itself. The ghost-count rule moves the open problem to ONE number: 1/alpha_s
+  at the grain (and the Higgs-floor mechanism).
+Possible test once 52 is derived (pre-register first): one number at the grain must give the strong lock, the proton mass to
+O(1) and gravity's weakness as its square.

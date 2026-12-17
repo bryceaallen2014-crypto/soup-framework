@@ -717,6 +717,14 @@ steady observers); any root frame (S24) fades toward the cap = S25 as geometry. 
 cosmology); its frame = the cosmic (CMB) frame -> mechanism for SEA-P9. Distinctive only if the expansion frame differs from the
 matter frame (CMB vs matter dipole; reported mismatch not yet checked here). Notes: sea/stem_brainstorm.md sections 8-9.
 
+S26c (user 16 Dec 23:51; CONFIRMED 23:54): the stem is the ghosts' home. Each passing dip lives at the depth matching its energy;
+ghosts pass through but never settle (no Kaluza-Klein copies; S14c open twists); they do not weigh (S15). The stem's shape is set by
+how strongly ghosts link regions of the condensate (entanglement -> geometry: Ryu-Takayanagi, Van Raamsdonk). Brainstorm (sec. 11):
+the ghost count fixes the STRONG-LOCK depth (dimensional transmutation: depth = 2 pi/(b0 alpha_s(grain)), b0 counts active ghost
+types) and gravity's weakness as its square (Wilczek; matches to O(10) in the warp); it does NOT fix the Higgs floor (hierarchy
+problem - options: second lock, radiative, second leak, open). Circularity: 52.1 came from the measured alpha_s, so the open
+problem is now ONE number - 1/alpha_s at the grain - plus the Higgs-floor mechanism.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
