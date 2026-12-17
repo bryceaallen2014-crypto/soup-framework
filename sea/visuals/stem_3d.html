@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The stem: inside the fifth dimension</title>
+<style>
+  :root { --bg:#0f1115; --panel:#181b22; --line:#2a2f3a; --text:#e6e8ee; --muted:#9aa1b2; --accent:#a99cf5; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding:16px 20px 6px; }
+  h1 { font-size:20px; font-weight:500; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:14px; margin:0; max-width:900px; line-height:1.5; }
+  .wrap { display:grid; grid-template-columns: 1fr 300px; gap:14px; padding:12px 20px 20px; }
+  @media (max-width: 860px) { .wrap { grid-template-columns: 1fr; } }
+  #view { position:relative; background:#0b0d11; border:1px solid var(--line); border-radius:12px; height:620px; overflow:hidden; cursor:grab; }
+  #view:active { cursor:grabbing; }
+  #view canvas { display:block; }
+  .hint { position:absolute; left:12px; bottom:10px; font-size:12px; color:var(--muted); pointer-events:none; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:14px; }
+  .modes { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  button { background:#232733; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:8px 6px; font-size:13px; cursor:pointer; }
+  button.on { background:#3a3370; border-color:var(--accent); }
+  label { font-size:13px; color:var(--muted); display:block; margin-bottom:4px; }
+  input[type=range] { width:100%; }
+  .read { font-size:14px; line-height:1.55; min-height:96px; }
+  .read b { font-weight:500; color:#fff; }
+  .legend { font-size:12.5px; color:var(--muted); line-height:1.9; }
+  .sw { display:inline-block; width:11px; height:11px; border-radius:3px; margin-right:7px; vertical-align:-1px; }
+  .row { display:flex; gap:8px; align-items:center; font-size:13px; color:var(--muted); }
+  .note { font-size:12px; color:var(--muted); line-height:1.5; }
+</style>
+</head>
+<body>
+<header>
+  <h1>The stem: inside the fifth dimension</h1>
+  <p class="sub">Our 3D surface is on top, the 2D condensate (the grain) is at the bottom, and the fifth dimension (S26) runs between them. Each knot's stem flares from the root up to its cap. Drag to turn, scroll to zoom.</p>
+</header>
+<div class="wrap">
+  <div id="view"><div class="hint">Drag to rotate · scroll to zoom · layer spacing is schematic, not to scale</div></div>
+  <div class="panel">
+    <div>
+      <label>What to show</label>
+      <div class="modes">
+        <button data-m="merge" class="on">Dips merging</button>
+        <button data-m="channel">Strong channel</button>
+        <button data-m="ghosts">Ghosts rising</button>
+        <button data-m="link">Entangled link</button>
+      </div>
+    </div>
+    <div id="sliderBox">
+      <label id="sLabel">Distance between the dips</label>
+      <input id="s" type="range" min="0" max="100" value="70">
+    </div>
+    <div class="read" id="read"></div>
+    <div class="row"><input type="checkbox" id="spin"><span>Turn slowly</span></div>
+    <div class="legend">
+      <div><span class="sw" style="background:#4fd1b0"></span>Our 3D surface (the cap level)</div>
+      <div><span class="sw" style="background:#f0a35e"></span>Strong-lock wall</div>
+      <div><span class="sw" style="background:#6fa8ff"></span>Higgs floor (soft band)</div>
+      <div><span class="sw" style="background:#2b8a73"></span>Root: 2D condensate (grain)</div>
+      <div><span class="sw" style="background:#8f80ee"></span>Stems (the fifth direction)</div>
+      <div><span class="sw" style="background:#ff7a59"></span>Knots (caps) and channels</div>
+    </div>
+    <div class="note">Up = lower energy, larger scale. Down = higher energy, toward the grain. Gravity is strongest at the root and diluted at the cap (S26).</div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+const view = document.getElementById('view');
+const W = () => view.clientWidth, H = () => view.clientHeight;
+const renderer = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1, 2));
+renderer.setSize(W(), H());
+view.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0b0d11);
+const camera = new THREE.PerspectiveCamera(42, W()/H(), 0.1, 200);
+scene.add(new THREE.AmbientLight(0xffffff, 0.55));
+const dl = new THREE.DirectionalLight(0xffffff, 0.8); dl.position.set(5,8,6); scene.add(dl);
+
+const Y_TOP = 0, Y_ROOT = -6, Y_STRONG = -1.3, Y_HIGGS = -2.7;
+const PLANE = 13;
+
+function sheet(y, color, op, grid){
+  const g = new THREE.PlaneGeometry(PLANE, PLANE*0.62);
+  const m = new THREE.MeshBasicMaterial({color, transparent:true, opacity:op, side:THREE.DoubleSide, depthWrite:false});
+  const mesh = new THREE.Mesh(g, m); mesh.rotation.x = -Math.PI/2; mesh.position.y = y; scene.add(mesh);
+  if (grid){ const gh = new THREE.GridHelper(PLANE, 26, color, color); gh.scale.z = 0.62; gh.position.y = y+0.001; gh.material.transparent = true; gh.material.opacity = grid; scene.add(gh); }
+  return mesh;
+}
+sheet(Y_TOP, 0x4fd1b0, 0.07, 0.22);
+sheet(Y_STRONG, 0xf0a35e, 0.10, 0.10);
+sheet(Y_HIGGS, 0x6fa8ff, 0.05, 0.0);
+sheet(Y_HIGGS-0.25, 0x6fa8ff, 0.03, 0.0);
+sheet(Y_HIGGS+0.25, 0x6fa8ff, 0.03, 0.0);
+sheet(Y_ROOT, 0x2b8a73, 0.35, 0.25);
+
+/* ---------- stems (tube of rings, rebuilt each frame) ---------- */
+const NY = 48, NS = 40;
+function rOf(y){ const t = (y - Y_ROOT)/(Y_TOP - Y_ROOT); return 0.05 + 0.95*Math.pow(t, 2.6); }
+function makeStem(color){
+  const geo = new THREE.BufferGeometry();
+  const pos = new Float32Array((NY+1)*(NS+1)*3);
+  geo.setAttribute('position', new THREE.BufferAttribute(pos,3));
+  const idx = [];
+  for (let i=0;i<NY;i++) for (let j=0;j<NS;j++){ const a=i*(NS+1)+j, b=a+NS+1; idx.push(a,b,a+1, b,b+1,a+1); }
+  geo.setIndex(idx);
+  const mat = new THREE.MeshPhongMaterial({color, transparent:true, opacity:0.30, side:THREE.DoubleSide, depthWrite:false, shininess:40});
+  const mesh = new THREE.Mesh(geo, mat); scene.add(mesh);
+  const wire = new THREE.LineSegments(new THREE.WireframeGeometry(geo), new THREE.LineBasicMaterial({color, transparent:true, opacity:0.18}));
+  return {geo, mesh, axis:(y)=>({x:0,z:0}), scaleR:1};
+}
+function updateStem(s){
+  const p = s.geo.attributes.position.array; let k=0;
+  for (let i=0;i<=NY;i++){
+    const y = Y_ROOT + (Y_TOP-Y_ROOT)*i/NY; const c = s.axis(y); const r = rOf(y)*s.scaleR;
+    for (let j=0;j<=NS;j++){ const a = j/NS*Math.PI*2; p[k++]=c.x+r*Math.cos(a); p[k++]=y; p[k++]=c.z+r*Math.sin(a); }
+  }
+  s.geo.attributes.position.needsUpdate = true; s.geo.computeVertexNormals();
+}
+const stemA = makeStem(0x8f80ee), stemB = makeStem(0x8f80ee);
+
+function makeKnot(){
+  const m = new THREE.Mesh(new THREE.TorusKnotGeometry(0.28, 0.08, 96, 12, 2, 3), new THREE.MeshPhongMaterial({color:0xff7a59, shininess:60}));
+  scene.add(m); return m;
+}
+const knotA = makeKnot(), knotB = makeKnot();
+const extraKnots = [makeKnot(), makeKnot()]; extraKnots.forEach(k=>{k.scale.setScalar(0.6); k.visible=false;});
+
+/* ---------- channel ---------- */
+let channelMeshes = [];
+const chanMat = new THREE.MeshPhongMaterial({color:0xff7a59, emissive:0x5a1d0c, shininess:30});
+function clearChannel(){ channelMeshes.forEach(m=>{scene.remove(m); m.geometry.dispose();}); channelMeshes=[]; }
+function tube(points, rad){ const c = new THREE.CatmullRomCurve3(points); const m = new THREE.Mesh(new THREE.TubeGeometry(c, 120, rad, 10, false), chanMat); scene.add(m); channelMeshes.push(m); }
+
+/* ---------- ghosts ---------- */
+const NG = 260;
+const gGeo = new THREE.BufferGeometry();
+const gPos = new Float32Array(NG*3), gCol = new Float32Array(NG*3), gLife = new Float32Array(NG), gSpd = new Float32Array(NG);
+gGeo.setAttribute('position', new THREE.BufferAttribute(gPos,3));
+gGeo.setAttribute('color', new THREE.BufferAttribute(gCol,3));
+const ghosts = new THREE.Points(gGeo, new THREE.PointsMaterial({size:0.17, vertexColors:true, transparent:true, opacity:1, depthWrite:false, blending:THREE.AdditiveBlending}));
+scene.add(ghosts);
+function spawn(i, anyY){
+  gPos[i*3] = (Math.random()-0.5)*PLANE*0.9; gPos[i*3+2] = (Math.random()-0.5)*PLANE*0.55;
+  gPos[i*3+1] = anyY ? Y_ROOT + Math.random()*(Y_TOP-Y_ROOT) : Y_ROOT + Math.random()*1.2;
+  gLife[i] = 1; gSpd[i] = 0.25 + Math.random()*0.5;
+}
+for (let i=0;i<NG;i++) spawn(i,true);
+
+/* ---------- link ---------- */
+let linkMesh = null, pulses = [];
+const linkMat = new THREE.MeshBasicMaterial({color:0xc9b8ff, transparent:true, opacity:0.55});
+const pulseMat = new THREE.MeshBasicMaterial({color:0xffffff});
+
+/* ---------- camera control ---------- */
+let theta = 0.75, phi = 0.38, dist = 15.5, drag=false, lx=0, ly=0;
+view.addEventListener('pointerdown', e=>{drag=true; lx=e.clientX; ly=e.clientY; view.setPointerCapture(e.pointerId);});
+view.addEventListener('pointerup', ()=>drag=false);
+view.addEventListener('pointermove', e=>{ if(!drag) return; theta -= (e.clientX-lx)*0.006; phi += (e.clientY-ly)*0.005; phi=Math.max(-0.15, Math.min(1.35, phi)); lx=e.clientX; ly=e.clientY; });
+view.addEventListener('wheel', e=>{ e.preventDefault(); dist *= (1 + Math.sign(e.deltaY)*0.08); dist = Math.max(6, Math.min(32, dist)); }, {passive:false});
+function placeCamera(){ const cy=-2.6; camera.position.set(dist*Math.cos(phi)*Math.sin(theta), cy + dist*Math.sin(phi), dist*Math.cos(phi)*Math.cos(theta)); camera.lookAt(0, cy, 0); }
+
+/* ---------- modes ---------- */
+let mode = 'merge';
+const s = document.getElementById('s'), read = document.getElementById('read'), sLabel = document.getElementById('sLabel'), sliderBox = document.getElementById('sliderBox');
+document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click', ()=>{
+  document.querySelectorAll('[data-m]').forEach(x=>x.classList.remove('on')); b.classList.add('on'); mode = b.dataset.m; setup();
+}));
+s.addEventListener('input', setup);
+
+function setVis(o){ stemA.mesh.visible=o.a; stemB.mesh.visible=o.b; knotA.visible=o.ka; knotB.visible=o.kb; ghosts.visible=!!o.g; }
+
+function setup(){
+  clearChannel(); extraKnots.forEach(k=>k.visible=false);
+  if (linkMesh){ scene.remove(linkMesh); linkMesh.geometry.dispose(); linkMesh=null; } pulses.forEach(p=>scene.remove(p)); pulses=[];
+  const v = +s.value/100;
+  if (mode==='merge'){
+    sliderBox.style.display=''; sLabel.textContent='Distance between the dips';
+    setVis({a:true,b:true,ka:true,kb:true,g:false});
+    const half = 0.6 + v*3.2;
+    const m = Math.max(0, 1 - v*1.15);
+    const sh = (y)=> Math.pow((Y_TOP - y)/(Y_TOP-Y_ROOT), 0.55);
+    stemA.axis = (y)=>({x:-half*(1 - m*sh(y)), z:0}); stemB.axis = (y)=>({x: half*(1 - m*sh(y)), z:0});
+    stemA.scaleR = stemB.scaleR = 0.85;
+    updateStem(stemA); updateStem(stemB);
+    knotA.position.set(-half, 0.42, 0); knotB.position.set(half, 0.42, 0);
+    const joined = m > 0.72;
+    read.innerHTML = joined
+      ? '<b>Roots joined.</b> The stems meet deep in the fifth dimension before the caps touch, like two whirlpools whose roots join first (S4d, S26e). This is where the attraction acts most strongly: near the root, where gravity lives.'
+      : m > 0.05
+      ? '<b>Leaning together.</b> As the dips approach, their stems lean toward each other most strongly near the root. At the surface the pull is the ordinary, weak inverse-square gravity.'
+      : '<b>Far apart.</b> The stems stand almost straight. The pull between them is gravity diluted by the stem\'s flare by the time it reaches our surface.';
+  }
+  if (mode==='channel'){
+    sliderBox.style.display=''; sLabel.textContent='How far apart the two quarks are pulled';
+    setVis({a:true,b:true,ka:true,kb:true,g:false});
+    const half = 0.5 + v*4.2;
+    stemA.axis = ()=>({x:-half,z:0}); stemB.axis = ()=>({x:half,z:0}); stemA.scaleR = stemB.scaleR = 0.45;
+    updateStem(stemA); updateStem(stemB);
+    knotA.position.set(-half, 0.42, 0); knotB.position.set(half, 0.42, 0);
+    const sag = Math.min(Math.abs(Y_STRONG) , 0.12*(2*half)*(2*half));
+    const onWall = sag >= Math.abs(Y_STRONG) - 1e-6;
+    const snap = v > 0.86;
+    const top = 0.22;
+    if (!snap){
+      const pts = [];
+      if (!onWall){
+        for (let i=0;i<=20;i++){ const t=i/20; const x=-half+2*half*t; pts.push(new THREE.Vector3(x, top - (top+sag)*Math.sin(Math.PI*t), 0)); }
+      } else {
+        const drop = 0.9;
+        pts.push(new THREE.Vector3(-half, top, 0), new THREE.Vector3(-half+drop*0.3, Y_STRONG*0.55, 0), new THREE.Vector3(-half+drop, Y_STRONG+0.02, 0));
+        for (let i=1;i<6;i++) pts.push(new THREE.Vector3(-half+drop + (2*half-2*drop)*i/6, Y_STRONG+0.02, 0));
+        pts.push(new THREE.Vector3(half-drop, Y_STRONG+0.02, 0), new THREE.Vector3(half-drop*0.3, Y_STRONG*0.55, 0), new THREE.Vector3(half, top, 0));
+      }
+      tube(pts, 0.07);
+    } else {
+      const gap = 0.7;
+      const L = [new THREE.Vector3(-half, top,0), new THREE.Vector3(-half+0.3, Y_STRONG*0.55,0), new THREE.Vector3(-half+0.9, Y_STRONG+0.02,0), new THREE.Vector3(-gap-0.2, Y_STRONG+0.02,0), new THREE.Vector3(-gap, top*0.4, 0)];
+      const R = L.map(p=>new THREE.Vector3(-p.x, p.y, p.z));
+      tube(L, 0.07); tube(R, 0.07);
+      extraKnots[0].visible = extraKnots[1].visible = true;
+      extraKnots[0].position.set(-gap, 0.42, 0); extraKnots[1].position.set(gap, 0.42, 0);
+    }
+    read.innerHTML = snap
+      ? '<b>Snapped.</b> The channel holds as much energy as a new quark pair costs, so it breaks and the energy becomes a new pair (S14a, string breaking). You end up with two short channels and no free quark.'
+      : onWall
+      ? '<b>Lying on the strong-lock wall.</b> The channel has sagged down the fifth dimension until it rests flat on the wall. From here, pulling farther just lays more channel along the wall: a constant tension, which is confinement.'
+      : '<b>Short channel.</b> It barely sags into the fifth dimension. The pull weakens with distance, like an ordinary electric pull.';
+  }
+  if (mode==='ghosts'){
+    sliderBox.style.display='none';
+    setVis({a:false,b:false,ka:false,kb:false,g:true});
+    read.innerHTML = '<b>Ghosts rising.</b> Passing dips are born at every depth, deeper for higher energy. The warp pulls them toward low energy, so they drift up and fade (redshift) without ever settling (S26c, S26e). Only a twist that closes at the cap becomes a real knot.';
+  }
+  if (mode==='link'){
+    sliderBox.style.display=''; sLabel.textContent='Distance between the entangled pair';
+    setVis({a:true,b:true,ka:true,kb:true,g:false});
+    const half = 1.2 + v*4.2;
+    stemA.axis = ()=>({x:-half,z:0}); stemB.axis = ()=>({x:half,z:0}); stemA.scaleR = stemB.scaleR = 0.5;
+    updateStem(stemA); updateStem(stemB);
+    knotA.position.set(-half, 0.42, 0); knotB.position.set(half, 0.42, 0);
+    const pts=[]; for (let i=0;i<=30;i++){ const t=i/30; pts.push(new THREE.Vector3(-half+2*half*t, -0.1 - 4.6*Math.sin(Math.PI*t), 0)); }
+    const curve = new THREE.CatmullRomCurve3(pts);
+    linkMesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 160, 0.03, 8, false), linkMat); scene.add(linkMesh);
+    linkMesh.userData.curve = curve;
+    read.innerHTML = '<b>Entangled link.</b> The two knots stay joined through the fifth dimension (ER = EPR, S26d). Both ends light up together: that\'s correlation. Nothing travels along the link, so it can\'t carry a message, however far apart they are.';
+  }
+}
+
+/* ---------- loop ---------- */
+let last = performance.now(), tt = 0;
+function frame(now){
+  const dt = Math.min(0.05, (now-last)/1000); last = now; tt += dt;
+  if (document.getElementById('spin').checked) theta += dt*0.12;
+  placeCamera();
+  [knotA, knotB, ...extraKnots].forEach(k=>{ k.rotation.y += dt*0.8; k.rotation.x = 0.4; });
+  if (mode==='ghosts'){
+    for (let i=0;i<NG;i++){
+      const y = gPos[i*3+1];
+      const depthT = (y - Y_ROOT)/(Y_TOP-Y_ROOT);
+      gPos[i*3+1] += gSpd[i]*dt*(0.6 + 1.4*depthT);
+      gLife[i] -= dt*(0.18 + 0.5*depthT);
+      if (gLife[i] <= 0 || gPos[i*3+1] > Y_TOP) spawn(i,false);
+      const l = Math.max(0, gLife[i]);
+      const warm = 1 - depthT;
+      gCol[i*3] = l*(0.6 + 0.4*warm); gCol[i*3+1] = l*(0.5 + 0.5*(1-warm)); gCol[i*3+2] = l;
+    }
+    gGeo.attributes.position.needsUpdate = true; gGeo.attributes.color.needsUpdate = true;
+  }
+  if (mode==='link' && linkMesh){
+    const glow = 0.5 + 0.5*Math.sin(tt*3);
+    linkMat.opacity = 0.35 + 0.4*glow;
+    [knotA, knotB].forEach(k=>{ k.material.emissive = new THREE.Color(0xff7a59).multiplyScalar(0.6*glow); });
+  } else {
+    [knotA, knotB].forEach(k=>{ k.material.emissive = new THREE.Color(0x000000); });
+  }
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+knotA.material = knotA.material.clone(); knotB.material = knotB.material.clone();
+window.addEventListener('resize', ()=>{ renderer.setSize(W(), H()); camera.aspect = W()/H(); camera.updateProjectionMatrix(); });
+setup(); requestAnimationFrame(frame);
+window.__setMode = (m, val)=>{ mode=m; if(val!==undefined) s.value=val; document.querySelectorAll('[data-m]').forEach(x=>x.classList.toggle('on', x.dataset.m===m)); setup(); };
+})();
+</script>
+</body>
+</html>
