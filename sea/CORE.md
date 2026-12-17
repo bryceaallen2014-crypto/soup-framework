@@ -734,6 +734,9 @@ radius, 1/r^2 above (Eot-Wash: radius < ~50 um); the warp pulls things toward lo
 channel hanging into the stem - Coulomb-like when short, lying flat on the strong-lock wall when long (linear confinement, then
 string breaking); merging dips = stems joining deeper.
 
+Naming (user 17 Dec 12:13): the region around the stems where ghosts live is called THE BULK (standard brane-world / holography
+term); our 3D surface is the brane / boundary.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
