@@ -705,6 +705,18 @@ Orientation (not a test): exponents ln(E_grain/E): Higgs 37.7, proton 43.3, Sea 
 Limits: band positions not yet fixed by the picture (re-description, not prediction); a hard Higgs wall would give TeV echo
 resonances (not seen) -> Higgs floor soft. Brainstorm: sea/stem_brainstorm.md. Open: what fixes each band's depth; uniform warp?
 
+S26a (user 16 Dec 23:42; CONFIRMED 23:50): the stem is a real place - the transition region between 2D and 3D, attached at every
+point of our space (the bulk of brane worlds; holography makes "place" and "energy axis" the same stem). EM = twist around the
+stem (Kaluza-Klein: 5D gravity gives Maxwell; charge = turns around a small circle; open: what fixes the stem's size, and charged
+modes at ~Planck mass) or EM confined to the surface (brane worlds) - open which. Dark energy = the small leftover imbalance
+between the transition region's tension and the surface's (Randall-Sundrum balance; S4j, S16 wandering). Not the leaking kind:
+DGP self-acceleration disfavoured, and GW170817 waves faded as in 4D (no leakage over ~40 Mpc).
+S26b (user 23:46; CONFIRMED 23:50): rest frames in the fifth dimension. Sideways: none at our end (warped bulk looks the same to
+steady observers); any root frame (S24) fades toward the cap = S25 as geometry. In depth: knots are at rest at a fixed depth
+(depth = mass); moving along it = changing energy. The surface's outward motion through the bulk = the expansion (brane / "mirage"
+cosmology); its frame = the cosmic (CMB) frame -> mechanism for SEA-P9. Distinctive only if the expansion frame differs from the
+matter frame (CMB vs matter dipole; reported mismatch not yet checked here). Notes: sea/stem_brainstorm.md sections 8-9.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

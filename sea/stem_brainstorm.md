@@ -46,3 +46,34 @@ So one warp turns all the big hierarchies into POSITIONS along the stem with "or
 ## 7. Possible test (pre-register first)
 If a Sea rule fixes the Higgs-floor depth independently, test: one uniform warp must give BOTH ln(E_grain/v) = 37.7 and the
 strong-lock exponent 46.8 from the rule, and gravity/strong = warp^2 with no extra factor.
+
+## 8. S26a - the stem is a real place (user 23:42; CONFIRMED 23:50)
+User: the stem is an actual place, a different perspective, all around us - the transition region between 2D and 3D. EM from it?
+Dark energy related?
+- Brane worlds: the fifth direction is attached at every point of our space (the bulk); knots are anchored to the surface, so we
+  cannot step into it. Holography: "place" and "energy axis" are two descriptions of the same stem.
+- EM: Kaluza 1921 - 5D gravity = 4D gravity + Maxwell; EM = how the fifth direction twists along our space; Klein: charge =
+  motion around a small circle in it (charge comes in units). Sea: charge = twist (S6, S8) = turns around the stem. Known
+  problems: an extra field sets the stem's size and must be held fixed; charged modes come out ~Planck mass. Alternative
+  (brane worlds): EM lives only on the surface = Sea's "EM is the massless band reaching the cap". Open: which.
+- Dark energy: RS - surface tension vs bulk energy nearly cancel; the leftover is the 4D cosmological constant -> Sea: dark energy
+  = small imbalance of the transition region's tension (S4j one tension; S16 the leftover wanders). DGP 2000 (gravity leaks into
+  an infinite fifth dimension -> acceleration without dark energy): self-accelerating branch has a ghost and fits data poorly.
+  GW170817: gravitational-wave amplitude fell with distance as in 4D (no leakage over ~40 Mpc) -> the Sea's version must be the
+  BALANCING kind, not the leaking kind.
+
+## 9. S26b - rest frames in the fifth dimension (user 23:46; CONFIRMED 23:50)
+User: does the fifth dimension have a rest frame - something easier to grab onto?
+- Sideways (along our 3 directions): warped bulks (RS, AdS) are built to look the same to every steady observer -> no sideways
+  frame at our end. If the root has S24's hidden frame, holographic flows let it fade toward the low-energy end (relativity
+  emerges at the cap) = S25 as geometry. So the frame is strongest at the root, hardest to grab here.
+- Along the fifth direction: a real "at rest" - each knot sits at a fixed depth = its mass; moving along it = changing energy
+  (Kaluza-Klein: fifth-direction momentum looks like mass). Colliders push probes deeper. Costs energy.
+- The surface moving through the bulk: brane cosmology ("mirage cosmology", Kraus 1999) - our expansion = our surface moving
+  outward through the fifth dimension; that motion picks out a frame (straight out, no sideways drift) = the cosmic frame we
+  measure via the CMB dipole (~370 km/s). Sea: the flash pushed the surface out (S10); its frame = the CMB frame -> gives P9 a
+  mechanism.
+- Caveat: standard cosmology already explains the CMB frame (mean frame of matter and light). Distinctive version would be the
+  expansion frame differing from the matter frame -> a CMB-dipole vs matter-dipole mismatch. Such a mismatch is reported
+  (radio-galaxy / quasar counts, Ellis-Baldwin test, dipole ~2x expected at ~4-5 sigma, debated) - status NOT yet checked here;
+  look up before any pre-registration.
