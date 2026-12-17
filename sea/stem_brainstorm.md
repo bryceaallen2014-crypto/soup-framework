@@ -104,3 +104,26 @@ Rule tried: the warp at each depth is set by how many ghost types (bands) are ac
   at the grain (and the Higgs-floor mechanism).
 Possible test once 52 is derived (pre-register first): one number at the grain must give the strong lock, the proton mass to
 O(1) and gravity's weakness as its square.
+
+## 12. S26d - nonlocality, possibilities, time (user 00:08; CONFIRMED 00:11 with decoherence as the closing rule)
+- Nonlocality = a shared link through the stem (ER = EPR, Maldacena-Susskind 2013): correlation, NEVER signal (non-traversable;
+  Gao-Wald 2000: bulk signals cannot beat surface light; loophole-free Bell tests 2015: correlations real, no messages).
+- The stem holds the condensate's possibilities as ghosts (Feynman sum over paths; holographic bulk = boundary information
+  decoded, redundantly, Almheiri-Dong-Harlow 2015). A definite outcome = a twist closing at the cap (S14c).
+- Closing rule: DECOHERENCE (user choice) - a twist closes when it links to its surroundings; no new collapse physics, agrees
+  with all experiments.
+- Time: clocks vary with depth (S26b); for an expanding (de Sitter-like) universe the holographic direction is time itself
+  (dS/CFT, Strominger 2001; less developed than AdS/CFT) -> going down the stem points back toward the flash.
+- Kill: any verified faster-than-light signal.
+
+## 13. Attraction between dips in the stem (user 00:11; brainstorm, S26e proposed)
+1. Gravity (dips remerging, S4d): shorter than the stem's curvature radius, attraction would spread into 5D and fall faster
+   (force ~1/r^3); longer, it is the usual 1/r^2 (Randall-Sundrum 2: V = G m1 m2 / r (1 + 2/(3 k^2 r^2))). Eot-Wash torsion
+   balances see 1/r^2 down to ~50 um -> the stem's curvature radius is below that (grain-scale in the Sea: fine).
+2. Along the stem: the warp itself acts like gravity pulling toward LOW energy (the cap) - things deep in the stem drift up and
+   lose energy (redshift). Ghosts rise and fade; real knots settle at the cap. (In AdS, massive bodies fall toward the IR.)
+3. The strong pull (holographic Wilson loop, Maldacena 1998): a dip pair joined by a gluon channel (S12) = a string hanging from
+   the cap down into the stem. Close together it sags little -> Coulomb-like pull. Far apart it sags down to the strong-lock wall
+   and lies flat along it -> constant tension (linear confinement), until it snaps and makes a new pair (string breaking, S14a).
+   Confinement = the channel resting on the strong-lock floor of the stem.
+4. Merging: two dips merging = their stems joining deeper, like two whirlpools whose roots join (vortex merging, S4d).
