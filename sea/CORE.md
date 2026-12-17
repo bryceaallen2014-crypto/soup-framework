@@ -694,6 +694,17 @@ neutrinos (IceCube 2022, |xi| < 1e-4), superluminal hadrons (Auger 2022, < 0.03)
 passes for flavour-universal superluminal neutrinos. Open decision: is the standoff flow PERFECT below the grain (xi ~ 0, no
 dispersion at all), which the data now favour? Brainstorm: sea/throat_brainstorm.md.
 
+## S26. The stem is a fifth direction: the energy axis (user 16 Dec 23:29; CONFIRMED 23:32)
+A dip's cross-section is a mushroom: root in the 2D condensate (grain), stem = an in-between direction neither side sees, cap = the
+3D knot. The stem is a fifth direction - the condensate's ENERGY AXIS (holographic radial direction, AdS/CFT; S14c thickness =
+energy; S20 bands): going up from the grain, Higgs floor -> strong lock -> EM. A knot's stem reaches as deep as its mass.
+Established parallels: Kaluza-Klein (charge = motion around a 5th direction), Randall-Sundrum (warped 5th dimension; masses
+suppressed exponentially by position; gravity weak because it lives at the far wall; deep regions = "throats").
+Orientation (not a test): exponents ln(E_grain/E): Higgs 37.7, proton 43.3, Sea leak (S4e) 46.8; gravity/strong between protons
+= e^-88 = (proton depth)^2 -> in a warped stem gravity's weakness is the warp SQUARED (candidate answer to S4d's open question).
+Limits: band positions not yet fixed by the picture (re-description, not prediction); a hard Higgs wall would give TeV echo
+resonances (not seen) -> Higgs floor soft. Brainstorm: sea/stem_brainstorm.md. Open: what fixes each band's depth; uniform warp?
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
