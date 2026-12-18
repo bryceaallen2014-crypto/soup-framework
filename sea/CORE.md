@@ -737,6 +737,38 @@ string breaking); merging dips = stems joining deeper.
 Naming (user 17 Dec 12:13): the region around the stems where ghosts live is called THE BULK (standard brane-world / holography
 term); our 3D surface is the brane / boundary.
 
+## S27. One object, three views; forces as ghost exchange (user 17 Dec 20:34; CONFIRMED 21:56 on "do all")
+A knot looks different from each place: a vortex in the 2D sea (no time, no orientation), a knot/loop in 3D (time, entropy, three
+directions), and in the bulk NOT a stem but its whole bundle of possible histories (worldlines, Feynman sum over paths) seen all at
+once; the stem of the 3D visual is a one-moment slice of that bundle; the cap is where one strand is made definite (S26d,
+decoherence). Forces and momentum transfer = the bulk flowing around throats, concretely real knots EXCHANGING GHOSTS that are
+absorbed before they can become real (virtual exchange; a ghost cannot outlive ~hbar/energy borrowed). Narrower (higher-energy)
+throats exchange more strongly (running couplings, S26f). A real particle = its throat plus its ghost cloud (renormalisation;
+Lorentz's electromagnetic mass). Time and entropy belong to the 3D cap; the bulk holds all times together (Wheeler-DeWitt; dS/CFT).
+TWO MEASURES (accepted on "do all"; FLAGGED - reverse if not meant): DEPTH in the bulk = energy (S26: high energy = deep, toward the
+grain); BULK-LIKE INDEFINITENESS grows with LOW energy and coherence (superfluids, BECs, superconductors are the most quantum; heat
+and high energy decohere). The user's "lower energies get you closer to the bulk state" is kept in the second sense only.
+
+## S27a. Particles are throats, seen end-on as points (user 20:44; CONFIRMED 21:56)
+All elementary particles are throats into the bulk, seen from 3D as points (Wheeler 1957 "charge without charge": a charge = a
+wormhole mouth; holography: a boundary quark = the end of a string hanging into the bulk). Spin = the throat's twist (Finkelstein-
+Rubinstein: twisted structures can be spin-1/2 - two full turns to return; S18). The electron is the SHALLOWEST CHARGED THROAT:
+largest quantum cloud of any charged particle, stable forever (nothing lighter with charge), the lightest end of the EM twist.
+The atomic cloud = one electron's possibilities, made definite by decoherence - NOT by high energy (electrons are fully real:
+tracks, single-electron counting, mass 9.1e-31 kg). Cloud behaviour is not unique to electrons (neutron and molecule
+interference); electrons show it most because they are light. Mass comes from the Higgs grip (S5c-2), not the throat (simple
+Wheeler/Kaluza-Klein throats with the electron's charge come out ~Planck mass - keep the two separate).
+Rejected part: "electrons are not real until high energy".
+
+## S27b. Pure throats vs knots of throats (user 20:51; CONFIRMED 21:56)
+Elementary particles (electron, muon, tau, neutrinos, quarks; no substructure seen - electron < ~1e-19 m) are PURE THROATS defined
+by their job; composite particles (proton, neutron, nuclei) are KNOTS OF THROATS tied by channels (S12), which is why they have a
+size (~1e-15 m). The electron has no colour channel, so it stands alone; quarks have colour channels, so they never do
+(confinement). Carriers (photon, gluon, W, Z) are not throats but the twists/ripples between throats. Siblings, not parts: each
+generation = one charged lepton + neutrino + two quarks; |q_e| = |q_p| to < 1e-21 although the proton is three quarks (+2/3,+2/3,
+-1/3); unification puts them together (Pati-Salam: lepton = 4th colour; SU(5)); preon models found nothing. LEAD (not derived):
+quark throats carry THIRD-TURNS of twist, hidden by colour; the electron a whole turn - see sea/charge_thirds_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
