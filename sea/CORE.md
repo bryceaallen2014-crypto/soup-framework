@@ -656,6 +656,24 @@ Worked example: a capacitor at the material limit (~1e9 V/m, ~1e-9 of threshold)
 tension = energy density), field emission and X-rays from the plates' own shallow-hill knots, vacuum birefringence at PVLAS level,
 no vacuum pairs. Visual: sea/visuals/capacitor.html.
 
+## S20. Layers are frequency bands, not slabs (user 15 Dec; recorded 17 Dec in housekeeping)
+The condensate has no thickness: its "layers" (EM, strong, Higgs, S4b) are FREQUENCY BANDS on one sheet, all overlapping
+everywhere. A knot is one band's frequency twisted out into 3D (an electron = an EM-band knot); the other bands wrap around its base.
+What keeps overlapping bands from forming one knot: each 3D pull (field, collision) couples to its own band's frequency. The
+"thickness" used elsewhere (S14c, S26) is the ENERGY axis, not a spatial one - later made concrete as the stem / bulk (S26).
+
+## S21a. The click: pull follows held energy (PROPOSED 15 Dec; AWAITING USER)
+A forming knot's pull follows the energy it holds: it rises as the dip climbs the hill, PEAKS at the top, and settles slightly
+lower after the click into a stable knot (the difference leaves as light). The exponential in pair creation (Schwinger
+e^(-pi E_c/E)) is the completion rate - how often the climb finishes - not a change in the pull law. Gravity/EM between two
+electrons ~ (m/M_Pl)^2/alpha ~ 2.4e-43, so the pull is never noticeable at the click. Visual: sea/visuals/click.html.
+
+## S23. Two kinds of tension: slope and depth (PROPOSED 15 Dec; AWAITING USER)
+EM tension (a dip's SLOPE / twist) is signed and spin-1: like charges repel, unlike attract, and it can push or pull. Gravity's
+tension (a dip's DEPTH) is unsigned and spin-2: every dip is a dip, so it only pulls; there are no negative-depth knots
+(antimatter is a hole with positive energy, S6). Check: ALPHA-g (CERN, 2023) saw antihydrogen fall DOWN, consistent with
+depth being unsigned. Visual: sea/visuals/held_tension.html.
+
 ## S24. A hidden rest frame (user 15 Dec 21:36; CONFIRMED 21:41; corrects S4c's "no rest frame")
 If knots move through the condensate like a zipper, the condensate is at rest and everything else moves: there IS a rest frame.
 Knots cannot find it at ordinary energies because rulers and clocks are knots too: a zipper pattern contracts and its internal
