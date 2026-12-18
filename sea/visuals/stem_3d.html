@@ -46,6 +46,7 @@
         <button data-m="channel">Strong channel</button>
         <button data-m="ghosts">Ghosts rising</button>
         <button data-m="link">Entangled link</button>
+        <button data-m="throats">Throats vs knots</button>
       </div>
     </div>
     <div id="sliderBox">
@@ -121,6 +122,16 @@ function updateStem(s){
   s.geo.attributes.position.needsUpdate = true; s.geo.computeVertexNormals();
 }
 const stemA = makeStem(0x8f80ee), stemB = makeStem(0x8f80ee);
+const stemC = makeStem(0x8f80ee), stemD = makeStem(0x8f80ee);
+const qCols = [0xff5c5c, 0x4fd16b, 0x5c8dff];
+const quarks = qCols.map(c=>{ const m = new THREE.Mesh(new THREE.SphereGeometry(0.13, 20, 16), new THREE.MeshPhongMaterial({color:c, emissive:c, emissiveIntensity:0.25})); scene.add(m); m.visible=false; return m; });
+const eDot = new THREE.Mesh(new THREE.SphereGeometry(0.09, 20, 16), new THREE.MeshBasicMaterial({color:0xffffff})); scene.add(eDot); eDot.visible=false;
+const bubble = new THREE.Mesh(new THREE.SphereGeometry(0.95, 32, 24), new THREE.MeshPhongMaterial({color:0xff7a59, transparent:true, opacity:0.12, depthWrite:false})); scene.add(bubble); bubble.visible=false;
+const NC = 420, cGeo = new THREE.BufferGeometry(), cPos = new Float32Array(NC*3), cBase = new Float32Array(NC*3);
+for (let i=0;i<NC;i++){ const u=Math.random(), v=Math.random(), w=Math.random(); const r=0.25+1.1*Math.sqrt(-2*Math.log(u+1e-6))*0.45; const th=2*Math.PI*v, ph=Math.acos(2*w-1); cBase[i*3]=r*Math.sin(ph)*Math.cos(th); cBase[i*3+1]=r*Math.cos(ph)*0.8; cBase[i*3+2]=r*Math.sin(ph)*Math.sin(th); }
+cGeo.setAttribute('position', new THREE.BufferAttribute(cPos,3));
+const cloud = new THREE.Points(cGeo, new THREE.PointsMaterial({size:0.06, color:0x9fd8ff, transparent:true, opacity:0.55, depthWrite:false})); scene.add(cloud); cloud.visible=false;
+const E_X = -3.2, P_X = 2.6;
 
 function makeKnot(){
   const m = new THREE.Mesh(new THREE.TorusKnotGeometry(0.28, 0.08, 96, 12, 2, 3), new THREE.MeshPhongMaterial({color:0xff7a59, shininess:60}));
@@ -171,7 +182,7 @@ document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click', ()=
 }));
 s.addEventListener('input', setup);
 
-function setVis(o){ stemA.mesh.visible=o.a; stemB.mesh.visible=o.b; knotA.visible=o.ka; knotB.visible=o.kb; ghosts.visible=!!o.g; }
+function setVis(o){ stemA.mesh.visible=o.a; stemB.mesh.visible=o.b; knotA.visible=o.ka; knotB.visible=o.kb; ghosts.visible=!!o.g; stemC.mesh.visible=stemD.mesh.visible=!!o.cd; quarks.forEach(q=>q.visible=!!o.q); eDot.visible=cloud.visible=!!o.e; bubble.visible=!!o.q; }
 
 function setup(){
   clearChannel(); extraKnots.forEach(k=>k.visible=false);
@@ -248,6 +259,19 @@ function setup(){
     linkMesh.userData.curve = curve;
     read.innerHTML = '<b>Entangled link.</b> The two knots stay joined through the fifth dimension (ER = EPR, S26d). Both ends light up together: that\'s correlation. Nothing travels along the link, so it can\'t carry a message, however far apart they are.';
   }
+  if (mode==='throats'){
+    sliderBox.style.display='none';
+    setVis({a:true,b:true,ka:false,kb:false,g:false,cd:true,q:true,e:true});
+    stemA.axis = ()=>({x:E_X, z:0}); stemA.scaleR = 0.32; updateStem(stemA);
+    const tri = [0,1,2].map(i=>{ const a = i*2*Math.PI/3 + Math.PI/6; return {x:P_X+0.45*Math.cos(a), z:0.45*Math.sin(a)}; });
+    [stemB, stemC, stemD].forEach((st,i)=>{ const t=tri[i]; st.axis = ()=>t; st.scaleR = 0.3; updateStem(st); });
+    tri.forEach((t,i)=>quarks[i].position.set(t.x, 0.3, t.z));
+    const J = new THREE.Vector3(P_X, -0.35, 0);
+    tri.forEach(t=>tube([new THREE.Vector3(t.x,0.3,t.z), new THREE.Vector3((t.x+P_X)/2,-0.05,t.z/2), J], 0.045));
+    bubble.position.set(P_X, 0.1, 0);
+    eDot.position.set(E_X, 0.3, 0);
+    read.innerHTML = '<b>Pure throat vs knot of throats</b> (S27a, S27b). <b>Left:</b> the electron, a single bare throat. From 3D it is a point; the blue haze is its cloud of possibilities (most visible because it is the lightest charged throat). No parts, no colour channel, so it stands alone. <b>Right:</b> a proton, three quark throats (one per colour) tied by gluon channels. That tying is what gives it a size, about 10<sup>-15</sup> m. Each quark carries a third-turn of charge; together the three close to one whole turn (+1), exactly balancing the electron.';
+  }
 }
 
 /* ---------- loop ---------- */
@@ -269,6 +293,11 @@ function frame(now){
       gCol[i*3] = l*(0.6 + 0.4*warm); gCol[i*3+1] = l*(0.5 + 0.5*(1-warm)); gCol[i*3+2] = l;
     }
     gGeo.attributes.position.needsUpdate = true; gGeo.attributes.color.needsUpdate = true;
+  }
+  if (mode==='throats'){
+    for (let i=0;i<NC;i++){ const j=0.04; cPos[i*3]=E_X+cBase[i*3]+(Math.random()-0.5)*j; cPos[i*3+1]=0.3+cBase[i*3+1]+(Math.random()-0.5)*j; cPos[i*3+2]=cBase[i*3+2]+(Math.random()-0.5)*j; }
+    cGeo.attributes.position.needsUpdate = true;
+    quarks.forEach((q,i)=>{ q.scale.setScalar(1+0.08*Math.sin(tt*4+i*2.1)); });
   }
   if (mode==='link' && linkMesh){
     const glow = 0.5 + 0.5*Math.sin(tt*3);
