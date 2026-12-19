@@ -47,6 +47,7 @@
         <button data-m="ghosts">Ghosts rising</button>
         <button data-m="link">Entangled link</button>
         <button data-m="throats">Throats vs knots</button>
+        <button data-m="friction">Friction</button>
       </div>
     </div>
     <div id="sliderBox">
@@ -163,6 +164,8 @@ for (let i=0;i<NG;i++) spawn(i,true);
 
 /* ---------- link ---------- */
 let linkMesh = null, pulses = [];
+let horizon = null, fricX = -4, fricTrail = null, fricHy = null;
+const horizonMat = new THREE.MeshBasicMaterial({color:0xff4d4d, transparent:true, opacity:0.18, side:THREE.DoubleSide, depthWrite:false});
 const linkMat = new THREE.MeshBasicMaterial({color:0xc9b8ff, transparent:true, opacity:0.55});
 const pulseMat = new THREE.MeshBasicMaterial({color:0xffffff});
 
@@ -186,6 +189,8 @@ function setVis(o){ stemA.mesh.visible=o.a; stemB.mesh.visible=o.b; knotA.visibl
 
 function setup(){
   clearChannel(); extraKnots.forEach(k=>k.visible=false);
+  if (mode!=='friction' && horizon){ scene.remove(horizon); horizon=null; }
+  if (fricTrail){ scene.remove(fricTrail); fricTrail.geometry.dispose(); fricTrail=null; }
   if (linkMesh){ scene.remove(linkMesh); linkMesh.geometry.dispose(); linkMesh=null; } pulses.forEach(p=>scene.remove(p)); pulses=[];
   const v = +s.value/100;
   if (mode==='merge'){
@@ -212,34 +217,34 @@ function setup(){
     stemA.axis = ()=>({x:-half,z:0}); stemB.axis = ()=>({x:half,z:0}); stemA.scaleR = stemB.scaleR = 0.45;
     updateStem(stemA); updateStem(stemB);
     knotA.position.set(-half, 0.42, 0); knotB.position.set(half, 0.42, 0);
-    const sag = Math.min(Math.abs(Y_STRONG) , 0.12*(2*half)*(2*half));
-    const onWall = sag >= Math.abs(Y_STRONG) - 1e-6;
+    const tipY = Y_ROOT + 0.12, wallY = Y_STRONG - 0.02, maxRise = wallY - tipY;
+    const rise = Math.min(maxRise, 0.55*(2*half)*(2*half));
+    const onWall = rise >= maxRise - 1e-6;
     const snap = v > 0.86;
-    const top = 0.22;
     if (!snap){
       const pts = [];
       if (!onWall){
-        for (let i=0;i<=20;i++){ const t=i/20; const x=-half+2*half*t; pts.push(new THREE.Vector3(x, top - (top+sag)*Math.sin(Math.PI*t), 0)); }
+        for (let i=0;i<=20;i++){ const t=i/20; pts.push(new THREE.Vector3(-half+2*half*t, tipY + rise*Math.sin(Math.PI*t), 0)); }
       } else {
-        const drop = 0.9;
-        pts.push(new THREE.Vector3(-half, top, 0), new THREE.Vector3(-half+drop*0.3, Y_STRONG*0.55, 0), new THREE.Vector3(-half+drop, Y_STRONG+0.02, 0));
-        for (let i=1;i<6;i++) pts.push(new THREE.Vector3(-half+drop + (2*half-2*drop)*i/6, Y_STRONG+0.02, 0));
-        pts.push(new THREE.Vector3(half-drop, Y_STRONG+0.02, 0), new THREE.Vector3(half-drop*0.3, Y_STRONG*0.55, 0), new THREE.Vector3(half, top, 0));
+        const run = 0.9;
+        pts.push(new THREE.Vector3(-half, tipY, 0), new THREE.Vector3(-half+run*0.2, tipY+maxRise*0.55, 0), new THREE.Vector3(-half+run, wallY, 0));
+        for (let i=1;i<6;i++) pts.push(new THREE.Vector3(-half+run + (2*half-2*run)*i/6, wallY, 0));
+        pts.push(new THREE.Vector3(half-run, wallY, 0), new THREE.Vector3(half-run*0.2, tipY+maxRise*0.55, 0), new THREE.Vector3(half, tipY, 0));
       }
       tube(pts, 0.07);
     } else {
       const gap = 0.7;
-      const L = [new THREE.Vector3(-half, top,0), new THREE.Vector3(-half+0.3, Y_STRONG*0.55,0), new THREE.Vector3(-half+0.9, Y_STRONG+0.02,0), new THREE.Vector3(-gap-0.2, Y_STRONG+0.02,0), new THREE.Vector3(-gap, top*0.4, 0)];
+      const L = [new THREE.Vector3(-half, tipY,0), new THREE.Vector3(-half+0.2, tipY+maxRise*0.55,0), new THREE.Vector3(-half+0.9, wallY,0), new THREE.Vector3(-gap-0.5, wallY,0), new THREE.Vector3(-gap-0.1, tipY+maxRise*0.5,0), new THREE.Vector3(-gap, tipY,0)];
       const R = L.map(p=>new THREE.Vector3(-p.x, p.y, p.z));
       tube(L, 0.07); tube(R, 0.07);
       extraKnots[0].visible = extraKnots[1].visible = true;
       extraKnots[0].position.set(-gap, 0.42, 0); extraKnots[1].position.set(gap, 0.42, 0);
     }
     read.innerHTML = snap
-      ? '<b>Snapped.</b> The channel holds as much energy as a new quark pair costs, so it breaks and the energy becomes a new pair (S14a, string breaking). You end up with two short channels and no free quark.'
+      ? '<b>Snapped.</b> The channel holds as much energy as a new quark pair costs, so it breaks and the energy becomes a new pair (S14a, string breaking): two short channels, no free quark.'
       : onWall
-      ? '<b>Lying on the strong-lock wall.</b> The channel has sagged down the fifth dimension until it rests flat on the wall. From here, pulling farther just lays more channel along the wall: a constant tension, which is confinement.'
-      : '<b>Short channel.</b> It barely sags into the fifth dimension. The pull weakens with distance, like an ordinary electric pull.';
+      ? '<b>Lying on the strong-lock wall.</b> The channel runs between the quarks\' pointlike throat tips near the root and bows up toward the cap (S28) until it lies flat on the wall. Pulling farther lays more channel along the wall: constant tension, confinement.'
+      : '<b>Short channel.</b> It runs between the throat tips near the root and bows only a little toward the cap. The pull weakens with distance, like an ordinary electric pull.';
   }
   if (mode==='ghosts'){
     sliderBox.style.display='none';
@@ -272,6 +277,20 @@ function setup(){
     eDot.position.set(E_X, 0.3, 0);
     read.innerHTML = '<b>Pure throat vs knot of throats</b> (S27a, S27b). <b>Left:</b> the electron, a single bare throat. From 3D it is a point; the blue haze is its cloud of possibilities (most visible because it is the lightest charged throat). No parts, no colour channel, so it stands alone. <b>Right:</b> a proton, three quark throats (one per colour) tied by gluon channels. That tying is what gives it a size, about 10<sup>-15</sup> m. Each quark carries a third-turn of charge; together the three close to one whole turn (+1), exactly balancing the electron.';
   }
+  if (mode==='friction'){
+    sliderBox.style.display=''; sLabel.textContent='Temperature of the surroundings (melts the bulk)';
+    setVis({a:true,b:false,ka:true,kb:false,g:false});
+    stemA.scaleR = 0.4;
+    if (horizon){ scene.remove(horizon); horizon=null; }
+    fricHy = null;
+    if (v > 0.12){
+      fricHy = -0.5 - (v-0.12)/0.88*3.6;
+      horizon = new THREE.Mesh(new THREE.PlaneGeometry(PLANE, PLANE*0.62), horizonMat); horizon.rotation.x = -Math.PI/2; horizon.position.y = fricHy; scene.add(horizon);
+    }
+    read.innerHTML = fricHy===null
+      ? '<b>Coasting, no friction.</b> In empty, cold surroundings a steady throat moves through the bulk without leaving anything behind (S24, S25): nothing to rub against, no drag.'
+      : '<b>Friction as a trailing channel.</b> In hot surroundings the bulk is melted down to a horizon (red, S30). The moving throat drags a channel behind it that falls into the horizon, and momentum drains down it: that flow is the drag (Gubser; Herzog et al. 2006). Hotter = the horizon sits deeper and drags harder (S34).';
+  }
 }
 
 /* ---------- loop ---------- */
@@ -298,6 +317,17 @@ function frame(now){
     for (let i=0;i<NC;i++){ const j=0.04; cPos[i*3]=E_X+cBase[i*3]+(Math.random()-0.5)*j; cPos[i*3+1]=0.3+cBase[i*3+1]+(Math.random()-0.5)*j; cPos[i*3+2]=cBase[i*3+2]+(Math.random()-0.5)*j; }
     cGeo.attributes.position.needsUpdate = true;
     quarks.forEach((q,i)=>{ q.scale.setScalar(1+0.08*Math.sin(tt*4+i*2.1)); });
+  }
+  if (mode==='friction'){
+    fricX += dt*1.2; if (fricX > 4.5) fricX = -4.5;
+    stemA.axis = ()=>({x:fricX, z:0}); updateStem(stemA);
+    knotA.position.set(fricX, 0.42, 0);
+    if (fricTrail){ scene.remove(fricTrail); fricTrail.geometry.dispose(); fricTrail=null; }
+    if (fricHy !== null){
+      const tipY = Y_ROOT + 0.12, pts=[];
+      for (let i=0;i<=16;i++){ const u=i/16; pts.push(new THREE.Vector3(fricX - 2.2*u*u, tipY + (fricHy - tipY)*u, 0)); }
+      fricTrail = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 48, 0.05, 8, false), chanMat); scene.add(fricTrail);
+    }
   }
   if (mode==='link' && linkMesh){
     const glow = 0.5 + 0.5*Math.sin(tt*3);
