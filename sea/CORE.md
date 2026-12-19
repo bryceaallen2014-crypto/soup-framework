@@ -842,6 +842,12 @@ Hall effect, McIver 2020). They reshape nearby ghosts measurably, weigh exactly 
 Distinct from the self-held S14b bridge. Very cold matter quiets thermal ghosts but never its zero-point jitter or its knots
 (cooling iron to 0 K lowers its mass by ~1 part in 2e12).
 
+S34c (PROPOSED 19 Dec): closing needs uninterrupted exchange - bonds at a contact (friction ageing) and outcomes in a quantum
+system (decoherence) both settle only after a characteristic time of steady exchange; a rhythm faster than that keeps exchanges
+open (measured: oscillation suppresses ageing, Capozza 2013; dynamical decoupling in qubits). Cross-prediction: oscillation
+during contacts should slow contact-history charge ordering. Charging carrier: curvature / strain gradients (flexoelectric,
+Mizzi-Lin-Marks 2019) = lopsided dip slopes = signed EM tension (S23). friction_brainstorm.md secs 8-9.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

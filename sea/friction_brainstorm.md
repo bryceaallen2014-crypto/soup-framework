@@ -116,3 +116,34 @@ No experiment found that measures contact charging across a superconducting tran
   >= 70% of pairs. Consistent with standard contact mechanics (smoother -> more real area), so not distinctive yet.
 - Proposal written as a doc: "Proposal: contact charging across the superconducting transition"
   (https://claude.ai/artifact/28AAxvE2Q2uEafn3NpZjT5).
+
+## 8. Why smoothing makes a surface charge negative (19 Dec, research)
+- Not new to Sobarzo: a referee noted smoother samples in identical-polymer contact were already known to charge negatively; the
+  Sobarzo paper did not give a reason, and showed it only for PDMS (Nature peer-review file). Separately (Oxford study): when PDMS
+  films of differing ADHESION touch, the more adhesive one charges negatively. Smoother usually = more adhesive.
+- Leading mechanism: FLEXOELECTRICITY (Mizzi, Lin & Marks, PRL 123, 116103, 2019; Olson, Mizzi & Marks 2022-24; Persson 2020):
+  strain GRADIENTS at squeezed nanoscale asperities (gradients ~ 1/radius of curvature) polarise any insulator, giving local
+  potentials of +-1-10 V or more during indentation and pull-off - enough to bend energy bands and drive electron tunnelling,
+  with a ratchet during repeated contact. Explains charge mosaics, bipolar charging in stick-slip, curvature bias (convex samples
+  charge negative, concave positive) and charging between identical materials. A 2026 model (arXiv 2603.07243): geometric
+  asymmetry in curvature ALONE suffices to separate charge between identical dielectrics.
+- SEA READING: a strain gradient makes the surface's dips LOPSIDED - their slopes no longer balance - and slope tension is the
+  signed, EM kind (S23). So bending a contact tilts the EM band (band bending) and twist (charge) slides down the tilt.
+  Contact history changes the distribution of curvatures (smoothing removes the sharpest bumps), so it changes which side the
+  tilt favours: the ledger idea (S34b) gets a concrete carrier - curvature. The detailed sign (why the smoother side ends up
+  negative) is NOT derived here.
+
+## 9. Rhythm stops contacts settling (19 Dec)
+- Measured: adding a small oscillation to the pulling force at the right frequency suppresses frictional ageing and lowers
+  friction (Capozza, Barel & Urbakh, Sci. Rep. 2013); exciting an atomic contact mechanically gives near-frictionless sliding
+  ("dynamic superlubricity", Socoliuc et al., Science 2006 - from memory); seismic waves can trigger slip on faults (dynamic
+  triggering - from memory).
+- Quantum parallel: DYNAMICAL DECOUPLING - rapid control pulses stop a qubit's environment from decohering it (standard in
+  quantum computing).
+- SEA READING (proposed S34c): closing - whether a ghost exchange settling into a bond (friction ageing) or a possibility
+  settling into one outcome (decoherence) - needs UNINTERRUPTED exchange for a characteristic time. A rhythm faster than that
+  time keeps the exchanges open: no bond, no closing. The same mechanism at the contact scale (bonds) and the quantum scale
+  (decoherence).
+- PREDICTIONS (candidates, not hashed): (1) suppression is strongest when the drive period matches the settling (bond) time -
+  a resonance, as in Capozza 2013; (2) CROSS-PREDICTION from S34b: an oscillation applied during contacts should also SLOW the
+  contact-history ordering of charge (Sobarzo-style), and reduce charge per contact - not found in the literature search.
