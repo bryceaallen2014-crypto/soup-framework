@@ -797,7 +797,7 @@ superlubric layers). Friction counts interacting atoms (Mo et al. 2009) = open e
 S34a (CONFIRMED 00:03 as a claim, then TESTED): "friction = open exchange channels x energy each can make real; channels close by
 merging, interference or lack of energy." Clause "a channel closes at the ONSET of coherence (abrupt at Tc)" -> SEA-T13 FAIL
 (Nb, Kisiel 2011, follows BCS); survivable form: electronic channels scale with the unmerged electron fraction (standard).
-S34b (PROPOSED 19 Dec): friction and contact charging are two ledgers written by the same irreversible exchanges (aging; Sobarzo
+S34b (CONFIRMED 19 Dec 00:11; watch SEA-W6 pre-registered, sea/ledger_predeclared.md): friction and contact charging are two ledgers written by the same irreversible exchanges (aging; Sobarzo
 2025 contact-history ordering); they should correlate. Notes: sea/friction_brainstorm.md.
 
 ## Fixed checklist (facts any version must pass)

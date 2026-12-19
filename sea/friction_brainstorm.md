@@ -98,3 +98,21 @@ No experiment found that measures contact charging across a superconducting tran
   eV-scale work-function differences). A large change would tie charging to the same channels as electronic friction.
 - CANDIDATE TEST of S34b: in a Sobarzo-style experiment, record friction per contact as well as charge; S34b predicts samples
   with more contact history show both higher (aged) static friction and more negative charging.
+
+## 7. Contact memory: what physically changes (19 Dec, research)
+- Charging memory (Sobarzo et al. 2025, PDMS): order appears after ~200 contacts; the more-contacted sample charges negatively;
+  the ONLY change detected is nanoscale smoothing of the smallest bumps; the authors call it highly suggestive but do not know
+  how smoothing causes charging (ISTA release, Feb 2025).
+- Friction memory (Li, Tullis, Goldsby & Carpick, Nature 480, 233, 2011; Tian et al. PRL 2017, 2018): static friction grows
+  logarithmically with time in contact; for single nanoscale silica contacts the growth comes from interfacial CHEMICAL BONDS
+  forming across the gap ("contact quality"), not from contact area growing ("contact quantity"); chemically inert partners
+  show little or no ageing. Small oscillations at the right frequency suppress ageing (Capozza, Barel & Urbakh 2013).
+- Two kinds of mark, then: SHAPE (smoothing, area) and BONDS (chemistry). Sea reading: both are settled shared tension left by
+  exchanges that went real (S4h' shared = binding): bonds = shared tension locked across the gap; smoothing = the tops of the
+  smallest dips worn flat by repeated exchanges. Charge = twist moved along with them. Wear = momentum ledger made permanent.
+- Note: the oscillation trick that suppresses ageing echoes the user's earlier pulsing-shell idea: rhythm can stop contacts
+  from settling (a real, measured effect, unlike reactionless motion).
+- SEA-W6 pre-registered (sea/ledger_predeclared.md): more-contacted, negatively charging samples also show higher friction in
+  >= 70% of pairs. Consistent with standard contact mechanics (smoother -> more real area), so not distinctive yet.
+- Proposal written as a doc: "Proposal: contact charging across the superconducting transition"
+  (https://claude.ai/artifact/28AAxvE2Q2uEafn3NpZjT5).

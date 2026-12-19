@@ -59,3 +59,7 @@ SEA-P10: Higgs standoff = Standard Model amount (isotope shifts, light-fermion H
 ## Addendum 19 Dec 2026 (00:25 CT) - SEA-T13 (sea/scfriction_predeclared.md, commit d1661a2)
 SEA-T13 (abrupt electronic-friction drop at Tc, tied to coherence onset): FAIL - Nb non-contact friction (Kisiel et al. 2011)
 follows the gradual BCS decay; the abrupt N2/Pb drop (1998) was non-blind and is disputed. See sea/scfriction_result.md.
+
+## Addendum 19 Dec 2026 (00:40 CT) - SEA-W6 (sea/ledger_predeclared.md)
+Watch SEA-W6: in repeated-contact charging experiments, the more-contacted, negatively charging sample also shows higher
+friction in >= 70% of pairs (kill <= 55%). Status: WATCH (no data yet). Consistent with standard contact mechanics; not distinctive.
