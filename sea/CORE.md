@@ -625,7 +625,7 @@ zero (S16) and horizons give no thermal radiation on our side (SEA-P8) - a consi
 direction: selection favours abundant small primordial black holes (they never evaporate here) -> watch SEA-W4: a large share of
 dark matter is primordial black holes, most plausibly below ~1e17 g. Amount not estimated. See sea/selection_brainstorm.md.
 
-## S18. Sharing: plain loops share a dip, flipped loops can't (proposed 14 Dec 21:34; AWAITING USER)
+## S18. Sharing: plain loops share a dip, flipped loops can't (proposed 14 Dec 21:34; CONFIRMED 19 Dec 01:08 in the batch pass ('do all 4' taken as accepting the listed recommendations - FLAGGED))
 A knot is made when its open twist closes into a loop (S14c). A plain closure (frame unchanged after one turn) = whole spin =
 boson: identical knots can merge into one dip (condensates, lasers). A closure with a half flip, like a Moebius strip (frame needs
 two turns to return) = half spin = fermion: two identical ones in one dip cancel (swap = 360 deg turn = sign flip), so each needs
@@ -662,13 +662,13 @@ everywhere. A knot is one band's frequency twisted out into 3D (an electron = an
 What keeps overlapping bands from forming one knot: each 3D pull (field, collision) couples to its own band's frequency. The
 "thickness" used elsewhere (S14c, S26) is the ENERGY axis, not a spatial one - later made concrete as the stem / bulk (S26).
 
-## S21a. The click: pull follows held energy (PROPOSED 15 Dec; AWAITING USER)
+## S21a. The click: pull follows held energy (proposed 15 Dec; CONFIRMED 19 Dec 01:08 in the batch pass ('do all 4' taken as accepting the listed recommendations - FLAGGED))
 A forming knot's pull follows the energy it holds: it rises as the dip climbs the hill, PEAKS at the top, and settles slightly
 lower after the click into a stable knot (the difference leaves as light). The exponential in pair creation (Schwinger
 e^(-pi E_c/E)) is the completion rate - how often the climb finishes - not a change in the pull law. Gravity/EM between two
 electrons ~ (m/M_Pl)^2/alpha ~ 2.4e-43, so the pull is never noticeable at the click. Visual: sea/visuals/click.html.
 
-## S23. Two kinds of tension: slope and depth (PROPOSED 15 Dec; AWAITING USER)
+## S23. Two kinds of tension: slope and depth (proposed 15 Dec; CONFIRMED 19 Dec 01:08 in the batch pass ('do all 4' taken as accepting the listed recommendations - FLAGGED))
 EM tension (a dip's SLOPE / twist) is signed and spin-1: like charges repel, unlike attract, and it can push or pull. Gravity's
 tension (a dip's DEPTH) is unsigned and spin-2: every dip is a dip, so it only pulls; there are no negative-depth knots
 (antimatter is a hole with positive energy, S6). Check: ALPHA-g (CERN, 2023) saw antihydrogen fall DOWN, consistent with
@@ -692,7 +692,7 @@ Consequences:
   threshold reactions change above sqrt(m E_grain): neutrinos ~2e4 GeV, electrons ~5e7 GeV, protons ~2e9 GeV (next checks:
   IceCube neutrinos, highest-energy cosmic rays).
 
-S24 clause (fix (a), adopted 15 Dec 22:26 on the user's "do all"; FLAGGED - reverse if not meant): the calm condensate is mirror/CPT
+S24 clause (fix (a), adopted 15 Dec 22:26; CONFIRMED in the 19 Dec batch pass): the calm condensate is mirror/CPT
 symmetric; handedness lives only in the knots (S8). This forbids the linear (CPT-odd) speed change; T11 rerun: SURVIVES
 conditionally (post-hoc fix; protection named by S25, not derived).
 
@@ -709,8 +709,8 @@ tests mechanisms. Partial natural cage: the nucleus, read by isotope shifts. Sta
 -> Higgs standoff = Standard Model amount: SEA-P10 pre-registered (sea/throatcheck_predeclared.md).
 SEA-T12 (blind, sea/throatcheck_result.md): an order-one QUADRATIC effect at the grain FAILS in three sectors - flavour-dependent
 neutrinos (IceCube 2022, |xi| < 1e-4), superluminal hadrons (Auger 2022, < 0.03), subluminal photons (Auger 2022, < 0.003);
-passes for flavour-universal superluminal neutrinos. Open decision: is the standoff flow PERFECT below the grain (xi ~ 0, no
-dispersion at all), which the data now favour? Brainstorm: sea/throat_brainstorm.md.
+passes for flavour-universal superluminal neutrinos. DECIDED 19 Dec (batch pass, fix (a)): the standoff flow is PERFECT below the grain (xi ~ 0, no
+dispersion at all); the frame shows only at the grain. Brainstorm: sea/throat_brainstorm.md.
 
 ## S26. The stem is a fifth direction: the energy axis (user 16 Dec 23:29; CONFIRMED 23:32)
 A dip's cross-section is a mushroom: root in the 2D condensate (grain), stem = an in-between direction neither side sees, cap = the
@@ -749,8 +749,9 @@ closing at the cap; closing rule = DECOHERENCE (user choice). Time in the stem: 
 the holographic direction is time (dS/CFT) - down the stem points back toward the flash. Kill: a verified faster-than-light signal.
 S26e (proposed 00:11; CONFIRMED 17 Dec 12:04; stem_brainstorm.md sec. 13): attraction in the stem - gravity 5D-like (~1/r^3) below the stem's curvature
 radius, 1/r^2 above (Eot-Wash: radius < ~50 um); the warp pulls things toward low energy (the cap); the strong pull = a gluon
-channel hanging into the stem - Coulomb-like when short, lying flat on the strong-lock wall when long (linear confinement, then
-string breaking); merging dips = stems joining deeper.
+channel between two throats - Coulomb-like when short, lying flat on the strong-lock wall when long (linear confinement, then
+string breaking). CORRECTED 19 Dec (S28): the channel's ends are the throats' pointlike TIPS on the root (high-energy) side and
+it BOWS TOWARD THE CAP (low energy), as in the holographic Wilson loop - not hanging down from the cap; merging dips = stems joining deeper.
 
 Naming (user 17 Dec 12:13): the region around the stems where ghosts live is called THE BULK (standard brane-world / holography
 term); our 3D surface is the brane / boundary.
@@ -763,7 +764,7 @@ decoherence). Forces and momentum transfer = the bulk flowing around throats, co
 absorbed before they can become real (virtual exchange; a ghost cannot outlive ~hbar/energy borrowed). Narrower (higher-energy)
 throats exchange more strongly (running couplings, S26f). A real particle = its throat plus its ghost cloud (renormalisation;
 Lorentz's electromagnetic mass). Time and entropy belong to the 3D cap; the bulk holds all times together (Wheeler-DeWitt; dS/CFT).
-TWO MEASURES (accepted on "do all"; FLAGGED - reverse if not meant): DEPTH in the bulk = energy (S26: high energy = deep, toward the
+TWO MEASURES (CONFIRMED in the 19 Dec batch pass): DEPTH in the bulk = energy (S26: high energy = deep, toward the
 grain); BULK-LIKE INDEFINITENESS grows with LOW energy and coherence (superfluids, BECs, superconductors are the most quantum; heat
 and high energy decohere). The user's "lower energies get you closer to the bulk state" is kept in the second sense only.
 
@@ -799,6 +800,47 @@ merging, interference or lack of energy." Clause "a channel closes at the ONSET 
 (Nb, Kisiel 2011, follows BCS); survivable form: electronic channels scale with the unmerged electron fraction (standard).
 S34b (CONFIRMED 19 Dec 00:11; watch SEA-W6 pre-registered, sea/ledger_predeclared.md): friction and contact charging are two ledgers written by the same irreversible exchanges (aging; Sobarzo
 2025 contact-history ordering); they should correlate. Notes: sea/friction_brainstorm.md.
+
+## S28. The bulk's warp is hyperbolic (user 18 Dec 21:22; CONFIRMED 19 Dec batch pass)
+The bulk is a hyperbolic (anti-de Sitter-like) space: room grows exponentially toward the root, so most of its "space" crowds near
+the grain. Our world sits at the BOTTOM OF THE BULK'S WELL: all our energies are redshifted by ~e^-43 relative to the grain (the
+Randall-Sundrum account of the hierarchy). If the bulk curves on the grain scale its whole depth to the strong lock is ~47
+curvature lengths ~1e-33 m (estimate). Shortest paths bow toward the cap; massive things drift toward the cap; gravity's profile
+peaks at the root. Correction to S26e: strong channels run between throat tips and bow toward the cap. Visual: inline tiling, 18 Dec.
+
+## S29. Momentum moves by ghost exchange; gravitons as emergent quanta (user 18 Dec 21:33; CONFIRMED 19 Dec batch pass, option (a))
+The bulk carries momentum between throats by ghost exchange (virtual photons for EM; net tension / virtual gravitons for gravity);
+it is the road, not the source (conservation from sameness, S26g). The static pull is all virtual; gravitational waves are real
+shed tension. Option (a) chosen: gravitons exist as EMERGENT quanta of the condensate's collective mode (like phonons), practically
+undetectable one at a time (Dyson 2013; proposal Tobar-Manikandan-Pikovski 2024). Implies gravity-mediated entanglement (Bose et
+al.; Marletto-Vedral 2017) WILL be found when the tabletop test is done - candidate pre-registration (not yet hashed).
+
+## S30. Melting the bulk is heating (user 18 Dec 21:39; CONFIRMED 19 Dec batch pass)
+Heat puts a horizon into the bulk at a depth set by the temperature, swallowing structure on its low-energy side: the strong-lock
+wall at ~155 MeV (quark-gluon plasma, made at RHIC/LHC since 2000) and the Higgs floor at ~160 GeV (electroweak restoration). A
+melted region has an easy rest frame - that of the heated matter, not the condensate's hidden frame. Evidence: QGP's near-perfect
+fluidity matches the melted-bulk value eta/s = 1/4pi (Kovtun-Son-Starinets 2005).
+
+## S31. Blind throats (user 18 Dec 21:41; CONFIRMED 19 Dec batch pass)
+A throat's charge for a force = how strongly it sees that band's ghosts; zero charge = blind (neutrinos, neutrons for EM; leptons
+for gluons; dark matter). Composites cancel charges (atoms, protons). Engineered blindness: remove ghost modes (inhibited emission,
+Kleppner 1981), interference (EIT; Hau 1999), symmetry (decoherence-free states), screening (Faraday, Meissner). NEVER blind to
+gravity: depth = energy (equivalence principle; MICROSCOPE 2022, 1e-15).
+
+## S32. Why ghosts exist and how they become real (user 18 Dec 21:53; CONFIRMED 19 Dec batch pass)
+Ghosts exist because the condensate cannot be perfectly still (zero-point jitter; uncertainty principle; Casimir, Lamb shift). The
+thread through every dimension is ENERGY (conserved; the bulk's axis; everything sees it via gravity); ACTION (energy x time)
+selects which possibility becomes the definite path (Feynman). A ghost becomes real in two steps: given enough energy to stand on
+its own (strong fields, collisions, moving boundaries, horizons), then closed by decoherence. Bridge state = a lifted, short-lived
+resonance. Steady (coasting) knots pump nothing; only changing conditions do. Pulsed "ghost shells" cannot shield inertia or
+gravity (Haisch-Rueda-Puthoff 1994 idea fails the equivalence principle); any push is a photon rocket.
+
+## S33. Fed knots (user 18 Dec 22:11; CONFIRMED 19 Dec batch pass)
+Ghosts can be held partway up the hill by a steady drive and vanish when it stops: laser-dressed electrons (effective mass
+m sqrt(1 + a0^2/2); SLAC E144 1997), polaritons and polariton condensates (Kasprzak 2006), Floquet states (graphene light-induced
+Hall effect, McIver 2020). They reshape nearby ghosts measurably, weigh exactly their held energy (P7), and return it as light.
+Distinct from the self-held S14b bridge. Very cold matter quiets thermal ghosts but never its zero-point jitter or its knots
+(cooling iron to 0 K lowers its mass by ~1 part in 2e12).
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
