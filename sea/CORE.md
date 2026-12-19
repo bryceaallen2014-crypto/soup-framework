@@ -787,6 +787,19 @@ generation = one charged lepton + neutrino + two quarks; |q_e| = |q_p| to < 1e-2
 -1/3); unification puts them together (Pati-Salam: lepton = 4th colour; SU(5)); preon models found nothing. LEAD (not derived):
 quark throats carry THIRD-TURNS of twist, hidden by colour; the electron a whole turn - see sea/charge_thirds_brainstorm.md.
 
+## S34. Friction is ordered momentum leaking into ghosts made real (user 18 Dec 23:20-23:48; CONFIRMED 19 Dec 00:03)
+Two surfaces sliding exchange ghosts across the gap; exchanges given enough energy become real ripples (phonons, light, electron
+excitations) that scatter ordered momentum into random motion = heat; irreversible because each ripple is a possibility closed at
+the cap (S27 arrow of time). Holographically: momentum draining down a trailing channel into a melted horizon (Gubser; Herzog et al.
+2006). Purest form: quantum (Casimir) friction from ghost clouds alone (first claimed observation 2024 preprint; 2025 graphene
+report). None for steady motion through empty space (S24/S25), or below a critical speed (superfluids, superconductors,
+superlubric layers). Friction counts interacting atoms (Mo et al. 2009) = open exchange channels.
+S34a (CONFIRMED 00:03 as a claim, then TESTED): "friction = open exchange channels x energy each can make real; channels close by
+merging, interference or lack of energy." Clause "a channel closes at the ONSET of coherence (abrupt at Tc)" -> SEA-T13 FAIL
+(Nb, Kisiel 2011, follows BCS); survivable form: electronic channels scale with the unmerged electron fraction (standard).
+S34b (PROPOSED 19 Dec): friction and contact charging are two ledgers written by the same irreversible exchanges (aging; Sobarzo
+2025 contact-history ordering); they should correlate. Notes: sea/friction_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

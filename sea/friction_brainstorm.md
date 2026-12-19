@@ -70,3 +70,31 @@ Vanossi et al., arXiv 1712.06355 (nanoscale friction review); Mo, Turner & Szluf
 (KIT/Amsterdam, multi-asperity contacts); Physics 6, 130 (2013); Xu et al., arXiv 2403.06051 (2024); CAS news 28 Jul 2025;
 Phys. Rev. Research 8, 023037 (2026); Lacks & Shinbrot, Nat. Rev. Chem. (2019); Physics Today, Aug 2025; Quanta, Dec 2025;
 U. Amsterdam (2018) and CNRS (2019) ice studies.
+
+## 4. SEA-T13 result (19 Dec 00:25; sea/scfriction_result.md): FAIL
+Nb non-contact friction (Kisiel 2011) decays as BCS predicts - gradual, not abrupt. The famous abrupt N2/Pb drop is non-blind
+and disputed (pinning). S34a's "closes at coherence onset" is retired; the survivable form: open electronic channels scale with
+the UNMERGED electron fraction (two-fluid) - standard physics, not distinctive. Krim's abruptness, if real, more likely belongs
+to the adsorbate's own sliding/pinning dynamics (Persson's direction).
+
+## 5. Static electricity, deeper (19 Dec)
+Sobarzo et al. (Waitukaitis group, Nature 638, 664, 2025): nominally identical insulators exchange charge randomly at first
+but, over repeated contacts, ORDER into a triboelectric series: samples with MORE contacts in their history charge NEGATIVELY
+to those with fewer ("contact bias"). The only change found by surface-sensitive probes: nanoscale morphological changes ->
+a mechanism "strongly coupled with mechanics". Metals are understood (work-function difference, 1950s); insulators are not.
+No experiment found that measures contact charging across a superconducting transition.
+
+## 6. Connections (user 19 Dec 00:03: assume the strangest things share one mechanism)
+- CONTACTS WRITE A LEDGER. Friction aging (static friction grows with time in contact; rate-and-state) and contact-history
+  charging (Sobarzo 2025) are the same kind of fact: each contact leaves a lasting mark in the surface. Sea reading: every
+  ghost exchange that goes real (S32) is irreversible (S27 arrow of time) and leaves structure behind - momentum ledger =
+  friction and wear; twist ledger = charge. Proposed S34b: friction and contact charging are two records written by the same
+  irreversible exchanges; their memories should correlate (the surfaces that have aged most in friction are the ones that
+  charge most negatively).
+- SUPERCONDUCTORS after T13: channels shut in proportion to how many electrons have merged - consistent with "merged dips do not
+  take single ghosts", but gradual, as standard theory says.
+- CANDIDATE EXPERIMENT (not yet pre-registered; new as far as the search found): contact charging of a superconductor against an
+  insulator measured across Tc. Standard expectation: almost no change (the superconducting gap, ~1 meV, is tiny next to
+  eV-scale work-function differences). A large change would tie charging to the same channels as electronic friction.
+- CANDIDATE TEST of S34b: in a Sobarzo-style experiment, record friction per contact as well as charge; S34b predicts samples
+  with more contact history show both higher (aged) static friction and more negative charging.

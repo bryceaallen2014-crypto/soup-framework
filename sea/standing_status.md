@@ -55,3 +55,7 @@ SEA-T11 rerun after fix (a) (mirror/CPT-symmetric calm condensate, post-hoc) and
 SEA-T12 (blind): order-one quadratic violation at the grain FAILS for flavour-dependent neutrinos (IceCube 2022), superluminal
 hadrons and subluminal photons (Auger 2022); PASSES for flavour-universal superluminal neutrinos. Pending user decision.
 SEA-P10: Higgs standoff = Standard Model amount (isotope shifts, light-fermion Higgs couplings). Status: ALIVE.
+
+## Addendum 19 Dec 2026 (00:25 CT) - SEA-T13 (sea/scfriction_predeclared.md, commit d1661a2)
+SEA-T13 (abrupt electronic-friction drop at Tc, tied to coherence onset): FAIL - Nb non-contact friction (Kisiel et al. 2011)
+follows the gradual BCS decay; the abrupt N2/Pb drop (1998) was non-blind and is disputed. See sea/scfriction_result.md.
