@@ -883,6 +883,19 @@ contradict S27a (mass from Higgs grip, throats ~Planck mass) and S7 (proton). Re
 structure fixes a number - same open problem as S26 (what fixes each band's depth). Next attempt: electron depth from its whole
 turn of twist + Higgs grip.
 
+## S37. Ghosts carry, they don't supply; bulk pressure is momentum flux (user 20 Dec 17:30; a-c CONFIRMED 17:50; d LEAD)
+(a) Ghosts have no energy of their own: zero-point jitter is a floor, a real throat reshapes it into its cloud; exchange carries
+energy-momentum emitter -> absorber, conserved at each end; off-shell mismatch (= S36 "borrowed depth") limits range; no cycle
+extracts vacuum energy. (b) Bulk pressure = momentum flux; vacuum frame-independence -> balanced in all directions, pressure =
+-energy density = TENSION = the dark-energy tension (S26a); forces = local flux imbalances (Casimir); NOT Le Sage. (c) Inertia =
+cost of re-pointing a particle's bulk structure -> inertia of energy and equivalence follow from S36.
+(d) LEAD: rest mass = momentum along the stem; surface motion = ordinary momentum; every throat moves at c through the bulk;
+photons have no stem motion (no mass, no clock); rate along the stem = Compton frequency (= S7 mass as trapped frequency).
+Charge = twist AROUND the stem, mass = motion ALONG it (removes the Kaluza-Klein Planck-mass problem of S27a; leans the S26a EM
+fork to "twist around"). Established routes: holographic QCD (hadron masses = stem modes), warped fermion localisation relative to
+the Higgs floor, gauge-Higgs unification. Must predict heavy copies above ~4-5 TeV. Hadron-scale test blocked by circularity
+(1/alpha_s(grain) = 52.1 is measured, not derived). Notes: sea/mass_momentum_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
