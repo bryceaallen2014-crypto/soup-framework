@@ -848,6 +848,41 @@ open (measured: oscillation suppresses ageing, Capozza 2013; dynamical decouplin
 during contacts should slow contact-history charge ordering. Charging carrier: curvature / strain gradients (flexoelectric,
 Mizzi-Lin-Marks 2019) = lopsided dip slopes = signed EM tension (S23). friction_brainstorm.md secs 8-9.
 
+## S35. Bulk "pressure" is felt as resistance to acceleration (user 20 Dec 16:22; CONFIRMED 20 Dec 17:28)
+All contact forces (air pressure, drag, touch) are already bulk exchange: electron clouds trading ghosts (S27). Steady motion
+through empty space feels nothing from the bulk itself (the zero-point spectrum is the same in every steady frame, so there is
+no rest frame to push against; S24/S25, S32), unlike water. Changing motion stirs the ghost clouds: a small piece appears as
+inertia (self-energy / renormalised mass; Lorentz electromagnetic mass), and stronger or faster changes make part of the cloud
+real (radiation reaction; dynamical Casimir effect, Wilson et al. 2011; Unruh, ~4e-20 K at 10 m/s^2; Casimir friction, S34).
+Guard rail: NOT "all inertia is vacuum pressure" (Haisch-Rueda-Puthoff fails the equivalence principle, S32); most mass is
+strong-band energy and the Higgs grip. Re-description only; candidate distinctive test (not yet posed): inertia of neutral
+objects with a large coherent internal cloud (superconductor, BEC) vs ordinary matter, against MICROSCOPE's 1e-15.
+
+S35a (user 20 Dec 16:30-16:40; CONFIRMED 20 Dec 17:28): what ghost clouds are. Not one particle: brief disturbances of every
+field a throat can see (S31) - electron: virtual photons + virtual e+e- pairs (vacuum polarisation; alpha runs 1/137 -> ~1/128
+at m_Z) + rarer heavier ghosts; proton: virtual gluons + sea quarks (strange seen in DIS) + outer pion cloud; neutrino: weak band
+only (near-empty cloud); every throat: the tension band (gravity). In Sea terms ghosts are condensate ripples in a band (the
+medium has no identity; band = frequency + depth, S20, S26c). Strength: at each contact a ghost couples exactly like a real
+particle (same alpha), and static forces are 100% ghost exchange; but the cloud's effect on its own throat scales with the
+band's coupling - each extra layer costs ~alpha/pi in EM (g-2 ~ alpha/2pi, Lamb shift ~4 ueV, light-by-light seen only 2017),
+heavy ghosts reach only ~hbar/Mc (W/Z ~1e-18 m) - except the strong band, where alpha_s ~ 1 and the cloud IS most of the
+particle (~99% of proton mass). "Everywhere all the time": fields have a value at every point and cannot sit still (zero-point
+hbar w/2 per mode); the vacuum is stationary and the jitter shows only when probed (Casimir, spontaneous emission, Lamb shift);
+in the Sea picture ghosts are the sea's possibilities showing through at each point (bulk attached everywhere, S26a; holds all
+times, S27) and do not weigh (S15, S16).
+
+## S36. Ghosts are throats with borrowed depth; energy lives in the bulk structure (user 20 Dec 16:40; CONFIRMED 20 Dec 17:28)
+The bulk holds every frequency and every potential particle; a knot is an isolated packet of one frequency that the rest flows
+around (S7, S25). Ghosts are throats with BORROWED depth (off-shell, repaid within ~hbar/E); real particles are throats with HELD
+depth, closed at the cap (decoherence). Coupling lives in the throat's twist (S27a), so ghosts couple at full strength; weight
+follows held energy (S21a), so ghosts weigh nothing. A particle's energy lives in its BULK STRUCTURE - throat depth + Higgs grip
+(the Higgs floor is itself a bulk depth) + channels (proton: ~99% channel/cloud energy, S26e, S28) - and the 3D knot is the cap's
+view of it (holography: a boundary quark's energy = its string in the bulk). All interactions, real or ghost, happen at throat
+level; the 3D knot never interacts directly. Refinement of the user's "true energy lies in the throats": throats alone would
+contradict S27a (mass from Higgs grip, throats ~Planck mass) and S7 (proton). Re-description; becomes distinctive only if the bulk
+structure fixes a number - same open problem as S26 (what fixes each band's depth). Next attempt: electron depth from its whole
+turn of twist + Higgs grip.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
