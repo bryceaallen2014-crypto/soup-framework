@@ -30,3 +30,23 @@ Delta_dir = mean(FWD) - mean(REV). Delta_on = mean(ON) - mean(OFF). sigma = std 
   absent in C and D. Then: independent replication before any claim.
 - 3-5 sigma or failing any control: INCONCLUSIVE - find the artefact (heat, magnetic coupling to balance, air currents).
 Expected noise: ~0.2-1 mg (2-10 uN) per block on a 0.1 mg balance; ~3-10 mg (30-100 uN) on a 1 mg scale.
+
+## Amendment 1 (21 Dec 2026, 11:25 CT) - config B2, conical "umbrella" ring (user sketch) - added BEFORE any build
+Geometry (user drawing, interpreted): 8 coil spokes at 45 deg in plan, around an empty central hub; seen from the side the
+spokes slope DOWN and outward from the hub (~25 deg below horizontal), like an umbrella. Coil axes run along the spokes.
+Wirings, each a separate run block:
+ B2-same: all inner ends the same pole. In a flat ring this gives a cusp null at the centre (S41 case 2); the 25 deg tilt
+   makes the horizontal parts cancel and the vertical parts add, so flux is funnelled along the central axis (strongest at the
+   hub, weaker outward - the user's intent).
+ B2-alt: alternating poles: field loops between neighbouring spokes (S41 case 1 channels), tightest near the hub where the
+   spokes converge.
+ B2-pulse: each spoke carries 3 short coils fired outer -> inner, all spokes in sync: a converging, upward-tilted tension pulse
+   (linear, pulsed, non-symmetric along the vertical).
+Controls: same coils flat (0 deg tilt); umbrella inverted into a bowl (asymmetry reverses: a real force must flip sign);
+heat-only resistor; rotate 45 deg about the vertical.
+Measurement change: the asymmetry axis is vertical = the balance's axis (good). Mount the rig on a non-magnetic acrylic riser
+20-30 cm above the balance pan: aluminium shields only high frequencies, not low-frequency magnetic fields, and force-restoration
+analytical balances contain magnets. Rig mass will exceed 100 g: use a 500 g / 0.01 g scale (~100 uN per block) or a
+counterweighted beam with the 0.1 mg balance at the far end.
+Verdict rules: unchanged (NULL / ANOMALY / INCONCLUSIVE as above), applied to umbrella-minus-bowl as Delta_dir.
+Sea prediction: NULL - closed-loop magnetic forces cancel in pairs; geometry changes local tension, not net momentum.
