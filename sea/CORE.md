@@ -966,6 +966,10 @@ domain walls p=-2rho/3 repel (Vilenkin, Ipser-Sikivie 1983-84); Lambda p=-rho (z
 phantom p<-rho (Big Rip; instabilities). Lab analogues of negative inertia: spin-orbit-coupled BEC (Khamehchi et al., PRL 118,
 155301, 2017); optical diametric drive (Wimmer et al., Nature Physics 2013).
 
+S41a CONFIRMED (user 20 Dec 22:49): bulk-held tension is real but locally invisible (grain-scale stems); dark energy is its only
+visible sum. Ball-lightning coalescence route (case 2) FAILED (sea/coalescence_result.md): self-consistent Lundquist number ~100 vs
+the ~1e4 needed for plasmoid chains; lightning channel plasma is too resistive. (Declared rule had a flaw; letter-PASS noted.)
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
