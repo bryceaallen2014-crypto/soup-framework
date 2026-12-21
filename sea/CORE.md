@@ -970,6 +970,15 @@ S41a CONFIRMED (user 20 Dec 22:49): bulk-held tension is real but locally invisi
 visible sum. Ball-lightning coalescence route (case 2) FAILED (sea/coalescence_result.md): self-consistent Lundquist number ~100 vs
 the ~1e4 needed for plasmoid chains; lightning channel plasma is too resistive. (Declared rule had a flaw; letter-PASS noted.)
 
+S42 (PROPOSED 21 Dec 12:05, user: "could the balance be non-local, in the bulk?"): a non-local balance means 3D momentum
+flows into the bulk. Momentum can only go where there are bulk states to carry it (like a rocket needs exhaust): the rig must
+EXCITE a bulk mode. With the bulk as recorded (S28 grain-scale warp; S37d heavy copies above ~4-5 TeV) the lightest bulk
+excitations are ~TeV or heavier; coil quanta at kHz are ~1e-11 eV, so no bulk state can be excited and 3D momentum is conserved
+at bench energies (Noether with a gap; S26g, S29 "road, not source"). A non-local balance at bench scale would need a GAPLESS
+(very light) bulk mode - constrained by sub-mm gravity tests (Eot-Wash), supernova 1987A cooling and collider missing-energy
+searches for light extra-dimension modes (ADD). Independently, the ghost tension in the coil rig is ~1e-25 N, unmeasurable even
+if fully unbalanced. Coil rig: optional measurement practice, NOT a distinctive framework test (pending user).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
