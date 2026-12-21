@@ -947,6 +947,25 @@ in 3D; the gap can hold tension with no visible 3D source. (d) Gravity of tensio
 tension between rho/3 and rho -> repel matter, normal inertia (two such regions push apart); tension = rho (Lambda) -> zero
 inertia (cannot be pushed); tension > rho (phantom) -> negative inertia, runaway pairs (Bondi 1957) and known instabilities.
 
+S41 CONFIRMED (user 20 Dec 22:15). Visuals of case 1 (channel, mid-gap pair) and case 2 (null point, plasmoids) shown inline
+(2D charge field-line analogue, not literal bulk geometry).
+S41a (PROPOSED 22:15, first pass on three branches):
+- Size rule: bulk-loophole effects scale with the bulk's curvature length l (S28: ~grain scale, ~1e-33 m). Brane-world deviations
+  go as powers of l/r (RS2 potential GM/r (1 + 2l^2/3r^2)); tidal charge of an astrophysical black hole ~ powers of l/r_s ->
+  ~1e-38 or smaller. Sign (proposed): a deep throat pulls the surface down -> extra attraction -> NEGATIVE q (larger shadow).
+  Consistent with EHT (q ~ 0 allowed) but UNTESTABLE there. Same for "anchors join first" in gravity: below Eot-Wash reach (50 um).
+- Strong band (lock depth ~1 fm): "act as one before touching" = nucleons interacting by pion/meson exchange at 1-2 fm before
+  their cores (~0.8 fm) overlap (deuteron) - standard, re-description only.
+- Consequence: local bulk-held tension is real but invisible; only the edgeless sum over all space (dark energy) shows. This is
+  WHY dark energy is the one visible face of the loophole.
+- Ball-lightning branch (case 2): two parallel same-direction current channels attract and, between them, their magnetic fields
+  cancel -> X-line null -> coalescence + reconnection + plasmoids (current-loop coalescence). Candidate: branched/multi-channel
+  lightning as the knot nursery. Pre-declare before any estimate.
+Gravity-regime table, physical examples: dust p=0 and radiation p=rho/3 attract; cosmic-string network p=-rho/3 is the zero line;
+domain walls p=-2rho/3 repel (Vilenkin, Ipser-Sikivie 1983-84); Lambda p=-rho (zero inertia; observed acceleration, 1998);
+phantom p<-rho (Big Rip; instabilities). Lab analogues of negative inertia: spin-orbit-coupled BEC (Khamehchi et al., PRL 118,
+155301, 2017); optical diametric drive (Wimmer et al., Nature Physics 2013).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
