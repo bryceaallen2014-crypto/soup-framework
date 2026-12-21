@@ -979,6 +979,28 @@ at bench energies (Noether with a gap; S26g, S29 "road, not source"). A non-loca
 searches for light extra-dimension modes (ADD). Independently, the ghost tension in the coil rig is ~1e-25 N, unmeasurable even
 if fully unbalanced. Coil rig: optional measurement practice, NOT a distinctive framework test (pending user).
 
+## S43. What the bulk is: the 2D sea's entanglement, laid out by scale (PROPOSED, user focus 21 Dec 12:13)
+Synthesis of S20, S26-S28, S39: the bulk is not a separate substance. It is the 2D sea (root, finest grain) viewed at every
+resolution at once: each depth = the sea's physics at one zoom level (depth = energy, S26). Established counterpart: holographic
+renormalisation - the extra dimension of AdS/CFT IS the boundary theory's energy scale, and its geometry is built from the
+boundary's entanglement (Ryu-Takayanagi, Van Raamsdonk; S26c). So: bulk = the sea's entanglement pattern organised by scale;
+ghosts = the sea's fluctuations at each scale (zero-point jitter of every field = all possibilities); distances and warping = how
+strongly regions are entangled; the boiling (S39) = entanglement fluctuating; decoherence = entanglement leaking into the
+environment at the cap (S26d). Our 3D world is the coarse end (cap, IR); the root is the finest grain (UV, 2D information).
+Status: re-description of holographic RG + QFT vacuum; distinctive only if the Sea fixes the grain and the warp (open).
+S43a (PROPOSED): why fast (high-frequency) change makes ghosts real. Three rules, all standard physics:
+ (1) Frequency sets REACH-DEPTH: a drive at frequency f offers energy packets hf, and a probe of energy E touches the bulk at
+     depth ~ E (like a microscope: shorter wavelength resolves finer structure). kHz-GHz drives touch only the shallowest layer.
+ (2) Speed decides ghost vs real (adiabatic theorem): if the drive changes slower than a ghost's own frequency (its energy
+     mismatch / hbar), the ghost cloud follows smoothly and hands the energy back each cycle - it stays a ghost. Change faster
+     and the cloud is left behind - part of it becomes real (dynamical Casimir; Schwinger needs the field to do 2mc^2 of work
+     within a Compton length).
+ (3) Amplitude sets how many: strong fields can pool many small packets (multiphoton; dynamically assisted Schwinger, S40).
+ Everyday proof: every radio antenna. Its near field (within ~ wavelength/2 pi) is a reactive ghost cloud that stores energy and
+ gives it back each cycle; its far field is real photons that detach and leave. A small antenna's radiated share grows as
+ (size/wavelength)^2 ~ f^2: higher frequency literally detaches more of the cloud. Massless photons need no minimum depth, so any
+ frequency makes some real; massive throats need hf (or pooled packets) >= 2mc^2.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
