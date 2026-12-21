@@ -935,6 +935,18 @@ LUXE at DESY). Massless bands have no threshold (dynamical Casimir, GHz); massiv
 This emergence-triggering tension is distinct from the expansion tension (isotropic radiation pressure decelerates).
 Candidate: ball-lightning nucleation as field-assisted nucleation at streamer tips.
 
+S39b CONFIRMED (user 20 Dec 22:04): tension anchored in the bulk is central to the model; what happens in the bulk need not look
+like 3D. Expansion comes from tension with no 3D counterweight (edgeless, or bulk-held), not from aerosolisation itself.
+S41 (PROPOSED 22:04): two tension regions near each other. In 3D the outcome depends on orientation: (a) CONNECTED (opposite
+twist): tension runs along a bridge -> a channel/flux tube that pulls them together, field concentrated in the gap, emergence most
+likely in the middle (capacitor; Schwinger; QCD string breaking = S26e: pull the channel far enough and a new pair nucleates in
+the middle). (b) OPPOSED (same twist): lines splay, pressure builds between, a NULL POINT forms where the fields cancel; null
+points are where field lines reconnect -> sudden release and plasmoid knots (magnetic reconnection, plasmoid instability) -> link
+to ball lightning. (c) With bulk anchors: anchors join below first (roots join first, S26e) -> the two act as one before touching
+in 3D; the gap can hold tension with no visible 3D source. (d) Gravity of tension regions: active mass rho+3p, inertia rho+p;
+tension between rho/3 and rho -> repel matter, normal inertia (two such regions push apart); tension = rho (Lambda) -> zero
+inertia (cannot be pushed); tension > rho (phantom) -> negative inertia, runaway pairs (Bondi 1957) and known instabilities.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
