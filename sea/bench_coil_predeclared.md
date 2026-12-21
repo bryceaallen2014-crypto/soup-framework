@@ -61,3 +61,19 @@ sign under time reversal and under umbrella -> bowl inversion. Symmetric control
 Note: jitter spreads power over a broad frequency band -> more heating and more interference with electronics; keep the balance
 on the riser and log temperature every block. Verdict rules unchanged. Sea prediction: NULL.
 Geometry "about 20 degrees between coils" - meaning pending (plan spacing of 20 deg = 18 spokes, or spoke tilt 20 deg instead of 25).
+
+## Amendment 3 (21 Dec 2026, 11:50 CT) - size, coil count, potting (user) - added BEFORE any build
+Constraints: whole rig <= 6 in (152 mm) diameter; coils potted in resin; as many coils as fit comfortably and still work.
+Fit study (outer coil radius 72 mm, spoke tilt 25 deg, potted coil 9.5 mm dia, >= 3 mm gaps at the hub):
+  15 mm coils x2/spoke: 20 spokes (18 deg), hub r 40 mm, rel. axial field 3.1
+  12 mm coils x2/spoke: 22 spokes (16.4 deg), hub r 46 mm, rel. axial field 2.3
+  12 mm coils x3/spoke: 16 spokes (22.5 deg), hub r 33 mm, rel. axial field 4.4   <- SELECTED (default)
+  15 mm coils x3/spoke: 12 spokes (30 deg), hub r 25 mm, rel. axial field 7.8   (strongest at the axis, fewest coils)
+Selected: 16 spokes at 22.5 deg, 3 coils each (48 coils), 25 deg tilt. 3 coils per spoke keep a 3-step ratchet sweep.
+Coil: 34 AWG on a 6 mm former, 12 mm long, ~330 turns (5 layers), ~7.8 mm OD bare, ~6 ohm, ~1.2 A at 7.4 V; potted to ~9.5 mm.
+Drive channels: 4 sectors x 3 spoke positions = 12 channels (each 4 coils in parallel, ~5 A pulses), independent jitter per
+channel (not in phase); one channel on at a time; duty <= 10% (~3-4 W average).
+Potting: at 7.4 V there is no corona (needs kV), but potting is kept - it locks windings (no vibration/hum to shake the balance).
+Use slow-cure low-exotherm epoxy, ~1 mm shell, degassed. Potting traps heat: log temperature every block; abort above 50 C.
+Frame: PETG or ASA (PLA softens near 55-60 C). Estimated rig mass ~200 g -> 500 g / 0.01 g scale on a 20-30 cm acrylic riser.
+Shield: grounded aluminium can slightly larger than the frame (~165 mm). Verdict rules unchanged. Sea prediction: NULL.
