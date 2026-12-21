@@ -31,3 +31,15 @@ are the established analogue). A is two ordinary-looking quark doublets + octet 
 Clue 3, testability (method, not Sea): B at 2-59 TeV; a long-lived octet gives R-hadrons (LHC limits ~2-2.5 TeV).
 PROPOSED: keep B, plus an added decay mediator below ~3e9 GeV to be named by the Sea. Kill for B: no octet-like coloured state up
 to ~59 TeV (100 TeV collider), or a stable-relic signal ruled out at its required abundance.
+
+## Decision + go-between (20 Dec 20:16-20:25)
+User (20:16): candidate B CONFIRMED with the band-carrier reading (S38 in CORE.md).
+Go-between PROPOSED: a scalar leptoquark phi(3,1,-1/3) at ~1e8-7e8 GeV - the Pati-Salam "lepton = 4th colour" link already in
+S27b. Couplings: octet-quark-phi (lambda d^c phi) and phi-quark-lepton (q L phi*). Decay: octet -> d + q + lepton via off-shell phi.
+Baryon number must forbid phi's diquark coupling (else proton decay far too fast at this mass).
+Checks (one-loop on two-loop SM base, B at 2-20 TeV): unification survives, spread 0.8-1.1 (< 1.5), 1/alpha_U ~ 33.
+Octet lifetime (y ~ 1): 2 TeV octet, phi 7e8 GeV -> 0.3 s; phi 1e8 -> 1e-4 s; phi 3e9 -> 100 s (too long). So M_phi <~ 7e8 GeV.
+Flavour: dimension-6 effects suppressed by 1/M_phi^2 - below mu->e conversion reach (~1e7 GeV). Safe.
+Signature: the octet decays in ~1e-7-0.3 s, i.e. DETECTOR-STABLE at colliders -> R-hadrons (slow, heavy, charged tracks);
+current LHC limits ~2-2.5 TeV. Standing-prediction candidate (not yet hashed): a detector-stable colour octet + a heavy quark
+doublet + a weak-triplet scalar between ~2.5 and ~20 TeV; a leptoquark near 1e8-1e9 GeV (unreachable).

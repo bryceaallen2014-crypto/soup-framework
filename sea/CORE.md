@@ -896,6 +896,15 @@ fork to "twist around"). Established routes: holographic QCD (hadron masses = st
 the Higgs floor, gauge-Higgs unification. Must predict heavy copies above ~4-5 TeV. Hadron-scale test blocked by circularity
 (1/alpha_s(grain) = 52.1 is measured, not derived). Notes: sea/mass_momentum_brainstorm.md.
 
+## S38. Each band holds one matter ghost in its carrier's shape; all bands meet at the grain (user 20 Dec 20:16; CONFIRMED)
+From R4 (pre-declared f440907; sea/r4unify_result.md): all three couplings equal at the grain (one joined soup) requires extra ghost
+types; minimal testable set B = a fermion copy of the gluon (colour octet, Y=0), a scalar copy of the W (weak triplet, Y=0), and one
+heavy quark doublet, at ~2.5-20 TeV; 1/alpha_U ~ 33 at the grain (bottleneck number moves from 52 to ~33, still underived).
+Band-purity reading: the extra ghosts bend the bands (alpha2, alpha3) with almost no twist (hypercharge), as S37d needs.
+Go-between (PROPOSED): Pati-Salam-type scalar leptoquark at ~1e8-7e8 GeV lets the octet decay in < 0.3 s (else a forbidden stable
+coloured relic); baryon number forbids its diquark coupling. Signature: detector-stable colour octet (R-hadrons). Caveat: R4
+passing is easy (look-elsewhere); B is chosen by minimality + band purity + testability, not by data.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
