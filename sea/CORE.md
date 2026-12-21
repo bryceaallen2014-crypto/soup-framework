@@ -915,6 +915,26 @@ Bound systems don't expand (S4j).
 too weak (sea/emergence_de_result.md). Emergence can be at most a ~10-20% part of the tension. Dec 11 constant tension stands
 unless the user rules otherwise.
 
+S39 CLOSED (user 20 Dec 21:55, fix 1): Dec 11 constant boundary tension stands; the boiling foam (S39) is its source - nearly
+perfect cancellation, leftover = the constant tension (S16 wandering). Emergence is at most a small part.
+S39a (CONFIRMED 21:55): von Laue's theorem - for a static, bounded (finite-region), isolated system the volume integral of all
+stresses is zero (cut it in two: the halves don't fly apart, so tension across part of any cut is balanced by compression across
+the rest). A local tension is therefore always held by compression around it; its net gravity = its energy (attractive). Only
+an edgeless tension filling all space can drive expansion (the 2D-3D boundary tension). Induced emergence (E144, LUXE, Schwinger)
+is real aerosolisation of a band but gives no local expansion; transient imbalances average out.
+S39b (PROPOSED 21:55, user pushing on von Laue): the Sea loophole - von Laue holds for the WHOLE system, not for the 3D slice.
+If a 3D tension is held by the bulk (anchored down a stem) instead of by 3D surroundings, the 3D stresses need not sum to zero.
+Established form: brane-world effective Einstein equations (Shiromizu-Maeda-Sasaki 1999) carry a projected bulk Weyl term
+E_mu_nu ("dark radiation"); around compact objects it appears as a TIDAL CHARGE q (Dadhich et al. 2000; RN-like metric).
+Observational handle: EHT shadows of Sgr A* and M87* constrain q (order -0.3 to +0.3-0.8 depending on analysis). Ordinary field
+tension (Maxwell stress) is held within 3D and does not use the loophole; only deep throats (mass) anchored in the bulk could.
+S40 (CONFIRMED 21:55): a driving field puts the bulk under tension (Maxwell stress: tension along field lines, pressure across);
+past a threshold ghosts nucleate into real particles like cavitation (Schwinger effect, nucleation-type rate); high frequency
+lowers the effective threshold (dynamically assisted Schwinger, Schutzhold-Gies-Dunne 2008; multiphoton pairs, SLAC E144 1997;
+LUXE at DESY). Massless bands have no threshold (dynamical Casimir, GHz); massive bands need ~1e18 V/m (or a boosted frame).
+This emergence-triggering tension is distinct from the expansion tension (isotropic radiation pressure decelerates).
+Candidate: ball-lightning nucleation as field-assisted nucleation at streamer tips.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
