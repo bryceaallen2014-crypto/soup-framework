@@ -118,6 +118,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 16. 20 Dec (22:04): S39b CONFIRMED (bulk-anchored tension central). S41 PROPOSED: two tension regions - connected -> channel + mid-gap nucleation (string breaking); opposed -> null point + reconnection + plasmoid knots (ball lightning); anchors join below first; gravity regimes rho+3p / rho+p incl. phantom runaway.
 17. 20 Dec (22:15): S41 CONFIRMED. S41a PROPOSED: bulk-loophole effects scale with grain-size curvature length -> black-hole tidal charge negative but ~1e-38 (untestable by EHT); strong-band 'act as one' = pion exchange (standard); so only the edgeless sum (dark energy) is visible. Ball-lightning branch: parallel same-direction current channels -> X-line -> coalescence + plasmoids; pre-declare next.
 18. 20 Dec (22:55): S41a CONFIRMED. Ball-lightning coalescence/plasmoid route FAILED (S ~ 100 vs 1e4; rule flaw stated). Open: R4 two-loop check (deferred - needs per-multiplet two-loop coefficients). Proposed bench test: asymmetric pulsed coil array null test (chat 20 Dec 22:55).
+19. 20 Dec (23:05): ball lightning - reconnection DROPPED as nucleation route; S40 driven nucleation at streamer tips is the working route (user). Coil-rig null test PRE-DECLARED (sea/bench_coil_predeclared.md) + parts list (sea/bench_coil_parts.md). Still open: R4 two-loop check.
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and
