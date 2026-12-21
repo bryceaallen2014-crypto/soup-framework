@@ -50,3 +50,14 @@ analytical balances contain magnets. Rig mass will exceed 100 g: use a 500 g / 0
 counterweighted beam with the 0.1 mg balance at the far end.
 Verdict rules: unchanged (NULL / ANOMALY / INCONCLUSIVE as above), applied to umbrella-minus-bowl as Delta_dir.
 Sea prediction: NULL - closed-loop magnetic forces cancel in pairs; geometry changes local tension, not net momentum.
+
+## Amendment 2 (21 Dec 2026, 11:35 CT) - drive pattern (user) - added BEFORE any build
+No in-phase firing. Drive = "jittery back-and-forth power cycle": sweeps run outer->inner then inner->outer (or around the ring
+and back) with pseudorandom timing jitter on every pulse. To keep the pattern NON-symmetric (a symmetric back-and-forth would
+cancel its own direction), the forward sweep is faster than the return (default ratio 3:1, a sawtooth-like ratchet) and the
+jitter is drawn from a fixed, recorded seed so every run is reproducible.
+Direction control: the TIME-REVERSED sequence (same pulses, played backwards: slow forward, fast return). A real effect must flip
+sign under time reversal and under umbrella -> bowl inversion. Symmetric control: equal sweep speeds, same jitter statistics.
+Note: jitter spreads power over a broad frequency band -> more heating and more interference with electronics; keep the balance
+on the riser and log temperature every block. Verdict rules unchanged. Sea prediction: NULL.
+Geometry "about 20 degrees between coils" - meaning pending (plan spacing of 20 deg = 18 spokes, or spoke tilt 20 deg instead of 25).
