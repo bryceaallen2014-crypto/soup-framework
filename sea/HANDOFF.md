@@ -111,6 +111,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 9. 20 Dec (17:50): S37 a-c CONFIRMED (ghosts carry, don't supply; bulk pressure = momentum flux = dark-energy tension; inertia of energy from S36); S37d LEAD - rest mass = momentum along the stem (sea/mass_momentum_brainstorm.md). Planned hadron-scale test NOT pre-declared: circular (52.1 is measured). Open: derive 1/alpha_s(grain) or find a ratio test.
 10. 20 Dec (18:37): rho-tower reality check for S37d (sea/rhotower_check.md, NOT BLIND): simplest soft wall FAILS (2S/1S 3.57 vs 2); Regge shape survives. Opened sea/alpha_grain_brainstorm.md (derive 1/alpha_s(grain); one-loop targets 33.8/49.1/51.6; routes R1-R4; pre-declared rule for candidates).
 11. 20 Dec (19:10): R3 (alpha2 = alpha3 at the grain) FAIL - two-loop 48.8 vs 52.1, gap 3.3 > 1.5; crossing ~3e16 GeV. R3 could only give a relation, not the number. Remaining for the number: R2 (asymptotic safety), R4 (ghost-count rule). R1 kill still to confirm.
+12. 20 Dec (19:50): R4 (all couplings meet at the grain; pre-declared f440907) PASSES as a route: minimal 3 extra multiplets (A: 2Q + octet at ~1e6-1e9 GeV; B: Q + octet + scalar triplet at 1-59 TeV), 1/alpha_U ~ 32-33, proton decay safe. Caveats: look-elsewhere (576 passing points), A/B tie, octet needs a decay channel, alpha_U not derived (bottleneck now ~33). sea/r4unify_result.md.
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and
