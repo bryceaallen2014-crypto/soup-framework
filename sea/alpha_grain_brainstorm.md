@@ -18,3 +18,17 @@ R4 Ghost-count rule: one sea tension shared over N active ghost types sets 1/alp
    "something" from the picture (e.g. the grain's degrees of freedom) BEFORE comparison.
 ## 4. Status
 Opened. Next: work R1 and R3 on paper; pre-declare any surviving rule's numbers before evaluating.
+
+## 5. R3 worked on paper + checked (20 Dec 19:10) - FAIL (strict form)
+Claim tested: weak and strong ghosts share one tension at the grain -> alpha2 = alpha3 at E_grain; hypercharge separate (twist
+around the stem, S37d). Two-loop SM running with top Yukawa (sea/code/alpha_grain_running.py; reproduces S4e's 52.1):
+1/alpha1 = 33.5, 1/alpha2 = 48.8, 1/alpha3 = 52.1 at the grain. Gap 3.3 > the pre-declared +-1.5 window -> FAIL.
+The two couplings cross at ~3e16 GeV (1/alpha ~ 46), about 200x below the grain; one-loop crossing ~1e17.
+Structural problems found while working it:
+- R3 gives at most ONE relation, never the number itself: even a pass would leave 1/alpha at the grain undetermined.
+- S37d gives no origin for non-abelian bands: Kaluza-Klein non-abelian forces need a 7-dim internal space (Witten 1981) and
+  have a chirality no-go; brane worlds get them from stacked branes. "Bands of the stem" is not yet a mechanism.
+- Hypercharge normalisation is a choice (GUT 5/3 assumes unification). SM-normalised 1/alpha_Y at the grain = 55.9 - near 52 but
+  only by picking the normalisation after seeing the number: NUMEROLOGY, not used.
+Surviving variants (each needs its own pre-declaration): R3b weak/strong split at a second scale ~3e16 GeV (needs a Sea reason
+for grain/200); R3c the near-meeting is a coincidence of SM running (default). Remaining routes for the NUMBER: R2, R4.
