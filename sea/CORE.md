@@ -905,6 +905,16 @@ Go-between (PROPOSED): Pati-Salam-type scalar leptoquark at ~1e8-7e8 GeV lets th
 coloured relic); baryon number forbids its diquark coupling. Signature: detector-stable colour octet (R-hadrons). Caveat: R4
 passing is easy (look-elsewhere); B is chosen by minimality + band purity + testability, not by data.
 
+## S39. The bulk boils; emergence is aerosolisation; separated gaps carry tension (user 20 Dec 21:16-21:33)
+Mechanism (PROPOSED): the bulk is not static but boils (spacetime foam; Carlip 2019, Wang-Zhu-Unruh 2017: every small region
+expands and contracts, nearly cancelling on large scales). Emergence of real particles = decoherence = aerosolisation of the
+featureless fluid. Expansion is driven by the TENSION of the separated gaps, not the droplets' pressure (in GR positive pressure
+decelerates; acceleration needs p < -rho/3). Analogue: liquid under tension before cavitation (cf. Dec 8 cavitation-bubble idea).
+Bound systems don't expand (S4j).
+"Dark energy tracks emergence" (chosen 21:33, pre-declared fe0e3ef) FAILED: rate form x12 too strong at z=2, running-total form x3
+too weak (sea/emergence_de_result.md). Emergence can be at most a ~10-20% part of the tension. Dec 11 constant tension stands
+unless the user rules otherwise.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
