@@ -68,3 +68,7 @@ friction in >= 70% of pairs (kill <= 55%). Status: WATCH (no data yet). Consiste
 SEA-P11: dark energy set by the lightest neutrino: normal ordering, m_1 = 2.2-3.3 meV, sum 0.061-0.063 eV, Dirac. SEA-P6 (sum
 0.0593 +- 0.0002 eV, m_1 ~0.36 meV) is NOT retired: the two are competing neutrino routes; data decide. SEA-P1b (Dirac) stands.
 Status: ALIVE (DESI DR2 + CMB < 0.0642 eV); 2026 DESI update < 0.0565 eV pressures all normal-ordering spectra.
+
+## Addendum 22 Dec 2026 (18:05 CT) - SEA-P12 registered (sea/s38_predictions_2026-12-22.md, SHA-256 3d68d95eab5e4340f8c5936bd45baff96e7171a5fedef376eedce2e28f167d9d)
+SEA-P12: couplings meet at the grain (1/alpha_U 32-33) with a colour octet, a weak-triplet scalar and a vector-like quark doublet
+at 2.5-20 TeV, plus a leptoquark at 1e8-7e8 GeV; detector-stable octet. Status: ALIVE (LHC limits ~2-2.5 TeV).
