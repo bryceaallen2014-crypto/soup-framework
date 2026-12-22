@@ -1056,6 +1056,24 @@ S46 TESTED (21 Dec 20:20; pre-declared 7a07429): DISFAVOURED - 0 of 555 conditio
 dynamics rho_L ~ H^2 give ~10-25x swings at z=2; data need ~constant. S16 DOWNGRADED to a scale coincidence (Lambda ~ H0^2 today);
 dark energy = constant boundary tension (Dec 11) with at most small wander; SIZE of Lambda OPEN again. sea/meltedcap_result.md.
 
+## S47. The Big Bang happened mostly in the bulk: cosmic history = a horizon sweeping down the stem (user 21 Dec 21:27; PROPOSED)
+User: "maybe most of what happened, happened in the bulk dimension."
+Sea-native form (from S30 + holography): a thermal state puts a horizon into the bulk at depth ~T, hiding everything on its
+low-energy side. Hot early universe = horizon near the root, almost the whole stem hidden. As the universe cools the horizon sweeps
+down the stem toward the cap, uncovering one band at a time; each cosmic epoch is the horizon passing a depth: Higgs floor (~160 GeV,
+electroweak transition), strong lock (~155 MeV, QCD transition / hadrons), nuclear binding (~MeV, nucleosynthesis), atomic binding
+(~eV, recombination / CMB), and last the cap tension (~2.25 meV, z ~ 8.6). In 3D we see the results (freezings); the process is
+the horizon moving through the bulk. Established relatives: ekpyrotic/cyclic Big Bang as a collision of branes in a bulk (Khoury-
+Ovrut-Steinhardt-Turok 2001); bulk shortcuts for the horizon problem (Chung-Freese 2000) - regions far apart in 3D linked through
+the bulk (cf. S26e roots join first, S43 entanglement), a possible alternative to inflation for the CMB's uniformity.
+S47a (LEAD): the last band uncovered sets dark energy's size. The user's own 3 Dec idea: the lightest, barely-processed Majorana
+neutrino sets the clock and the vacuum's residue. Known coincidence: rho_L^(1/4) = 2.25 meV ~ neutrino mass scale (cf. mass-varying
+neutrinos, Fardon-Nelson-Weiner 2004). If rho_L ~ m_lightest^4: m_1 ~ 2.25 meV (normal ordering) -> sum of masses ~0.061 eV.
+Check: DESI DR2 + CMB limit 0.0642 eV (95%) - passes, barely; a 2026 DESI update without Ly-alpha full shape gives 0.0565 eV, below
+even the 0.059 eV oscillation minimum (tension for ANY normal-ordering mass) - status unsettled. Prediction if adopted: normal
+ordering, m_1 of a few meV, sum ~0.061 eV, Majorana (neutrinoless double beta at the normal-ordering floor). Numerology guard: the
+order-one factor between rho_L^(1/4) and m_1 must come from the Sea, not be chosen.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
