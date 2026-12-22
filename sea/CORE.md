@@ -1001,6 +1001,27 @@ S43a (PROPOSED): why fast (high-frequency) change makes ghosts real. Three rules
  (size/wavelength)^2 ~ f^2: higher frequency literally detaches more of the cloud. Massless photons need no minimum depth, so any
  frequency makes some real; massive throats need hf (or pooled packets) >= 2mc^2.
 
+## S44. One gravity, two signs: ghosts give tension (repel), relaxed knots give attraction (user 21 Dec 18:26; PROPOSED)
+User synthesis: ghosts aerated from the boiling bulk leave tension anchored in the bulk -> expansion non-locally; knots, fully
+tied, have the bulk closed around their throats in equilibrium -> attraction (gravity). Same process, different stage.
+Checks:
+ (a) SUPPORTED by standard physics: gravity responds to energy + 3 x pressure. The vacuum's zero-point fluctuations (ghosts) are
+     the same in every frame, which FORCES pressure = -energy density: pure tension -> repulsion. Real particles have pressure >= 0
+     -> attraction. So "ghosts = tension, knots = attraction" is what QFT + GR already say. Dark energy is not the opposite of
+     gravity; it is gravity's response to tension.
+ (b) CORRECTION: dark energy is POSITIVE energy with NEGATIVE pressure (tension), not negative energy.
+ (c) CORRECTION: dark energy density does not grow; it is ~constant per volume (total grows with volume). A STEADY ghost
+     population (constant boiling) gives exactly that - consistent with S39 fix 1, unlike "tracks emergence" (failed).
+ (d) CORRECTION vs S14b/S15/S26c: things SETTLED in the bridge valley are held -> they weigh and attract (like strange matter).
+     Ghosts never settle (S26c); they are on the hillside, borrowed depth (S36). Tension belongs to the climbing (off-shell) stage.
+ (e) LEAD for "why the boiling nearly cancels" (open question C): bosonic ghosts add positive vacuum energy, fermionic ghosts
+     negative; exact pairing cancels (supersymmetry); the small leftover = dark energy. Size of the leftover still open
+     (cosmological constant problem, ~1e120 without cancellation).
+ (f) Aeration analogy (HF drive loosens the surface like aerating a grain silo, so roots burst through more easily): matches
+     S40/S43a (a drive lowers the effective threshold). CORRECTIONS: the common denominator across dimensions is ENERGY and rate of
+     change, not electricity - EM drive reaches only charged throats (neutrinos and gravity are blind to it, S31); at bench
+     fields the effect is ~1e-23 of the field's tension: a dimmer with an astronomically stiff knob, not a switch.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
