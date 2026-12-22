@@ -63,3 +63,8 @@ follows the gradual BCS decay; the abrupt N2/Pb drop (1998) was non-blind and is
 ## Addendum 19 Dec 2026 (00:40 CT) - SEA-W6 (sea/ledger_predeclared.md)
 Watch SEA-W6: in repeated-contact charging experiments, the more-contacted, negatively charging sample also shows higher
 friction in >= 70% of pairs (kill <= 55%). Status: WATCH (no data yet). Consistent with standard contact mechanics; not distinctive.
+
+## Addendum 21 Dec 2026 (22:15 CT) - SEA-P11 registered as a RIVAL to SEA-P6 (sea/s47b_predictions_2026-12-21.md, SHA-256 c22219fe6b91f1e0d568546359adcff850da9d23cbb45888be2a757eacb78f46)
+SEA-P11: dark energy set by the lightest neutrino: normal ordering, m_1 = 2.2-3.3 meV, sum 0.061-0.063 eV, Dirac. SEA-P6 (sum
+0.0593 +- 0.0002 eV, m_1 ~0.36 meV) is NOT retired: the two are competing neutrino routes; data decide. SEA-P1b (Dirac) stands.
+Status: ALIVE (DESI DR2 + CMB < 0.0642 eV); 2026 DESI update < 0.0565 eV pressures all normal-ordering spectra.
