@@ -1087,6 +1087,21 @@ dilution and the primordial spectrum (n_s ~ 0.965, adiabatic, Gaussian). Today's
 waves and light arrived within ~1.7 s after ~130 million years (speeds equal to ~1e-15), so any shortcut must be early-only.
 A Sea replacement for inflation would need its own n_s ~ 0.965 - not yet in hand. Status: open, hard.
 
+S47 REFINED (user 21 Dec 21:43: all three pictures hold) - one sequence: (1) CROSSING: the parent's "marble" pushes through the
+2D-3D barrier in the bulk (the bounce); the Big Bang is that crossing, 3D sees only the aftermath. (2) FEEDING: right after the
+crossing, the bulk feeds structure into the new cap - this is the EARLY expansion (the Big Bang's own outrush), not today's
+acceleration (expansion that tracks matter or emergence failed, S39/S46). (3) SWEEP: as it cools, a thermal horizon sweeps down the
+stem uncovering band after band (Higgs floor, strong lock, nuclei, atoms, cap tension).
+## S48. The bulk is mostly light-like (massless) ghosts (user 21 Dec 21:43; PROPOSED)
+User: "we don't see 99% of light - could a lot of what the bulk is be light?"
+- Supported: massless ghosts (photon, gluon, graviton bands) have no range limit, so they run the whole length of the stem; massive
+  ghosts reach only ~hbar/Mc around their own depth. So the bulk-wide part of the ghost sea is light-like. Echoes Gyre's founding
+  claim (empty space is a medium of light) and S35a (an electron's cloud is mostly virtual photons). Real light is also the most
+  numerous real thing: ~411 CMB photons per cm^3 vs ~0.25 baryons per m^3 (~1.6e9 photons per baryon).
+- Corrections: "we see <1% of light" is about EYES - instruments detect the whole spectrum (radio to gamma), so unseen is not
+  hidden. And the dark sector cannot be REAL light: real light has positive pressure (slows expansion, unlike dark energy) and does
+  not clump (unlike dark matter). Light-like GHOSTS (virtual, S15: uniform part weighs nothing) are fine.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
