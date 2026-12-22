@@ -1052,6 +1052,10 @@ everpresent wandering switches on after. Removes the CMB/BBN problem without a t
 cooling below dark energy's own scale. To test: pre-declare stochastic realisations with onset at z ~ 8.5 vs DESI-implied R(z)
 and the CMB acoustic scale; report the fraction that pass.
 
+S46 TESTED (21 Dec 20:20; pre-declared 7a07429): DISFAVOURED - 0 of 555 conditioned histories pass (baseline also 0). Everpresent
+dynamics rho_L ~ H^2 give ~10-25x swings at z=2; data need ~constant. S16 DOWNGRADED to a scale coincidence (Lambda ~ H0^2 today);
+dark energy = constant boundary tension (Dec 11) with at most small wander; SIZE of Lambda OPEN again. sea/meltedcap_result.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
