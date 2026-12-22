@@ -1115,6 +1115,19 @@ Light-like ghosts are fine. Knotted light is real but does not hold together on 
 Wheeler's geons unstable); kugelblitz formation is argued to be blocked by Schwinger pair creation - consistent with S40 and with
 ball lightning needing a trap.
 
+S47b cell size (21 Dec 22:10): a Sea reason for the REDUCED Compton length - S35a's range rule: a ghost of mass M reaches
+~hbar/Mc (Yukawa range e^(-Mcr/hbar)), so the lightest throat's cloud spans exactly one reduced Compton length; a cell = one
+cloud's reach, holding one held quantum m_1 c^2. Remaining factor is geometry only: cube f = 1 (m_1 2.25 meV, sum 0.061 eV);
+sphere of that radius f = 3/4pi = 0.24 (m_1 3.2 meV, sum 0.063 eV). Both pass DESI 0.0642 eV; prediction band m_1 ~2-3 meV.
+CONFLICTS FOUND before timestamping (needs the user's ruling):
+ - SEA-P6 (standing, 13 Dec, nukoide): normal ordering, sum 0.0593 +- 0.0002 eV, lightest ~0.36 meV. S47b gives sum 0.061-0.063
+   eV, lightest 2-3 meV: incompatible (the S47b band sits ~10x the P6 error away).
+ - SEA-P1b (standing, 13 Dec): Dirac neutrinos, no neutrinoless double beta. S47a was framed with Majorana neutrinos (the user's
+   long-held view). The S47b numbers do not need Majorana; the framing does.
+Timestamping of S47b predictions DEFERRED until these are resolved.
+Whiteboard map updated (21 Dec 22:15): new section "The Sea picture (13-21 Dec 2026)" at far right, 4 rows x 4 boxes (e49-e70),
+Gyre description line notes the pause at v349.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

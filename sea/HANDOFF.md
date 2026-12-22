@@ -13,7 +13,7 @@ Open Gyre files (START_HERE.md, CORE_MODEL.md, claims/registry.yaml, problems/*)
 ## Status
 - GYRE IS PAUSED at v349 (user, 13 Dec 13:15): 224 registry entries, 298 passing tests, a reference library only. Summary doc: Gyre
   v334-v349 still missing, but a section "The Sea picture (13-17 December 2026)" (S0-S27b, tests, bottlenecks, visuals) was
-  added 17 Dec. Whiteboard map NOT updated past ~v333.
+  added 17 Dec. Whiteboard map: Gyre part up to ~v333; Sea section (13-21 Dec, S28-S48) added 21 Dec.
 - The Sea picture (user-led, built from the two dimensional universal condensate upward). All claims CONFIRMED by the user unless marked:
   S0 static ordered two dimensional universal condensate; S0a particles differ only by energy (dips) and harmonics (full vibration pattern); S1 one energy scale
   2D -> 3D; S2 dips and thresholds; S3 harmonics; S4 faces of one force; S4a anatomy of a dip (depth = total energy, structure =
@@ -124,6 +124,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 22. 21 Dec (20:20): SEA-W2 generic disfavoured (literature); S46 melted-cap onset TESTED - DISFAVOURED (0/555). S16 downgraded to scale coincidence; dark energy = constant boundary tension (Dec 11) + small wander at most; size of Lambda open again.
 23. 21 Dec (21:40): S47 CONFIRMED (Big Bang = horizon sweeping down the stem). S47a: rho_L = f m_1^4 needs f >= 0.075 (loop factors excluded); f~1 -> m_1 2.2 meV, sum 0.061 eV. Bulk shortcuts: horizon problem only; GW170817 forbids late shortcuts; inflation's n_s not yet replaced.
 24. 21 Dec (21:55): S47 + S48 CONFIRMED; summary doc refreshed (S28-S48 table, tests, open problems); whiteboard map still stale (~v333). S47b PROPOSED: dark energy = one m_1 quantum per reduced Compton cell (88 um) -> rho = m_1^4, f = 1 (2 pi ambiguity open). S48a: literal light-bulk rejected; light-like ghosts kept.
+25. 21 Dec (22:15): S47b cell size from S35a range rule (f 0.24-1, m_1 2-3 meV, sum 0.061-0.063 eV). CONFLICTS: SEA-P6 (sum 0.0593, lightest 0.36 meV) and SEA-P1b (Dirac) vs S47a/b - timestamp deferred pending user. Whiteboard Sea section added.
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and
