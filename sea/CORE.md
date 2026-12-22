@@ -1022,6 +1022,23 @@ Checks:
      change, not electricity - EM drive reaches only charged throats (neutrinos and gravity are blind to it, S31); at bench
      fields the effect is ~1e-23 of the field's tension: a dimmer with an astronomically stiff knob, not a switch.
 
+S44 CONFIRMED (user 21 Dec 19:31) with amendment S44g: conflict found with S15 (uniform empty-space ghosts don't weigh -
+unimodular gravity). Resolution: the ghost sea's UNIFORM tension drops out of gravity (S15); only its FLUCTUATING residue
+gravitates - the grains' everpresent fluctuation, Lambda ~ +-1/sqrt(N4) (S16, Sorkin), the right size today with no tuning.
+So "ghost tension drives expansion" holds for the residue, not the full zero-point sum.
+## S45. Boson-fermion pairing lead (explored 21 Dec 19:35) - CLOSED as neither needed nor sufficient
+- Count: SM is unpaired: bosonic degrees of freedom 28 (photon 2, gluons 16, W/Z 9, Higgs 1) vs fermionic 90 (quarks 72, charged
+  leptons 12, Majorana-type neutrinos 6). R4 candidate B makes it worse (+12 bosonic, +40 fermionic).
+- Sufficiency: exact pairing (supersymmetry) at the grain removes the Planck-scale part, but pairing broken at >~TeV (LHC) still
+  leaves vacuum energy ~TeV^4/16pi^2, ~1e56 too big. Pairing alone cannot reach the observed value.
+- Need: S15 (unimodular) already removes every CONSTANT vacuum energy, including the QCD and electroweak condensates; Lambda
+  becomes an integration constant whose size comes from S16. Pairing is not required.
+- Consistency: the Dec 13 root claim (every possible particle in every orientation) implies equal bosonic and fermionic modes
+  at the grain - harmless and consistent, but not where the number comes from.
+Open question C ("why the boiling nearly cancels") is answered by S15 + S16 + S44g: uniform boiling does not weigh; its
+statistical residue does, at the observed size. Remaining open: the order-one factor (~1.9) in S16, and the SEA-W2 signature
+(dark energy wanders over cosmic time).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
