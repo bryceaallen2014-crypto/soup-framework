@@ -1039,6 +1039,19 @@ Open question C ("why the boiling nearly cancels") is answered by S15 + S16 + S4
 statistical residue does, at the observed size. Remaining open: the order-one factor (~1.9) in S16, and the SEA-W2 signature
 (dark energy wanders over cosmic time).
 
+SEA-W2 literature check (21 Dec 19:55): generic everpresent Lambda (Sorkin; amplitude ~ critical density at EVERY epoch)
+- fits CMB+BAO as well as LCDM for some stochastic histories and eases H0 / Ly-alpha BAO tensions (Zwane-Afshordi-Sorkin 2018);
+- but CMB is hard: best fit chi2 ~2496 vs ~2339 (LCDM), ~2359 with dark energy suppressed near last scattering; SN beat LCDM in
+  only 0.017% of seeds; data favour SMALLER fluctuations than typical (Das-Nasiri-Yazdi 2023); simple Poisson version strongly
+  constrained (Barrow 2007). DESI's mild evolution (~10-25% since z~2) also prefers small amplitude.
+Verdict: generic O(1) wandering at all epochs DISFAVOURED (early epochs are the problem). S16's size today stands.
+S46 (LEAD, PROPOSED 21 Dec 19:55): melted cap. S30 says heat puts a horizon into the bulk at depth ~T, melting structure on its
+low-energy side. The dark-energy tension lives at the cap with scale rho_L^(1/4) ~ 2.2 meV. While the cosmic bath was hotter than
+that (T_CMB > ~2.2 meV, i.e. z > ~8.5), the cap tension and its fluctuations would be melted -> no dark energy before z ~ 8.5;
+everpresent wandering switches on after. Removes the CMB/BBN problem without a tuned knob and ties "why now" to the universe
+cooling below dark energy's own scale. To test: pre-declare stochastic realisations with onset at z ~ 8.5 vs DESI-implied R(z)
+and the CMB acoustic scale; report the fraction that pass.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
