@@ -1128,6 +1128,22 @@ Timestamping of S47b predictions DEFERRED until these are resolved.
 Whiteboard map updated (21 Dec 22:15): new section "The Sea picture (13-21 Dec 2026)" at far right, 4 rows x 4 boxes (e49-e70),
 Gyre description line notes the pause at v349.
 
+## S49. Lowering the cost of aerating ghosts (user 21 Dec 22:13; PROPOSED)
+The rest energy 2mc^2 per pair is the "reaction energy" and cannot be avoided (energy conservation); what can be lowered is the
+BARRIER (the tunnelling suppression), like a catalyst, and the net cost where something else already holds part of the depth:
+ 1. Catalysts for the barrier: a nucleus (Bethe-Heitler pairs, rate ~Z^2: the nucleus takes up momentum), a strong slow field plus
+    a weak fast one (dynamically assisted Schwinger, S40), boosted collisions (E144, LUXE).
+ 2. Borrowed depth: bound-free pair production - the electron is created already bound to a heavy nucleus, so the cost is 2mc^2
+    minus its binding (~130 keV for hydrogen-like uranium); observed as a beam-loss process in heavy-ion colliders.
+ 3. Hill gone: supercritical fields. If combined nuclear charge exceeds Z ~ 173, the innermost bound level dives below -mc^2 and the
+    vacuum emits positrons with no threshold (spontaneous pair creation). Sought in U+U collisions (GSI 1980s, no clean signal: the
+    collision is too brief); planned again at FAIR.
+ 4. Analog vacua: a material's ground state is a shallow band near the cap with a tiny gap - semiconductors ~1 eV (Zener tunnelling),
+    graphene ~0 (Schwinger-like electron-hole creation observed in graphene superlattices, Berdyugin et al. 2022). Ghost aeration at
+    volts, in the material's own sea.
+ Magnets do not lower the threshold: a magnetic field alone does no work (S40a); in very strong fields it lets a single high-energy
+ photon split into a pair (pulsar magnetospheres), still at >= 2mc^2.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
