@@ -125,6 +125,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 23. 21 Dec (21:40): S47 CONFIRMED (Big Bang = horizon sweeping down the stem). S47a: rho_L = f m_1^4 needs f >= 0.075 (loop factors excluded); f~1 -> m_1 2.2 meV, sum 0.061 eV. Bulk shortcuts: horizon problem only; GW170817 forbids late shortcuts; inflation's n_s not yet replaced.
 24. 21 Dec (21:55): S47 + S48 CONFIRMED; summary doc refreshed (S28-S48 table, tests, open problems); whiteboard map still stale (~v333). S47b PROPOSED: dark energy = one m_1 quantum per reduced Compton cell (88 um) -> rho = m_1^4, f = 1 (2 pi ambiguity open). S48a: literal light-bulk rejected; light-like ghosts kept.
 25. 21 Dec (22:15): S47b cell size from S35a range rule (f 0.24-1, m_1 2-3 meV, sum 0.061-0.063 eV). CONFLICTS: SEA-P6 (sum 0.0593, lightest 0.36 meV) and SEA-P1b (Dirac) vs S47a/b - timestamp deferred pending user. Whiteboard Sea section added.
+26. 21 Dec (23:00): SEA-P11 registered (rival to P6; hash c22219fe...); OTS blocked here - user to stamp locally. R4 two-loop: candidate B + leptoquark PASS (spread 0.85-1.06, 1/alpha_U 32-33). Grain brainstorm opened: size fixed by area law (sqrt(4 ln3) l_P); open = coupling ~33 (routes G1-G4).
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and

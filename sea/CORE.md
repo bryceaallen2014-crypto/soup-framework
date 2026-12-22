@@ -1151,6 +1151,12 @@ a detector crystal's nuclei (Bethe-Heitler); a hobby scintillation spectrometer 
 escape peaks at 2103 and 1592 keV - the fingerprint of pairs created and annihilated (511 keV photons escaping). Coil fields would
 not change the rate measurably (standard and Sea both: null), so a demonstration, not a test.
 
+S38 two-loop check (21 Dec 23:00): candidate B + leptoquark still unify at the grain at two loops - spread 0.85-1.06, 1/alpha_U
+32.1-33.0 (new-particle Yukawas neglected). Ready to hash as a standing collider prediction (pending user).
+"What sets the grain" opened (sea/grain_brainstorm.md): the grain's SIZE is already fixed (l_grain = sqrt(4 ln 3) l_P from the
+three-state area law, Gyre 9 Dec; G is an input), so the question is the COUPLING there (~33). Routes G1 (Kaluza-Klein radius),
+G2 (gravitational fixed point), G3 (entropy per cell), G4 (environmental input). Numerology guard as in hunt52.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

@@ -43,3 +43,9 @@ Flavour: dimension-6 effects suppressed by 1/M_phi^2 - below mu->e conversion re
 Signature: the octet decays in ~1e-7-0.3 s, i.e. DETECTOR-STABLE at colliders -> R-hadrons (slow, heavy, charged tracks);
 current LHC limits ~2-2.5 TeV. Standing-prediction candidate (not yet hashed): a detector-stable colour octet + a heavy quark
 doublet + a weak-triplet scalar between ~2.5 and ~20 TeV; a leptoquark near 1e8-1e9 GeV (unreachable).
+
+## Two-loop check of candidate B + leptoquark (21 Dec 2026, 23:00 CT; sea/code/r4_twoloop.py)
+Full two-loop gauge running (general Machacek-Vaughn coefficients; reproduces the SM b_i and b_ij exactly) with the new content
+at thresholds (B at 2.5-20 TeV, leptoquark at 1e8-7e8 GeV); new-particle Yukawa couplings neglected.
+Result: 1/alpha at the grain = [32.4-32.5, 32.9-33.9, 31.1-32.5]; spread 0.85-1.06 (< 1.5 window) -> PASS. 1/alpha_U = 32.1-33.0.
+(An initial run mis-weighted the Weyl octet by 1/2 and gave spread ~3.1; corrected - the R4 search had used the right weight.)
