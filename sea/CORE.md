@@ -1102,6 +1102,19 @@ User: "we don't see 99% of light - could a lot of what the bulk is be light?"
   hidden. And the dark sector cannot be REAL light: real light has positive pressure (slows expansion, unlike dark energy) and does
   not clump (unlike dark matter). Light-like GHOSTS (virtual, S15: uniform part weighs nothing) are fine.
 
+S47 (three acts) and S48 CONFIRMED (user 21 Dec 21:47). Summary doc refreshed with S28-S48, tests and open problems (rev 327).
+S47b (PROPOSED 21 Dec 21:55), nearly-massless thread (S47a + S48): massless bands run the whole stem; the lightest massive throat
+(m_1) is the shallowest real knot, the last band the cooling horizon uncovers. Candidate mechanism for an UNSUPPRESSED residue:
+the cap is tiled with cells one reduced Compton length across (hbar/m_1 c ~ 88 um), each holding one m_1 quantum of tension ->
+rho = m_1^4 (f = 1): 1.5e6 cells per cm^3 x 2.25 meV = 3.3 keV/cm^3 = observed dark energy. Not the relic neutrinos (only ~0.25
+eV/cm^3). Numerology hazard: using the full wavelength (2 pi hbar/m c) instead gives f = 1/(2 pi)^3 = 0.004 - excluded. The Sea must
+say why the reduced length is the cell size. 88 um is also dark energy's own length scale (sub-mm gravity range).
+S48a (21 Dec 21:55): the LITERAL version (the bulk made of real light) is rejected: real light has positive pressure, would be
+measured as radiation, and its frame (the CMB frame) leaves no imprint on physics (Lorentz invariance tested to ~1e-17 and better).
+Light-like ghosts are fine. Knotted light is real but does not hold together on its own (knotted beams, Irvine-Bouwmeester 2008;
+Wheeler's geons unstable); kugelblitz formation is argued to be blocked by Schwinger pair creation - consistent with S40 and with
+ball lightning needing a trap.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
