@@ -1157,6 +1157,11 @@ S38 two-loop check (21 Dec 23:00): candidate B + leptoquark still unify at the g
 three-state area law, Gyre 9 Dec; G is an input), so the question is the COUPLING there (~33). Routes G1 (Kaluza-Klein radius),
 G2 (gravitational fixed point), G3 (entropy per cell), G4 (environmental input). Numerology guard as in hunt52.
 
+SEA-P12 registered 22 Dec 18:05 (S38 / candidate B; SHA-256 3d68d95e...). G2 worked (sea/grain_brainstorm.md s.5): gravity
+cannot fix the non-abelian couplings (asymptotically free, g* = 0) but fixes hypercharge at 1/alpha_1* = b1/(4 pi f_g); with R4/B
+bringing alpha_2, alpha_3 to ~33, the triple meeting needs one number, f_g ~ 0.0104. Bottleneck relocated to a single gravitational
+coefficient at the grain (G k^2 = 0.228 there); scheme-dependent - look up published f_g before pre-declaring.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
