@@ -1144,6 +1144,13 @@ BARRIER (the tunnelling suppression), like a catalyst, and the net cost where so
  Magnets do not lower the threshold: a magnetic field alone does no work (S40a); in very strong fields it lets a single high-energy
  photon split into a pair (pulsar magnetospheres), still at >= 2mc^2.
 
+S49a (21 Dec 22:25): none of S49's true-vacuum routes fit the coil rig (it supplies ~1e-11 of the critical field and ~1e-11 eV
+packets; routes 1-3 need >= 1 MeV photons, heavy nuclei and accelerators). One genuine (non-analog) observation is bench-reachable
+without the rig: natural 2.6 MeV gammas (Tl-208, thorium chain, e.g. thoriated welding rods) make real electron-positron pairs in
+a detector crystal's nuclei (Bethe-Heitler); a hobby scintillation spectrometer shows the 2614 keV line with single- and double-
+escape peaks at 2103 and 1592 keV - the fingerprint of pairs created and annihilated (511 keV photons escaping). Coil fields would
+not change the rate measurably (standard and Sea both: null), so a demonstration, not a test.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
