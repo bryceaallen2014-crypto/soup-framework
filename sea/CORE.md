@@ -1074,6 +1074,19 @@ even the 0.059 eV oscillation minimum (tension for ANY normal-ordering mass) - s
 ordering, m_1 of a few meV, sum ~0.061 eV, Majorana (neutrinoless double beta at the normal-ordering floor). Numerology guard: the
 order-one factor between rho_L^(1/4) and m_1 must come from the Sea, not be chosen.
 
+S47 CONFIRMED (user 21 Dec 21:36).
+S47a worked (21 Dec 21:40): if rho_L = f * m_1^4 (normal ordering), DESI's sum < 0.0642 eV needs m_1 < 4.3 meV, i.e. f >= 0.075.
+Loop-suppressed zero-point forms are EXCLUDED: f = 1/64pi^2 -> m_1 = 11.3 meV, sum 0.077 eV; f = 1/16pi^2 -> 8.0 meV, 0.070 eV.
+f ~ 1 -> m_1 = 2.2 meV, sum 0.061 eV (passes, barely). So the residue CANNOT be ordinary zero-point energy of the lightest
+neutrino; it must be an unsuppressed, order-one energy (like a held tension or lattice energy at the m_1 scale). Supporting
+coincidence: the lightest relic neutrino (m_1 ~ 2 meV, T_nu now 0.17 meV) turns non-relativistic at z ~ 3-4 - the same era dark
+energy takes over ("why now"), as in mass-varying-neutrino models. If the 2026 DESI bound (0.0565 eV, below the 0.059 floor) holds,
+every normal-ordering mass is in tension and S47a with it.
+Bulk shortcuts vs inflation (21 Dec 21:40): shortcuts address only the horizon problem; inflation also explains flatness, relic
+dilution and the primordial spectrum (n_s ~ 0.965, adiabatic, Gaussian). Today's gravity takes no shortcut: GW170817 gravitational
+waves and light arrived within ~1.7 s after ~130 million years (speeds equal to ~1e-15), so any shortcut must be early-only.
+A Sea replacement for inflation would need its own n_s ~ 0.965 - not yet in hand. Status: open, hard.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
