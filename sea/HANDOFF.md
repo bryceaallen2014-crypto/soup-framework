@@ -127,6 +127,7 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 25. 21 Dec (22:15): S47b cell size from S35a range rule (f 0.24-1, m_1 2-3 meV, sum 0.061-0.063 eV). CONFLICTS: SEA-P6 (sum 0.0593, lightest 0.36 meV) and SEA-P1b (Dirac) vs S47a/b - timestamp deferred pending user. Whiteboard Sea section added.
 26. 21 Dec (23:00): SEA-P11 registered (rival to P6; hash c22219fe...); OTS blocked here - user to stamp locally. R4 two-loop: candidate B + leptoquark PASS (spread 0.85-1.06, 1/alpha_U 32-33). Grain brainstorm opened: size fixed by area law (sqrt(4 ln3) l_P); open = coupling ~33 (routes G1-G4).
 27. 22 Dec (18:15): SEA-P12 registered (hash 3d68d95e..., OTS to stamp locally). G2 FAIL (1/alpha1* = 17 vs 32.5; needs Lambda~ ~0.2 - not a Sea output). Electrode plan proposed = S34c contact-charging vibration test.
+28. 22 Dec (20:05): G2 fail accepted; 1/alpha_U an input for now. SEA-T14 contact-charging vibration test PRE-DECLARED (k ladder, REF/VIB/CTRL, k75 ratio >= 1.5 pass).
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and

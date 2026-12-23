@@ -1168,6 +1168,10 @@ Eichhorn-Held scheme) fixes hypercharge at 1/alpha ~ 17, ~1.9x too strong for 32
 Electrode plan (sea/electrode_plan.md, proposed): high-field electrodes can't reach aeration; the worthwhile electrode experiment
 is the S34c test - vibration during contact should slow contact-history charge ordering. Low voltage, Faraday cup + electrometer.
 
+G2 decision (user 22 Dec 19:56): fail accepted; 1/alpha_U ~ 33 treated as an INPUT for now (like G and alpha), G2 kept as the
+right kind of mechanism. SEA-T14 pre-declared (sea/contactcharge_predeclared.md): vibration during contact slows contact-history
+charge ordering (S34c); two-sided (a smoothing mechanism would predict faster).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
