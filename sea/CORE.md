@@ -1162,6 +1162,12 @@ cannot fix the non-abelian couplings (asymptotically free, g* = 0) but fixes hyp
 bringing alpha_2, alpha_3 to ~33, the triple meeting needs one number, f_g ~ 0.0104. Bottleneck relocated to a single gravitational
 coefficient at the grain (G k^2 = 0.228 there); scheme-dependent - look up published f_g before pre-declaring.
 
+G2 TESTED (22 Dec 18:15; pre-declared c2318b9, non-blind disclosed): FAIL - gravity at the Sea grain (G~ = 0.2275, Lambda~ = 0,
+Eichhorn-Held scheme) fixes hypercharge at 1/alpha ~ 17, ~1.9x too strong for 32.5. Would pass with Lambda~ ~ 0.2 or a grain at
+~0.34 E_Pl - neither is a Sea output. Within known scheme systematics, so not a hard kill, but not support. sea/g2_result.md.
+Electrode plan (sea/electrode_plan.md, proposed): high-field electrodes can't reach aeration; the worthwhile electrode experiment
+is the S34c test - vibration during contact should slow contact-history charge ordering. Low voltage, Faraday cup + electrometer.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
