@@ -1182,6 +1182,20 @@ R ~ 11.5 l_P ~ 5.5 grains; the Sea must say why (numerology guard applies). (2) 
 quarks need either a 3x finer circle or colour (S27b). (3) Kaluza-Klein's circle-size field (radion) must be held fixed, or it gives a
 fifth force (Eot-Wash limits). (4) Charged Kaluza-Klein copies sit at ~1/R, near the grain - unseen, consistent.
 
+S53a (25 Dec 16:50) - circle size, first pass:
+- Grain counting: a circle n grains round (2 pi R = n l_grain) gives 1/alpha = n^2 ln3/(4 pi^2) = 0.0278 n^2; n = 34 -> 32.2, n = 35
+  -> 34.1. Looks like a hit but is NOT evidence: consecutive n land ~2 apart, so SOME integer always falls within +-1 of any target
+  (P_chance ~ 1). Recorded as numerology unless the Sea predicts n = 34 independently.
+- Physical route (G1b, PROPOSED): the circle's size is set by its own vacuum (Casimir) energy, which depends on the field content
+  wrapped around it (bosons push one way, fermions the other; Appelquist-Chodos 1983 found pure gravity makes the circle shrink, so
+  a balancing term is needed). The Sea already has the content (S45 counts; candidate B), so R could be computed - a real,
+  pre-declarable calculation.
+S53b (25 Dec 16:50) - thirds: the Standard Model already ties fractional charge to colour: a particle's charge mod 1 equals its
+colour "triality"/3, so only coloured (confined) states carry thirds and every free state has whole charge. Sea reading: the twist
+around the stem moves in thirds, but a free knot must close after three steps - the strong lock (S12, S27b) enforces whole turns on
+anything that can leave. Ties to Gyre's three-state cells (ln 3 per grain) and the user's view (10 Dec) that quarks are three-point
+honeycomb joints: one third of a twist per joint. Suggestive, structural, not yet a calculation.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
