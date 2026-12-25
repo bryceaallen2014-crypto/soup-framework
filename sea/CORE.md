@@ -1172,6 +1172,16 @@ G2 decision (user 22 Dec 19:56): fail accepted; 1/alpha_U ~ 33 treated as an INP
 right kind of mechanism. SEA-T14 pre-declared (sea/contactcharge_predeclared.md): vibration during contact slows contact-history
 charge ordering (S34c); two-sided (a smoothing mechanism would predict faster).
 
+## S53. Electromagnetism is bulk geometry - twist around the stem (user 25 Dec 16:43; CONFIRMED)
+Refines S37d, S44f, S48. EM is not a substance in the bulk but a shape of it: charge = twist around the stem (Kaluza-Klein: 5D gravity
+yields Maxwell's equations; charge = motion around a small circle). Light-like ghosts carry it the length of the stem (S48). EM is
+our main handle on the bulk (all senses and instruments), but not universal: neutrinos and dark matter are blind to it; gravity
+(tension/depth) is the coupling everything feels (S31). Mother tongue = energy and geometry; EM = a primary dialect.
+Consequences to work: (1) G1 promoted - if hypercharge is a circle of radius R, 1/alpha = R^2/(4 l_P^2); 1/alpha_U ~ 33 needs
+R ~ 11.5 l_P ~ 5.5 grains; the Sea must say why (numerology guard applies). (2) Charge in whole units from whole twists; thirds for
+quarks need either a 3x finer circle or colour (S27b). (3) Kaluza-Klein's circle-size field (radion) must be held fixed, or it gives a
+fifth force (Eot-Wash limits). (4) Charged Kaluza-Klein copies sit at ~1/R, near the grain - unseen, consistent.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
