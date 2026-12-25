@@ -128,6 +128,22 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 26. 21 Dec (23:00): SEA-P11 registered (rival to P6; hash c22219fe...); OTS blocked here - user to stamp locally. R4 two-loop: candidate B + leptoquark PASS (spread 0.85-1.06, 1/alpha_U 32-33). Grain brainstorm opened: size fixed by area law (sqrt(4 ln3) l_P); open = coupling ~33 (routes G1-G4).
 27. 22 Dec (18:15): SEA-P12 registered (hash 3d68d95e..., OTS to stamp locally). G2 FAIL (1/alpha1* = 17 vs 32.5; needs Lambda~ ~0.2 - not a Sea output). Electrode plan proposed = S34c contact-charging vibration test.
 28. 22 Dec (20:05): G2 fail accepted; 1/alpha_U an input for now. SEA-T14 contact-charging vibration test PRE-DECLARED (k ladder, REF/VIB/CTRL, k75 ratio >= 1.5 pass).
+29. 23-25 Dec: S49/S49a (lowering aerosolisation cost; bench gamma demo), threshold scale (sea/threshold_scale.md: coil route needs
+~1e8 T for pair onset), S53 CONFIRMED (EM = bulk geometry, twist around the stem), S53a (grain-count circle = numerology; Casimir
+route G1b proposed), S53b (thirds tied to colour triality and three-state cells). Answered without recording: S50 time in the bulk
+(bulk holds all eras; time flows only at the cap), S52 mass-energy release by twist cancellation (fusion 0.7%, black-hole accretion
+up to 42%, annihilation 100%), human routes (PET/beta-plus, beam on tungsten, heavy-ion collisions, FAIR U+U).
+## START HERE NEXT (written 25 Dec 2026 for a new chat)
+Open items, in suggested order:
+ 1. G1b: compute the twist circle's size from its Casimir energy (SM + candidate B content); pre-declare before running.
+ 2. Why the twist step is three (link Gyre's three-state cells to S53b).
+ 3. Bench: SEA-T14 contact-charging test is pre-declared (sea/contactcharge_predeclared.md) - needs a build plan; optional gamma
+    demo (thoriated rods + spectrometer, Na-22 511 keV).
+ 4. User to stamp locally with OpenTimestamps: sea/s47b_predictions_2026-12-21.md (SEA-P11) and sea/s38_predictions_2026-12-22.md
+    (SEA-P12); optionally sea/contactcharge_predeclared.md.
+ 5. Optional: record S50 and S52 formally; add the threshold scale and S53 to the whiteboard map.
+Standing: 1/alpha_U ~ 33 is an input for now; dark energy = constant boundary tension (size open; SEA-P11 neutrino route as rival to
+SEA-P6); coil rig ON HOLD (non-distinctive).
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and
