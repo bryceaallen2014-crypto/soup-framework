@@ -153,17 +153,19 @@ needs its own reason before registering. Also open: why the electron gets the ze
 stamp with OpenTimestamps. Open: what sets the 0.012 eV push; why the electron gets the zero; quark side of S59.
 38. 26 Dec (00:20): quark side of S59 FAILED in the declared form (sea/quarkmix_result.md). Legs -> above 2/3, strands -> mixing; amounts are inputs.
 Open: why colour makes quark strands ~0.1-0.2 unequal and the legs unbalanced; what sets the 0.012 eV; why the electron gets the zero.
-## START HERE NEXT (updated 25 Dec 2026, 22:19)
+39. 26 Dec (00:32): S60 (quarks = sharp valleys, third-of-a-turn creases in the bulk) and S61 (colour and charge = one twist) PROPOSED.
+## START HERE NEXT (updated 26 Dec 2026, 00:32)
 Open items, in suggested order:
- 1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?
-    Pre-declare first; Koide's relation is already known to fit, so count its inputs honestly.
- 1b. S54 balance (warp up, Higgs grip down): is the resting depth stable? Does pinching at the grain give one drop size?
- 2. Why the twist step is three (link Gyre's three-state cells to S53b).
- 3. Bench: SEA-T14 contact-charging test is pre-declared (sea/contactcharge_predeclared.md) - needs a build plan; optional gamma
-    demo (thoriated rods + spectrometer, Na-22 511 keV).
- 4. User to stamp locally with OpenTimestamps: sea/s59_predictions_2026-12-26.md (SEA-P13), sea/s47b_predictions_2026-12-21.md (SEA-P11) and sea/s38_predictions_2026-12-22.md
-    (SEA-P12); optionally sea/contactcharge_predeclared.md.
- 5. Optional: record S50 and S52 formally; add the threshold scale and S53 to the whiteboard map.
+ 1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
+    S55d/S58/S59 quark parts are replaced by S60; S58 gives neutrinos 2/3 but S59 says they do not circulate (SEA-P6 and SEA-P11 equal rivals).
+ 2. Spin check on S60: can a third-of-a-turn crease have spin 1/2 and obey exclusion? Post the rules first.
+ 3. S59: what sets the 0.012 eV ripple; why the electron gets the zero.
+ 4. Koide angle (loop twist 0.667 rad): still an input. Do not revive 1/3 or the doubling (both failed).
+ 5. S54 balance: is the resting depth stable? Does pinching at the grain give one drop size?
+ 6. Bench: SEA-T14 contact-charging test is pre-declared (sea/contactcharge_predeclared.md) - needs a build plan; optional gamma demo.
+ 7. User to stamp with OpenTimestamps: sea/s59_predictions_2026-12-26.md (SEA-P13), sea/s47b_predictions_2026-12-21.md (SEA-P11),
+    sea/s38_predictions_2026-12-22.md (SEA-P12); optionally sea/contactcharge_predeclared.md.
+ 8. Optional: S50, S52 formally; bring the whiteboard map and summary doc up to S61.
 Standing: 1/alpha_U ~ 33 is an input for now; dark energy = constant boundary tension (size open; SEA-P6 and SEA-P11 are equal
 rivals again since 26 Dec); coil rig ON HOLD (non-distinctive).
 

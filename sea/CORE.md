@@ -1284,6 +1284,25 @@ lone strand evenly (no lean). Diagonal component: closer to one of the pair, fur
 for neutrinos, ~1e-10 effect on electron and muon (muon check safe). Frozen and the same everywhere. Registered as SEA-P13. Open: what sets the
 0.012 eV; what froze it.
 
+## S60. Quarks are sharp valleys in the bulk (user 26 Dec 00:19-00:27; PROPOSED, recorded 00:32)
+Leptons are threads from 2D through the bulk into 3D. Quarks have no origin in 2D: they are something the bulk does ("purely faculty", read as
+functional) - sharp valleys, each a third-of-a-turn crease in the three-state bulk that cannot be ironed out. They never surface alone.
+- Closing: one crease is never flat far away (never alone); crease + anti-crease flat (mesons); three = a full turn, flat (baryons). Pulling
+  valleys apart leaves a trench whose cost grows with length until it splits into new valleys (string breaking, S12).
+- Seen only by hard probes (energy = depth, S26): pointlike tips, nearly free deep down. The top quark needs no lock to exist.
+- Miss Koide's 2/3: only surfaced, settled particles finish adjusting (S57).
+- One quark generation per lepton generation: the bulk must balance the surface (anomaly cancellation, electron -1 + quarks +1; compare anomaly
+  inflow). Charges on paper: three creases, 3(q_u + q_d) = 1, q_u - q_d = 1 -> +2/3, -1/3. Standard result; "three" comes from the cell.
+Open: spin 1/2 and exclusion for a crease (could rule S60 out); masses; mixing; how a bulk-only charge is felt at the surface.
+Replaces: quarks as circulating strands (S55d, S58, S59 quark parts; quarkmix_result.md) and the snagged-thread version (chat only).
+
+## S61. Colour and electric charge are two faces of one twist (user 26 Dec 00:27; PROPOSED, recorded 00:32)
+Whole turns reach the surface = electric charge; leftover thirds stay in the bulk = colour. Quark valleys show the inside because they never
+close. Builds on S4b (EM on top grading to strong below) and S53b (charge mod 1 follows colour). Electrons: complete turn, no colour.
+Counting: three creases blend in 3 x 3 = 9 ways = 1 (all together, part of electric charge, not all of it) + 8 (rearrangements = gluons).
+Open: why gluons act on each other but light does not (blending depends on order; not shown); full SU(3) from three creases is assumed.
+Tied to SEA-P12 (all forces equal at the grain): if P12 fails, S61 is in trouble.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
