@@ -1227,6 +1227,15 @@ Three problems with the circle reading and G1b, found on paper:
 Kept: charge = twist, whole twists, thirds with colour (S53b). Dropped: the radius formula, S53 points (1), (3), (4), and routes G1
 and G1b (CLOSED). 1/alpha_U ~ 33 stays an input.
 
+## S55d. Three strands with different physics at each stage (user 25 Dec 22:34-22:53; PROPOSED)
+Path to it: three stages as three stops on a loop (S55) FAILED the equal-stage check (loopstage_result.md); S55b = three strands at one
+depth; S55c = shape-changing thread / steady rhythm (one tick rate at every depth on our clock; mass = tick rate; two legs -> square root).
+S55d: three strands start in one 2D three-state cell (sets THREE), twist round each other through the bulk (sets the ANGLE), and surface side
+by side in 3D under the Higgs grip (sets the overall MASS). The strands are equal because each makes the same trip, whatever each stage does.
+The three generations = the three waves three equal strands can share. Unequal strands can only raise Koide's Q above 2/3 (quarks do).
+Family loop twists (m_Z masses): leptons 0.663 (0.667 at rest), down 0.30, up 0.155. Exact doubling (user 22:56) FAILED:
+ropetwist_result.md. Open: what sets the twist; why the pattern is cleanest for masses at rest; muon -> electron + light check NOT done.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

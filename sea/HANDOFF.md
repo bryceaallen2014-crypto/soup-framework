@@ -137,6 +137,8 @@ up to 42%, annihilation 100%), human routes (PET/beta-plus, beam on tungsten, he
 internal, not a real circle); G1 and G1b CLOSED. Third-rate test FAIL: the electron's 1/3 is a coincidence (sea/thirdrate_result.md).
 31. 25 Dec (22:45): S55 (three generations = three waves on a closed loop 2D-bulk-3D-2D, user) FAILED the equal-stage check
 (sea/loopstage_result.md). Survivor: S55b PROPOSED - three strands at one depth (three-ply thread). Angle (0.667 rad loop twist) still open.
+32. 25 Dec (23:00): S55d PROPOSED (three strands: 2D sets three, bulk sets the angle, 3D sets the mass). Exact doubling of the family
+twists FAILED (sea/ropetwist_result.md). Next: muon -> electron + light check on S55d; then what sets the twist.
 ## START HERE NEXT (updated 25 Dec 2026, 22:19)
 Open items, in suggested order:
  1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?
