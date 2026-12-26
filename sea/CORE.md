@@ -1236,6 +1236,22 @@ The three generations = the three waves three equal strands can share. Unequal s
 Family loop twists (m_Z masses): leptons 0.663 (0.667 at rest), down 0.30, up 0.155. Exact doubling (user 22:56) FAILED:
 ropetwist_result.md. Open: what sets the twist; why the pattern is cleanest for masses at rest; muon -> electron + light check NOT done.
 
+## S56. Particles are filled gaps in one uniform structure (user 25 Dec 23:09, 23:11; PROPOSED)
+No separate particle-things: identical slots that can be filled ("dirt in the gaps of the pavement"); copies are identical because the slot is
+the same everywhere. The gap is the drop's mould (answers "why one drop size", S54). Reading B: the slots are not places in space (rows would
+give a preferred direction; T11) - every point sits behind the same stack of filters (2D, bulk, 3D), like diffraction through lenses.
+Relatives: field quanta as filled modes; Levin-Wen string-nets (~2005, recalled, not re-read). Hologram reading of Koide: sqrt(mass) = steady beam
+(1) + patterned beam (sqrt2 cos), mass = brightness; 2/3 <=> equal power; the electron sits near a dark band. Same formula, better meaning.
+Open: whole-number filling; collisions (the stack must react); electron/quark/photon gaps listed without extras.
+
+## S57. Cup and fluid from one reservoir (user 25 Dec 23:19, 23:23; PROPOSED)
+The host adjusts to what comes through, like a pupil; shape and weight are cup (steady) and fluid (patterned) together; both come from the
+same connected reservoir and we see what passes the crack. If the grip ~ (cup power) x (fluid power) at fixed total, it is strongest at 50/50 =
+Koide 2/3 (compare Koide's own Higgs-potential route; recalled, not re-read). A settled particle has finished adjusting -> pattern cleanest at rest.
+Black-crack route: a hole into a reservoir absorbs perfectly, and a perfect absorber deflects exactly as much as it absorbs. Mapping absorbed = cup,
+deflected = fluid is ASSUMED. Same source alone would give 1:2 (one steady mode, two patterned), not 1:1. The angle (0.667) is not explained:
+the simplest adjustment gives 0 or a half turn. Test of "black yet loses nothing": sea/blackcrack_predeclared.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
