@@ -151,6 +151,8 @@ SEA-P6 and SEA-P11 back on equal footing. Tilt: only "lone strand leans to one o
 needs its own reason before registering. Also open: why the electron gets the zero (1 in 3 choice).
 37. 26 Dec (00:05): frozen diagonal ripple added to S59; SEA-P13 REGISTERED (delta 90/270, theta23 45 deg, sin^2 theta12 0.318); user to
 stamp with OpenTimestamps. Open: what sets the 0.012 eV push; why the electron gets the zero; quark side of S59.
+38. 26 Dec (00:20): quark side of S59 FAILED in the declared form (sea/quarkmix_result.md). Legs -> above 2/3, strands -> mixing; amounts are inputs.
+Open: why colour makes quark strands ~0.1-0.2 unequal and the legs unbalanced; what sets the 0.012 eV; why the electron gets the zero.
 ## START HERE NEXT (updated 25 Dec 2026, 22:19)
 Open items, in suggested order:
  1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?

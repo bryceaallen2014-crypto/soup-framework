@@ -1272,7 +1272,8 @@ nothing drives them round, so they settle ON the strands: one strand alone, the 
 (Harrison-Perkins-Scott, ~2002; known pattern, the Sea adds a reason). Both quark partners have twist -> similar waves -> small mixing.
 Postdiction: the measured mixings were known. Not in any earlier Gyre attempt (v67-69, v278, v281, v282 reviewed).
 Open: (1) U_e3 is 0 instead of 0.149; needs a ~15 deg tilt; (2) which lepton gets the zero is a choice of one in three, made to fit;
-(3) quark mixing amounts; (4) conflict with S58: neutrinos that do not circulate have no reason for Q = 2/3 -> SEA-P6 loses that support.
+(3) quark mixing amounts - TESTED 26 Dec: declared form FAILED
+(quarkmix_result.md): unequal strands cannot lift quarks above 2/3 (unequal legs must); strand inequality ~0.1-0.2 needed for mixing is an input; (4) conflict with S58: neutrinos that do not circulate have no reason for Q = 2/3 -> SEA-P6 loses that support.
 Tilt brainstorm (sea/code/tilt_lean.py, non-blind, not a test):
 - leftover circulation: FAILS (leaves U_e3 ~0, spoils the other angles); electron-side tilt: FAILS (masses allow 0.006 rad, ~0.2 needed);
 - the pair unequal (10.5 deg): FAILS on theta12 (5.8 sigma);
