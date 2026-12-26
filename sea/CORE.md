@@ -1250,7 +1250,8 @@ same connected reservoir and we see what passes the crack. If the grip ~ (cup po
 Koide 2/3 (compare Koide's own Higgs-potential route; recalled, not re-read). A settled particle has finished adjusting -> pattern cleanest at rest.
 Black-crack route: a hole into a reservoir absorbs perfectly, and a perfect absorber deflects exactly as much as it absorbs. Mapping absorbed = cup,
 deflected = fluid is ASSUMED. Same source alone would give 1:2 (one steady mode, two patterned), not 1:1. The angle (0.667) is not explained:
-the simplest adjustment gives 0 or a half turn. Test of "black yet loses nothing": sea/blackcrack_predeclared.md.
+the simplest adjustment gives 0 or a half turn. "Black yet loses nothing" TESTED: possible, and it
+forces the three-wave cycle, but it does NOT give 50/50 (sea/blackcrack_result.md).
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).

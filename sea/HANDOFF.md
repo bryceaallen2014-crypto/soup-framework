@@ -139,6 +139,9 @@ internal, not a real circle); G1 and G1b CLOSED. Third-rate test FAIL: the elect
 (sea/loopstage_result.md). Survivor: S55b PROPOSED - three strands at one depth (three-ply thread). Angle (0.667 rad loop twist) still open.
 32. 25 Dec (23:00): S55d PROPOSED (three strands: 2D sets three, bulk sets the angle, 3D sets the mass). Exact doubling of the family
 twists FAILED (sea/ropetwist_result.md). Next: muon -> electron + light check on S55d; then what sets the twist.
+33. 25 Dec (23:28): S56 (filled gaps, one filter stack everywhere) and S57 (cup and fluid from one reservoir) PROPOSED. Black-crack test:
+50/50 reason FAILED; gain: three black, lossless strands force a one-way cycle of three waves with one angle (sea/blackcrack_result.md).
+Lead: two legs with opposite flow. Still to do: muon -> electron + light check.
 ## START HERE NEXT (updated 25 Dec 2026, 22:19)
 Open items, in suggested order:
  1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?
