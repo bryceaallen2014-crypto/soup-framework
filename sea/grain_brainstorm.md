@@ -36,3 +36,6 @@ So G2 does not derive 33; it relocates the whole bottleneck into a single gravit
 only if f_g can be computed: it depends on the dimensionless Newton coupling at the grain (Sea: G k^2 = (E_grain/E_Pl)^2 = 0.228)
 and on the regulator scheme (known scheme dependence). Next: look up published f_g(G~, Lambda~) expressions BEFORE any comparison,
 pre-declare the scheme, then check whether G~ = 0.228 gives f_g ~ 0.010.
+
+## G1 and G1b CLOSED (25 Dec 2026, 22:19)
+The twist is internal, not a real circle: no radius to compute. Reasons in sea/CORE.md, "S53 CORRECTION".

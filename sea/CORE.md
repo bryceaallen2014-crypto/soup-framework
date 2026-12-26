@@ -891,7 +891,7 @@ extracts vacuum energy. (b) Bulk pressure = momentum flux; vacuum frame-independ
 cost of re-pointing a particle's bulk structure -> inertia of energy and equivalence follow from S36.
 (d) LEAD: rest mass = momentum along the stem; surface motion = ordinary momentum; every throat moves at c through the bulk;
 photons have no stem motion (no mass, no clock); rate along the stem = Compton frequency (= S7 mass as trapped frequency).
-Charge = twist AROUND the stem, mass = motion ALONG it (removes the Kaluza-Klein Planck-mass problem of S27a; leans the S26a EM
+Charge = twist AROUND the stem, mass = motion ALONG it ([WRONG, see S53 CORRECTION:] removes the Kaluza-Klein Planck-mass problem of S27a; leans the S26a EM
 fork to "twist around"). Established routes: holographic QCD (hadron masses = stem modes), warped fermion localisation relative to
 the Higgs floor, gauge-Higgs unification. Must predict heavy copies above ~4-5 TeV. Hadron-scale test blocked by circularity
 (1/alpha_s(grain) = 52.1 is measured, not derived). Notes: sea/mass_momentum_brainstorm.md.
@@ -1173,6 +1173,7 @@ right kind of mechanism. SEA-T14 pre-declared (sea/contactcharge_predeclared.md)
 charge ordering (S34c); two-sided (a smoothing mechanism would predict faster).
 
 ## S53. Electromagnetism is bulk geometry - twist around the stem (user 25 Dec 16:43; CONFIRMED)
+[CORRECTED 25 Dec 22:19 - see "S53 CORRECTION" below: the twist is internal, not a real circle; G1 and G1b closed.]
 Refines S37d, S44f, S48. EM is not a substance in the bulk but a shape of it: charge = twist around the stem (Kaluza-Klein: 5D gravity
 yields Maxwell's equations; charge = motion around a small circle). Light-like ghosts carry it the length of the stem (S48). EM is
 our main handle on the bulk (all senses and instruments), but not universal: neutrinos and dark matter are blind to it; gravity
@@ -1195,6 +1196,36 @@ colour "triality"/3, so only coloured (confined) states carry thirds and every f
 around the stem moves in thirds, but a free knot must close after three steps - the strong lock (S12, S27b) enforces whole turns on
 anything that can leave. Ties to Gyre's three-state cells (ln 3 per grain) and the user's view (10 Dec) that quarks are three-point
 honeycomb joints: one third of a twist per joint. Suggestive, structural, not yet a calculation.
+
+## S54. What a knot is: a floating drop with a locked twist (user 25 Dec 21:58-22:11; CONFIRMED 22:19)
+A knot is a drop of the bulk, pinched nearly closed but still attached by its neck, with whole twists locked in.
+- Drop (user 21:58): enough energy -> pinches off = real; too little -> sinks back = ghost (S36). Leaving takes a twist and leaves the
+  opposite twist behind (S6, charge conservation). Parallel: Gregory-Laflamme pinching of black strings into beads (black holes, not
+  particles). The neck stays, so S26d (link through the stem) and S36 (energy held in the throat) stand.
+- Anchor (user 22:00, "like a ball drifting on the ocean"): depth is held, position is not. Parallel: particles trapped on a surface
+  in a higher dimension (Rubakov-Shaposhnikov 1983); the trapped state starts massless, small mass = overlap with the Higgs layer.
+  The anchor is not what prevents decay (the muon is anchored too): the electron is the lightest carrier of a twist.
+- Repulsion (user 22:03): (i) buoyancy = the warp pushes massive things toward the cap (S26e, S28); (ii) the filled sea leaves no
+  vacancy below (S6, S18; fermions only - carriers need the locked twist). Proposed balance: warp up (universal), Higgs grip down
+  (per particle) -> resting depth = mass. The balance and its stability are NOT computed.
+- Size (user 22:08): the Higgs grip depends on scale; the warp compounds a per-particle rate into its mass, so rates of ~0 to ~0.35
+  span top to electron. Three rates for three leptons = NOT a prediction. Size may not change how things fall (MICROSCOPE).
+- Gravity (user 22:11): different at the grain (S26e, S28; G k^2 = 0.23 there vs couplings 0.03). Proposed job: pinching the drops.
+  It is universal and fades fast below the grain, so it cannot set the three rates.
+- Limits: no wake (S25); no "bobbing" copies seen up to roughly the TeV scale, so the anchor must be stiff.
+Third-rate test (pre-declared 9b78c98, non-blind): FAIL on all four parts - the electron's 1/3 is a COINCIDENCE and the pure 3D size law
+(length : area : volume) is dropped. sea/thirdrate_result.md. Better target: (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889.
+
+## S53 CORRECTION: twist is an internal turning, not motion round a real circle (25 Dec; fix B CONFIRMED 22:19)
+Three problems with the circle reading and G1b, found on paper:
+ 1. No preferred size: every field in the content is far lighter than 1/R (~1e18 GeV), so all Casimir terms go as 1/R^4 - no minimum
+    without a second scale (a new input).
+ 2. Ambiguous target: 1/alpha_U ~ 33 is GUT-normalised. For actual hypercharge steps of 1, 1/2, 1/6 the radius is 7.0, 14.0, 42.1
+    grains, not 5.4.
+ 3. Kaluza-Klein mass problem: charge as motion round a circle gives every charged particle mass >= ~1/R; the electron is ~1e21 times
+    lighter. S37d's "twist around, mass along" does NOT remove this (the two momenta add in quadrature).
+Kept: charge = twist, whole twists, thirds with colour (S53b). Dropped: the radius formula, S53 points (1), (3), (4), and routes G1
+and G1b (CLOSED). 1/alpha_U ~ 33 stays an input.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).

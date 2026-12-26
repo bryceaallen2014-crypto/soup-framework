@@ -133,9 +133,13 @@ electron, moving hole = positron, refill = two 511 keV flashes; energy slider vs
 route G1b proposed), S53b (thirds tied to colour triality and three-state cells). Answered without recording: S50 time in the bulk
 (bulk holds all eras; time flows only at the cap), S52 mass-energy release by twist cancellation (fusion 0.7%, black-hole accretion
 up to 42%, annihilation 100%), human routes (PET/beta-plus, beam on tungsten, heavy-ion collisions, FAIR U+U).
-## START HERE NEXT (written 25 Dec 2026 for a new chat)
+30. 25 Dec (22:19): S54 CONFIRMED (a knot = a floating drop of the bulk with a locked twist, neck attached). S53 CORRECTED (twist is
+internal, not a real circle); G1 and G1b CLOSED. Third-rate test FAIL: the electron's 1/3 is a coincidence (sea/thirdrate_result.md).
+## START HERE NEXT (updated 25 Dec 2026, 22:19)
 Open items, in suggested order:
- 1. G1b: compute the twist circle's size from its Casimir energy (SM + candidate B content); pre-declare before running.
+ 1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?
+    Pre-declare first; Koide's relation is already known to fit, so count its inputs honestly.
+ 1b. S54 balance (warp up, Higgs grip down): is the resting depth stable? Does pinching at the grain give one drop size?
  2. Why the twist step is three (link Gyre's three-state cells to S53b).
  3. Bench: SEA-T14 contact-charging test is pre-declared (sea/contactcharge_predeclared.md) - needs a build plan; optional gamma
     demo (thoriated rods + spectrometer, Na-22 511 keV).
