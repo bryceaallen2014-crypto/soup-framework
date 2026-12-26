@@ -142,6 +142,8 @@ twists FAILED (sea/ropetwist_result.md). Next: muon -> electron + light check on
 33. 25 Dec (23:28): S56 (filled gaps, one filter stack everywhere) and S57 (cup and fluid from one reservoir) PROPOSED. Black-crack test:
 50/50 reason FAILED; gain: three black, lossless strands force a one-way cycle of three waves with one angle (sea/blackcrack_result.md).
 Lead: two legs with opposite flow. Still to do: muon -> electron + light check.
+34. 25 Dec (23:36): S58 PROPOSED (thread folded over a wall: gives Koide 2/3 for any angle, two assumptions listed). SEA-P6 now preferred
+over SEA-P11 (user); size of dark energy open again. Next: muon -> electron + light check on the folded roundabout; then quark leg imbalance.
 ## START HERE NEXT (updated 25 Dec 2026, 22:19)
 Open items, in suggested order:
  1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?
@@ -153,8 +155,8 @@ Open items, in suggested order:
  4. User to stamp locally with OpenTimestamps: sea/s47b_predictions_2026-12-21.md (SEA-P11) and sea/s38_predictions_2026-12-22.md
     (SEA-P12); optionally sea/contactcharge_predeclared.md.
  5. Optional: record S50 and S52 formally; add the threshold scale and S53 to the whiteboard map.
-Standing: 1/alpha_U ~ 33 is an input for now; dark energy = constant boundary tension (size open; SEA-P11 neutrino route as rival to
-SEA-P6); coil rig ON HOLD (non-distinctive).
+Standing: 1/alpha_U ~ 33 is an input for now; dark energy = constant boundary tension (size open; SEA-P6 preferred over the SEA-P11
+neutrino route since 25 Dec); coil rig ON HOLD (non-distinctive).
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and

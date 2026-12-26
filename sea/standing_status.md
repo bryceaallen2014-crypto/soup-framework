@@ -72,3 +72,9 @@ Status: ALIVE (DESI DR2 + CMB < 0.0642 eV); 2026 DESI update < 0.0565 eV pressur
 ## Addendum 22 Dec 2026 (18:05 CT) - SEA-P12 registered (sea/s38_predictions_2026-12-22.md, SHA-256 3d68d95eab5e4340f8c5936bd45baff96e7171a5fedef376eedce2e28f167d9d)
 SEA-P12: couplings meet at the grain (1/alpha_U 32-33) with a colour octet, a weak-triplet scalar and a vector-like quark doublet
 at 2.5-20 TeV, plus a leptoquark at 1e8-7e8 GeV; detector-stable octet. Status: ALIVE (LHC limits ~2-2.5 TeV).
+
+## Addendum 25 Dec 2026 (23:36 CT) - SEA-P6 preferred over SEA-P11 (S58, user decision 23:35)
+S58 (folded thread, PROPOSED) requires every colourless particle to balance at Q = 2/3, which is SEA-P6 (sum 0.0593 +- 0.0002 eV, lightest ~0.36
+meV). SEA-P11 (sum 0.061-0.063 eV) is now NOT the framework's preferred route; its registered text is unchanged and it is not retired by data.
+Consequence: S47a/S47b (size of dark energy from the lightest neutrino) lose their support; the size of dark energy is open again.
+Testability: the sums differ by only ~2-4 meV, beyond near-term cosmology. Shared risk: the 2026 DESI update (< 0.0565 eV) noted above.

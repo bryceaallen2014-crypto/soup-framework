@@ -1253,6 +1253,18 @@ deflected = fluid is ASSUMED. Same source alone would give 1:2 (one steady mode,
 the simplest adjustment gives 0 or a half turn. "Black yet loses nothing" TESTED: possible, and it
 forces the three-wave cycle, but it does NOT give 50/50 (sea/blackcrack_result.md).
 
+## S58. A thread folded over a wall: why 2/3 (user 25 Dec 23:31; PROPOSED, recorded 23:36)
+Picture (user): a string with equal weights at both ends, folded over a wall; the load at the fold is the whole weight wherever the weights hang.
+Reading: wall = cup (steady part), two hanging legs = fluid (S57), each leg a one-way roundabout of the three strands (blackcrack_result.md) in
+OPPOSITE directions. Rules: (1) the wall carries both legs, cup power = leg 1 + leg 2; (2) equal legs, half each; (3) what shows is the sum of the
+two waves at the fold: sqrt(m) = 1 + (w + 1/w)/sqrt2 = 1 + sqrt2 cos(...) -> Q = 2/3 for ANY angle (checked numerically). The angle stays free.
+ASSUMED, not derived: the cup acts as the wall (action = reaction); energies add for the load while waves add for what is seen. The target 2/3 was
+known beforehand: an explanation, not a prediction.
+Quarks: unequal legs -> the wall carries less than the full weight, 4 p1 p2/(p1 + p2) -> Q can only rise above 2/3 (both quark families do). The
+amounts are not predicted.
+Consequence: colourless particles balance, neutrinos included -> SEA-P6 preferred over SEA-P11 (user 23:35). The neutrino solution needs one
+negative root (the wave passes through the dark band); S58 allows it but does not say why neutrinos and not charged leptons.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
