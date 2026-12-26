@@ -144,6 +144,8 @@ twists FAILED (sea/ropetwist_result.md). Next: muon -> electron + light check on
 Lead: two legs with opposite flow. Still to do: muon -> electron + light check.
 34. 25 Dec (23:36): S58 PROPOSED (thread folded over a wall: gives Koide 2/3 for any angle, two assumptions listed). SEA-P6 now preferred
 over SEA-P11 (user); size of dark energy open again. Next: muon -> electron + light check on the folded roundabout; then quark leg imbalance.
+35. 25 Dec (23:44): muon check PASSED (sea/muoncheck_result.md). Open failure: S55d gives no mixing between partners (quark 0.225, lepton ~0.7).
+Next: why partners would root their strands differently; read Gyre v281 and gcpmix/joint results first (several forms already failed).
 ## START HERE NEXT (updated 25 Dec 2026, 22:19)
 Open items, in suggested order:
  1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?

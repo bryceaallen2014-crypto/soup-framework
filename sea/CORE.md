@@ -1234,7 +1234,8 @@ S55d: three strands start in one 2D three-state cell (sets THREE), twist round e
 by side in 3D under the Higgs grip (sets the overall MASS). The strands are equal because each makes the same trip, whatever each stage does.
 The three generations = the three waves three equal strands can share. Unequal strands can only raise Koide's Q above 2/3 (quarks do).
 Family loop twists (m_Z masses): leptons 0.663 (0.667 at rest), down 0.30, up 0.155. Exact doubling (user 22:56) FAILED:
-ropetwist_result.md. Open: what sets the twist; why the pattern is cleanest for masses at rest; muon -> electron + light check NOT done.
+ropetwist_result.md. Open: what sets the twist; why the pattern is cleanest for masses at rest; muon -> electron + light check PASSED
+(muoncheck_result.md; strands must stay bundled above ~85 TeV), but the same symmetry forbids MIXING between partners = open failure.
 
 ## S56. Particles are filled gaps in one uniform structure (user 25 Dec 23:09, 23:11; PROPOSED)
 No separate particle-things: identical slots that can be filled ("dirt in the gaps of the pavement"); copies are identical because the slot is
