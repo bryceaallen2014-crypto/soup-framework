@@ -78,3 +78,7 @@ S58 (folded thread, PROPOSED) requires every colourless particle to balance at Q
 meV). SEA-P11 (sum 0.061-0.063 eV) is now NOT the framework's preferred route; its registered text is unchanged and it is not retired by data.
 Consequence: S47a/S47b (size of dark energy from the lightest neutrino) lose their support; the size of dark energy is open again.
 Testability: the sums differ by only ~2-4 meV, beyond near-term cosmology. Shared risk: the 2026 DESI update (< 0.0565 eV) noted above.
+
+## Addendum 26 Dec 2026 (00:01 CT) - SEA-P6 and SEA-P11 back on equal footing (user decision 25 Dec 23:59)
+S59 (PROPOSED: neutrinos do not circulate) removes the S58 reason for SEA-P6. The 23:36 preference is withdrawn; both stay registered rivals.
+S11 / SEA-T7 remain the original basis of SEA-P6.

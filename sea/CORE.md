@@ -1266,6 +1266,19 @@ amounts are not predicted.
 Consequence: colourless particles balance, neutrinos included -> SEA-P6 preferred over SEA-P11 (user 23:35). The neutrino solution needs one
 negative root (the wave passes through the dark band); S58 allows it but does not say why neutrinos and not charged leptons.
 
+## S59. Twist makes a wave circulate (from the mixing review, 25 Dec 23:56; PROPOSED, recorded 26 Dec 00:01)
+Charge = twist (S53). Charged particles: the wave runs round all three strands (three waves, blackcrack_result.md). Neutrinos have no twist:
+nothing drives them round, so they settle ON the strands: one strand alone, the other two paired. The mismatch gives tribimaximal mixing
+(Harrison-Perkins-Scott, ~2002; known pattern, the Sea adds a reason). Both quark partners have twist -> similar waves -> small mixing.
+Postdiction: the measured mixings were known. Not in any earlier Gyre attempt (v67-69, v278, v281, v282 reviewed).
+Open: (1) U_e3 is 0 instead of 0.149; needs a ~15 deg tilt; (2) which lepton gets the zero is a choice of one in three, made to fit;
+(3) quark mixing amounts; (4) conflict with S58: neutrinos that do not circulate have no reason for Q = 2/3 -> SEA-P6 loses that support.
+Tilt brainstorm (sea/code/tilt_lean.py, non-blind, not a test):
+- leftover circulation: FAILS (leaves U_e3 ~0, spoils the other angles); electron-side tilt: FAILS (masses allow 0.006 rad, ~0.2 needed);
+- the pair unequal (10.5 deg): FAILS on theta12 (5.8 sigma);
+- the LONE STRAND LEANS toward one of the pair (14.9 deg): SURVIVES - theta12 +2.3 sigma, theta23 = 45 deg (+1.8 sigma), delta_CP = 90 or 270
+  deg. Known as trimaximal TM1. The size of the lean is an input; its closeness to 15 deg is NOT counted (see third-rate test).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
