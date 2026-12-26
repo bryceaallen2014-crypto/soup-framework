@@ -82,3 +82,7 @@ Testability: the sums differ by only ~2-4 meV, beyond near-term cosmology. Share
 ## Addendum 26 Dec 2026 (00:01 CT) - SEA-P6 and SEA-P11 back on equal footing (user decision 25 Dec 23:59)
 S59 (PROPOSED: neutrinos do not circulate) removes the S58 reason for SEA-P6. The 23:36 preference is withdrawn; both stay registered rivals.
 S11 / SEA-T7 remain the original basis of SEA-P6.
+
+## Addendum 26 Dec 2026 (00:05 CT) - SEA-P13 registered (sea/s59_predictions_2026-12-26.md, SHA-256 7bfdb70e743ee966a45e6ced4f5aac2880e4946419fb4a34233feeecd2df0438)
+SEA-P13: frozen diagonal ripple -> delta_CP 90/270 deg, sin^2 theta23 0.500, sin^2 theta12 0.318. Status: ALIVE but under pressure (theta12 2.3
+sigma, theta23 1.8 sigma off). First decider: JUNO's theta12 (expected final precision ~0.5%).

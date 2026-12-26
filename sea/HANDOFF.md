@@ -149,6 +149,8 @@ Next: why partners would root their strands differently; read Gyre v281 and gcpm
 36. 26 Dec (00:01): S59 PROPOSED (twist makes a wave circulate; neutrinos sit on strands: large lepton mixing, small quark mixing).
 SEA-P6 and SEA-P11 back on equal footing. Tilt: only "lone strand leans to one of the pair" survives -> delta_CP 90/270, theta23 45 deg;
 needs its own reason before registering. Also open: why the electron gets the zero (1 in 3 choice).
+37. 26 Dec (00:05): frozen diagonal ripple added to S59; SEA-P13 REGISTERED (delta 90/270, theta23 45 deg, sin^2 theta12 0.318); user to
+stamp with OpenTimestamps. Open: what sets the 0.012 eV push; why the electron gets the zero; quark side of S59.
 ## START HERE NEXT (updated 25 Dec 2026, 22:19)
 Open items, in suggested order:
  1. The three rates: can the three-fold cycle (S11) give (ln m_mu/m_e)/(ln m_tau/m_mu) = 1.889 without being tuned to it?
@@ -157,7 +159,7 @@ Open items, in suggested order:
  2. Why the twist step is three (link Gyre's three-state cells to S53b).
  3. Bench: SEA-T14 contact-charging test is pre-declared (sea/contactcharge_predeclared.md) - needs a build plan; optional gamma
     demo (thoriated rods + spectrometer, Na-22 511 keV).
- 4. User to stamp locally with OpenTimestamps: sea/s47b_predictions_2026-12-21.md (SEA-P11) and sea/s38_predictions_2026-12-22.md
+ 4. User to stamp locally with OpenTimestamps: sea/s59_predictions_2026-12-26.md (SEA-P13), sea/s47b_predictions_2026-12-21.md (SEA-P11) and sea/s38_predictions_2026-12-22.md
     (SEA-P12); optionally sea/contactcharge_predeclared.md.
  5. Optional: record S50 and S52 formally; add the threshold scale and S53 to the whiteboard map.
 Standing: 1/alpha_U ~ 33 is an input for now; dark energy = constant boundary tension (size open; SEA-P6 and SEA-P11 are equal

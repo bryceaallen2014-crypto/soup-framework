@@ -1278,6 +1278,10 @@ Tilt brainstorm (sea/code/tilt_lean.py, non-blind, not a test):
 - the pair unequal (10.5 deg): FAILS on theta12 (5.8 sigma);
 - the LONE STRAND LEANS toward one of the pair (14.9 deg): SURVIVES - theta12 +2.3 sigma, theta23 = 45 deg (+1.8 sigma), delta_CP = 90 or 270
   deg. Known as trimaximal TM1. The size of the lean is an input; its closeness to 15 deg is NOT counted (see third-rate test).
+Ripple (user 26 Dec 00:00; "frozen" chosen 00:02; PROPOSED): a transverse ripple (S4f) strains the triangle of strands. Up-down component: moves the
+lone strand evenly (no lean). Diagonal component: closer to one of the pair, further from the other = exactly the lean. Push ~0.012 eV: large
+for neutrinos, ~1e-10 effect on electron and muon (muon check safe). Frozen and the same everywhere. Registered as SEA-P13. Open: what sets the
+0.012 eV; what froze it.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
