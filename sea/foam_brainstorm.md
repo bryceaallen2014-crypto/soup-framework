@@ -39,7 +39,7 @@ Order: 3D | bulk | 2D | 1D | 2D | bulk | 3D.
  + Passes the symmetry rule: along a line there is only "along". No turning, so no hand, no twist, no spin. A line without an arrow is its own mirror image.
  + It is S64's THREAD: the link between the two 2D layers is made of lines. So option A (link) and "1D" are the same answer.
  + Relatives: "bit threads" (Freedman-Headrick 2016) picture entanglement between two regions as threads; several quantum-gravity approaches find spacetime acting two-dimensional (one space + one time)
-   at the smallest scale (Carlip, arXiv:1705.05417, 1909.11329).
+   at the smallest scale (Carlip, arXiv:0909.3329, 1705.05417).
  + Twist: +1 on our side and -1 on the far side must cancel at the centre, and a bare line cannot hold twist. Consistent. Then S62's ribbons gain their width only on leaving the centre.
  - NOT one line: a single line meets a sheet at one point. It must be a BUNDLE, one thread per 2D cell, side by side with no sideways relation at the centre. "1D" = made of lines, not a line-shaped place.
  - Why stop at 1? 0D (a point, no along) would also be symmetric. 1D is the lowest that can still JOIN two sides.
