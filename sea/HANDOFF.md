@@ -163,6 +163,8 @@ Found: SEA-P12 vs SEA-P1b tension (octet + leptoquark -> tiny Majorana neutrino 
 with a very heavy octet or new content. OPEN DECISION: (a) nearly-Dirac neutrinos, keep P12 (recommended) or (b) partner octet, retire P12.
 43. 26 Dec (21:07): user took fix (a) nearly-Dirac. Matter-excess check: CONDITIONAL (sea/washout_result.md) - over-makes matter unless the glow started below ~1e5 GeV.
 (a) is therefore PROVISIONAL; no note added to P1b yet. Also: S10b's twist cannot rotate the CMB enough (260x short). OPEN: repair S10b first, then settle (a)/(b).
+44. 26 Dec (21:27): user: the bulk FEEDS the twist. S10c PROPOSED (locked spin + steady push; sea/fedtwist_brainstorm.md). Repairs the CMB rotation (one new input); does NOT
+repair fix (a). OPEN: confirm S10c; why one hand; register the ratio-1 test; then (a) cool start / (a) slow twist / (b) exactly Dirac.
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:

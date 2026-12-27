@@ -457,6 +457,10 @@ electroweak era (making the matter) and past recombination (rotating the CMB, SE
 PROBLEM found 26 Dec (washout_result.md): with a fixed lock the twist turns only ~2e-5 rad after recombination, ~260x too little for the measured CMB rotation.
 One turning cannot do both jobs as written; SEA-P5's sign link needs a new mechanism. S10b stays CONFIRMED for the matter excess only, pending the user.
 
+## S10c. The bulk also pushes (user 26 Dec 21:27 chose 'fed'; PROPOSED)
+The locked first spin fades and makes the matter; a gentle steady push from the bulk, same hand, turns the twist late and rotates the CMB. Two inputs, sizes not
+predicted. Test: reionisation-era light rotated as much as recombination light (ratio 1); a proportional feed gives ratio 0. sea/fedtwist_brainstorm.md.
+
 ## S11. Three generations as three corners; Koide 2/3 as a 2D/3D balance (reading B confirmed 19:41; S11 CONFIRMED 20:00)
 Generations = one knot pattern settling at one of three corners of a three-fold cycle (the three internal directions, S0a).
 Koide's relation for charged leptons, Q = 2/3 to 1e-5, holds for ANY phase iff the square-root masses split EQUALLY between a
