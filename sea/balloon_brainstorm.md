@@ -18,3 +18,14 @@ the burst at 1e14 - 4e15 GeV (relief speed 0.1c - c). One input for one number: 
    So S63 wants EXACTLY DIRAC neutrinos = fix (b), P12 retired.
 ## Next test
 Simulate stretching skin + random weak points + relief waves: is the count per patch really ~1, or strongly dependent on the skin (spread of weak points)?
+
+## Correction by the user (26 Dec 22:29): not a perfect balloon - more like bubbles coming out of boiling molasses (S63a, PROPOSED)
+What changes against the bursting skin:
+ 1. WEAK SPOTS are flickers of the boiling bulk (S39), not built-in flaws. That answers "what makes a spot weak".
+ 2. EVENNESS is no longer free. Boiling starts when a flicker beats the barrier; the usual estimate gives barrier S ~ 37-59 and a sharp start, so ~2e3 - 2e5 bubbles per patch.
+    Burst temperature then 2e13 - 7e13 GeV for fast relief (0.58c); lower in proportion if relief is slower (sea/code/boil.py). Two unknowns -> one (relief speed) + a mild one (k).
+ 3. BUBBLES CAN HEAL. Molasses closes behind a bubble. Without a locked twist it seals = ghost (S36); with one the hole cannot close = knot (S54). One process, both outcomes.
+ 4. SELF-LIMITING still holds: the simulation's result does not depend on relief speed, only on the stretching (heating) slowing down.
+ 5. ONE HAND looks more natural: thick fluid drags its neighbours, so bubbles rising through a slow swirl all pick up that swirl. Idea only, not shown.
+Tension: S4c / S25 say knots move through the medium with NO drag. So it must be thick only while hot and flow freely once settled (helium does this on turning superfluid; S13 condensate).
+If hands were mixed so that 99% cancel, the burst must be ~5x hotter: a partial bias is allowed, so perfect sameness is not required.

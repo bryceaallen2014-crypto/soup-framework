@@ -1341,6 +1341,9 @@ Motor for S10f (same message, CONFIRMED): the cost of translating bulk informati
 S63 TEST 26 Dec (skinburst_result.md): PARTLY. Relief does stop further openings, if the stretching is slowing down; the count per patch depends on how even the skin is
 (0.01 - 15,000), so the burst temperature is only known to 4e13 - 4e15 GeV (relief at 0.58c).
 
+S63a (user 26 Dec 22:29; PROPOSED): not a clean balloon but bubbles from boiling molasses. Weak spots = flickers of the boiling bulk (S39); bubbles without a locked twist heal shut
+(ghosts), twisted ones stay open (knots). Fixes the skin's evenness (~2e3 - 2e5 bubbles per patch); burst at 2e13 - 7e13 GeV if relief is fast. Must turn frictionless on cooling (S25).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
