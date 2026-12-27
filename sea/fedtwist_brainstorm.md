@@ -14,3 +14,12 @@ Ratio 1 is NOT unique to F1 (any late rotation gives it, Gyre's late slip includ
 Does it repair fix (a)? NO. F1 leaves the early history unchanged; F2 helps slightly (share of P12 points safe from a 1e5 GeV start 65% -> 76-86%; from 1e8 GeV still 0).
 S10c (PROPOSED, = F1): the transition locks the first spin, which fades and makes the matter; the bulk's steady push, with the same hand, turns the twist late and
 rotates the CMB. Restores SEA-P5's sign link ONLY IF push and lock share one hand - to be argued, not shown.
+
+## User picture (26 Dec 21:41): the push is like time-dilated spaghettification during the crossing into 3D; "what looks normal might not be how the process is"
+Reading (PROPOSED, S10d, rival to S10c): there is no separate push. ONE thread is stretched as it crosses from the bulk into 3D; on our clock the crossing is slowed.
+ + Shared hand comes free: stretching keeps the number and hand of the twists, so early and late turning must agree (SEA-P5's sign link).
+ + Fits S47 (horizon sweeping down the stem) and the Dec 8 throat idea.
+ - Size: our-clock rate must fall as t^-q with q = 1.44 (c = 1) or 1.32 (c = alpha/2pi) (sea/code/stretchtwist.py). Fixed-size horizon dilation fades
+   EXPONENTIALLY, far too fast; a horizon that grows with time could give a power, but q is not derived.
+ - Too-much-matter problem unchanged (early bias still grows steeply).
+TEST vs S10c: reionisation-era light gets ~3-6% of the rotation (S10d) against 99.8% (S10c).
