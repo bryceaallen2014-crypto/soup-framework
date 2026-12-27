@@ -1354,6 +1354,10 @@ S63c (user 26 Dec 22:47; PROPOSED): the bulk differs in TIME and ORIENTATION. Le
 sits, so it is the same everywhere without any signal. Would also give the weak force its left hand (S62 gap). Matter over antimatter still needs one more step. onepot_result.md.
 RULE for the bulk: no usable signal today; energy and n balance over bulk + surface; every extra power listed with its size.
 
+## S64. One thread through the bulk (user 26 Dec 22:52; PROPOSED)
+Up through our surface = matter, down = antimatter; returns run through the bulk to a far side, so no equal amount of antimatter here. 2D = raw possibility, bulk = possibility with shape, 3D =
+one outcome. S63c's flip must be end for end along the stem (a mirror flip alone does not make antimatter). Requires a far side holding the opposite excess. sea/onethread_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

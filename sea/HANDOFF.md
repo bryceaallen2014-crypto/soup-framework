@@ -183,6 +183,8 @@ OPEN: retire P12 + fix (b); register S10f's 30%; summary doc and whiteboard are 
 53. 26 Dec (22:44): user: the swirl is the boiling. S63b PROPOSED. OPEN: is the bulk one connected pot (needed for one hand everywhere)?
 54. 26 Dec (22:47): one pot CONFIRMED; copying test CONDITIONAL (sea/onepot_result.md). User: bulk differs in time and orientation -> S63c PROPOSED (hand = which way up the surface sits).
 NEXT: does turning a knot over in the bulk turn matter into antimatter? (check C, P, T on paper). Then 30% registration, P12.
+55. 26 Dec (22:52): user: one thread through the bulk -> S64 PROPOSED (sea/onethread_brainstorm.md). Flip check PASSES if "turned over" = end for end. Requires a far side. OPEN: what the far side
+is (2D root or mirrored surface) and whether it could be detected.
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
