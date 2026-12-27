@@ -159,6 +159,8 @@ S58 charged leptons only; S59, S60 stay proposed; S61 changed (gluon and fractio
 (sea/creasespin_result.md) - one half flip per tip, put in by hand; its source must be shared by leptons and quarks (bulk or cap).
 41. 26 Dec (20:14): user chose the BULK as the source of the flip. S62 PROPOSED (ends flip, ripples don't; n = 3(B - L)); sea/flip_brainstorm.md.
 Found: SEA-P12 vs SEA-P1b tension (octet + leptoquark -> tiny Majorana neutrino mass). OPEN DECISIONS: confirm S62; choose fix (a)/(b)/(c).
+42. 26 Dec (20:54): S62 CONFIRMED. Octet-partner test: MOVED (sea/octetpartner_result.md) - a partner octet breaks P12 at its registered masses; works only
+with a very heavy octet or new content. OPEN DECISION: (a) nearly-Dirac neutrinos, keep P12 (recommended) or (b) partner octet, retire P12.
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
