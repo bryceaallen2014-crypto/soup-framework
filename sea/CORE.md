@@ -1347,6 +1347,9 @@ S63a (user 26 Dec 22:29; CONFIRMED 22:31): not a clean balloon but bubbles from 
 One hand (swirl_result.md, 26 Dec): bubbles rising along the stem through a slow turn round the stem share a hand. ~1 radian per expansion time is enough for a burst at 1e13 - 1e15 GeV.
 The turn must be inherited from the flash (S10a); the opposite twist goes into the bulk. S10b's fast first spin is no longer needed for matter.
 
+S63b (user 26 Dec 22:44; PROPOSED): the swirl IS the boiling. Its rate (30 - 150 x expansion) fixes the swirl; the first bubble picks a hand and the boiling copies it, through the bulk as one
+connected pot. Leaves relief speed as the main unknown. swirl_result.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

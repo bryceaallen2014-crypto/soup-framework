@@ -14,3 +14,14 @@ Costs:
  - Swirl rate, relief speed and burst temperature: three unknowns, one number. No prediction.
  - The swirl must be even over the sky (else matter and light would be uneven differently, tightly limited): fine if inherited from one wall.
 Verdict: S63/S63a SURVIVE. A simulation would only repeat item 2, so none is proposed.
+
+## User (26 Dec 22:44): the swirl IS the boiling (S63b, PROPOSED)
+ + Strength is no longer a free number: the swirl turns at the boiling's own rate, 30 - 150 turns-worth (rad) per expansion time. Then burst = 1e14 - 4e14 GeV (relief 0.58c), 2e13 - 8e13 (0.1c),
+   4e12 - 1e13 (0.01c). Three unknowns -> one main one (relief speed). Standard thermal estimate, k = 1 - 3.
+ - Boiling by itself has no preferred hand: ordinary convection makes left and right swirls equally.
+ + But a stirred pot can COPY a hand: stirred sodium chlorate crystallises all-left or all-right, chosen by chance, though unstirred it gives both (Kondepudi 1990; Viedma 2005 for a mixed
+   start). S10a's cascade is the same idea: first bubble picks, the boiling copies. If copying is complete (no cancelling), the burst drops to 2e13 - 7e13 GeV at 0.58c.
+ - REACH: on our surface copying covers only ~3 m (today's size). It must spread through the BULK, as one connected pot, faster than light crosses our surface (early bulk shortcuts,
+   Chung-Freese; must be closed today, GW170817), or the first bubble must have been blown up first (S10's single wall).
+ + If the bulk still boils with that hand, the same boiling is S10f's motor: one process for swirl, bubbles and stirring.
+OPEN: is the bulk one pot? Can a copied hand win over a whole pot before the burst ends?
