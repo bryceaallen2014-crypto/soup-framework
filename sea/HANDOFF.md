@@ -193,6 +193,8 @@ is (2D root or mirrored surface) and whether it could be detected.
 61. 26 Dec (23:11): user: visual cortex -> S67 PROPOSED (sea/cortex_brainstorm.md). Next testable step: list all faults of a six-fold marked sheet and compare with the known particles (pre-declare rules first).
 62. 26 Dec (23:12): fault count PARTLY (sea/faultcount_result.md). Charge = turn +- 1/2. OPEN: what tells a proton from a positron; where the +-1/2 step and the three families come from.
 63. 26 Dec (23:16): user: the cortex picture lacks something of the bulk -> S68 PROPOSED (rooted threads vs bulk creases; repairs T3, T4). OPEN: do creases mirror to the far side? (S63 needs B - L not 0)
+64. 26 Dec (23:17): S68 CONFIRMED with dents on both sides; checks hold (sea/depth_label.md). Threads cannot flip because the centre is 1D -> exactly Dirac. This decides fix (a)/(b): P12's single octet
+clashes; P12 needs retiring (user's yes still needed). Candidate prediction: no neutron-antineutron oscillation.
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
