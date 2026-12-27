@@ -190,6 +190,7 @@ is (2D root or mirrored surface) and whether it could be detected.
 58. 26 Dec (23:05): user: touching bubbles, contact in depth = the mirror -> S66 PROPOSED (sea/foam_brainstorm.md). OPEN: what "2D" then means; which two bubbles.
 59. 26 Dec (23:09): user: something between two 2D layers, perfect symmetry -> S66a PROPOSED. OPEN: what X is (link / balance point / nothing); a link loosens "locked twins".
 60. 26 Dec (23:10): user: centre 1D? -> S66b PROPOSED (bundle of threads = the link). Next: do LINKED (not locked) twins pass the limits?
+61. 26 Dec (23:11): user: visual cortex -> S67 PROPOSED (sea/cortex_brainstorm.md). Next testable step: list all faults of a six-fold marked sheet and compare with the known particles (pre-declare rules first).
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:

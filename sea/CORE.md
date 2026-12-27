@@ -1375,6 +1375,10 @@ S66a (user 26 Dec 23:09; PROPOSED): perfectly symmetrical order 3D | bulk | 2D |
 S66b (user 26 Dec 23:10; PROPOSED): the centre is 1D: a bundle of bare threads (S64), one per 2D cell. No turning is possible on a line, so it is its own mirror image; twist cancels there. It is the lowest
 dimension that can still join two sides. sea/foam_brainstorm.md.
 
+## S67. Think like the visual cortex (user 26 Dec 23:11; PROPOSED)
+Retina (2D) | optic nerve (1D bundle) | cortex (2D) has S66b's order. Ideas: depth = difference between the two 2D layers; a thread leaves an arrowless mark on the 2D layer, and faults in a field of such marks turn by
+1/p: halves (flip) for lines, thirds (creases) for three-armed marks. Needs a fault-by-fault count against the known particles. sea/cortex_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
