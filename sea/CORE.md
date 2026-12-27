@@ -1369,6 +1369,9 @@ Clashes with S17 (black hole = shaft to a child universe) unless one is changed.
 Bubbles stack like foam; the wall two of them share is our 3D space, touching in depth, so contact is everywhere. One wall, two faces: explains the two-way mirror and why twins are locked. Equal pressure
 gives a flat wall. Eases S17 vs S65 (horizon = new wall). Problem: the wall's middle is not 2D. sea/foam_brainstorm.md.
 
+S66a (user 26 Dec 23:09; PROPOSED): perfectly symmetrical order 3D | bulk | 2D | X | 2D | bulk | 3D. X must be its own mirror image: no hand, charge, count or arrow of time. Leading candidate: a link
+(entanglement of the two 2D layers), not a substance. 2D = the two skins. sea/foam_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

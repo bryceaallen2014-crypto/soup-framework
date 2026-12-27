@@ -20,3 +20,16 @@ Problems
  e. In 3D slices the contact is a wall, not points. "Points" would be the first moments of touching.
 TEST: curvature. Equal pressures -> flat; unequal -> the wall bulges like part of a ball = POSITIVE curvature. Data: DESI + CMB 10^3 Omega_K = 2.1 +- 1.1 (arXiv:2607.27410), i.e. flat within 2 sigma, with
 a weak hint of NEGATIVE curvature. If that hint hardens (> 5 sigma) the simple soap-film version is in trouble. This is static foam intuition, not a solution of Einstein's equations.
+
+## User (26 Dec 23:09): there is probably something BETWEEN two 2D layers; the order is perfectly symmetrical (S66a, PROPOSED)
+Order:  our 3D | bulk | 2D | X | 2D | bulk | far 3D.   This is how a real soap film is built too: air | skin | water | skin | air. So 2D = the two SKINS, one per side, not the middle.
+RULE FROM SYMMETRY: X is its own mirror image. So X has no hand, no charge, n = 0, no before/after of its own. That excludes any ordinary matter, and any arrow of time, at the centre.
+Candidates for X
+ A. A LINK, not a thing: the two 2D layers are entangled. Established relative: the "thermofield double" (Maldacena 2001; ER = EPR 2013): two boundary layers, each with its own bulk, in one shared state; one
+    side is the CPT mirror (= antimatter mirror) of the other; the connection cannot carry signals.
+    + mirror + antimatter + no leaks + "no usable signal" rule all come together. + Each half alone looks HOT although the whole is one cold, pure state: a reason for a hot start with zero total.
+    + Removes the "2D middle is really 3D" problem: 2D is then the information layer of each side (holography), not a slab of the wall.
+    - Changes LOCKED twins: entangled twins share a birth and a record, but do not have to move together afterwards. - Worked out only for spaces curved the other way (anti-de Sitter), not ours.
+ B. A BALANCE POINT with substance: S14c's bridge valley (open twists, neither side). + already confirmed. - S14c is an energy axis; needs translating.
+ C. NOTHING: the skins simply touch. Then there is no "between".
+Leaning: A, with B as what the link looks like when pushed. Awaiting user.

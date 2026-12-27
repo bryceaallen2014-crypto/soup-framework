@@ -188,6 +188,7 @@ is (2D root or mirrored surface) and whether it could be detected.
 56. 26 Dec (22:54): user: 2D = middle of a two-way mirror -> S64a PROPOSED. OPEN: twins locked face to face, or gravity blocked at the middle? Relative: Boyle-Finn-Turok 2018.
 57. 26 Dec (22:59): S64a CONFIRMED (locked twins). S65 PROPOSED (dark energy = mirror tension, dark matter = small mirror horizons; sea/mirror_tests.md). OPEN: S17 shaft vs mirror with no inside.
 58. 26 Dec (23:05): user: touching bubbles, contact in depth = the mirror -> S66 PROPOSED (sea/foam_brainstorm.md). OPEN: what "2D" then means; which two bubbles.
+59. 26 Dec (23:09): user: something between two 2D layers, perfect symmetry -> S66a PROPOSED. OPEN: what X is (link / balance point / nothing); a link loosens "locked twins".
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
