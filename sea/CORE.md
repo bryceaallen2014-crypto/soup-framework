@@ -1382,6 +1382,10 @@ Retina (2D) | optic nerve (1D bundle) | cortex (2D) has S66b's order. Ideas: dep
 S67 TEST 26 Dec (faultcount_result.md): PARTLY. A six-fold marked layer gives exactly one family with the right charges via CHARGE = TURN +- 1/2 (quark 1/6, lepton -1/2). Fails: leptons should split (repair:
 trench cost), and a proton looks the same as a positron (no protection against proton decay).
 
+## S68. The missing label is depth: where a fault is rooted (user 26 Dec 23:16; PROPOSED)
+Leptons are threads rooted in the 2D layer; quarks are creases of the bulk, never rooted (S60). This separates proton from positron and forbids proton decay short of punching through the bulk (H1). Whole turns
+dissolve in depth, so only fractions survive. Open: do quark creases have mirror twins? sea/depth_label.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
