@@ -86,3 +86,11 @@ S11 / SEA-T7 remain the original basis of SEA-P6.
 ## Addendum 26 Dec 2026 (00:05 CT) - SEA-P13 registered (sea/s59_predictions_2026-12-26.md, SHA-256 7bfdb70e743ee966a45e6ced4f5aac2880e4946419fb4a34233feeecd2df0438)
 SEA-P13: frozen diagonal ripple -> delta_CP 90/270 deg, sin^2 theta23 0.500, sin^2 theta12 0.318. Status: ALIVE but under pressure (theta12 2.3
 sigma, theta23 1.8 sigma off). First decider: JUNO's theta12 (expected final precision ~0.5%).
+
+## Addendum 26 Dec 2026 (23:25 CT) - SEA-P12 RETIRED by the user (23:21); SEA-P14 and SEA-P15 registered
+SEA-P12 is WITHDRAWN BY US, not killed by data; its registered file and hash are unchanged. Reasons: (1) its single colour octet has a Majorana-type mass and with the leptoquark makes neutrinos slightly Majorana, which
+the picture now forbids (S66b, S68); (2) after a burst at >= 1e13 GeV its lepton-number-changing reactions would erase the matter (sea/balloon_brainstorm.md). Cost, stated plainly: this removes the framework's
+most testable collider prediction before it was tested. If a detector-stable colour octet is ever found, the present picture is wrong and P12 was right to be made.
+NO REPLACEMENT is registered. Forces meeting at the grain still needs extra particles; candidates with a paired octet exist (sea/octetpartner_result.md) but each has an adjustable mass. S38 (band ghosts) and S61 lose P12's support.
+SEA-P14 (reionisation share 0.30, range 0.25-0.34): ALIVE, no data. SEA-P15 (no neutron-antineutron oscillation): ALIVE.
+File sea/s10f_s68_predictions_2026-12-26.md, SHA-256 21019e967ba15112f35796523b19cb7d6ba43ce42b032ce691ea7b341ce20e4a

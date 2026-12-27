@@ -1387,6 +1387,8 @@ Leptons are threads rooted in the 2D layer; quarks are creases of the bulk, neve
 dissolve in depth, so only fractions survive. Creases show on both sides (+1/6 here, -1/6 there), so
 S63 and S64a survive for quarks too. Threads cannot flip (nothing turns on a 1D centre) -> neutrinos exactly Dirac. Dents could pop (n -> anti-n) but S63 needs that to cost > ~6e13 GeV. sea/depth_label.md.
 
+NOTE 26 Dec 23:21 (user): SEA-P12 RETIRED (withdrawn, not killed). Neutrinos exactly Dirac = fix (b). S38's particle content needs a paired octet; S61 loses its P12 support. SEA-P14, SEA-P15 registered.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

@@ -195,20 +195,22 @@ is (2D root or mirrored surface) and whether it could be detected.
 63. 26 Dec (23:16): user: the cortex picture lacks something of the bulk -> S68 PROPOSED (rooted threads vs bulk creases; repairs T3, T4). OPEN: do creases mirror to the far side? (S63 needs B - L not 0)
 64. 26 Dec (23:17): S68 CONFIRMED with dents on both sides; checks hold (sea/depth_label.md). Threads cannot flip because the centre is 1D -> exactly Dirac. This decides fix (a)/(b): P12's single octet
 clashes; P12 needs retiring (user's yes still needed). Candidate prediction: no neutron-antineutron oscillation.
-## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
-Open items, in suggested order:
- 1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
-    S55d/S58/S59 quark parts are replaced by S60; S58 gives neutrinos 2/3 but S59 says they do not circulate (SEA-P6 and SEA-P11 equal rivals).
- 2. Spin check on S60: can a third-of-a-turn crease have spin 1/2 and obey exclusion? Post the rules first.
- 3. S59: what sets the 0.012 eV ripple; why the electron gets the zero.
- 4. Koide angle (loop twist 0.667 rad): still an input. Do not revive 1/3 or the doubling (both failed).
- 5. S54 balance: is the resting depth stable? Does pinching at the grain give one drop size?
- 6. Bench: SEA-T14 contact-charging test is pre-declared (sea/contactcharge_predeclared.md) - needs a build plan; optional gamma demo.
- 7. User to stamp with OpenTimestamps: sea/s59_predictions_2026-12-26.md (SEA-P13), sea/s47b_predictions_2026-12-21.md (SEA-P11),
-    sea/s38_predictions_2026-12-22.md (SEA-P12); optionally sea/contactcharge_predeclared.md.
- 8. Optional: S50, S52 formally; bring the whiteboard map and summary doc up to S61.
-Standing: 1/alpha_U ~ 33 is an input for now; dark energy = constant boundary tension (size open; SEA-P6 and SEA-P11 are equal
-rivals again since 26 Dec); coil rig ON HOLD (non-distinctive).
+65. 26 Dec (23:21): SEA-P12 RETIRED; SEA-P14 (30%) and SEA-P15 (no n-nbar) REGISTERED (sea/s10f_s68_predictions_2026-12-26.md).
+## START HERE NEXT (updated 26 Dec 2026, 23:25)
+THE PICTURE NOW, in one line: 3D | bulk | 2D | 1D threads | 2D | bulk | 3D, a wall between two bubbles; leptons = threads rooted in 2D, quarks = dents of the bulk seen on both sides; matter made once by a boiling
+burst; knots keep stirring the twist, which rotates the CMB.
+CONFIRMED tonight: S55d (leptons only), S56 (picture), S10f, S62, S63, S63a, S64a, S68; one connected pot (S63b).
+WAITING for the user's yes: S63c (hand = which way up), S64 (one thread), S65 (dark energy / dark matter = mirror), S66, S66a, S66b (wall, order, 1D centre), S67 (faults; charge = turn +- 1/2).
+Open, in suggested order:
+ 1. Review the waiting claims. Note: S68's "no flips" and S63's one hand lean on S66b and S63c, which are not yet confirmed.
+ 2. Linked or locked twins? S64a was confirmed as LOCKED; S66a's centre is a LINK. Recheck the limits.
+ 3. Black mirrors vs merger ringdowns (arXiv:2508.13272): the nearest data test of the mirror. S17 (shaft) vs S65 (mirror) also needs settling.
+ 4. Where does the +-1/2 step in charge come from? Three families? Left-handedness?
+ 5. Replacement content for the forces meeting at the grain (paired octet).
+ 6. S59: what sets the 0.012 eV ripple; why the electron gets the zero. S60 spin: answered as INPUT, then S62.
+ 7. User to stamp with OpenTimestamps: s47b, s38, s59 and s10f_s68 prediction files.
+ 8. Whiteboard map and summary doc stop at S48. Bench test SEA-T14 still needs a build plan.
+Standing: 1/alpha_U ~ 33 an input; dark energy = constant boundary tension (size open); SEA-P6 and P11 equal rivals; S10b no longer needed for matter (user to confirm); coil rig ON HOLD.
 
 ## Method (carried over from Gyre)
 Brainstorm on paper first. When something becomes testable: pre-register (SHA-256 to code/soup_predictions_SHA256.txt), commit and
