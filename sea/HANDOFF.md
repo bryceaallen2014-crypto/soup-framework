@@ -178,6 +178,8 @@ fix (a) dies, fix (b) exactly Dirac wanted, P12 retired. OPEN: confirm S10f + S6
 50. 26 Dec (22:22): S10f and S63 CONFIRMED. Bursting-skin simulation: PARTLY (sea/skinburst_result.md): self-limiting yes, count per patch not fixed; needs slowing expansion.
 OPEN: why all openings share one hand; retire P12 + choose fix (b) (follows from S63, needs user's yes); register S10f's 30% reionisation share.
 51. 26 Dec (22:29): user: boiling molasses, not a balloon. S63a PROPOSED (sea/balloon_brainstorm.md). Next: does a thick swirling medium give all bubbles one hand?
+52. 26 Dec (22:31): S63a CONFIRMED. Swirl check: SURVIVES (sea/swirl_result.md) - slow turn round the stem, inherited from the flash; S10b superseded as matter source (user to confirm).
+OPEN: retire P12 + fix (b); register S10f's 30%; summary doc and whiteboard are behind (last at S48).
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
