@@ -1347,8 +1347,12 @@ S63a (user 26 Dec 22:29; CONFIRMED 22:31): not a clean balloon but bubbles from 
 One hand (swirl_result.md, 26 Dec): bubbles rising along the stem through a slow turn round the stem share a hand. ~1 radian per expansion time is enough for a burst at 1e13 - 1e15 GeV.
 The turn must be inherited from the flash (S10a); the opposite twist goes into the bulk. S10b's fast first spin is no longer needed for matter.
 
-S63b (user 26 Dec 22:44; PROPOSED): the swirl IS the boiling. Its rate (30 - 150 x expansion) fixes the swirl; the first bubble picks a hand and the boiling copies it, through the bulk as one
+S63b (user 26 Dec 22:44; one connected pot CONFIRMED 22:46; copying over time only CONDITIONAL, onepot_result.md): the swirl IS the boiling. Its rate (30 - 150 x expansion) fixes the swirl; the first bubble picks a hand and the boiling copies it, through the bulk as one
 connected pot. Leaves relief speed as the main unknown. swirl_result.md.
+
+S63c (user 26 Dec 22:47; PROPOSED): the bulk differs in TIME and ORIENTATION. Left and right are one thing turned over in the bulk; the hand is set on crossing, by which way up our surface
+sits, so it is the same everywhere without any signal. Would also give the weak force its left hand (S62 gap). Matter over antimatter still needs one more step. onepot_result.md.
+RULE for the bulk: no usable signal today; energy and n balance over bulk + surface; every extra power listed with its size.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).

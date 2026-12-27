@@ -181,6 +181,8 @@ OPEN: why all openings share one hand; retire P12 + choose fix (b) (follows from
 52. 26 Dec (22:31): S63a CONFIRMED. Swirl check: SURVIVES (sea/swirl_result.md) - slow turn round the stem, inherited from the flash; S10b superseded as matter source (user to confirm).
 OPEN: retire P12 + fix (b); register S10f's 30%; summary doc and whiteboard are behind (last at S48).
 53. 26 Dec (22:44): user: the swirl is the boiling. S63b PROPOSED. OPEN: is the bulk one connected pot (needed for one hand everywhere)?
+54. 26 Dec (22:47): one pot CONFIRMED; copying test CONDITIONAL (sea/onepot_result.md). User: bulk differs in time and orientation -> S63c PROPOSED (hand = which way up the surface sits).
+NEXT: does turning a knot over in the bulk turn matter into antimatter? (check C, P, T on paper). Then 30% registration, P12.
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
