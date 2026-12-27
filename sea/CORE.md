@@ -1338,6 +1338,9 @@ The first over-stretch opens the weakest points; relief from those spares the re
 burst at 1e14 - 4e15 GeV (an input). Would replace S10b as the source of matter. Needs one hand, the opposite share left in the bulk, and exactly Dirac neutrinos.
 Motor for S10f (same message, CONFIRMED): the cost of translating bulk information into 3D. sea/balloon_brainstorm.md.
 
+S63 TEST 26 Dec (skinburst_result.md): PARTLY. Relief does stop further openings, if the stretching is slowing down; the count per patch depends on how even the skin is
+(0.01 - 15,000), so the burst temperature is only known to 4e13 - 4e15 GeV (relief at 0.58c).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

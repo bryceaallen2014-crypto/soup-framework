@@ -175,6 +175,8 @@ the push size as an input, then the slower-first-spin test for fix (a).
 reionisation shares (99.8 / 30%); then the slower-first-spin test for fix (a).
 49. 26 Dec (22:16): user: translation cost powers S10f; matter amount = weak points in a balloon -> S63 PROPOSED (sea/balloon_brainstorm.md). If adopted: S10b not needed for matter,
 fix (a) dies, fix (b) exactly Dirac wanted, P12 retired. OPEN: confirm S10f + S63; simulate the bursting skin (pre-declare).
+50. 26 Dec (22:22): S10f and S63 CONFIRMED. Bursting-skin simulation: PARTLY (sea/skinburst_result.md): self-limiting yes, count per patch not fixed; needs slowing expansion.
+OPEN: why all openings share one hand; retire P12 + choose fix (b) (follows from S63, needs user's yes); register S10f's 30% reionisation share.
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
