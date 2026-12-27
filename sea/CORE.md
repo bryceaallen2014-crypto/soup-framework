@@ -1372,6 +1372,9 @@ gives a flat wall. Eases S17 vs S65 (horizon = new wall). Problem: the wall's mi
 S66a (user 26 Dec 23:09; PROPOSED): perfectly symmetrical order 3D | bulk | 2D | X | 2D | bulk | 3D. X must be its own mirror image: no hand, charge, count or arrow of time. Leading candidate: a link
 (entanglement of the two 2D layers), not a substance. 2D = the two skins. sea/foam_brainstorm.md.
 
+S66b (user 26 Dec 23:10; PROPOSED): the centre is 1D: a bundle of bare threads (S64), one per 2D cell. No turning is possible on a line, so it is its own mirror image; twist cancels there. It is the lowest
+dimension that can still join two sides. sea/foam_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
