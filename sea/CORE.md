@@ -464,7 +464,7 @@ predicted. Test: reionisation-era light rotated as much as recombination light (
 Cause (user 26 Dec 21:41-21:48; PROPOSED): stretching peaks at transition points, most at the surface. The constant boundary tension (S4j) pulls on a wound thread, and a pulled
 twisted rope turns. S10d (dilated fade) merges into this. Open: why the push is < 1e-14 of the tension; whether the first spin was already unwinding.
 
-## S10f. Every knot is a little blender (user 26 Dec 22:04; PROPOSED, rival cause for S10c's push)
+## S10f. Every knot is a little blender (user 26 Dec 22:04; CONFIRMED 22:22, with the translation cost as its motor; replaces S10c)
 Knots constantly fold in on themselves; that motion stirs the cosmic twist, with the matter hand. Push ~ knots per volume. Gives the shared direction for free; predicts that
 reionisation light carries 30% of the CMB rotation. Open: what powers it; size is an input. S10e (strobe) FAILED (lock_result.md). sea/fedtwist_brainstorm.md.
 
@@ -1333,10 +1333,10 @@ leptons); ripples without ends = light, gluons, W, Z, Higgs. Count n = 3(B - L):
 Postdiction (matter parity); one yes/no input about the bulk instead of one per particle. Handedness must come from the cap. Details and limits:
 sea/flip_brainstorm.md. Also there: SEA-P12's octet + leptoquark give neutrinos a tiny Majorana mass, in tension with SEA-P1b's wording.
 
-## S63. How much matter: weak points in an over-stretched balloon (user 26 Dec 22:16; PROPOSED)
+## S63. How much matter: weak points in an over-stretched balloon (user 26 Dec 22:16; CONFIRMED 22:22, subject to skinburst test)
 The first over-stretch opens the weakest points; relief from those spares the rest; later flow uses the same holes. Count set by stretching and skin together. Observed amount needs a
 burst at 1e14 - 4e15 GeV (an input). Would replace S10b as the source of matter. Needs one hand, the opposite share left in the bulk, and exactly Dirac neutrinos.
-Motor for S10f (same message, PROPOSED): the cost of translating bulk information into 3D. sea/balloon_brainstorm.md.
+Motor for S10f (same message, CONFIRMED): the cost of translating bulk information into 3D. sea/balloon_brainstorm.md.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
