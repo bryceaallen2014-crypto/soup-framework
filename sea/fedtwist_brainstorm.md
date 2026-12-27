@@ -35,3 +35,15 @@ Consequences (paper; not blind):
     between the two needed values (7e-86 at c = 1; 6e-83 at c = alpha/2pi) and fits at c = 0.017. Lever chosen after seeing the target: NOT counted.
 Reading (PROPOSED): S10d merges into S10c. Dilated stretching = the picture; surface tension on a wound thread = the cause of the push.
 Test is then S10c's: reionisation light rotated 99.8% as much as recombination light.
+
+## User idea (26 Dec 21:53): the pull is really very fast; the spin only LOOKS slow, like wings frozen by a camera's frame rate (S10e, PROPOSED)
+Translation: aliasing. If the twist only exists tick by tick (grain ticks, ~5.8e18 GeV) and advances a whole turn plus a sliver per tick, only the sliver shows. Real relatives:
+energies in a periodically driven system are defined only up to the drive frequency (Floquet); a driven Josephson junction LOCKS to whole turns per cycle (Shapiro steps).
+ + Answers "why is the push so tiny" in kind: small = mismatch, not a weak pull. The full boundary tension may act.
+ - Match needed: mismatch per tick 6e-25 at 130 GeV, 2e-63 to 2e-60 today. By chance: hopeless. So LOCKING is required, not optional.
+ - No in-between allowed: if the twist turned smoothly, light would record every turn (each turn rotates it by 2 pi c, not by a whole half-turn). Works only if ticks are real and
+   a whole turn within one tick is exactly nothing.
+ - Direction is not safe: strobed wheels can seem to run backwards. The shared hand must come from the lock, not from the true spin.
+ - Energy: a truly grain-fast twist would outweigh everything unless its whole-turn part does not weigh (cf. S15). ASSUMED.
+Maths: near a lock the visible part obeys the same equation as S10c (first mismatch fades as a^-3, then a slow leftover drift). So S10e changes the MEANING, not yet the predictions.
+Possible own test: if the lock holds, the late visible turn is less than one full turn, so c >= 4.9e-3 / 2 pi = 7.8e-4. alpha/2pi = 1.2e-3 passes (0.67 turn). Weak, one-sided.
