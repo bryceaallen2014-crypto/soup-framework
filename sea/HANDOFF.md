@@ -154,7 +154,10 @@ stamp with OpenTimestamps. Open: what sets the 0.012 eV push; why the electron g
 38. 26 Dec (00:20): quark side of S59 FAILED in the declared form (sea/quarkmix_result.md). Legs -> above 2/3, strands -> mixing; amounts are inputs.
 Open: why colour makes quark strands ~0.1-0.2 unequal and the legs unbalanced; what sets the 0.012 eV; why the electron gets the zero.
 39. 26 Dec (00:32): S60 (quarks = sharp valleys, third-of-a-turn creases in the bulk) and S61 (colour and charge = one twist) PROPOSED.
-## START HERE NEXT (updated 26 Dec 2026, 00:32)
+40. 26 Dec (20:06): review of S55d-S61 DONE (user accepted all): S55d confirmed for leptons only; S56 confirmed as a picture; S57 merged into S58;
+S58 charged leptons only; S59, S60 stay proposed; S61 changed (gluon and fractional-charge problems). Spin check on S60: INPUT
+(sea/creasespin_result.md) - one half flip per tip, put in by hand; its source must be shared by leptons and quarks (bulk or cap).
+## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
     S55d/S58/S59 quark parts are replaced by S60; S58 gives neutrinos 2/3 but S59 says they do not circulate (SEA-P6 and SEA-P11 equal rivals).

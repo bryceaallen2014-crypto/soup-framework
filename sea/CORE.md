@@ -1227,7 +1227,7 @@ Three problems with the circle reading and G1b, found on paper:
 Kept: charge = twist, whole twists, thirds with colour (S53b). Dropped: the radius formula, S53 points (1), (3), (4), and routes G1
 and G1b (CLOSED). 1/alpha_U ~ 33 stays an input.
 
-## S55d. Three strands with different physics at each stage (user 25 Dec 22:34-22:53; PROPOSED)
+## S55d. Three strands with different physics at each stage (user 25 Dec 22:34-22:53; CONFIRMED 26 Dec 20:06 for LEPTONS ONLY; quark part replaced by S60)
 Path to it: three stages as three stops on a loop (S55) FAILED the equal-stage check (loopstage_result.md); S55b = three strands at one
 depth; S55c = shape-changing thread / steady rhythm (one tick rate at every depth on our clock; mass = tick rate; two legs -> square root).
 S55d: three strands start in one 2D three-state cell (sets THREE), twist round each other through the bulk (sets the ANGLE), and surface side
@@ -1237,7 +1237,7 @@ Family loop twists (m_Z masses): leptons 0.663 (0.667 at rest), down 0.30, up 0.
 ropetwist_result.md. Open: what sets the twist; why the pattern is cleanest for masses at rest; muon -> electron + light check PASSED
 (muoncheck_result.md; strands must stay bundled above ~85 TeV), but the same symmetry forbids MIXING between partners = open failure.
 
-## S56. Particles are filled gaps in one uniform structure (user 25 Dec 23:09, 23:11; PROPOSED)
+## S56. Particles are filled gaps in one uniform structure (user 25 Dec 23:09, 23:11; CONFIRMED 26 Dec 20:06 as a PICTURE, no prediction)
 No separate particle-things: identical slots that can be filled ("dirt in the gaps of the pavement"); copies are identical because the slot is
 the same everywhere. The gap is the drop's mould (answers "why one drop size", S54). Reading B: the slots are not places in space (rows would
 give a preferred direction; T11) - every point sits behind the same stack of filters (2D, bulk, 3D), like diffraction through lenses.
@@ -1245,7 +1245,7 @@ Relatives: field quanta as filled modes; Levin-Wen string-nets (~2005, recalled,
 (1) + patterned beam (sqrt2 cos), mass = brightness; 2/3 <=> equal power; the electron sits near a dark band. Same formula, better meaning.
 Open: whole-number filling; collisions (the stack must react); electron/quark/photon gaps listed without extras.
 
-## S57. Cup and fluid from one reservoir (user 25 Dec 23:19, 23:23; PROPOSED)
+## S57. Cup and fluid from one reservoir (user 25 Dec 23:19, 23:23; MERGED INTO S58, 26 Dec 20:06)
 The host adjusts to what comes through, like a pupil; shape and weight are cup (steady) and fluid (patterned) together; both come from the
 same connected reservoir and we see what passes the crack. If the grip ~ (cup power) x (fluid power) at fixed total, it is strongest at 50/50 =
 Koide 2/3 (compare Koide's own Higgs-potential route; recalled, not re-read). A settled particle has finished adjusting -> pattern cleanest at rest.
@@ -1254,7 +1254,7 @@ deflected = fluid is ASSUMED. Same source alone would give 1:2 (one steady mode,
 the simplest adjustment gives 0 or a half turn. "Black yet loses nothing" TESTED: possible, and it
 forces the three-wave cycle, but it does NOT give 50/50 (sea/blackcrack_result.md).
 
-## S58. A thread folded over a wall: why 2/3 (user 25 Dec 23:31; PROPOSED, recorded 23:36)
+## S58. A thread folded over a wall: why 2/3 (user 25 Dec 23:31; PROPOSED; narrowed 26 Dec 20:06 to CHARGED LEPTONS only)
 Picture (user): a string with equal weights at both ends, folded over a wall; the load at the fold is the whole weight wherever the weights hang.
 Reading: wall = cup (steady part), two hanging legs = fluid (S57), each leg a one-way roundabout of the three strands (blackcrack_result.md) in
 OPPOSITE directions. Rules: (1) the wall carries both legs, cup power = leg 1 + leg 2; (2) equal legs, half each; (3) what shows is the sum of the
@@ -1265,6 +1265,9 @@ Quarks: unequal legs -> the wall carries less than the full weight, 4 p1 p2/(p1 
 amounts are not predicted.
 Consequence: colourless particles balance, neutrinos included -> SEA-P6 preferred over SEA-P11 (user 23:35). The neutrino solution needs one
 negative root (the wave passes through the dark band); S58 allows it but does not say why neutrinos and not charged leptons.
+
+Update 26 Dec 20:06 (user): S58 no longer covers neutrinos (S59: they do not circulate), so SEA-P6 loses its S58 support; P6 stays registered.
+The quark reading (unequal legs) is replaced by S60.
 
 ## S59. Twist makes a wave circulate (from the mixing review, 25 Dec 23:56; PROPOSED, recorded 26 Dec 00:01)
 Charge = twist (S53). Charged particles: the wave runs round all three strands (three waves, blackcrack_result.md). Neutrinos have no twist:
@@ -1296,12 +1299,19 @@ functional) - sharp valleys, each a third-of-a-turn crease in the three-state bu
 Open: spin 1/2 and exclusion for a crease (could rule S60 out); masses; mixing; how a bulk-only charge is felt at the surface.
 Replaces: quarks as circulating strands (S55d, S58, S59 quark parts; quarkmix_result.md) and the snagged-thread version (chat only).
 
+SPIN CHECK 26 Dec (creasespin_result.md): INPUT. Colour cannot supply spin 1/2 in any form; S18's closing rule does not reach a crease. One half flip
+per crease TIP is needed, by hand; with it the proton and Delta++ come out right, without it there is no proton.
+
 ## S61. Colour and electric charge are two faces of one twist (user 26 Dec 00:27; PROPOSED, recorded 00:32)
 Whole turns reach the surface = electric charge; leftover thirds stay in the bulk = colour. Quark valleys show the inside because they never
 close. Builds on S4b (EM on top grading to strong below) and S53b (charge mod 1 follows colour). Electrons: complete turn, no colour.
 Counting: three creases blend in 3 x 3 = 9 ways = 1 (all together, part of electric charge, not all of it) + 8 (rearrangements = gluons).
 Open: why gluons act on each other but light does not (blending depends on order; not shown); full SU(3) from three creases is assumed.
 Tied to SEA-P12 (all forces equal at the grain): if P12 fails, S61 is in trouble.
+
+CHANGED 26 Dec 20:06 (user accepted): two problems. (1) Gluons have no leftover thirds yet carry colour, so thirds give only the grouping in threes.
+(2) Fractional charge IS felt at the surface (electron-proton scattering), so "only whole turns reach the surface" is wrong as written.
+Candidate repair, PROPOSED: thirds = grouping only; colour = which way the crease points among the three states; fractional charge needs its own rule.
 
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
