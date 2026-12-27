@@ -47,3 +47,15 @@ energies in a periodically driven system are defined only up to the drive freque
  - Energy: a truly grain-fast twist would outweigh everything unless its whole-turn part does not weigh (cf. S15). ASSUMED.
 Maths: near a lock the visible part obeys the same equation as S10c (first mismatch fades as a^-3, then a slow leftover drift). So S10e changes the MEANING, not yet the predictions.
 Possible own test: if the lock holds, the late visible turn is less than one full turn, so c >= 4.9e-3 / 2 pi = 7.8e-4. alpha/2pi = 1.2e-3 passes (0.67 turn). Weak, one-sided.
+
+## User picture (26 Dec 22:04): a knot constantly folds in on itself like the vortex in a blender; the "push" is that steady motion, information constantly updating (S10f, PROPOSED)
+(4th variant for the CMB rotation, past the METHOD budget of 3; user-led, allowed because it answers two open questions - no further variants after this one.)
+Relatives: vortex rings / hopfions turn themselves inside out while keeping their hand; in superfluids a steady flow of vortices IS a steady push (Josephson-Anderson relation).
+Reading: every knot stirs the cosmic twist a little, always with its own hand; antiknots stir the other way. Net push ~ number of leftover knots per volume ~ a^-3.
+ + SAME DIRECTION for free: the push exists because matter won, so its sense follows the matter hand. SEA-P5's sign link gets a mechanism (which hand gives beta > 0: not derived).
+ + Push fades by itself as knots thin out; no separate boundary pull needed. Size still an input: 3e-19 to 6e-16 GeV of nudge per nucleon.
+ + Own prediction: reionisation light carries 30% of the rotation (S10c 99.8%, S10d 3-6%). z = 2 radio sources 13%. (sea/code/foldpush.py)
+ + Safe: extra force between masses < 3e-15 of gravity, metal-to-metal difference ~1e-18 at most (MICROSCOPE ~3e-15); energy given up < 2e-15 of a knot's mass over cosmic age.
+ - MOTOR: a blender needs power. A settled knot in its lowest state can circulate for ever but cannot push for ever for free. The bulk must resupply it ("information updating"): ASSUMED.
+ - Clumping of matter would make the rotation slightly uneven over the sky: not computed.
+ - Too-much-matter problem unchanged.

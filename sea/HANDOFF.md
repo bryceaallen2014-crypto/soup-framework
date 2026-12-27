@@ -171,6 +171,8 @@ confirmation of S10c in this form. OPEN: first spin winding or unwinding; why th
 the twist to the grain tick, and what leftover drift and direction remain? S10c still awaiting confirmation.
 47. 26 Dec (21:55): S10e FAILED on paper (sea/lock_result.md): a lock that holds the full pull freezes the twist before the CMB; variant budget (3) used. Recommended: confirm S10c with
 the push size as an input, then the slower-first-spin test for fix (a).
+48. 26 Dec (22:04): user: knots fold like a blender vortex. S10f PROPOSED (30% prediction, shared hand for free, needs a motor). OPEN: choose S10f or S10c; register the
+reionisation shares (99.8 / 30%); then the slower-first-spin test for fix (a).
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:

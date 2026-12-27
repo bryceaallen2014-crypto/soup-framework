@@ -464,6 +464,10 @@ predicted. Test: reionisation-era light rotated as much as recombination light (
 Cause (user 26 Dec 21:41-21:48; PROPOSED): stretching peaks at transition points, most at the surface. The constant boundary tension (S4j) pulls on a wound thread, and a pulled
 twisted rope turns. S10d (dilated fade) merges into this. Open: why the push is < 1e-14 of the tension; whether the first spin was already unwinding.
 
+## S10f. Every knot is a little blender (user 26 Dec 22:04; PROPOSED, rival cause for S10c's push)
+Knots constantly fold in on themselves; that motion stirs the cosmic twist, with the matter hand. Push ~ knots per volume. Gives the shared direction for free; predicts that
+reionisation light carries 30% of the CMB rotation. Open: what powers it; size is an input. S10e (strobe) FAILED (lock_result.md). sea/fedtwist_brainstorm.md.
+
 ## S11. Three generations as three corners; Koide 2/3 as a 2D/3D balance (reading B confirmed 19:41; S11 CONFIRMED 20:00)
 Generations = one knot pattern settling at one of three corners of a three-fold cycle (the three internal directions, S0a).
 Koide's relation for charged leptons, Q = 2/3 to 1e-5, holds for ANY phase iff the square-root masses split EQUALLY between a
