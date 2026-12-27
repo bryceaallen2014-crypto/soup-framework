@@ -1358,6 +1358,9 @@ RULE for the bulk: no usable signal today; energy and n balance over bulk + surf
 Up through our surface = matter, down = antimatter; returns run through the bulk to a far side, so no equal amount of antimatter here. 2D = raw possibility, bulk = possibility with shape, 3D =
 one outcome. S63c's flip must be end for end along the stem (a mirror flip alone does not make antimatter). Requires a far side holding the opposite excess. sea/onethread_brainstorm.md.
 
+S64a (user 26 Dec 22:54; PROPOSED): 2D is the middle of a two-way mirror; one straight thread is matter on our side and antimatter on the far side. Extends S14c. An independent, equally hot far
+side sharing our gravity is RULED OUT (N_eff +6.1 vs < 0.107); left: gravity stops at the middle, or twins locked face to face. Leak limit 9e29 yr. sea/onethread_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
