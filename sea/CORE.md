@@ -1365,6 +1365,10 @@ side sharing our gravity is RULED OUT (N_eff +6.1 vs < 0.107); left: gravity sto
 Dark energy = the mirror's own even, constant tension. Dark matter = small closed patches of mirror on our side (horizons, ~10 kg - 1 tonne if born at the burst), surviving only if SEA-P8 holds.
 Clashes with S17 (black hole = shaft to a child universe) unless one is changed. Amounts not explained. Tests: ringdown of black holes, Hawking bursts. sea/mirror_tests.md.
 
+## S66. Our universe is a wall between two bubbles (user 26 Dec 23:05; PROPOSED)
+Bubbles stack like foam; the wall two of them share is our 3D space, touching in depth, so contact is everywhere. One wall, two faces: explains the two-way mirror and why twins are locked. Equal pressure
+gives a flat wall. Eases S17 vs S65 (horizon = new wall). Problem: the wall's middle is not 2D. sea/foam_brainstorm.md.
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).
