@@ -1313,9 +1313,9 @@ CHANGED 26 Dec 20:06 (user accepted): two problems. (1) Gluons have no leftover 
 (2) Fractional charge IS felt at the surface (electron-proton scattering), so "only whole turns reach the surface" is wrong as written.
 Candidate repair, PROPOSED: thirds = grouping only; colour = which way the crease points among the three states; fractional charge needs its own rule.
 
-## S62. The bulk makes the flip: ends flip, ripples don't (user 26 Dec 20:14 chose the bulk; rule PROPOSED)
+## S62. The bulk makes the flip: ends flip, ripples don't (user 26 Dec 20:14 chose the bulk; CONFIRMED 20:54)
 Threads and creases are ribbons in the bulk; turning an END once twists its ribbon, and the bulk counts that as a minus sign. Ends = matter (quarks,
-leptons); ripples without ends = light, gluons, W, Z, Higgs. Count n = 3(B - L): mod 3 = colour grouping, mod 2 = flip. Would replace S18's closing rule.
+leptons); ripples without ends = light, gluons, W, Z, Higgs. Count n = 3(B - L): mod 3 = colour grouping, mod 2 = flip. Replaces S18's closing rule (S18's no-sharing part stays).
 Postdiction (matter parity); one yes/no input about the bulk instead of one per particle. Handedness must come from the cap. Details and limits:
 sea/flip_brainstorm.md. Also there: SEA-P12's octet + leptoquark give neutrinos a tiny Majorana mass, in tension with SEA-P1b's wording.
 

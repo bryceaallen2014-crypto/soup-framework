@@ -1,5 +1,5 @@
 # Where the half flip comes from: the bulk (user 26 Dec 20:14, option A) - paper work, 26 Dec 2026; not blind, not pre-registered
-## Rule (S62, PROPOSED)
+## Rule (S62, CONFIRMED by user 26 Dec 20:54)
 The bulk is a web of lines (threads, creases) that behave like RIBBONS. Turning an END once puts one full twist in its ribbon, and the bulk counts
 each such twist as a minus sign; two twists undo (belt trick). Ends flip; ripples of the web have no end and do not.
 Established relative: Levin-Wen string-nets (cond-mat/0302460, cond-mat/0407140): a medium with no fermions in it whose string ends are fermions
