@@ -161,6 +161,8 @@ S58 charged leptons only; S59, S60 stay proposed; S61 changed (gluon and fractio
 Found: SEA-P12 vs SEA-P1b tension (octet + leptoquark -> tiny Majorana neutrino mass). OPEN DECISIONS: confirm S62; choose fix (a)/(b)/(c).
 42. 26 Dec (20:54): S62 CONFIRMED. Octet-partner test: MOVED (sea/octetpartner_result.md) - a partner octet breaks P12 at its registered masses; works only
 with a very heavy octet or new content. OPEN DECISION: (a) nearly-Dirac neutrinos, keep P12 (recommended) or (b) partner octet, retire P12.
+43. 26 Dec (21:07): user took fix (a) nearly-Dirac. Matter-excess check: CONDITIONAL (sea/washout_result.md) - over-makes matter unless the glow started below ~1e5 GeV.
+(a) is therefore PROVISIONAL; no note added to P1b yet. Also: S10b's twist cannot rotate the CMB enough (260x short). OPEN: repair S10b first, then settle (a)/(b).
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
