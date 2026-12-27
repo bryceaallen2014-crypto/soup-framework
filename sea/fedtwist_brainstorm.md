@@ -23,3 +23,15 @@ Reading (PROPOSED, S10d, rival to S10c): there is no separate push. ONE thread i
    EXPONENTIALLY, far too fast; a horizon that grows with time could give a power, but q is not derived.
  - Too-much-matter problem unchanged (early bias still grows steeply).
 TEST vs S10c: reionisation-era light gets ~3-6% of the rotation (S10d) against 99.8% (S10c).
+
+## User answer (26 Dec 21:48): stretching is strongest at the surface (the final push before settling), and near any transition point
+Consequences (paper; not blind):
+ 1. S10d's slow fade LOSES its cause: the surface is where our own clock sits, so a process there is not dilated for us. The deep part could still look slow, but the thread's depth
+    grows only 1.7x between the two jobs, against the 206x - 1.4e5x softening S10d needs.
+ 2. S10c's steady push GAINS a cause: S4j already has a constant tension at the 2D-3D boundary. Pull a twisted rope and it turns (tension-torsion coupling), the way its own
+    winding sets. Constant tension + locked winding = constant push, one sense everywhere.
+ 3. Shared hand: holds if the first spin was already this unwinding (S9, S10 use that word). If the first spin wound the thread UP, the push runs opposite. To settle.
+ 4. Size: the push is only 5e-24 to 4e-15 of the boundary tension. Why so little is felt is OPEN. A gravity-like lever (stiffness f / Planck mass)^2 gives a push ~4e-84 GeV^2,
+    between the two needed values (7e-86 at c = 1; 6e-83 at c = alpha/2pi) and fits at c = 0.017. Lever chosen after seeing the target: NOT counted.
+Reading (PROPOSED): S10d merges into S10c. Dilated stretching = the picture; surface tension on a wound thread = the cause of the push.
+Test is then S10c's: reionisation light rotated 99.8% as much as recombination light.

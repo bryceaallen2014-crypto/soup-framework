@@ -165,6 +165,8 @@ with a very heavy octet or new content. OPEN DECISION: (a) nearly-Dirac neutrino
 (a) is therefore PROVISIONAL; no note added to P1b yet. Also: S10b's twist cannot rotate the CMB enough (260x short). OPEN: repair S10b first, then settle (a)/(b).
 44. 26 Dec (21:27): user: the bulk FEEDS the twist. S10c PROPOSED (locked spin + steady push; sea/fedtwist_brainstorm.md). Repairs the CMB rotation (one new input); does NOT
 repair fix (a). OPEN: confirm S10c; why one hand; register the ratio-1 test; then (a) cool start / (a) slow twist / (b) exactly Dirac.
+45. 26 Dec (21:48): user: stretching strongest at the surface / transition points. Gives S10c's push a cause (boundary tension on a wound thread); S10d merged into S10c. AWAITING
+confirmation of S10c in this form. OPEN: first spin winding or unwinding; why the push is so small; then the slower-first-spin test for fix (a).
 ## START HERE NEXT (updated 26 Dec 2026, 20:06; items 1 and 2 below are DONE; new first item: where does the half flip come from?)
 Open items, in suggested order:
  1. REVIEW S55d-S61 with the user: seven PROPOSED ideas from one night, none confirmed. For each: confirm, change, merge or drop. Known tensions:
