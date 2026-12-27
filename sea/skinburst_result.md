@@ -4,7 +4,7 @@ VERDICT (declared rule): PARTLY. The skin limits itself; it does not pick "one o
 - T2 ONE PER PATCH FAIL: 0.012 (very uneven skin, late burst) to 15,000 (nearly even skin, early burst); 4 of 12 runs lie within 0.1 - 10.
   Rule of thumb: count rises as (evenness / strain at bursting)^3.
 - T3 FORMULA FAIL as declared (within 1.5x: 4 of 12), but never worse than 2.3x: right shape, low by up to ~2 for uneven skins.
-- Runaway stretching (I), not scored: the skin usually never stops tearing; 9 of 12 runs opened nearly every point offered. Self-limiting needs the stretching to SLOW DOWN,
+- Runaway stretching (I), not scored: the skin usually never stops tearing; 8 of 12 runs opened most of the points offered. Self-limiting needs the stretching to SLOW DOWN,
   or a burst so early (strain <~ 0.5) that relief gets ahead.
 Meaning for S63: burst temperature for the observed matter = 9e14 GeV x (relief speed / 0.58c) / count^(1/3) -> 4e13 to 4e15 GeV at 0.58c. The matter amount fixes a COMBINATION of
 burst temperature and skin evenness, not either alone: two unknowns, one number. No prediction yet.
