@@ -1379,6 +1379,9 @@ dimension that can still join two sides. sea/foam_brainstorm.md.
 Retina (2D) | optic nerve (1D bundle) | cortex (2D) has S66b's order. Ideas: depth = difference between the two 2D layers; a thread leaves an arrowless mark on the 2D layer, and faults in a field of such marks turn by
 1/p: halves (flip) for lines, thirds (creases) for three-armed marks. Needs a fault-by-fault count against the known particles. sea/cortex_brainstorm.md.
 
+S67 TEST 26 Dec (faultcount_result.md): PARTLY. A six-fold marked layer gives exactly one family with the right charges via CHARGE = TURN +- 1/2 (quark 1/6, lepton -1/2). Fails: leptons should split (repair:
+trench cost), and a proton looks the same as a positron (no protection against proton decay).
+
 ## Fixed checklist (facts any version must pass)
 - All energy falls alike: titanium vs platinum to ~1e-15 (MICROSCOPE).
 - Gravity and light travel at the same speed to ~1e-15 (GW170817).

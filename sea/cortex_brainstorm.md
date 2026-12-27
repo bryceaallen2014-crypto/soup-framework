@@ -12,7 +12,7 @@ The same symmetrical order, including "a bundle, not one line".
 ## The useful part: how a bare line becomes a knot (topology of ordered sheets, established)
 Where a thread meets the 2D layer it leaves a mark with a tilt but no arrow (S66b: the centre has no arrow). A field of such marks has unavoidable point faults whose turning comes in steps of 1/p, p = symmetry of the mark:
  p = 2 (plain line): 1/2 turn - go round once and the line comes back end for end; two rounds restore it. Looks like S62's HALF FLIP.
- p = 3 (three-armed mark, the three-state cell): 1/3 turn - S60's CREASES. Three of them make a whole turn.
+ p = 3 (three-armed mark, the three-state cell): 1/3 turn - colour. [CORRECTED 26 Dec: a quark combines both, 1/6 turn - faultcount_result.md]
  p = 6 (both at once): steps of 1/6 = one count read mod 2 and mod 3, as in S62.
  Faults come in opposite pairs (+/-) that add to zero: S6, S64.
 So flip and thirds could have ONE origin: the symmetry of the mark a thread leaves on the 2D layer.
