@@ -18,4 +18,5 @@ Problems
  c. Flatness needs equal pressure on both sides. A parent and a newborn child would differ, so our two bubbles should be neighbours of like age, not parent and child - or our wall is curved too little to see.
  d. Expansion: a wall that stretches while its tension stays constant must gain film from the bulk. Consistent with S4j / S47, not derived.
  e. In 3D slices the contact is a wall, not points. "Points" would be the first moments of touching.
-TEST: curvature. S66 with equal pressures says exactly flat; a confirmed curvature means unequal pressures and gives their ratio. Weak: does not separate S66 from inflation.
+TEST: curvature. Equal pressures -> flat; unequal -> the wall bulges like part of a ball = POSITIVE curvature. Data: DESI + CMB 10^3 Omega_K = 2.1 +- 1.1 (arXiv:2607.27410), i.e. flat within 2 sigma, with
+a weak hint of NEGATIVE curvature. If that hint hardens (> 5 sigma) the simple soap-film version is in trouble. This is static foam intuition, not a solution of Einstein's equations.
